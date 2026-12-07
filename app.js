@@ -702,8 +702,9 @@ document.addEventListener("click",function(ev){var t=ev.target;
  if(t.closest("a,select,input,label"))return;
  var o=t.closest("[data-open]");if(o){openModal(o.dataset.open);return}
  var c=t.closest(".card");if(c&&!t.closest(".modal"))openModal(c.dataset.id)});
-document.addEventListener("keydown",function(ev){if(ev.key!=="Enter"&&ev.key!==" ")return;var t=ev.target;
- if(t.matches&&t.matches('.poster[data-open]')){ev.preventDefault();openModal(t.dataset.open);return}
+document.addEventListener("keydown",function(ev){var t=ev.target;
+ if(!ev.shiftKey&&ev.key!=="Tab"&&ev.key!=="Enter"&&ev.key!==" "&&ev.key!=="ArrowLeft"&&ev.key!=="ArrowRight")return;
+ if((ev.key==="Enter"||ev.key===" ")&&t.matches&&t.matches('.poster[data-open]')){ev.preventDefault();openModal(t.dataset.open);return}
  // arrow keys move between day tabs (RTL: ArrowLeft = next tab)
  if((ev.key==="ArrowLeft"||ev.key==="ArrowRight")&&t.matches&&t.matches("#tabs .tab")){var tabs=[].slice.call(document.querySelectorAll("#tabs .tab")),i=tabs.indexOf(t);
   var n=ev.key==="ArrowLeft"?i+1:i-1;if(tabs[n]){ev.preventDefault();tabs[n].focus()}}
