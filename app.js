@@ -604,9 +604,6 @@ function credits(){var el=$("credits");if(!el)return;var a=S.idx&&S.idx.attribut
   el.appendChild(u?ext(u,"credit",lab):h("span",{text:lab}));
   if(x.note&&notes.indexOf(x.note)<0)notes.push(x.note)});
  var tn=$("tmdb-note");if(tn){if(notes.length)tn.textContent=notes.join(" · ");tn.hidden=!notes.length&&!tn.textContent}}
- if(Array.isArray(a)&&a.length)txt="المصادر: "+a.map(function(x){return typeof x==="string"?x:(x&&(x.name||x.title))||""}).filter(Boolean).join("، ");
- else if(typeof a==="string"&&a)txt=a;else txt="المصادر: AniList، AniDB، TMDB، TheTVDB، animap، Anime-ID-Mapping-Dump";
- el.textContent=txt}
 function setUpdated(){credits();$("updated").textContent="آخر تحديث للبيانات: "+stamp(S.idx.updated)+" ("+tzLabel()+") · يتحدّث تلقائيًا"}
 function fillPlatforms(){var sel=$("platform"),c={},have={};[].forEach.call(sel.options,function(o){have[o.value]=1});
  loaded().forEach(function(e){e.links.forEach(function(p){c[p.name]=(c[p.name]||0)+1})});
