@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://s4.anilist.co" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@600;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <meta name="robots" content="index,follow">
 <meta name="color-scheme" content="dark light">
 <link rel="canonical" id="canon" href="https://rusumi-30ebe3.gitlab.io/">
@@ -44,12 +44,18 @@
   </div>
 </div>
 
-<div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="grid"></i><span class="kanji">最新話</span></div>
+<div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="halftone"></i><i class="speed"></i><span class="kanji">最新話</span></div>
 
 <header class="hero wrap">
   <div class="topbar">
     <a href="#/" class="logo" aria-label="رسومي — الرئيسية"><span class="logo-mark">ر</span><span class="logo-txt">رسومي</span></a>
-    <nav class="nav" aria-label="التنقل"><a href="#/" data-nav="home" class="on">🗓 الجدول</a><a href="#/shows" data-nav="shows">📚 كل الأعمال</a></nav>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#/" data-nav="home" class="on"><span class="ni" aria-hidden="true">☀️</span>اليوم</a>
+      <a href="#/week" data-nav="week"><span class="ni" aria-hidden="true">🗓️</span>الجدول الأسبوعي</a>
+      <a href="#/shows" data-nav="shows"><span class="ni" aria-hidden="true">📚</span>الأعمال</a>
+      <a href="#/favs" data-nav="favs"><span class="ni" aria-hidden="true">♥</span>المفضلة</a>
+    </nav>
+    <button type="button" id="search-go" class="icon-btn search-go" aria-label="بحث" title="بحث">⌕</button>
     <div class="topbar-end">
       <div class="tz-wrap">
         <button type="button" id="tz-btn" class="live-clock" aria-haspopup="dialog" aria-expanded="false" title="تغيير المنطقة الزمنية"><i class="dot"></i><span id="clock">--:--</span> <small id="tz-name">الرياض</small><i class="tz-caret" aria-hidden="true">▾</i></button>
@@ -62,16 +68,12 @@
       <button id="theme" class="icon-btn" type="button" aria-label="تبديل الوضع الفاتح/الداكن" title="الوضع الفاتح/الداكن">🌙</button>
     </div>
   </div>
-  <div class="hero-main">
-    <h1 class="brand-title"><span class="glow" data-text="رسومي">رسومي</span></h1>
-    <p class="tagline">كل حلقة أنمي جديدة <b>لحظة صدورها</b> — <span id="tag-tz">بتوقيت الرياض</span>، مع روابط المنصات الرسمية وقواعد البيانات.</p>
-    <div class="stats" id="stats"></div>
-    <p class="upd" id="updated">جارٍ التحميل…</p>
-  </div>
+  <h1 class="sr-only">رسومي — أحدث حلقات الأنمي</h1>
 </header>
 
 <main class="wrap">
   <section class="showcase" id="showcase" aria-label="الحلقة القادمة وما عُرض للتو"><div class="sk sk-spot" aria-hidden="true"></div><div class="sk sk-live" aria-hidden="true"></div></section>
+  <div class="statbar"><div class="stats" id="stats"></div><p class="upd" id="updated">جارٍ التحميل…</p></div>
 
   <nav class="tabs-bar" aria-label="أيام الأسبوع">
     <div class="tabs" id="tabs" role="tablist"></div>
@@ -111,6 +113,14 @@
   <p id="tmdb-note" class="credits small">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
   <p>المواعيد قد تتغير حسب المنصة وبلد العرض. جميع الأوقات <span id="foot-tz">بتوقيت الرياض (UTC+3)</span>. صور الأغلفة من AniList.</p>
 </footer>
+
+<nav class="bnav" aria-label="التنقل السفلي">
+  <a href="#/" data-nav="home"><span class="ni" aria-hidden="true">☀️</span><span>اليوم</span></a>
+  <a href="#/week" data-nav="week"><span class="ni" aria-hidden="true">🗓️</span><span>الأسبوع</span></a>
+  <a href="#/shows" data-nav="shows"><span class="ni" aria-hidden="true">📚</span><span>الأعمال</span></a>
+  <a href="#/favs" data-nav="favs"><span class="ni" aria-hidden="true">♥</span><span>المفضلة</span><b class="bn-n" id="bn-favn" hidden></b></a>
+  <button type="button" data-search><span class="ni" aria-hidden="true">⌕</span><span>بحث</span></button>
+</nav>
 
 <div id="modal" class="modal" hidden>
   <div class="modal-back" data-close></div>

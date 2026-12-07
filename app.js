@@ -257,7 +257,8 @@ function sorter(){var s=S.sort;
  return function(a,b){return a.t-b.t||titleOf(a).localeCompare(titleOf(b))}}
 
 /* ---------- views ---------- */
-function navState(){var v=S.route.v;document.querySelectorAll(".nav a").forEach(function(a){a.classList.toggle("on",a.dataset.nav===(v==="shows"||v==="series"?"shows":"home"))})}
+function navState(){var v=S.route.v,n=v==="shows"||v==="series"?"shows":v==="week"?"week":v==="favs"?"favs":"home";
+ document.querySelectorAll(".nav a,.bnav a").forEach(function(a){var on=a.dataset.nav===n;a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")})}
 function selDay(){var r=S.route;return r.v==="day"?r.d:today()}
 function signature(){var n=0,j=0,now=Date.now();loaded().forEach(function(e){if(e.t<=now){n++;if(now-e.t<JUST)j++}});return n+"|"+j+"|"+today()}
 var BASE_TITLE="رسومي — أحدث حلقات الأنمي بتوقيت الرياض";
@@ -284,8 +285,10 @@ function render(soft){
  renderStats(now,nk);if(r.v==="home"||r.v==="day")renderShowcase(now,nk);renderTabs(nk);navState();
  if(r.v==="series"){renderSeries(r.id,root,now)}
  else if(r.v==="shows"){renderShows(root,now)}
+ else if(r.v==="week"){renderWeek(root,now,nk)}
  else{
-  var multi=!!(S.q||S.fav),eps;
+  var favOnly=r.v==="favs",multi=!!(S.q||S.fav||favOnly),eps;
+  if(favOnly&&!S.fav){ /* route-driven favourites view */ }
   if(multi){eps=loaded().filter(match).sort(sorter());
    var by={};eps.forEach(function(e){var k=dkey(e.t);(by[k]=by[k]||[]).push(e)});
    Object.keys(by).sort().reverse().forEach(function(k){var l=dlabel(k,nk);
@@ -293,7 +296,8 @@ function render(soft){
     var g=h("div",{class:"cards"});by[k].forEach(function(e){g.appendChild(card(e,now))});root.appendChild(g)});
    var miss=allDays().filter(function(d){return !S.days[d]}).length;
    if(miss){var b=h("button",{type:"button",class:"btn-ghost",text:"🔎 ابحث في كل الأيام المحفوظة ("+miss+" يوم غير محمّل)"});b.onclick=function(){b.disabled=true;Promise.all(allDays().map(function(d){return loadDay(d)})).then(function(){render(true)})};root.appendChild(h("div",{class:"more"},b))}
-   $("count").textContent=eps.length+" حلقة مطابقة في "+Object.keys(S.days).length+" يوم محمّل"+(S.fav?" · مفضلتي":"");
+   $("count").textContent=eps.length+" حلقة مطابقة في "+Object.keys(S.days).length+" يوم محمّل"+(S.fav||favOnly?" · مفضلتي":"");
+   if(favOnly&&!Object.keys(FAV).length){root.textContent="";root.appendChild(h("div",{class:"glass pad state"},h("span",{class:"empty-ico","aria-hidden":"true",text:"♡"}),h("h2",{text:"مفضلتك فارغة"}),h("p",{class:"muted",text:"اضغط ♥ على أي حلقة أو عمل لإضافته هنا، وتابعه بسهولة في كل زيارة."}),h("a",{href:"#/shows",class:"btn-grad",text:"📚 تصفّح الأعمال"})));$("count").textContent="";$("empty").hidden=true}}
    if(eps.length)$("empty").hidden=true;else emState(S.q||S.pl||S.kind||S.fresh||S.fav?"filtered":"none");
   }else{
    var d=selDay(),all=localEps(d);eps=all.filter(match).sort(sorter());
@@ -613,6 +617,8 @@ function route(){
  if(m[0]==="day"&&/^\d{4}-\d{2}-\d{2}$/.test(m[1]||""))r={v:m[1]===today()?"home":"day",d:m[1]};
  else if((m[0]==="series"||m[0]==="anime")&&m[1])r={v:"series",id:decodeURIComponent(m[1])};
  else if(m[0]==="shows")r={v:"shows"};
+ else if(m[0]==="week")r={v:"week"};
+ else if(m[0]==="favs")r={v:"favs"};
  else if(m[0]==="ep"&&m[1]){var prev0=S.route;r=prev0&&prev0.v!=="ep"?{v:prev0.v,d:prev0.d,id:prev0.id,ep:decodeURIComponent(m[1])}:{v:"home",ep:decodeURIComponent(m[1])}}
  else r={v:"home"};
  var prev=S.route;S.route=r;
@@ -623,6 +629,7 @@ function route(){
  var base=uniq(rFilesFor(nk).concat(rFilesFor(addDays(nk,-1))));
  if(r.v==="day")base=base.concat(rFilesFor(r.d));
  base=uniq(base).map(loadDay);
+ if(r.v==="week"||r.v==="favs")base=base.concat(allDays().map(loadDay));
  // series/shows pages: series files if published, otherwise every saved day (on demand, only for these pages)
  if(r.v==="series")need=Promise.all(base.concat([loadSeriesIndex()])).then(function(){return SER.idx?loadSeriesFile(r.id):null}).then(function(){if(!SER.files[r.id])return loadAllDays()});
  else if(r.v==="shows")need=Promise.all(base.concat([loadSeriesIndex()])).then(function(){if(!SER.idx)return loadAllDays()});
