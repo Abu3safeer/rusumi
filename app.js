@@ -344,7 +344,6 @@ function renderShowcase(now,nk){
    art(e,"spot-poster"),
    h("div",{class:"spot-txt"},
     h("span",{class:"eyebrow"+(soon?" hot":"")},h("i",{class:"dot"}),soon?"الحلقة القادمة · بعد أقل من ساعة":"الحلقة القادمة"),
-    e.anilist_id?null:null,
     h("h2",{class:"spot-t"},h("button",{type:"button",class:"open","data-open":e.id,text:titleOf(e)})),
     h("p",{class:"spot-m",text:"الحلقة "+e.episode+(e.episode_total?" من "+e.episode_total:"")+" · "+(l.rel||l.wd)+" "+c.hm+" "+c.ap+" بتوقيت "+tzLabel()}),
     nx.same.length>1?h("p",{class:"spot-more",text:"+ "+(nx.same.length-1)+" حلقات أخرى في نفس الموعد"}):null,
@@ -355,7 +354,7 @@ function renderShowcase(now,nk){
  var live=loaded().filter(function(e){return e.t<=now&&now-e.t<LIVEWIN}).sort(function(a,b){return b.t-a.t});
  var lt="يُعرض الآن / عُرض للتو";
  if(!live.length){live=loaded().filter(function(e){return e.t<=now}).sort(function(a,b){return b.t-a.t}).slice(0,6);lt="آخر ما صدر"}
- var lw=h("div",{class:"live"},h("div",{class:"live-h"},h("h2",null,h("i",{class:"rec"}),lt),h("small",{text:live.length+" حلقة"})),h("div",{class:"live-list"},live.slice(0,8).map(function(e){return miniCard(e,now)})));
+ var lw=h("div",{class:"live"},h("div",{class:"live-h"},h("h2",null,h("i",{class:"rec"}),lt,lt.indexOf("الآن")>=0?h("span",{class:"onair-b",text:"ON AIR"}):null),h("small",{text:live.length+" حلقة"})),h("div",{class:"live-list"},live.slice(0,8).map(function(e){return miniCard(e,now)})));
  if(!live.length)lw.lastChild.appendChild(h("p",{class:"muted",text:"لم تصدر حلقات بعد في الأيام المحمّلة."}));
  sc.appendChild(sp);sc.appendChild(lw);
  var dg=sc.querySelector(".digits");if(dg)setDigits(dg,+dg.dataset.t-now)}
