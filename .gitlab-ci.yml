@@ -1,0 +1,11 @@
+# GitLab Pages: serve the static site as-is (relative paths work under /<user>/rusumi/)
+pages:
+  stage: deploy
+  script:
+    - mkdir -p public
+    - find . -maxdepth 1 -mindepth 1 ! -name public ! -name .git ! -name .gitlab-ci.yml -exec cp -r {} public/ \;
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

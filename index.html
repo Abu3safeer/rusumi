@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رسومي — جدول حلقات الأنمي بتوقيت الرياض</title>
+<meta name="description" content="جدول حلقات الأنمي الجديدة بتوقيت الرياض: العناوين، أرقام الحلقات، الموسم، موعد العرض، وروابط المنصات الرسمية.">
+<meta name="theme-color" content="#12121c">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1><a href="#/" class="brand">📺 رسومي</a></h1>
+    <p class="sub">جدول الحلقات بتوقيت <b>الرياض</b> · معلومات الحلقات فقط، مع روابط المنصات الرسمية</p>
+    <p class="upd" id="updated">جارٍ التحميل…</p>
+  </div>
+</header>
+
+<main class="wrap">
+    <section class="controls" aria-label="بحث وتصفية">
+    <input id="q" type="search" placeholder="🔍 ابحث بالعنوان أو المنصة…" autocomplete="off">
+    <div class="row">
+      <select id="platform" aria-label="المنصة"><option value="">كل المنصات</option></select>
+      <select id="kind" aria-label="النوع">
+        <option value="">تلفاز + ويب</option>
+        <option value="tv">تلفاز فقط</option>
+        <option value="web">ويب فقط</option>
+        <option value="other">أفلام / OVA</option>
+      </select>
+      <select id="fresh" aria-label="جديد أو إعادة">
+        <option value="">جديد + إعادة</option>
+        <option value="new">جديد فقط</option>
+        <option value="rerun">إعادة فقط</option>
+      </select>
+    </div>
+    <div class="row2"><label class="dp">📅 <input id="date" type="date" aria-label="اختر يومًا"></label><a class="chip" href="#/">اليوم</a></div>
+    <p id="count" class="count"></p>
+  </section>
+
+  <nav id="future" class="future" hidden></nav>
+  <section id="view"></section>
+  <div class="more"><button id="older" hidden>⬇ عرض أيام أقدم</button></div>
+  <p id="empty" class="empty" hidden>لا توجد نتائج مطابقة في الأيام المحمّلة.</p>
+</main>
+
+<footer class="foot wrap">
+  <p>الموقع يعرض معلومات الحلقات فقط (العنوان، الرقم، الموسم، الموعد، التسلسل القصصي) مع روابط المنصات الرسمية والقانونية. لا نستضيف ولا نربط أي بث مقرصن.</p>
+  <p>المواعيد قد تتغير حسب المنصة وبلد العرض. جميع الأوقات بتوقيت الرياض (UTC+3).</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
