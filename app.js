@@ -553,12 +553,12 @@ function tzInit(){
 
 /* ---------- routing ---------- */
 function uniq(a){var o=[],s={};a.forEach(function(x){if(!s[x]){s[x]=1;o.push(x)}});return o}
-// tab counts in a different zone need the neighbouring Riyadh files of the visible tabs
+// Day-tab counts in another zone: each Riyadh day file is small, so preload the few Riyadh files that overlap the visible tabs
+// (at most ~9 files, only while the zone differs from Riyadh). Exact counts come from the episodes themselves.
 function needNeighbours(){var nk=today(),l=[];
- [nk,addDays(nk,-1),selDay()].forEach(function(k){rFilesFor(k).forEach(function(f){if(dayInfo(f)&&!S.days[f])l.push(f)})});
- if(rFilesFor(nk).length>1||rFilesFor(addDays(nk,-1)).length>1){var sel=S.route.v==="series"||S.route.v==="shows"?"":selDay(),set={};
-  allDays().forEach(function(d){set[dkey(wallToUtc(d,TZR))]=1;set[dkey(wallToUtc(addDays(d,1),TZR)-1e3)]=1});
-  Object.keys(set).filter(function(k){return k>=addDays(nk,-6)&&k<=addDays(nk,1)}).forEach(function(k){rFilesFor(k).forEach(function(f){if(dayInfo(f)&&!S.days[f])l.push(f)})})}
+ if(offMin(TZ)!==offMin(TZR)||rFilesFor(nk).length>1){
+  allDays().forEach(function(d){var k1=dkey(wallToUtc(d,TZR)),k2=dkey(wallToUtc(addDays(d,1),TZR)-1e3);
+   if((k1>=addDays(nk,-6)||k2>=addDays(nk,-6))&&!S.days[d])l.push(d)})}
  l=uniq(l);return l.length?Promise.all(l.map(loadDay)):Promise.resolve()}
 function ensureDays(){if(!S.idx||!S.route)return Promise.resolve();var nk=today(),l=uniq(rFilesFor(nk).concat(rFilesFor(addDays(nk,-1)),S.route.v==="day"?rFilesFor(S.route.d):[]));return Promise.all(l.map(loadDay))}
 function route(){
