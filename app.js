@@ -109,7 +109,8 @@ function nz(v){return v!=null&&v!==""}
 function dbInfo(e){
  var D=e.dbs||{},out=[];
  // AniDB
- var a=e.anidb||{},aid=a.aid||e.anidb_id,aUrl=safeUrl(a.url)||(a.eid?"https://anidb.net/episode/"+a.eid:""),aLvl="ep";
+ var a=e.anidb||{},aid=a.aid||e.anidb_id,aUrl=a.eid?"https://anidb.net/episode/"+a.eid:safeUrl(a.url),aLvl=a.eid||/\/episode\//.test(aUrl)?"ep":"series";
+ if(aUrl&&aLvl==="series"&&!/\/anime\//.test(aUrl))aLvl="ep";
  if(!aUrl&&aid){aUrl="https://anidb.net/anime/"+aid;aLvl="series"}
  var aNum=nz(a.episode_no)?a.episode_no:(D.anidb&&nz(D.anidb.episode)?D.anidb.episode:null);
  out.push(aUrl?{k:"anidb",n:"AniDB",num:nz(aNum)?"ح "+aNum:"",url:aUrl,title:a.title||"",lvl:aLvl,low:a.match_confidence==="low"}:{k:"anidb",n:"AniDB",miss:true});
@@ -507,7 +508,11 @@ function tick(){var now=Date.now(),c=clock(now);
 function refresh(){loadIndex().then(function(idx){if(!idx||!idx.days)return;var old=S.idx;idx.days.sort(function(a,b){return a.d<b.d?1:-1});S.idx=idx;setUpdated();
  var jobs=[];Object.keys(S.days).forEach(function(d){var inf=dayInfo(d);if(inf&&S.days[d].u!==inf.u)jobs.push(loadDay(d,true))});
  if(jobs.length||JSON.stringify(old.days)!==JSON.stringify(idx.days))Promise.all(jobs).then(function(){render(true);if(S.open&&findEp(S.open)&&jobs.length){}})}).catch(function(){})}
-function setUpdated(){$("updated").textContent="آخر تحديث للبيانات: "+stamp(S.idx.updated)+" (الرياض) · يتحدّث تلقائيًا"}
+function credits(){var el=$("credits");if(!el)return;var a=S.idx&&S.idx.attribution,txt;
+ if(Array.isArray(a)&&a.length)txt="المصادر: "+a.map(function(x){return typeof x==="string"?x:(x&&(x.name||x.title))||""}).filter(Boolean).join("، ");
+ else if(typeof a==="string"&&a)txt=a;else txt="المصادر: AniList، AniDB، TMDB، TheTVDB، animap، Anime-ID-Mapping-Dump";
+ el.textContent=txt}
+function setUpdated(){credits();$("updated").textContent="آخر تحديث للبيانات: "+stamp(S.idx.updated)+" (الرياض) · يتحدّث تلقائيًا"}
 function fillPlatforms(){var sel=$("platform"),c={},have={};[].forEach.call(sel.options,function(o){have[o.value]=1});
  loaded().forEach(function(e){e.links.forEach(function(p){c[p.name]=(c[p.name]||0)+1})});
  Object.keys(c).sort(function(a,b){return c[b]-c[a]||a.localeCompare(b)}).forEach(function(n){if(!have[n])sel.appendChild(h("option",{value:n,text:n}))})}
