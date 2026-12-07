@@ -85,7 +85,7 @@ function isFav(id){return !!FAV[id]}
 function toggleFav(id){if(FAV[id])delete FAV[id];else FAV[id]=1;store("favs",FAV);favCount();
  document.querySelectorAll('[data-fav="'+id+'"]').forEach(function(b){b.classList.toggle("on",isFav(id));b.setAttribute("aria-pressed",isFav(id));if(!RM){b.classList.remove("pop");void b.offsetWidth;b.classList.add("pop")}});
  if(S.fav)render(true)}
-function favCount(){$("favn").textContent=Object.keys(FAV).length}
+function favCount(){var n=Object.keys(FAV).length;$("favn").textContent=n;var b=$("bn-favn");if(b){b.textContent=n;b.hidden=!n}}
 
 /* ---------- data (lazy, cached in memory) ---------- */
 function getJSON(u){return fetch(u,{cache:"default"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
@@ -226,7 +226,8 @@ function card(e,now){
  if(e.title_en&&e.title_en!==title)alt.push(e.title_en);if(e.title&&e.title!==title&&e.title!==e.title_en)alt.push(e.title);
  var c=clock(e.t);
  var poster=art(e,"poster");poster.appendChild(h("span",{class:"ep-badge"},h("small",{text:"ح"}),String(e.episode)));
- poster.setAttribute("data-open",e.id);poster.setAttribute("role","button");poster.setAttribute("tabindex","0");poster.setAttribute("aria-label","تفاصيل الحلقة "+e.episode+" من "+title);poster.setAttribute("aria-haspopup","dialog");
+ poster.setAttribute("data-open",e.id);poster.setAttribute("role","button");poster.setAttribute("tabindex","0");if(e.t<=now&&now-e.t<LIVEWIN)poster.appendChild(h("span",{class:"onair-b onair-poster","aria-label":"مباشر",text:"● مباشر"}));
+ poster.setAttribute("aria-label","تفاصيل الحلقة "+e.episode+" من "+title);poster.setAttribute("aria-haspopup","dialog");
  var body=h("div",{class:"body"},
   h("div",{class:"row1"},h("span",{class:"time"},h("b",{text:c.hm}),h("small",{text:c.ap})),stEl(e,now)),
   h("h3",{class:"title"},e.anilist_id?h("a",{href:"#/series/"+e.anilist_id,class:"open",title:"كل حلقات "+title,text:title}):h("button",{type:"button",class:"open","data-open":e.id,text:title})),
@@ -744,6 +745,12 @@ document.addEventListener("keydown",function(ev){var t=ev.target;
   if(ev.shiftKey&&(document.activeElement===first||document.activeElement===$("modal").querySelector(".modal-panel"))){ev.preventDefault();last.focus()}
   else if(!ev.shiftKey&&document.activeElement===last){ev.preventDefault();first.focus()}}});
 favCount();
+function goSearch(){var r=S.route||{v:"home"},inp;
+ if(r.v==="shows"){inp=$("sq")}
+ else{if(r.v==="series"){location.hash="#/";setTimeout(goSearch,300);return}inp=$("q")}
+ if(!inp)return;var bar=inp.closest(".tools")||inp;bar.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"});setTimeout(function(){inp.focus({preventScroll:true})},RM?0:350)}
+var sg=$("search-go");if(sg)sg.addEventListener("click",goSearch);
+document.querySelectorAll(".bnav [data-search]").forEach(function(b){b.addEventListener("click",goSearch)});
 function boot(){loadIndex().then(init).catch(function(){$("updated").textContent="تعذّر تحميل البيانات.";
  var v=$("view");v.textContent="";v.removeAttribute("aria-busy");$("showcase").textContent="";
  var b=h("button",{type:"button",class:"btn-grad",text:"↻ إعادة المحاولة"});b.onclick=function(){b.disabled=true;boot()};
