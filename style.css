@@ -447,10 +447,10 @@ body[data-view=series] .hero,body[data-view=shows] .hero{padding-bottom:0}
 .tz-opt.on{background:linear-gradient(110deg,rgba(255,61,154,.22),rgba(34,228,255,.16));border-color:rgba(255,61,154,.5)}
 .tz-check{grid-column:2;grid-row:1/3;align-self:center;color:var(--pink);font-weight:900}
 .tz-none{padding:10px;text-align:center}
-.tz-banner{position:fixed;bottom:16px;left:50%;transform:translate(-50%,30px);z-index:45;width:min(680px,94vw);opacity:0;transition:opacity .3s,transform .35s cubic-bezier(.2,.8,.2,1)}
+.tz-banner{position:relative;z-index:30;overflow:hidden;max-height:0;opacity:0;transition:max-height .35s ease,opacity .3s}
 .tz-banner[hidden]{display:none}
-.tz-banner.show{opacity:1;transform:translate(-50%,0)}
-.tz-banner-in{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:20px;background:color-mix(in srgb,var(--bg2) 90%,transparent);border:1px solid rgba(34,228,255,.45);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 18px 50px -12px rgba(0,0,0,.7),0 0 30px -10px var(--cyan)}
+.tz-banner.show{max-height:260px;opacity:1}
+.tz-banner-in{display:flex;align-items:center;gap:12px;max-width:1208px;margin:8px auto;width:calc(100% - 32px);padding:12px 16px;border-radius:20px;background:color-mix(in srgb,var(--bg2) 90%,transparent);border:1px solid rgba(34,228,255,.45);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 18px 50px -12px rgba(0,0,0,.7),0 0 30px -10px var(--cyan)}
 .tz-ico{font-size:1.6rem}
 .tz-banner p{margin:0;flex:1;font-size:.92rem}
 .tz-banner p b{color:var(--cyan)}

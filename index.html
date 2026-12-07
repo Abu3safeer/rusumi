@@ -15,6 +15,14 @@
 <script>try{var t=localStorage.getItem("rusumi:theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
+<div id="tz-banner" class="tz-banner" role="region" aria-labelledby="tz-banner-t" hidden>
+  <div class="tz-banner-in">
+    <span class="tz-ico" aria-hidden="true">🌍</span>
+    <p id="tz-banner-t"></p>
+    <div class="tz-actions"><button type="button" id="tz-yes" class="btn-grad">نعم، استخدم توقيتي</button><button type="button" id="tz-no" class="btn-ghost">لا، أبقِ توقيت الرياض</button></div>
+  </div>
+</div>
+
 <div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="grid"></i><span class="kanji">最新話</span></div>
 
 <header class="hero wrap">
@@ -74,14 +82,6 @@
   <div class="more"><button id="older" class="btn-grad" hidden>⬇ تحميل أيام أقدم</button></div>
   <div id="empty" class="empty" hidden><span class="empty-ico">🔍</span><p>لا توجد حلقات مطابقة في الأيام المحمّلة.</p></div>
 </main>
-
-<div id="tz-banner" class="tz-banner" role="alertdialog" aria-labelledby="tz-banner-t" hidden>
-  <div class="tz-banner-in">
-    <span class="tz-ico" aria-hidden="true">🌍</span>
-    <p id="tz-banner-t"></p>
-    <div class="tz-actions"><button type="button" id="tz-yes" class="btn-grad">نعم، استخدم توقيتي</button><button type="button" id="tz-no" class="btn-ghost">لا، أبقِ توقيت الرياض</button></div>
-  </div>
-</div>
 
 <footer class="foot wrap">
   <div class="foot-logo">رسومي</div>
