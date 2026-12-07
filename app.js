@@ -72,6 +72,13 @@ function zEq(a,b){return a===b||offMin(a)===offMin(b)&&tzCity(a)===tzCity(b)}
 function safeUrl(u){return typeof u==="string"&&/^https?:\/\//i.test(u)?u:""}
 function ext(href,cls,kids,title){return h("a",{href:href,target:"_blank",rel:"noopener noreferrer",class:cls,title:title},kids)}
 
+/* ---------- "new since your last visit" ---------- */
+// Baseline = the previous visit, kept stable for 30 min so reloads within a session don't wipe the markers.
+var VIS=(function(){var now=Date.now(),v=store("visit")||{};
+ if(!v.cur){v={cur:now,prev:0}}else if(now-v.cur>30*6e4){v={cur:now,prev:v.cur}}
+ store("visit",v);return v.prev||0})();
+function isSince(e,now){now=now||Date.now();return !!VIS&&e.t>VIS&&e.t<=now}
+
 /* ---------- favorites ---------- */
 var FAV=store("favs")||{};
 function isFav(id){return !!FAV[id]}
@@ -225,8 +232,11 @@ function card(e,now){
   alt.length?h("p",{class:"alt",text:alt.join(" · ")}):null,
   h("div",{class:"tags"},tagsFor(e)));
  var links=h("div",{class:"links"},platRow(e),dbRow(e));
- var a=h("article",{class:"card"+(S.first&&!RM?" rv":" in")+(e.t<=now&&now-e.t<JUST?" is-just":""),"data-id":e.id,"data-c":"",tabindex:"-1"},
-  h("i",{class:"shine","aria-hidden":"true"}),poster,body,links,favBtn(e));
+ var since=isSince(e,now);
+ var a=h("article",{class:"card"+(S.first&&!RM?" rv":" in")+(e.t<=now&&now-e.t<JUST?" is-just":"")+(since?" since":""),"data-id":e.id,"data-c":"",tabindex:"-1"},
+  h("i",{class:"shine","aria-hidden":"true"}),poster,body,links,
+  h("div",{class:"card-acts"},since?h("span",{class:"since-b",title:"صدرت بعد آخر زيارة لك",text:"🆕 منذ زيارتك"}):null,
+   shareBtn(function(){return pageUrl("#/ep/"+encodeURIComponent(e.id))},function(){return titleOf(e)+" — الحلقة "+e.episode+" | رسومي"},null,"card-share"),favBtn(e)));
  return a}
 function miniCard(e,now){var c=clock(e.t);
  return h("button",{type:"button",class:"mini","data-open":e.id,"data-c":""},art(e,"mini-art"),
@@ -327,7 +337,7 @@ function renderTabs(nk){
  var tb=$("tabs"),sel=S.route.v==="series"||S.route.v==="shows"?"":selDay(),lo=addDays(nk,-6),set={};
  allDays().forEach(function(d){var a=dkey(wallToUtc(d,TZR)),b=dkey(wallToUtc(addDays(d,1),TZR)-1e3);set[a]=1;set[b]=1});
  set[nk]=1;var ds=Object.keys(set).filter(function(d){return d>=lo}).sort();
- var key=ds.join()+sel+nk+JSON.stringify(S.idx.days.map(function(x){return x.n}));if(tb.dataset.key===key)return;tb.dataset.key=key;tb.textContent="";
+ var key=ds.join()+sel+nk+TZ+Object.keys(S.days).sort().join()+JSON.stringify(S.idx.days.map(function(x){return x.n}));if(tb.dataset.key===key)return;tb.dataset.key=key;tb.textContent="";
  ds.forEach(function(d){var l=dlabel(d,nk),inf=dayInfo(d),on=d===sel;
   var n=localCount(d);tb.appendChild(h("a",{href:d===nk?"#/":"#/day/"+d,class:"tab"+(on?" on":"")+(d===nk?" today":"")+(d<nk?" past":""),role:"tab","aria-selected":on},
    h("small",{text:l.rel||l.wd}),h("b",{text:l.dm}),h("span",{class:"tn",text:n==null?"":n+" حلقة"})))});
@@ -443,7 +453,7 @@ function renderSeries(id,root,now){
  if(more)more.onclick=function(){synP.classList.toggle("clamp");more.textContent=synP.classList.contains("clamp")?"اقرأ المزيد":"عرض أقل"};
  root.appendChild(h("div",{class:"anime-head","data-c":""},art(e,"ah-bg","banner"),h("div",{class:"ah-in"},art(e,"ah-poster"),
   h("div",{class:"ah-txt"},h("h2",{text:title}),alt.length?h("p",{class:"alt",text:alt.join(" · ")}):null,
-   h("div",{class:"tags"},genres),favBtn(e)))));
+   h("div",{class:"tags"},genres),h("div",{class:"card-acts"},shareBtn(function(){return pageUrl("#/series/"+encodeURIComponent(id))},function(){return title+" — كل الحلقات والمواعيد | رسومي"},"مشاركة"),favBtn(e))))));
  root.appendChild(h("div",{class:"series-info"},h("dl",{class:"facts"},facts.map(function(f){return h("div",null,h("dt",{text:f[0]}),h("dd",{text:f[1]}))})),
   synP?h("div",{class:"syn-box"},h("h3",{text:si.synopsis_ar?"القصة":"القصة (بالإنجليزية)"}),synP,more):null,
   h("div",{class:"m-foot"},ext("https://anilist.co/anime/"+id,"btn-ghost","AniList ↗"),e.mal_id?ext("https://myanimelist.net/anime/"+e.mal_id,"btn-ghost","MyAnimeList ↗"):null)));
@@ -479,7 +489,8 @@ function openModal(id){var e=findEp(id);if(!e)return;S.open=id;lastFocus=documen
  seedMedia(e.anilist_id,e.series_info);var title=titleOf(e),alt=[e.title_en,e.title].filter(function(x,i,a){return x&&x!==title&&a.indexOf(x)===i});
  mb.appendChild(h("div",{class:"m-hero","data-c":""},art(e,"m-bg","banner"),h("div",{class:"m-hin"},art(e,"m-poster"),
   h("div",{class:"m-ht"},h("h2",{id:"m-title"},e.anilist_id?h("a",{href:"#/series/"+e.anilist_id,class:"m-tl",text:title}):title),epTitle(e)?h("p",{class:"ep-name",text:"الحلقة "+e.episode+": "+epTitle(e)}):null,alt.length?h("p",{class:"alt",text:alt.join(" · ")}):null,
-   h("div",{class:"m-when"},h("span",{class:"time big"},h("b",{text:c.hm}),h("small",{text:c.ap+" · "+(l.rel||l.wd)+" · "+tzLabel()})),stEl(e,now)),favBtn(e)))));
+   h("div",{class:"m-when"},h("span",{class:"time big"},h("b",{text:c.hm}),h("small",{text:c.ap+" · "+(l.rel||l.wd)+" · "+tzLabel()})),stEl(e,now)),
+  h("div",{class:"card-acts m-acts"},shareBtn(function(){return pageUrl("#/ep/"+encodeURIComponent(e.id))},function(){return title+" — الحلقة "+e.episode+" | رسومي"},"مشاركة"),favBtn(e))))));
  var bd=h("div",{class:"m-body"},
   h("div",{class:"tags"},tagsFor(e,true),genreTags(e)),
   h("h3",{class:"sec-h",text:"🎬 شاهدها رسميًا"}),platRow(e,true),
@@ -503,6 +514,17 @@ if(FINE&&!RM){
   if(c.classList.contains("card")){c.style.setProperty("--ry",((x-.5)*7).toFixed(2)+"deg");c.style.setProperty("--rx",((.5-y)*7).toFixed(2)+"deg")}},{passive:true});
  document.addEventListener("pointerout",function(ev){var c=ev.target.closest&&ev.target.closest(".card");if(c&&!c.contains(ev.relatedTarget)){c.style.setProperty("--rx","0deg");c.style.setProperty("--ry","0deg")}},{passive:true});
 }
+
+/* ---------- share (Web Share API, copy-link fallback) ---------- */
+function pageUrl(hash){return location.origin+location.pathname+(hash||location.hash||"")}
+function copyText(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);
+ return new Promise(function(res,rej){var ta=h("textarea",{style:"position:fixed;opacity:0;top:0"});ta.value=t;document.body.appendChild(ta);ta.select();
+  try{document.execCommand("copy")?res():rej()}catch(e){rej(e)}ta.remove()})}
+function shareLink(url,title,text){
+ if(navigator.share){navigator.share({title:title,text:text||title,url:url}).catch(function(err){if(err&&err.name==="AbortError")return;copyText(url).then(function(){toast([h("b",{text:"🔗 نُسخ الرابط"})])},function(){})});return}
+ copyText(url).then(function(){toast([h("b",{text:"🔗 نُسخ الرابط: "}),h("bdi",{text:url})])},function(){prompt("انسخ الرابط:",url)})}
+function shareBtn(getUrl,getTitle,label,cls){var b=h("button",{type:"button",class:"share-btn "+(cls||""),"aria-label":label||"مشاركة",title:label||"مشاركة"},h("span",{"aria-hidden":"true",text:"↗"}),label?h("span",{text:label}):null);
+ b.addEventListener("click",function(ev){ev.preventDefault();ev.stopPropagation();shareLink(getUrl(),getTitle())});return b}
 
 /* ---------- toasts ---------- */
 function toast(html){var t=h("div",{class:"toast"},html);$("toasts").appendChild(t);setTimeout(function(){t.classList.add("bye");setTimeout(function(){t.remove()},400)},6500)}
