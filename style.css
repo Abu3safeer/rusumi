@@ -614,3 +614,7 @@ body[data-view=week] .showcase,body[data-view=week] .statbar,body[data-view=favs
  .logo-txt{font-size:1.5rem}
  .live-clock small{display:none}
 }
+/* week fits the 7 days on wide screens; scrolls only when narrow */
+@media(min-width:1180px){.week{grid-auto-columns:minmax(0,1fr);overflow-x:visible}}
+@media(min-width:861px) and (max-width:1179px){.week{grid-auto-columns:minmax(200px,1fr)}}
+body[data-view=week] .tabs-bar{display:none}
