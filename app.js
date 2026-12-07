@@ -299,7 +299,7 @@ function renderStats(now,nk){var t=localEps(nk),a=0,j=0;t.forEach(function(e){if
 function nextUp(now){var c=loaded().filter(function(e){return e.t>now}).sort(function(a,b){return a.t-b.t});if(!c.length)return null;
  return{e:c[0],same:c.filter(function(x){return x.t===c[0].t}),rest:c.slice(1,5)}}
 function renderShowcase(now,nk){
- var sc=$("showcase"),nx=nextUp(now),key=(nx?nx.e.id+nx.same.length:"none")+"|"+S.sig;
+ var sc=$("showcase"),nx=nextUp(now),key=(nx?nx.e.id+nx.same.length+nx.rest.map(function(x){return x.id}).join():"none")+"|"+S.sig+"|"+TZ;
  if(sc.dataset.key===key)return;sc.dataset.key=key;sc.textContent="";
  var sp;
  if(nx){var e=nx.e,c=clock(e.t),l=dlabel(dkey(e.t),nk);
