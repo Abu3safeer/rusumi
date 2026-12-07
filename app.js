@@ -226,6 +226,7 @@ function card(e,now){
  if(e.title_en&&e.title_en!==title)alt.push(e.title_en);if(e.title&&e.title!==title&&e.title!==e.title_en)alt.push(e.title);
  var c=clock(e.t);
  var poster=art(e,"poster");poster.appendChild(h("span",{class:"ep-badge"},h("small",{text:"ح"}),String(e.episode)));
+ poster.setAttribute("data-open",e.id);poster.setAttribute("role","button");poster.setAttribute("tabindex","0");poster.setAttribute("aria-label","تفاصيل الحلقة "+e.episode+" من "+title);poster.setAttribute("aria-haspopup","dialog");
  var body=h("div",{class:"body"},
   h("div",{class:"row1"},h("span",{class:"time"},h("b",{text:c.hm}),h("small",{text:c.ap})),stEl(e,now)),
   h("h3",{class:"title"},e.anilist_id?h("a",{href:"#/series/"+e.anilist_id,class:"open",title:"كل حلقات "+title,text:title}):h("button",{type:"button",class:"open","data-open":e.id,text:title})),
@@ -259,11 +260,27 @@ function sorter(){var s=S.sort;
 function navState(){var v=S.route.v;document.querySelectorAll(".nav a").forEach(function(a){a.classList.toggle("on",a.dataset.nav===(v==="shows"||v==="series"?"shows":"home"))})}
 function selDay(){var r=S.route;return r.v==="day"?r.d:today()}
 function signature(){var n=0,j=0,now=Date.now();loaded().forEach(function(e){if(e.t<=now){n++;if(now-e.t<JUST)j++}});return n+"|"+j+"|"+today()}
+var BASE_TITLE="رسومي — أحدث حلقات الأنمي بتوقيت الرياض";
+function setDocTitle(name){var r=S.route||{v:"home"},t=BASE_TITLE;
+ if(name)t=name+" — كل الحلقات والمواعيد | رسومي";
+ else if(r.v==="shows")t="كل الأعمال — أرشيف الأنمي مرتّب | رسومي";
+ else if(r.v==="day"&&r.d){var l=dlabel(r.d,today());t="حلقات "+(l.rel||l.txt)+" | رسومي"}
+ document.title=t}
+var EM={
+ filtered:{i:"🔍",t:"لا توجد حلقات مطابقة لبحثك أو التصفية.",b:"مسح البحث والتصفية"},
+ none:{i:"🌙",t:"لا توجد حلقات في هذا اليوم.",b:""},
+ nodata:{i:"📭",t:"لا توجد بيانات محفوظة لهذا اليوم.",b:""},
+ shows:{i:"🔍",t:"لا توجد أعمال مطابقة.",b:""}};
+function clearFilters(){S.q="";S.pl="";S.kind="";S.fresh="";S.fav=false;$("q").value="";$("platform").value="";$("favs").classList.remove("on");$("favs").setAttribute("aria-pressed","false");
+ document.querySelectorAll(".seg button").forEach(function(b){b.classList.toggle("on",b.dataset.v==="")});SH.q="";render(true)}
+function emState(k){var em=$("empty"),x=EM[k]||EM.none;em.hidden=false;em.textContent="";
+ em.appendChild(h("span",{class:"empty-ico","aria-hidden":"true",text:x.i}));em.appendChild(h("p",{text:x.t}));
+ if(x.b){var b=h("button",{type:"button",class:"btn-ghost",text:x.b});b.onclick=clearFilters;em.appendChild(b)}}
 function render(soft){
  var r=S.route,now=Date.now(),nk=today(),root=$("view"),y=window.scrollY;
  S.sig=signature();if(soft)S.first=false;
  root.textContent="";$("older").hidden=true;$("older").disabled=false;
- document.body.dataset.view=r.v;
+ document.body.dataset.view=r.v;setDocTitle();
  renderStats(now,nk);if(r.v==="home"||r.v==="day")renderShowcase(now,nk);renderTabs(nk);navState();
  if(r.v==="series"){renderSeries(r.id,root,now)}
  else if(r.v==="shows"){renderShows(root,now)}
@@ -277,7 +294,7 @@ function render(soft){
    var miss=allDays().filter(function(d){return !S.days[d]}).length;
    if(miss){var b=h("button",{type:"button",class:"btn-ghost",text:"🔎 ابحث في كل الأيام المحفوظة ("+miss+" يوم غير محمّل)"});b.onclick=function(){b.disabled=true;Promise.all(allDays().map(function(d){return loadDay(d)})).then(function(){render(true)})};root.appendChild(h("div",{class:"more"},b))}
    $("count").textContent=eps.length+" حلقة مطابقة في "+Object.keys(S.days).length+" يوم محمّل"+(S.fav?" · مفضلتي":"");
-   $("empty").hidden=!!eps.length;
+   if(eps.length)$("empty").hidden=true;else emState(S.q||S.pl||S.kind||S.fresh||S.fav?"filtered":"none");
   }else{
    var d=selDay(),all=localEps(d);eps=all.filter(match).sort(sorter());
    var l=dlabel(d,nk);
@@ -287,14 +304,15 @@ function render(soft){
    else{var g=h("div",{class:"cards"});eps.forEach(function(e){g.appendChild(card(e,now))});root.appendChild(g)}
    $("count").textContent=eps.length===all.length?"":eps.length+" من "+all.length+" حلقة بعد التصفية";
    $("empty").hidden=!!eps.length;
-   if(!rFilesFor(d).some(dayInfo)){$("empty").hidden=false;$("empty").querySelector("p").textContent="لا توجد بيانات محفوظة لهذا اليوم."}
-   else $("empty").querySelector("p").textContent="لا توجد حلقات مطابقة.";
+   if(eps.length)$("empty").hidden=true;
+   else if(!rFilesFor(d).some(dayInfo))emState("nodata");
+   else emState(S.q||S.pl||S.kind||S.fresh?"filtered":"none");
    var od=olderDay();$("older").hidden=!(od&&d===nk);
   }
  }
  $("date").value=r.v==="day"?r.d:"";
  if(soft)window.scrollTo(0,y);
- reveal();S.first=false}
+ reveal();S.first=false;$("view").removeAttribute("aria-busy")}
 function timeline(root,eps,now,isToday){
  var g=h("div",{class:"cards"}),nowPut=false,desc=S.sort==="time-desc";
  eps.forEach(function(e){var past=e.t<=now;
@@ -412,7 +430,7 @@ function renderShows(root,now){
    count:function(a,b){return(+b.s.total||b.s.n)-(+a.s.total||a.s.n)}}[SH.sort];
   r.sort(function(a,b){return q?(b.sc-a.sc)||cmp(a,b):cmp(a,b)});
   r.forEach(function(x){grid.appendChild(showTile(x.s,now))});
-  $("count").textContent=r.length+" عمل"+(q?" مطابق":"")+(SER.idx?"":" (من الأيام المحمّلة)");$("empty").hidden=!!r.length;reveal()}
+  $("count").textContent=r.length+" عمل"+(q?" مطابق":"")+(SER.idx?"":" (من الأيام المحمّلة)");if(r.length)$("empty").hidden=true;else emState("shows");reveal()}
  var T;inp.addEventListener("input",function(){var v=this.value;clearTimeout(T);T=setTimeout(function(){SH.q=v;fill()},100)});
  seg.addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;SH.st=b.dataset.v;seg.querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)});fill()});
  sel.addEventListener("change",function(){SH.sort=this.value;fill()});
@@ -437,7 +455,7 @@ function epRow(e,now,isNext){var has=!isNaN(e.t),c=has?clock(e.t):null,l=has?dla
 function renderSeries(id,root,now){
  var r=seriesEpisodes(id),eps=r.eps;$("empty").hidden=true;
  root.appendChild(h("a",{href:"#/shows",class:"back",text:"→ كل الأعمال"}));
- if(!eps.length){root.appendChild(h("div",{class:"glass pad"},h("h2",{text:"جارٍ تحميل حلقات العمل…"}),h("p",{class:"muted",text:"لم نجد حلقات لهذا العمل في البيانات المتاحة بعد."})));return}
+ if(!eps.length){root.appendChild(h("div",{class:"glass pad state"},h("span",{class:"empty-ico",text:"📭"}),h("h2",{text:"لا توجد حلقات محفوظة لهذا العمل"}),h("p",{class:"muted",text:"قد يكون العمل جديدًا ولم تُضف حلقاته إلى الأرشيف بعد."}),h("a",{href:"#/shows",class:"btn-ghost",text:"📚 تصفّح كل الأعمال"})));return}
  var e=eps[eps.length-1],si=r.si||e.series_info||{};for(var i=eps.length-1;i>=0;i--)if(eps[i].series_info){si=r.si||eps[i].series_info;e=eps[i];break}
  seedMedia(id,si);var title=si.title_ar||titleOf(e),alt=[si.title_en||e.title_en,si.title||e.title].filter(function(x,i,a){return x&&x!==title&&a.indexOf(x)===i});
  var syn=si.synopsis_ar||si.synopsis_en||"",facts=[];
@@ -451,6 +469,7 @@ function renderSeries(id,root,now){
  var synP=syn?h("p",{class:"syn"+(syn.length>320?" clamp":""),text:syn.replace(/<[^>]+>/g,"")}):null;
  var more=syn.length>320?h("button",{type:"button",class:"btn-ghost small-btn",text:"اقرأ المزيد"}):null;
  if(more)more.onclick=function(){synP.classList.toggle("clamp");more.textContent=synP.classList.contains("clamp")?"اقرأ المزيد":"عرض أقل"};
+ setDocTitle(title);
  root.appendChild(h("div",{class:"anime-head","data-c":""},art(e,"ah-bg","banner"),h("div",{class:"ah-in"},art(e,"ah-poster"),
   h("div",{class:"ah-txt"},h("h2",{text:title}),alt.length?h("p",{class:"alt",text:alt.join(" · ")}):null,
    h("div",{class:"tags"},genres),h("div",{class:"card-acts"},shareBtn(function(){return pageUrl("#/series/"+encodeURIComponent(id))},function(){return title+" — كل الحلقات والمواعيد | رسومي"},"مشاركة"),favBtn(e))))));
@@ -484,7 +503,9 @@ function storyBox(e){var s=e.story,w=h("section",{class:"story"},h("h3",{text:"�
 /* ---------- modal ---------- */
 function findEp(id){var a=loaded();for(var i=0;i<a.length;i++)if(a[i].id===id)return a[i];return SER.extra[id]}
 var lastFocus=null;
-function openModal(id){var e=findEp(id);if(!e)return;S.open=id;lastFocus=document.activeElement;
+function openModal(id,fromHash){var e=findEp(id);if(!e)return;
+ if(!fromHash&&!(S.route&&S.route.ep===id)){S.route=S.route||{v:"home"};S.route.ep=id;history.pushState({epModal:1},"",location.pathname+location.search+"#/ep/"+encodeURIComponent(id))}
+ S.open=id;if(!lastFocus||$("modal").hidden)lastFocus=document.activeElement;
  var now=Date.now(),c=clock(e.t),l=dlabel(dkey(e.t),today()),mb=$("modal-body");mb.textContent="";
  seedMedia(e.anilist_id,e.series_info);var title=titleOf(e),alt=[e.title_en,e.title].filter(function(x,i,a){return x&&x!==title&&a.indexOf(x)===i});
  mb.appendChild(h("div",{class:"m-hero","data-c":""},art(e,"m-bg","banner"),h("div",{class:"m-hin"},art(e,"m-poster"),
@@ -501,7 +522,11 @@ function openModal(id){var e=findEp(id);if(!e)return;S.open=id;lastFocus=documen
    e.anilist_id?h("a",{href:"#/series/"+e.anilist_id,class:"btn-grad",text:"📚 كل حلقات العمل ومواعيدها"}):null));
  mb.appendChild(bd);
  var m=$("modal");m.hidden=false;document.body.classList.add("noscroll");requestAnimationFrame(function(){m.classList.add("show");m.querySelector(".modal-panel").focus()})}
-function closeModal(){var m=$("modal");if(m.hidden)return;S.open=null;m.classList.remove("show");document.body.classList.remove("noscroll");
+function closeModal(fromRoute){var m=$("modal");if(m.hidden)return;
+ if(!fromRoute&&history.state&&history.state.epModal){history.back();return}
+ if(!fromRoute)leaveEpHash();
+ if(S.route)delete S.route.ep;
+ S.open=null;m.classList.remove("show");document.body.classList.remove("noscroll");
  setTimeout(function(){if(!S.open)m.hidden=true},RM?0:280);if(lastFocus&&lastFocus.focus)lastFocus.focus()}
 
 /* ---------- motion: reveal + tilt ---------- */
@@ -591,7 +616,7 @@ function route(){
  else if(m[0]==="ep"&&m[1]){var prev0=S.route;r=prev0&&prev0.v!=="ep"?{v:prev0.v,d:prev0.d,id:prev0.id,ep:decodeURIComponent(m[1])}:{v:"home",ep:decodeURIComponent(m[1])}}
  else r={v:"home"};
  var prev=S.route;S.route=r;
- if(!r.ep)closeModal(true);
+ if(!r.ep){var me=history.state&&history.state.epModal;closeModal(true);if(me)history.replaceState(null,"",location.href)}
  if(prev&&(r.v!==prev.v||r.id!==prev.id))window.scrollTo({top:0,behavior:"auto"});
  var need,nk=today();
  // On open: only today + yesterday. Older days load on demand (tabs / date / button).
@@ -652,7 +677,9 @@ function fillPlatforms(){var sel=$("platform"),c={},have={};[].forEach.call(sel.
 function init(idx){
  S.idx=idx;S.idx.days.sort(function(a,b){return a.d<b.d?1:-1});setUpdated();
  var ds=allDays();if(ds.length){$("date").min=dkey(wallToUtc(ds[0],TZR));$("date").max=dkey(wallToUtc(addDays(ds[ds.length-1],1),TZR)-1e3)}
- tzInit();S.boot=true;window.addEventListener("hashchange",route);route();setInterval(tick,1e3);setInterval(refresh,6e4);
+ tzInit();S.boot=true;window.addEventListener("hashchange",route);
+ window.addEventListener("popstate",function(){if(!$("modal").hidden&&!/^#\/ep\//.test(location.hash))closeModal(true)});
+ route();setInterval(tick,1e3);setInterval(refresh,6e4);
 }
 
 /* ---------- events ---------- */
@@ -675,6 +702,26 @@ document.addEventListener("click",function(ev){var t=ev.target;
  if(t.closest("a,select,input,label"))return;
  var o=t.closest("[data-open]");if(o){openModal(o.dataset.open);return}
  var c=t.closest(".card");if(c&&!t.closest(".modal"))openModal(c.dataset.id)});
+document.addEventListener("keydown",function(ev){if(ev.key!=="Enter"&&ev.key!==" ")return;var t=ev.target;
+ if(t.matches&&t.matches('.poster[data-open]')){ev.preventDefault();openModal(t.dataset.open);return}
+ // arrow keys move between day tabs (RTL: ArrowLeft = next tab)
+ if((ev.key==="ArrowLeft"||ev.key==="ArrowRight")&&t.matches&&t.matches("#tabs .tab")){var tabs=[].slice.call(document.querySelectorAll("#tabs .tab")),i=tabs.indexOf(t);
+  var n=ev.key==="ArrowLeft"?i+1:i-1;if(tabs[n]){ev.preventDefault();tabs[n].focus()}}
+ // modal focus trap
+ if(ev.key==="Tab"&&!$("modal").hidden){var f=[].slice.call($("modal").querySelectorAll('a[href],button:not([disabled]),input,select,summary,[tabindex]:not([tabindex="-1"])')).filter(function(x){return x.offsetParent!==null});
+  if(!f.length)return;var first=f[0],last=f[f.length-1];
+  if(ev.shiftKey&&(document.activeElement===first||document.activeElement===$("modal").querySelector(".modal-panel"))){ev.preventDefault();last.focus()}
+  else if(!ev.shiftKey&&document.activeElement===last){ev.preventDefault();first.focus()}}});
 favCount();
-loadIndex().then(init).catch(function(){$("updated").textContent="تعذّر تحميل البيانات. حدّث الصفحة بعد قليل."});
+function boot(){loadIndex().then(init).catch(function(){$("updated").textContent="تعذّر تحميل البيانات.";
+ var v=$("view");v.textContent="";v.removeAttribute("aria-busy");$("showcase").textContent="";
+ var b=h("button",{type:"button",class:"btn-grad",text:"↻ إعادة المحاولة"});b.onclick=function(){b.disabled=true;boot()};
+ v.appendChild(h("div",{class:"glass pad state"},h("span",{class:"empty-ico","aria-hidden":"true",text:"📡"}),h("h2",{text:"تعذّر تحميل البيانات"}),h("p",{class:"muted",text:"تحقّق من اتصالك بالإنترنت ثم أعد المحاولة."}),b))})}
+boot();
+// canonical + og:url follow whichever mirror the visitor is on (GitLab or GitHub Pages)
+(function(){var u=location.origin+location.pathname.replace(/index\.html$/,"");var c=$("canon");if(c)c.href=u;
+ document.querySelectorAll('meta[property="og:url"]').forEach(function(m){m.content=u});
+ document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"]').forEach(function(m){m.content=u+"og.png"})})();
+if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol))window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})});
+var skip=document.querySelector("[data-skip]");if(skip)skip.addEventListener("click",function(ev){ev.preventDefault();var v=$("view");v.focus({preventScroll:false})});
 })();
