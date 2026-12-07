@@ -245,7 +245,7 @@ function miniCard(e,now){var c=clock(e.t);
 
 /* ---------- filtering & sorting ---------- */
 function match(e){
- if(S.fav&&!isFav(e.anilist_id))return false;
+ if((S.fav||(S.route&&S.route.v==="favs"))&&!isFav(e.anilist_id))return false;
  if(S.pl&&e.links.every(function(p){return p.name!==S.pl}))return false;
  if(S.kind&&kg(e)!==S.kind)return false;
  if(S.fresh==="new"&&!e.is_new)return false;if(S.fresh==="rerun"&&e.is_new)return false;
@@ -288,7 +288,6 @@ function render(soft){
  else if(r.v==="week"){renderWeek(root,now,nk)}
  else{
   var favOnly=r.v==="favs",multi=!!(S.q||S.fav||favOnly),eps;
-  if(favOnly&&!S.fav){ /* route-driven favourites view */ }
   if(multi){eps=loaded().filter(match).sort(sorter());
    var by={};eps.forEach(function(e){var k=dkey(e.t);(by[k]=by[k]||[]).push(e)});
    Object.keys(by).sort().reverse().forEach(function(k){var l=dlabel(k,nk);
@@ -297,7 +296,8 @@ function render(soft){
    var miss=allDays().filter(function(d){return !S.days[d]}).length;
    if(miss){var b=h("button",{type:"button",class:"btn-ghost",text:"🔎 ابحث في كل الأيام المحفوظة ("+miss+" يوم غير محمّل)"});b.onclick=function(){b.disabled=true;Promise.all(allDays().map(function(d){return loadDay(d)})).then(function(){render(true)})};root.appendChild(h("div",{class:"more"},b))}
    $("count").textContent=eps.length+" حلقة مطابقة في "+Object.keys(S.days).length+" يوم محمّل"+(S.fav||favOnly?" · مفضلتي":"");
-   if(favOnly&&!Object.keys(FAV).length){root.textContent="";root.appendChild(h("div",{class:"glass pad state"},h("span",{class:"empty-ico","aria-hidden":"true",text:"♡"}),h("h2",{text:"مفضلتك فارغة"}),h("p",{class:"muted",text:"اضغط ♥ على أي حلقة أو عمل لإضافته هنا، وتابعه بسهولة في كل زيارة."}),h("a",{href:"#/shows",class:"btn-grad",text:"📚 تصفّح الأعمال"})));$("count").textContent="";$("empty").hidden=true}}
+   if(favOnly&&!Object.keys(FAV).length){root.textContent="";root.appendChild(h("div",{class:"glass pad state"},h("span",{class:"empty-ico","aria-hidden":"true",text:"♡"}),h("h2",{text:"مفضلتك فارغة"}),h("p",{class:"muted",text:"اضغط ♥ على أي حلقة أو عمل لإضافته هنا، وتابعه بسهولة في كل زيارة."}),h("a",{href:"#/shows",class:"btn-grad",text:"📚 تصفّح الأعمال"})));$("count").textContent="";$("empty").hidden=true}
+   else if(favOnly&&!eps.length){root.appendChild(h("div",{class:"glass pad state"},h("span",{class:"empty-ico","aria-hidden":"true",text:"♡"}),h("h2",{text:"لا توجد حلقات لأعمالك المفضلة في الأيام المحفوظة"}),h("a",{href:"#/shows",class:"btn-ghost",text:"📚 تصفّح الأعمال"})));$("empty").hidden=true}
    if(eps.length)$("empty").hidden=true;else emState(S.q||S.pl||S.kind||S.fresh||S.fav?"filtered":"none");
   }else{
    var d=selDay(),all=localEps(d);eps=all.filter(match).sort(sorter());
