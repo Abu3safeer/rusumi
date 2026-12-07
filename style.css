@@ -630,3 +630,5 @@ body[data-view=week] .tabs-bar{display:none}
  .card .body{padding-left:84px}
  .card .title{font-size:1rem}
 }
+.tabs-bar{top:72px}
+@media(max-width:860px){.tabs-bar{top:62px}}
