@@ -14,8 +14,9 @@ function h(t,a){var e=document.createElement(t);if(a)for(var k in a){var v=a[k];
   if(Array.isArray(c))c.forEach(function(x){if(x!=null&&x!==false)e.appendChild(typeof x==="string"?document.createTextNode(x):x)});
   else e.appendChild(typeof c==="string"||typeof c==="number"?document.createTextNode(String(c)):c)}return e}
 function p2(n){return n<10?"0"+n:""+n}
-function dkey(t){var d=new Date(t+RY);return d.getUTCFullYear()+"-"+p2(d.getUTCMonth()+1)+"-"+p2(d.getUTCDate())}
-function clock(t){var d=new Date(t+RY),H=d.getUTCHours(),h12=H%12||12;return{hm:h12+":"+p2(d.getUTCMinutes()),h24:p2(H)+":"+p2(d.getUTCMinutes()),ap:H<12?"ص":"م"}}
+function dkey(t){var d=new Date(shifted(t));return d.getUTCFullYear()+"-"+p2(d.getUTCMonth()+1)+"-"+p2(d.getUTCDate())}
+function rkey(t){var d=new Date(t+RY);return d.getUTCFullYear()+"-"+p2(d.getUTCMonth()+1)+"-"+p2(d.getUTCDate())}
+function clock(t){var d=new Date(shifted(t)),H=d.getUTCHours(),h12=H%12||12;return{hm:h12+":"+p2(d.getUTCMinutes()),h24:p2(H)+":"+p2(d.getUTCMinutes()),ap:H<12?"ص":"م"}}
 var fd=new Intl.DateTimeFormat("ar-u-ca-gregory-nu-latn",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"});
 var fwd=new Intl.DateTimeFormat("ar-u-ca-gregory-nu-latn",{weekday:"long",timeZone:"UTC"});
 var fdm=new Intl.DateTimeFormat("ar-u-ca-gregory-nu-latn",{day:"numeric",month:"short",timeZone:"UTC"});
@@ -25,12 +26,48 @@ function cdParts(ms){var s=Math.max(0,Math.floor(ms/1e3));return{d:Math.floor(s/
 function cd(ms){var x=cdParts(ms),H=x.d*24+x.h;return p2(H)+":"+p2(x.m)+":"+p2(x.s)}
 function ago(ms){var m=Math.floor(ms/6e4);if(m<1)return"الآن";if(m<60)return"قبل "+m+" د";var hh=Math.floor(m/60);return"قبل "+hh+" س"+(m%60?" و"+(m%60)+" د":"")}
 function today(){return dkey(Date.now())}
-function addDays(k,n){return dkey(Date.parse(k+"T00:00:00Z")-RY+n*DAY+RY/2)}
+function addDays(k,n){var d=new Date(Date.parse(k+"T00:00:00Z")+n*DAY);return d.getUTCFullYear()+"-"+p2(d.getUTCMonth()+1)+"-"+p2(d.getUTCDate())}
+// Riyadh-keyed day files that can contain episodes of local day k (a local day spans at most 2 Riyadh days)
+function wallToUtc(k,z){var guess=Date.parse(k+"T00:00:00Z");return guess-offMin(z,guess-offMin(z,guess)*6e4)*6e4}
+function rFilesFor(k){var st=wallToUtc(k,TZ),en=wallToUtc(addDays(k,1),TZ)-1,a=rkey(st),b=rkey(en);return a===b?[a]:[a,b]}
+function ensureLocal(k){return Promise.all(rFilesFor(k).map(loadDay))}
+function localEps(k){var out=[],seen={};rFilesFor(k).forEach(function(d){(S.days[d]||[]).forEach(function(e){if(dkey(e.t)===k&&!seen[e.id]){seen[e.id]=1;out.push(e)}})});return out}
+function localCount(k){var f=rFilesFor(k);if(f.length===1){var i=dayInfo(k);return i?i.n:0}
+ if(f.some(function(d){return dayInfo(d)&&!S.days[d]}))return null;return localEps(k).length}
 var KIND={tv:"📡 تلفاز",web:"🌐 ويب",movie:"🎬 فيلم",ova:"💿 OVA",special:"✨ خاص",other:"🎬 أخرى"};
 function kg(e){return e.medium==="tv"?"tv":e.medium==="web"?"web":"other"}
 function titleOf(e){return e.title_ar||e.title_en||e.title}
 function hash(s){var x=0;for(var i=0;i<s.length;i++)x=(x*31+s.charCodeAt(i))|0;return Math.abs(x)}
 function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem("rusumi:"+k));localStorage.setItem("rusumi:"+k,JSON.stringify(v))}catch(e){return null}}
+/* ---------- time zones ---------- */
+var TZR="Asia/Riyadh";
+function detZone(){try{return Intl.DateTimeFormat().resolvedOptions().timeZone||TZR}catch(e){return TZR}}
+var TZB=detZone();
+var TZS={mode:(store("tz")||{}).mode||"riyadh",ask:(store("tz")||{}).ask||false};
+var TZ=TZR,TZoffR=0,OFFC={};
+var TZAR={"Asia/Riyadh":"الرياض","Asia/Makkah":"مكة المكرمة","Asia/Dubai":"دبي","Asia/Kuwait":"الكويت","Asia/Qatar":"الدوحة","Asia/Bahrain":"المنامة","Asia/Muscat":"مسقط","Asia/Aden":"عدن","Asia/Baghdad":"بغداد","Asia/Amman":"عمّان","Asia/Beirut":"بيروت","Asia/Damascus":"دمشق","Asia/Jerusalem":"القدس","Africa/Cairo":"القاهرة","Africa/Khartoum":"الخرطوم","Africa/Tripoli":"طرابلس","Africa/Tunis":"تونس","Africa/Algiers":"الجزائر","Africa/Casablanca":"الدار البيضاء","Europe/Istanbul":"إسطنبول","Asia/Istanbul":"إسطنبول",
+ "Europe/London":"لندن","Europe/Paris":"باريس","Europe/Berlin":"برلين","Europe/Madrid":"مدريد","Europe/Rome":"روما","Europe/Amsterdam":"أمستردام","Europe/Brussels":"بروكسل","Europe/Vienna":"فيينا","Europe/Zurich":"زيورخ","Europe/Stockholm":"ستوكهولم","Europe/Oslo":"أوسلو","Europe/Copenhagen":"كوبنهاغن","Europe/Helsinki":"هلسنكي","Europe/Warsaw":"وارسو","Europe/Athens":"أثينا","Europe/Bucharest":"بوخارست","Europe/Kyiv":"كييف","Europe/Kiev":"كييف","Europe/Moscow":"موسكو","Europe/Dublin":"دبلن","Europe/Lisbon":"لشبونة",
+ "America/New_York":"نيويورك","America/Chicago":"شيكاغو","America/Denver":"دنفر","America/Phoenix":"فينيكس","America/Los_Angeles":"لوس أنجلوس","America/Toronto":"تورونتو","America/Vancouver":"فانكوفر","America/Mexico_City":"مكسيكو سيتي","America/Sao_Paulo":"ساو باولو","America/Argentina/Buenos_Aires":"بوينس آيرس","America/Bogota":"بوغوتا","America/Lima":"ليما","America/Santiago":"سانتياغو",
+ "Asia/Tehran":"طهران","Asia/Karachi":"كراتشي","Asia/Kolkata":"نيودلهي / مومباي","Asia/Calcutta":"نيودلهي / مومباي","Asia/Dhaka":"دكا","Asia/Jakarta":"جاكرتا","Asia/Bangkok":"بانكوك","Asia/Kuala_Lumpur":"كوالالمبور","Asia/Singapore":"سنغافورة","Asia/Shanghai":"شنغهاي / بكين","Asia/Hong_Kong":"هونغ كونغ","Asia/Taipei":"تايبيه","Asia/Seoul":"سيول","Asia/Tokyo":"طوكيو","Asia/Manila":"مانيلا",
+ "Australia/Sydney":"سيدني","Australia/Melbourne":"ملبورن","Australia/Perth":"بيرث","Pacific/Auckland":"أوكلاند","Africa/Johannesburg":"جوهانسبرغ","Africa/Lagos":"لاغوس","Africa/Nairobi":"نيروبي","UTC":"التوقيت العالمي"};
+function tzCity(z){if(TZAR[z])return TZAR[z];var p=String(z).split("/");return(p[p.length-1]||z).replace(/_/g," ")}
+function validZone(z){try{new Intl.DateTimeFormat("en",{timeZone:z});return true}catch(e){return false}}
+function dtf(z){return new Intl.DateTimeFormat("en-US",{timeZone:z,hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit"})}
+var DTF={};
+function zp(t,z){var f=DTF[z]||(DTF[z]=dtf(z)),o={};f.formatToParts(new Date(t)).forEach(function(x){o[x.type]=x.value});
+ return{y:+o.year,m:+o.month,d:+o.day,H:(+o.hour)%24,M:+o.minute,S:+o.second}}
+function offMin(z,t){t=Math.floor((t==null?Date.now():t)/6e4)*6e4;var k=z+"|"+t;if(OFFC[k]!=null)return OFFC[k];
+ var p=zp(t,z),v=Math.round((Date.UTC(p.y,p.m-1,p.d,p.H,p.M,p.S)-t)/6e4);OFFC[k]=v;return v}
+function offStr(m){var s=m<0?"-":"+",a=Math.abs(m);return"UTC"+s+Math.floor(a/60)+(a%60?":"+p2(a%60):"")}
+function keyOf(p){return p.y+"-"+p2(p.m)+"-"+p2(p.d)}
+function shifted(t){return t+offMin(TZ,t)*6e4}          // fake-UTC ms whose UTC fields are the zoned wall clock
+function setTZ(mode,rerender){TZS.mode=mode;TZS.ask=true;store("tz",TZS);
+ TZ=mode==="device"?TZB:mode==="riyadh"?TZR:validZone(mode)?mode:TZR;
+ TZoffR=offMin(TZR)-offMin(TZ);
+ document.documentElement.dataset.tz=TZ;tzUI();
+ if(rerender&&S.idx){var r=S.route;if(r.v==="day"&&r.d===today())r={v:"home"};ensureDays().then(function(){render(false);setUpdated()})}}
+function tzLabel(){return tzCity(TZ)+" · "+offStr(offMin(TZ))}
+function zEq(a,b){return a===b||offMin(a)===offMin(b)&&tzCity(a)===tzCity(b)}
 function safeUrl(u){return typeof u==="string"&&/^https?:\/\//i.test(u)?u:""}
 function ext(href,cls,kids,title){return h("a",{href:href,target:"_blank",rel:"noopener noreferrer",class:cls,title:title},kids)}
 
@@ -231,15 +268,15 @@ function render(soft){
    $("count").textContent=eps.length+" حلقة مطابقة في "+Object.keys(S.days).length+" يوم محمّل"+(S.fav?" · مفضلتي":"");
    $("empty").hidden=!!eps.length;
   }else{
-   var d=selDay(),all=S.days[d]||[];eps=all.filter(match).sort(sorter());
+   var d=selDay(),all=localEps(d);eps=all.filter(match).sort(sorter());
    var l=dlabel(d,nk);
    root.appendChild(h("div",{class:"day-head"},h("h2",null,h("span",{class:"rel",text:l.rel||l.wd}),h("small",{text:l.txt})),
-    h("span",{class:"day-n",text:(dayInfo(d)?dayInfo(d).n:0)+" حلقة"})));
+    h("span",{class:"day-n",text:(localCount(d)||0)+" حلقة"})));
    if(S.sort==="time"||S.sort==="time-desc")timeline(root,eps,now,d===nk);
    else{var g=h("div",{class:"cards"});eps.forEach(function(e){g.appendChild(card(e,now))});root.appendChild(g)}
    $("count").textContent=eps.length===all.length?"":eps.length+" من "+all.length+" حلقة بعد التصفية";
    $("empty").hidden=!!eps.length;
-   if(!dayInfo(d)){$("empty").hidden=false;$("empty").querySelector("p").textContent="لا توجد بيانات محفوظة لهذا اليوم."}
+   if(!rFilesFor(d).some(dayInfo)){$("empty").hidden=false;$("empty").querySelector("p").textContent="لا توجد بيانات محفوظة لهذا اليوم."}
    else $("empty").querySelector("p").textContent="لا توجد حلقات مطابقة.";
    var od=olderDay();$("older").hidden=!(od&&d===nk);
   }
@@ -255,7 +292,7 @@ function timeline(root,eps,now,isToday){
  if(isToday&&!nowPut&&eps.length)g.appendChild(nowLine());
  root.appendChild(g)}
 function nowLine(){var c=clock(Date.now());return h("div",{class:"now-line"},h("span",{text:"الآن · "},h("b",{"data-role":"nowclock",text:c.hm+" "+c.ap})))}
-function renderStats(now,nk){var t=S.days[nk]||[],a=0,j=0;t.forEach(function(e){if(e.t<=now){a++;if(now-e.t<JUST)j++}});
+function renderStats(now,nk){var t=localEps(nk),a=0,j=0;t.forEach(function(e){if(e.t<=now){a++;if(now-e.t<JUST)j++}});
  var st=$("stats");st.textContent="";
  [["🎞",t.length,"حلقة اليوم"],["✓",a,"صدرت"],["⏳",t.length-a,"قادمة اليوم"],["🔥",j,"صدرت للتو"]].forEach(function(x,i){
   st.appendChild(h("div",{class:"stat s"+i},h("span",{class:"si",text:x[0]}),h("b",{text:String(x[1])}),h("small",{text:x[2]})))})}
@@ -272,7 +309,7 @@ function renderShowcase(now,nk){
    h("div",{class:"spot-txt"},
     h("span",{class:"eyebrow"},h("i",{class:"dot"}),"الحلقة القادمة"),
     h("h2",{class:"spot-t"},h("button",{type:"button",class:"open","data-open":e.id,text:titleOf(e)})),
-    h("p",{class:"spot-m",text:"الحلقة "+e.episode+(e.episode_total?" من "+e.episode_total:"")+" · "+(l.rel||l.wd)+" "+c.hm+" "+c.ap+" بتوقيت الرياض"}),
+    h("p",{class:"spot-m",text:"الحلقة "+e.episode+(e.episode_total?" من "+e.episode_total:"")+" · "+(l.rel||l.wd)+" "+c.hm+" "+c.ap+" بتوقيت "+tzLabel()}),
     nx.same.length>1?h("p",{class:"spot-more",text:"+ "+(nx.same.length-1)+" حلقات أخرى في نفس الموعد"}):null,
     digits(),
     nx.rest.length?h("div",{class:"after"},h("small",{text:"بعدها:"}),nx.rest.map(function(x){var k=clock(x.t);return h("button",{type:"button","data-open":x.id,title:titleOf(x)},h("b",{text:k.hm+" "+k.ap}),titleOf(x))})):null)));
@@ -286,14 +323,15 @@ function renderShowcase(now,nk){
  sc.appendChild(sp);sc.appendChild(lw);
  var dg=sc.querySelector(".digits");if(dg)setDigits(dg,+dg.dataset.t-now)}
 function renderTabs(nk){
- var tb=$("tabs"),sel=S.route.v==="series"||S.route.v==="shows"?"":selDay(),lo=addDays(nk,-6);
- var ds=allDays().filter(function(d){return d>=lo});if(ds.indexOf(nk)<0)ds.push(nk);ds.sort();
+ var tb=$("tabs"),sel=S.route.v==="series"||S.route.v==="shows"?"":selDay(),lo=addDays(nk,-6),set={};
+ allDays().forEach(function(d){var a=dkey(wallToUtc(d,TZR)),b=dkey(wallToUtc(addDays(d,1),TZR)-1e3);set[a]=1;set[b]=1});
+ set[nk]=1;var ds=Object.keys(set).filter(function(d){return d>=lo}).sort();
  var key=ds.join()+sel+nk+JSON.stringify(S.idx.days.map(function(x){return x.n}));if(tb.dataset.key===key)return;tb.dataset.key=key;tb.textContent="";
  ds.forEach(function(d){var l=dlabel(d,nk),inf=dayInfo(d),on=d===sel;
-  tb.appendChild(h("a",{href:d===nk?"#/":"#/day/"+d,class:"tab"+(on?" on":"")+(d===nk?" today":"")+(d<nk?" past":""),role:"tab","aria-selected":on},
-   h("small",{text:l.rel||l.wd}),h("b",{text:l.dm}),h("span",{class:"tn",text:(inf?inf.n:0)+" حلقة"})))});
+  var n=localCount(d);tb.appendChild(h("a",{href:d===nk?"#/":"#/day/"+d,class:"tab"+(on?" on":"")+(d===nk?" today":"")+(d<nk?" past":""),role:"tab","aria-selected":on},
+   h("small",{text:l.rel||l.wd}),h("b",{text:l.dm}),h("span",{class:"tn",text:n==null?"…":n+" حلقة"})))});
  var on=tb.querySelector(".on");if(on)requestAnimationFrame(function(){var r=on.getBoundingClientRect(),p=tb.getBoundingClientRect();if(r.left<p.left||r.right>p.right)tb.scrollLeft+=r.left-p.left-(p.width-r.width)/2})}
-function olderDay(){var lo=Object.keys(S.days).sort()[0];return allDays().filter(function(d){return !S.days[d]&&d<lo}).reverse()[0]||null}
+function olderDay(){var lo=Object.keys(S.days).sort()[0];if(!lo)return null;var c=allDays().filter(function(d){return !S.days[d]&&d<lo}).reverse()[0];if(!c)return null;var k=dkey(wallToUtc(addDays(c,1),TZR)-1e3);return k<today()?k:addDays(today(),-1)}
 function genreTags(e){var m=S.media[e.anilist_id];if(!m||!m.g)return null;return m.g.map(function(g){return h("span",{class:"tag genre",text:g})})}
 
 /* ---------- series archive (data/series/*.json, falls back to aggregating day files) ---------- */
@@ -383,7 +421,7 @@ function epRow(e,now,isNext){var has=!isNaN(e.t),c=has?clock(e.t):null,l=has?dla
   h("div",{class:"ep-no"},h("small",{text:"الحلقة"}),h("b",{text:String(e.episode)})),
   h("div",{class:"ep-main"},
    h("div",{class:"ep-top"},h("button",{type:"button",class:"open ep-t","data-open":e.id,text:et||"الحلقة "+e.episode+(e.episode_total?" من "+e.episode_total:"")}),has?stEl(e,now):h("span",{class:"pill st later",text:"الموعد غير معروف"})),
-   has?h("p",{class:"ep-when",text:l.txt+" · "+c.hm+" "+c.ap+" (الرياض)"}):null,
+   has?h("p",{class:"ep-when",text:l.txt+" · "+c.hm+" "+c.ap+" ("+tzLabel()+")"}):null,
    (e.links.length||dbInfo(e).some(function(d){return !d.miss}))?h("div",{class:"links"},platRow(e),dbRow(e)):h("p",{class:"muted small ep-nolinks",text:"روابط المنصات وقواعد البيانات لهذه الحلقة لم تُطابق بعد."})))}
 function renderSeries(id,root,now){
  var r=seriesEpisodes(id),eps=r.eps;$("empty").hidden=true;
@@ -440,7 +478,7 @@ function openModal(id){var e=findEp(id);if(!e)return;S.open=id;lastFocus=documen
  seedMedia(e.anilist_id,e.series_info);var title=titleOf(e),alt=[e.title_en,e.title].filter(function(x,i,a){return x&&x!==title&&a.indexOf(x)===i});
  mb.appendChild(h("div",{class:"m-hero","data-c":""},art(e,"m-bg","banner"),h("div",{class:"m-hin"},art(e,"m-poster"),
   h("div",{class:"m-ht"},h("h2",{id:"m-title"},e.anilist_id?h("a",{href:"#/series/"+e.anilist_id,class:"m-tl",text:title}):title),epTitle(e)?h("p",{class:"ep-name",text:"الحلقة "+e.episode+": "+epTitle(e)}):null,alt.length?h("p",{class:"alt",text:alt.join(" · ")}):null,
-   h("div",{class:"m-when"},h("span",{class:"time big"},h("b",{text:c.hm}),h("small",{text:c.ap+" · "+(l.rel||l.wd)+" · الرياض"})),stEl(e,now)),favBtn(e)))));
+   h("div",{class:"m-when"},h("span",{class:"time big"},h("b",{text:c.hm}),h("small",{text:c.ap+" · "+(l.rel||l.wd)+" · "+tzLabel()})),stEl(e,now)),favBtn(e)))));
  var bd=h("div",{class:"m-body"},
   h("div",{class:"tags"},tagsFor(e,true),genreTags(e)),
   h("h3",{class:"sec-h",text:"🎬 شاهدها رسميًا"}),platRow(e,true),
@@ -468,7 +506,57 @@ if(FINE&&!RM){
 /* ---------- toasts ---------- */
 function toast(html){var t=h("div",{class:"toast"},html);$("toasts").appendChild(t);setTimeout(function(){t.classList.add("bye");setTimeout(function(){t.remove()},400)},6500)}
 
+
+/* ---------- time zone UI: first-visit banner + header selector ---------- */
+function tzUI(){
+ var n=$("tz-name");if(n)n.textContent=tzCity(TZ)+" ("+offStr(offMin(TZ))+")";
+ var b=$("tz-btn");if(b)b.title="المنطقة الزمنية: "+TZ+" · "+offStr(offMin(TZ))+" — اضغط للتغيير";
+ var t=$("tag-tz");if(t)t.textContent="بتوقيت "+tzLabel();
+ var f=$("foot-tz");if(f)f.textContent="بتوقيت "+tzLabel();
+}
+var TZALL=null;
+function tzAll(){if(TZALL)return TZALL;var a=[];try{a=Intl.supportedValuesOf("timeZone")}catch(e){}
+ if(!a.length)a=Object.keys(TZAR);
+ TZALL=a.map(function(z){return{z:z,name:tzCity(z),hay:norm(z.replace(/[\/_]/g," ")+" "+tzCity(z))}});return TZALL}
+function tzItem(mode,label,sub,on,extra){
+ return h("li",null,h("button",{type:"button",class:"tz-opt"+(on?" on":""),role:"option","aria-selected":on,"data-mode":mode},
+  h("span",{class:"tz-opt-n",text:label}),h("span",{class:"tz-opt-s",text:sub}),extra||null,on?h("span",{class:"tz-check",text:"✓"}):null))}
+function tzFillList(q){var ul=$("tz-list");ul.textContent="";var nq=norm(q||""),cur=TZS.mode;
+ var top=[["device","توقيت جهازي ("+tzCity(TZB)+")",TZB+" · "+offStr(offMin(TZB))],["riyadh","الرياض","Asia/Riyadh · "+offStr(offMin(TZR))]];
+ if(TZB===TZR)top.shift();
+ top.forEach(function(x){if(!nq||fuzzy(nq,norm(x[1]+" "+x[2])))ul.appendChild(tzItem(x[0],x[1],x[2],cur===x[0]))});
+ var list=tzAll().filter(function(x){return x.z!==TZR}).map(function(x){return{x:x,sc:fuzzy(nq,x.hay)}}).filter(function(o){return o.sc>0})
+  .sort(function(a,b){return nq?(b.sc-a.sc):((TZAR[b.x.z]?1:0)-(TZAR[a.x.z]?1:0))||a.x.name.localeCompare(b.x.name,"ar")}).slice(0,nq?40:80);
+ list.forEach(function(o){var z=o.x.z;ul.appendChild(tzItem(z,o.x.name,z+" · "+offStr(offMin(z)),cur===z))});
+ if(!ul.children.length)ul.appendChild(h("li",{class:"muted tz-none",text:"لا توجد نتائج."}))}
+function tzOpen(open){var p=$("tz-pop");if(open==null)open=p.hidden;p.hidden=!open;$("tz-btn").setAttribute("aria-expanded",open);
+ if(open){$("tz-q").value="";tzFillList("");setTimeout(function(){$("tz-q").focus()},30)}}
+function tzBanner(){var bn=$("tz-banner");if(!bn)return;
+ if(TZS.ask||zEq(TZB,TZR)){bn.hidden=true;return}
+ $("tz-banner-t").textContent="";
+ $("tz-banner-t").appendChild(document.createTextNode("يبدو أنك في منطقة زمنية مختلفة ("));
+ $("tz-banner-t").appendChild(h("b",{text:tzCity(TZB)+" · "+offStr(offMin(TZB))}));
+ $("tz-banner-t").appendChild(document.createTextNode("). هل تريد عرض المواعيد بتوقيتك؟"));
+ bn.hidden=false;requestAnimationFrame(function(){bn.classList.add("show")})}
+function tzBannerHide(){var bn=$("tz-banner");bn.classList.remove("show");setTimeout(function(){bn.hidden=true},RM?0:300)}
+function tzInit(){
+ TZ=TZS.mode==="device"?TZB:(TZS.mode!=="riyadh"&&validZone(TZS.mode))?TZS.mode:TZR;tzUI();tzBanner();
+ $("tz-btn").addEventListener("click",function(ev){ev.stopPropagation();tzOpen()});
+ $("tz-q").addEventListener("input",function(){tzFillList(this.value)});
+ $("tz-list").addEventListener("click",function(ev){var b=ev.target.closest("[data-mode]");if(!b)return;tzOpen(false);setTZ(b.dataset.mode,true);toast([h("b",{text:"🌍 المنطقة الزمنية: "}),tzLabel()])});
+ document.addEventListener("click",function(ev){if(!$("tz-pop").hidden&&!ev.target.closest(".tz-wrap"))tzOpen(false)});
+ document.addEventListener("keydown",function(ev){if(ev.key==="Escape"&&!$("tz-pop").hidden)tzOpen(false)});
+ $("tz-yes").addEventListener("click",function(){tzBannerHide();setTZ("device",true)});
+ $("tz-no").addEventListener("click",function(){tzBannerHide();setTZ("riyadh",false)});
+}
+
 /* ---------- routing ---------- */
+function uniq(a){var o=[],s={};a.forEach(function(x){if(!s[x]){s[x]=1;o.push(x)}});return o}
+// tab counts in a different zone need the neighbouring Riyadh files of the visible tabs
+function needNeighbours(){var nk=today(),lo=addDays(nk,-6),l=[];
+ allDays().forEach(function(d){[dkey(wallToUtc(d,TZR)),dkey(wallToUtc(addDays(d,1),TZR)-1e3)].forEach(function(k){if(k>=lo)rFilesFor(k).forEach(function(f){if(dayInfo(f)&&!S.days[f])l.push(f)})})});
+ l=uniq(l);return l.length?Promise.all(l.map(loadDay)):Promise.resolve()}
+function ensureDays(){if(!S.idx||!S.route)return Promise.resolve();var nk=today(),l=uniq(rFilesFor(nk).concat(rFilesFor(addDays(nk,-1)),S.route.v==="day"?rFilesFor(S.route.d):[]));return Promise.all(l.map(loadDay))}
 function route(){
  var m=location.hash.replace(/^#\/?/,"").split("/"),r;
  if(m[0]==="day"&&/^\d{4}-\d{2}-\d{2}$/.test(m[1]||""))r={v:m[1]===today()?"home":"day",d:m[1]};
@@ -478,13 +566,14 @@ function route(){
  if(prev&&(r.v!==prev.v||r.id!==prev.id))window.scrollTo({top:0,behavior:"auto"});
  var need,nk=today();
  // On open: only today + yesterday. Older days load on demand (tabs / date / button).
- var base=[loadDay(nk),loadDay(addDays(nk,-1))];
- if(r.v==="day")base.push(loadDay(r.d));
+ var base=uniq(rFilesFor(nk).concat(rFilesFor(addDays(nk,-1))));
+ if(r.v==="day")base=base.concat(rFilesFor(r.d));
+ base=uniq(base).map(loadDay);
  // series/shows pages: series files if published, otherwise every saved day (on demand, only for these pages)
  if(r.v==="series")need=Promise.all(base.concat([loadSeriesIndex()])).then(function(){return SER.idx?loadSeriesFile(r.id):null}).then(function(){if(!SER.files[r.id])return loadAllDays()});
  else if(r.v==="shows")need=Promise.all(base.concat([loadSeriesIndex()])).then(function(){if(!SER.idx)return loadAllDays()});
  else need=Promise.all(base);
- need.then(ensureNext).then(function(){if(S.route===r)render(!S.first)});
+ need.then(ensureNext).then(function(){if(S.route===r){needNeighbours().then(function(){if(S.route===r)render(!S.first)})}});
 }
 // the countdown needs the next episode: if nothing is still to come in today's file, load the next future day only
 function ensureNext(){var now=Date.now();if(loaded().filter(function(e){return e.t>now}).length>=4)return;
@@ -511,7 +600,7 @@ function credits(){var el=$("credits");if(!el)return;var a=S.idx&&S.idx.attribut
  if(Array.isArray(a)&&a.length)txt="المصادر: "+a.map(function(x){return typeof x==="string"?x:(x&&(x.name||x.title))||""}).filter(Boolean).join("، ");
  else if(typeof a==="string"&&a)txt=a;else txt="المصادر: AniList، AniDB، TMDB، TheTVDB، animap، Anime-ID-Mapping-Dump";
  el.textContent=txt}
-function setUpdated(){credits();$("updated").textContent="آخر تحديث للبيانات: "+stamp(S.idx.updated)+" (الرياض) · يتحدّث تلقائيًا"}
+function setUpdated(){credits();$("updated").textContent="آخر تحديث للبيانات: "+stamp(S.idx.updated)+" ("+tzLabel()+") · يتحدّث تلقائيًا"}
 function fillPlatforms(){var sel=$("platform"),c={},have={};[].forEach.call(sel.options,function(o){have[o.value]=1});
  loaded().forEach(function(e){e.links.forEach(function(p){c[p.name]=(c[p.name]||0)+1})});
  Object.keys(c).sort(function(a,b){return c[b]-c[a]||a.localeCompare(b)}).forEach(function(n){if(!have[n])sel.appendChild(h("option",{value:n,text:n}))})}
@@ -519,7 +608,7 @@ function fillPlatforms(){var sel=$("platform"),c={},have={};[].forEach.call(sel.
 function init(idx){
  S.idx=idx;S.idx.days.sort(function(a,b){return a.d<b.d?1:-1});setUpdated();
  var ds=allDays();$("date").min=ds[0];$("date").max=ds[ds.length-1];
- S.boot=true;window.addEventListener("hashchange",route);route();setInterval(tick,1e3);setInterval(refresh,6e4);
+ tzInit();S.boot=true;window.addEventListener("hashchange",route);route();setInterval(tick,1e3);setInterval(refresh,6e4);
 }
 
 /* ---------- events ---------- */

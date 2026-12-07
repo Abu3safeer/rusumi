@@ -22,13 +22,20 @@
     <a href="#/" class="logo" aria-label="رسومي — الرئيسية"><span class="logo-mark">ر</span><span class="logo-txt">رسومي</span></a>
     <nav class="nav" aria-label="التنقل"><a href="#/" data-nav="home" class="on">🗓 الجدول</a><a href="#/shows" data-nav="shows">📚 كل الأعمال</a></nav>
     <div class="topbar-end">
-      <span class="live-clock" title="الوقت الآن بتوقيت الرياض"><i class="dot"></i><span id="clock">--:--</span> <small>الرياض</small></span>
+      <div class="tz-wrap">
+        <button type="button" id="tz-btn" class="live-clock" aria-haspopup="dialog" aria-expanded="false" title="تغيير المنطقة الزمنية"><i class="dot"></i><span id="clock">--:--</span> <small id="tz-name">الرياض</small><i class="tz-caret" aria-hidden="true">▾</i></button>
+        <div id="tz-pop" class="tz-pop" role="dialog" aria-label="اختيار المنطقة الزمنية" hidden>
+          <p class="tz-pop-h">🌍 المنطقة الزمنية</p>
+          <div class="search tz-search"><span aria-hidden="true">⌕</span><input id="tz-q" type="search" placeholder="ابحث عن مدينة أو منطقة…" autocomplete="off"></div>
+          <ul id="tz-list" class="tz-list" role="listbox"></ul>
+        </div>
+      </div> <small>الرياض</small></span>
       <button id="theme" class="icon-btn" type="button" aria-label="تبديل الوضع الفاتح/الداكن" title="الوضع الفاتح/الداكن">🌙</button>
     </div>
   </div>
   <div class="hero-main">
     <h1 class="brand-title"><span class="glow" data-text="رسومي">رسومي</span></h1>
-    <p class="tagline">كل حلقة أنمي جديدة <b>لحظة صدورها</b> — بتوقيت الرياض، مع روابط المنصات الرسمية وقواعد البيانات.</p>
+    <p class="tagline">كل حلقة أنمي جديدة <b>لحظة صدورها</b> — <span id="tag-tz">بتوقيت الرياض</span>، مع روابط المنصات الرسمية وقواعد البيانات.</p>
     <div class="stats" id="stats"></div>
     <p class="upd" id="updated">جارٍ التحميل…</p>
   </div>
@@ -68,12 +75,20 @@
   <div id="empty" class="empty" hidden><span class="empty-ico">🔍</span><p>لا توجد حلقات مطابقة في الأيام المحمّلة.</p></div>
 </main>
 
+<div id="tz-banner" class="tz-banner" role="alertdialog" aria-labelledby="tz-banner-t" hidden>
+  <div class="tz-banner-in">
+    <span class="tz-ico" aria-hidden="true">🌍</span>
+    <p id="tz-banner-t"></p>
+    <div class="tz-actions"><button type="button" id="tz-yes" class="btn-grad">نعم، استخدم توقيتي</button><button type="button" id="tz-no" class="btn-ghost">لا، أبقِ توقيت الرياض</button></div>
+  </div>
+</div>
+
 <footer class="foot wrap">
   <div class="foot-logo">رسومي</div>
   <p>الموقع يعرض <b>معلومات الحلقات فقط</b> (العنوان، الرقم، الموسم، الموعد، التسلسل القصصي) مع روابط المنصات الرسمية والقانونية وقواعد البيانات. لا نستضيف ولا نربط أي بث مقرصن.</p>
   <p id="credits" class="credits">المصادر: AniList، AniDB، TMDB، TheTVDB، animap، Anime-ID-Mapping-Dump</p>
   <p class="credits small">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
-  <p>المواعيد قد تتغير حسب المنصة وبلد العرض. جميع الأوقات بتوقيت الرياض (UTC+3). صور الأغلفة من AniList.</p>
+  <p>المواعيد قد تتغير حسب المنصة وبلد العرض. جميع الأوقات <span id="foot-tz">بتوقيت الرياض (UTC+3)</span>. صور الأغلفة من AniList.</p>
 </footer>
 
 <div id="modal" class="modal" hidden>
