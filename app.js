@@ -596,7 +596,14 @@ function tick(){var now=Date.now(),c=clock(now);
 function refresh(){loadIndex().then(function(idx){if(!idx||!idx.days)return;var old=S.idx;idx.days.sort(function(a,b){return a.d<b.d?1:-1});S.idx=idx;setUpdated();
  var jobs=[];Object.keys(S.days).forEach(function(d){var inf=dayInfo(d);if(inf&&S.days[d].u!==inf.u)jobs.push(loadDay(d,true))});
  if(jobs.length||JSON.stringify(old.days)!==JSON.stringify(idx.days))Promise.all(jobs).then(function(){render(true);if(S.open&&findEp(S.open)&&jobs.length){}})}).catch(function(){})}
-function credits(){var el=$("credits");if(!el)return;var a=S.idx&&S.idx.attribution,txt;
+function credits(){var el=$("credits");if(!el)return;var a=S.idx&&S.idx.attribution;el.textContent="";
+ if(!Array.isArray(a)||!a.length){if(typeof a==="string"&&a){el.textContent=a;return}el.textContent="المصادر: AniList، AniDB، TMDB، TheTVDB، animap، Anime-ID-Mapping-Dump";return}
+ el.appendChild(document.createTextNode("المصادر: "));var notes=[];
+ a.forEach(function(x,i){if(typeof x==="string")x={name:x};if(!x||!x.name)return;if(i)el.appendChild(document.createTextNode("، "));
+  var lab=x.name+(x.license?" ("+x.license+")":""),u=safeUrl(x.url);
+  el.appendChild(u?ext(u,"credit",lab):h("span",{text:lab}));
+  if(x.note&&notes.indexOf(x.note)<0)notes.push(x.note)});
+ var tn=$("tmdb-note");if(tn){if(notes.length)tn.textContent=notes.join(" · ");tn.hidden=!notes.length&&!tn.textContent}}
  if(Array.isArray(a)&&a.length)txt="المصادر: "+a.map(function(x){return typeof x==="string"?x:(x&&(x.name||x.title))||""}).filter(Boolean).join("، ");
  else if(typeof a==="string"&&a)txt=a;else txt="المصادر: AniList، AniDB، TMDB، TheTVDB، animap، Anime-ID-Mapping-Dump";
  el.textContent=txt}
