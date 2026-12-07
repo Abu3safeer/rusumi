@@ -553,8 +553,11 @@ function tzInit(){
 /* ---------- routing ---------- */
 function uniq(a){var o=[],s={};a.forEach(function(x){if(!s[x]){s[x]=1;o.push(x)}});return o}
 // tab counts in a different zone need the neighbouring Riyadh files of the visible tabs
-function needNeighbours(){var nk=today(),lo=addDays(nk,-6),l=[];
- allDays().forEach(function(d){[dkey(wallToUtc(d,TZR)),dkey(wallToUtc(addDays(d,1),TZR)-1e3)].forEach(function(k){if(k>=lo)rFilesFor(k).forEach(function(f){if(dayInfo(f)&&!S.days[f])l.push(f)})})});
+function needNeighbours(){var nk=today(),l=[];
+ [nk,addDays(nk,-1),selDay()].forEach(function(k){rFilesFor(k).forEach(function(f){if(dayInfo(f)&&!S.days[f])l.push(f)})});
+ if(rFilesFor(nk).length>1||rFilesFor(addDays(nk,-1)).length>1){var sel=S.route.v==="series"||S.route.v==="shows"?"":selDay(),set={};
+  allDays().forEach(function(d){set[dkey(wallToUtc(d,TZR))]=1;set[dkey(wallToUtc(addDays(d,1),TZR)-1e3)]=1});
+  Object.keys(set).filter(function(k){return k>=addDays(nk,-6)&&k<=addDays(nk,1)}).forEach(function(k){rFilesFor(k).forEach(function(f){if(dayInfo(f)&&!S.days[f])l.push(f)})})}
  l=uniq(l);return l.length?Promise.all(l.map(loadDay)):Promise.resolve()}
 function ensureDays(){if(!S.idx||!S.route)return Promise.resolve();var nk=today(),l=uniq(rFilesFor(nk).concat(rFilesFor(addDays(nk,-1)),S.route.v==="day"?rFilesFor(S.route.d):[]));return Promise.all(l.map(loadDay))}
 function route(){
