@@ -266,6 +266,8 @@ var BASE_TITLE="رسومي — أحدث حلقات الأنمي بتوقيت ا�
 function setDocTitle(name){var r=S.route||{v:"home"},t=BASE_TITLE;
  if(name)t=name+" — كل الحلقات والمواعيد | رسومي";
  else if(r.v==="shows")t="كل الأعمال — أرشيف الأنمي مرتّب | رسومي";
+ else if(r.v==="week")t="الجدول الأسبوعي لحلقات الأنمي | رسومي";
+ else if(r.v==="favs")t="المفضلة | رسومي";
  else if(r.v==="day"&&r.d){var l=dlabel(r.d,today());t="حلقات "+(l.rel||l.txt)+" | رسومي"}
  document.title=t}
 var EM={
@@ -337,11 +339,12 @@ function renderShowcase(now,nk){
  if(sc.dataset.key===key)return;sc.dataset.key=key;sc.textContent="";
  var sp;
  if(nx){var e=nx.e,c=clock(e.t),l=dlabel(dkey(e.t),nk);
-  var bg=art(e,"spot-bg","banner");
-  sp=h("div",{class:"spot","data-c":""},bg,h("div",{class:"spot-in"},
+  var bg=art(e,"spot-bg","banner"),soon=e.t-now<HOUR;
+  sp=h("div",{class:"spot"+(soon?" spot-soon":""),"data-c":""},bg,h("i",{class:"speedlines","aria-hidden":"true"}),h("div",{class:"spot-in"},
    art(e,"spot-poster"),
    h("div",{class:"spot-txt"},
-    h("span",{class:"eyebrow"},h("i",{class:"dot"}),"الحلقة القادمة"),
+    h("span",{class:"eyebrow"+(soon?" hot":"")},h("i",{class:"dot"}),soon?"الحلقة القادمة · بعد أقل من ساعة":"الحلقة القادمة"),
+    e.anilist_id?null:null,
     h("h2",{class:"spot-t"},h("button",{type:"button",class:"open","data-open":e.id,text:titleOf(e)})),
     h("p",{class:"spot-m",text:"الحلقة "+e.episode+(e.episode_total?" من "+e.episode_total:"")+" · "+(l.rel||l.wd)+" "+c.hm+" "+c.ap+" بتوقيت "+tzLabel()}),
     nx.same.length>1?h("p",{class:"spot-more",text:"+ "+(nx.same.length-1)+" حلقات أخرى في نفس الموعد"}):null,
