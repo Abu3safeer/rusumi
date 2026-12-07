@@ -110,7 +110,6 @@ function dbInfo(e){
  var D=e.dbs||{},out=[];
  // AniDB
  var a=e.anidb||{},aid=a.aid||e.anidb_id,aUrl=a.eid?"https://anidb.net/episode/"+a.eid:safeUrl(a.url),aLvl=a.eid||/\/episode\//.test(aUrl)?"ep":"series";
- if(aUrl&&aLvl==="series"&&!/\/anime\//.test(aUrl))aLvl="ep";
  if(!aUrl&&aid){aUrl="https://anidb.net/anime/"+aid;aLvl="series"}
  var aNum=nz(a.episode_no)?a.episode_no:(D.anidb&&nz(D.anidb.episode)?D.anidb.episode:null);
  out.push(aUrl?{k:"anidb",n:"AniDB",num:nz(aNum)?"ح "+aNum:"",url:aUrl,title:a.title||"",lvl:aLvl,low:a.match_confidence==="low"}:{k:"anidb",n:"AniDB",miss:true});
