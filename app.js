@@ -66,7 +66,7 @@ function setTZ(mode,rerender){TZS.mode=mode;TZS.ask=true;store("tz",TZS);
  TZ=mode==="device"?TZB:mode==="riyadh"?TZR:validZone(mode)?mode:TZR;
  TZoffR=offMin(TZR)-offMin(TZ);
  document.documentElement.dataset.tz=TZ;tzUI();
- if(rerender&&S.idx){var r=S.route;if(r.v==="day"&&r.d===today())r={v:"home"};ensureDays().then(function(){render(false);setUpdated()})}}
+ if(rerender&&S.idx){var r=S.route;if(r.v==="day"&&r.d===today())r={v:"home"};ensureDays().then(ensureNext).then(needNeighbours).then(function(){render(false);setUpdated()})}}
 function tzLabel(){return tzCity(TZ)+" · "+offStr(offMin(TZ))}
 function zEq(a,b){return a===b||offMin(a)===offMin(b)&&tzCity(a)===tzCity(b)}
 function safeUrl(u){return typeof u==="string"&&/^https?:\/\//i.test(u)?u:""}
