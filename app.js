@@ -493,6 +493,29 @@ function renderSeries(id,root,now){
  $("count").textContent="";
 }
 
+/* ---------- weekly schedule (#/week): one column per local day, compact episode chips ---------- */
+function weekDays(nk){var set={},lo=addDays(nk,-1);allDays().forEach(function(d){set[dkey(wallToUtc(d,TZR))]=1;set[dkey(wallToUtc(addDays(d,1),TZR)-1e3)]=1});
+ set[nk]=1;return Object.keys(set).filter(function(d){return d>=lo}).sort()}
+function wchip(e,now){var c=clock(e.t),title=titleOf(e),past=e.t<=now;
+ var a=art(e,"wchip-art");
+ var el=h("a",{href:e.anilist_id?"#/series/"+e.anilist_id:"#/ep/"+encodeURIComponent(e.id),class:"wchip"+(past?" past":"")+(e.t<=now&&now-e.t<LIVEWIN?" onair":""),"data-c":"",title:title+" — الحلقة "+e.episode},
+  a,h("span",{class:"wchip-b"},h("span",{class:"wchip-time"},h("b",{text:c.hm})," ",h("small",{text:c.ap})),
+   h("b",{class:"wchip-t",text:title}),h("span",{class:"wchip-m",text:"الحلقة "+e.episode+(e.episode_total?" / "+e.episode_total:"")}),
+   e.t<=now&&now-e.t<LIVEWIN?h("span",{class:"onair-b",text:"● مباشر"}):null));
+ return el}
+function renderWeek(root,now,nk){
+ var ds=weekDays(nk),grid=h("div",{class:"week"}),total=0;
+ root.appendChild(h("div",{class:"day-head"},h("h2",null,h("span",{class:"rel",text:"🗓️ الجدول الأسبوعي"}),h("small",{text:"كل يوم وحلقة — اضغط على أي حلقة لفتح صفحة العمل بكل حلقاته"})),
+  h("a",{href:"#/",class:"btn-ghost small-btn",text:"☀️ عرض اليوم"})));
+ ds.forEach(function(k){var l=dlabel(k,nk),eps=localEps(k).filter(match).sort(function(a,b){return a.t-b.t});total+=eps.length;
+  var n=localCount(k);
+  var col=h("section",{class:"wday"+(k===nk?" today":"")+(k<nk?" past":""),"aria-label":l.txt},
+   h("a",{href:k===nk?"#/":"#/day/"+k,class:"wday-h"},h("b",{text:l.rel||l.wd}),h("small",{text:l.dm}),h("span",{class:"wday-n",text:(n==null?eps.length:n)+" حلقة"})));
+  var list=h("div",{class:"wday-list"});
+  if(!eps.length)list.appendChild(h("p",{class:"muted small wday-empty",text:n?"لا حلقات مطابقة":"—"}));
+  eps.forEach(function(e){list.appendChild(wchip(e,now))});
+  col.appendChild(list);grid.appendChild(col)});
+ root.appendChild(grid);$("count").textContent="";$("empty").hidden=true;$("older").hidden=true}
 /* ---------- story / watch order ---------- */
 function storyBox(e){var s=e.story,w=h("section",{class:"story"},h("h3",{text:"📖 ترتيب المشاهدة والتسلسل القصصي"}));
  if(!s.before.length&&!s.after.length&&!s.side.length){w.appendChild(h("p",{class:"muted",text:"لا توجد معلومات تسلسل قصصي لهذا العمل حاليًا."}));return w}
