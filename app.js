@@ -58,6 +58,7 @@ function zp(t,z){var f=DTF[z]||(DTF[z]=dtf(z)),o={};f.formatToParts(new Date(t))
  return{y:+o.year,m:+o.month,d:+o.day,H:(+o.hour)%24,M:+o.minute,S:+o.second}}
 function offMin(z,t){t=Math.floor((t==null?Date.now():t)/6e4)*6e4;var k=z+"|"+t;if(OFFC[k]!=null)return OFFC[k];
  var p=zp(t,z),v=Math.round((Date.UTC(p.y,p.m-1,p.d,p.H,p.M,p.S)-t)/6e4);OFFC[k]=v;return v}
+function offEl(z){return h("bdi",{text:offStr(offMin(z))})}
 function offStr(m){var s=m<0?"-":"+",a=Math.abs(m);return"UTC"+s+Math.floor(a/60)+(a%60?":"+p2(a%60):"")}
 function keyOf(p){return p.y+"-"+p2(p.m)+"-"+p2(p.d)}
 function shifted(t){return t+offMin(TZ,t)*6e4}          // fake-UTC ms whose UTC fields are the zoned wall clock
@@ -509,7 +510,7 @@ function toast(html){var t=h("div",{class:"toast"},html);$("toasts").appendChild
 
 /* ---------- time zone UI: first-visit banner + header selector ---------- */
 function tzUI(){
- var n=$("tz-name");if(n)n.textContent=tzCity(TZ)+" ("+offStr(offMin(TZ))+")";
+ var n=$("tz-name");if(n){n.textContent="";n.appendChild(document.createTextNode(tzCity(TZ)+" "));n.appendChild(h("bdi",{text:"("+offStr(offMin(TZ))+")"}))}
  var b=$("tz-btn");if(b)b.title="المنطقة الزمنية: "+TZ+" · "+offStr(offMin(TZ))+" — اضغط للتغيير";
  var t=$("tag-tz");if(t)t.textContent="بتوقيت "+tzLabel();
  var f=$("foot-tz");if(f)f.textContent="بتوقيت "+tzLabel();
