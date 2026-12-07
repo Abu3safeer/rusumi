@@ -587,8 +587,11 @@ function route(){
  var m=location.hash.replace(/^#\/?/,"").split("/"),r;
  if(m[0]==="day"&&/^\d{4}-\d{2}-\d{2}$/.test(m[1]||""))r={v:m[1]===today()?"home":"day",d:m[1]};
  else if((m[0]==="series"||m[0]==="anime")&&m[1])r={v:"series",id:decodeURIComponent(m[1])};
- else if(m[0]==="shows")r={v:"shows"};else r={v:"home"};
- var prev=S.route;S.route=r;closeModal();
+ else if(m[0]==="shows")r={v:"shows"};
+ else if(m[0]==="ep"&&m[1]){var prev0=S.route;r=prev0&&prev0.v!=="ep"?{v:prev0.v,d:prev0.d,id:prev0.id,ep:decodeURIComponent(m[1])}:{v:"home",ep:decodeURIComponent(m[1])}}
+ else r={v:"home"};
+ var prev=S.route;S.route=r;
+ if(!r.ep)closeModal(true);
  if(prev&&(r.v!==prev.v||r.id!==prev.id))window.scrollTo({top:0,behavior:"auto"});
  var need,nk=today();
  // On open: only today + yesterday. Older days load on demand (tabs / date / button).
@@ -599,8 +602,19 @@ function route(){
  if(r.v==="series")need=Promise.all(base.concat([loadSeriesIndex()])).then(function(){return SER.idx?loadSeriesFile(r.id):null}).then(function(){if(!SER.files[r.id])return loadAllDays()});
  else if(r.v==="shows")need=Promise.all(base.concat([loadSeriesIndex()])).then(function(){if(!SER.idx)return loadAllDays()});
  else need=Promise.all(base);
- need.then(ensureNext).then(function(){if(S.route===r){needNeighbours().then(function(){if(S.route===r)render(!S.first)})}});
+ need.then(ensureNext).then(function(){if(S.route!==r)return;
+  needNeighbours().then(function(){if(S.route!==r)return;render(!S.first);if(r.ep)openEpFromHash(r.ep)})});
 }
+// #/ep/<id>: open that episode's details (shareable link). Looks in loaded days, then the show's archive file, then older day files.
+function epSeriesId(id){var m=/^al(\d+)-e/.exec(id);return m?m[1]:null}
+function openEpFromHash(id){
+ if(S.open===id&&!$("modal").hidden)return;
+ if(findEp(id)){openModal(id,true);return}
+ var sid=epSeriesId(id),p=sid?loadSeriesFile(sid):Promise.resolve(null);
+ p.then(function(){if(S.route.ep!==id)return;if(findEp(id)){openModal(id,true);return}
+  return loadAllDays().then(function(){if(S.route.ep!==id)return;if(findEp(id))openModal(id,true);else toast([h("b",{text:"لم نعثر على هذه الحلقة في البيانات المحفوظة."})])})})}
+function leaveEpHash(){if(S.route&&S.route.ep){var u=S.route;delete S.route.ep;
+  history.replaceState(history.state,"",location.pathname+location.search+(u.v==="series"?"#/series/"+u.id:u.v==="shows"?"#/shows":u.v==="day"&&u.d?"#/day/"+u.d:"#/"))}}
 // the countdown needs the next episode: if nothing is still to come in today's file, load the next future day only
 function ensureNext(){var now=Date.now();if(loaded().filter(function(e){return e.t>now}).length>=4)return;
  var f=allDays().filter(function(d){return d>today()&&!S.days[d]})[0];if(f)return loadDay(f)}
