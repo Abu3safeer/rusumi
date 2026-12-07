@@ -1,53 +1,87 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>رسومي — جدول حلقات الأنمي بتوقيت الرياض</title>
-<meta name="description" content="جدول حلقات الأنمي الجديدة بتوقيت الرياض: العناوين، أرقام الحلقات، الموسم، موعد العرض، وروابط المنصات الرسمية.">
-<meta name="theme-color" content="#12121c">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>رسومي — أحدث حلقات الأنمي بتوقيت الرياض</title>
+<meta name="description" content="رسومي: جدول أحدث حلقات الأنمي بتوقيت الرياض، مع عدّاد تنازلي لكل حلقة، وروابط المنصات الرسمية وقواعد البيانات AniDB وTVDB وTMDB.">
+<meta name="theme-color" content="#0b0820">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://s4.anilist.co" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22%3E%3Cstop offset=%220%22 stop-color=%22%23ff3d9a%22/%3E%3Cstop offset=%221%22 stop-color=%22%2322e4ff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2232%22 y=%2246%22 font-size=%2238%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22sans-serif%22 font-weight=%22900%22%3E%D8%B1%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("rusumi:theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <h1><a href="#/" class="brand">📺 رسومي</a></h1>
-    <p class="sub">جدول الحلقات بتوقيت <b>الرياض</b> · معلومات الحلقات فقط، مع روابط المنصات الرسمية</p>
+<div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="grid"></i><span class="kanji">最新話</span></div>
+
+<header class="hero wrap">
+  <div class="topbar">
+    <a href="#/" class="logo" aria-label="رسومي — الرئيسية"><span class="logo-mark">ر</span><span class="logo-txt">رسومي</span></a>
+    <nav class="nav" aria-label="التنقل"><a href="#/" data-nav="home" class="on">🗓 الجدول</a><a href="#/shows" data-nav="shows">📚 كل الأعمال</a></nav>
+    <div class="topbar-end">
+      <span class="live-clock" title="الوقت الآن بتوقيت الرياض"><i class="dot"></i><span id="clock">--:--</span> <small>الرياض</small></span>
+      <button id="theme" class="icon-btn" type="button" aria-label="تبديل الوضع الفاتح/الداكن" title="الوضع الفاتح/الداكن">🌙</button>
+    </div>
+  </div>
+  <div class="hero-main">
+    <h1 class="brand-title"><span class="glow" data-text="رسومي">رسومي</span></h1>
+    <p class="tagline">كل حلقة أنمي جديدة <b>لحظة صدورها</b> — بتوقيت الرياض، مع روابط المنصات الرسمية وقواعد البيانات.</p>
+    <div class="stats" id="stats"></div>
     <p class="upd" id="updated">جارٍ التحميل…</p>
   </div>
 </header>
 
 <main class="wrap">
-    <section class="controls" aria-label="بحث وتصفية">
-    <input id="q" type="search" placeholder="🔍 ابحث بالعنوان أو المنصة…" autocomplete="off">
-    <div class="row">
+  <section class="showcase" id="showcase" aria-label="الحلقة القادمة وما عُرض للتو"></section>
+
+  <nav class="tabs-bar" aria-label="أيام الأسبوع">
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <label class="date-pick" title="اختر يومًا أقدم"><span>📅</span><input id="date" type="date" aria-label="اختر يومًا"></label>
+  </nav>
+
+  <section class="tools" aria-label="بحث وتصفية">
+    <div class="search"><span aria-hidden="true">⌕</span><input id="q" type="search" placeholder="ابحث بالعنوان أو المنصة…" autocomplete="off"><kbd>/</kbd></div>
+    <div class="filters">
+      <div class="seg" data-key="fresh" role="group" aria-label="جديد أو إعادة">
+        <button type="button" data-v="" class="on">الكل</button><button type="button" data-v="new">جديدة</button><button type="button" data-v="rerun">إعادة</button>
+      </div>
+      <div class="seg" data-key="kind" role="group" aria-label="نوع العرض">
+        <button type="button" data-v="" class="on">الكل</button><button type="button" data-v="tv">📡 تلفاز</button><button type="button" data-v="web">🌐 ويب</button><button type="button" data-v="other">🎬 أخرى</button>
+      </div>
       <select id="platform" aria-label="المنصة"><option value="">كل المنصات</option></select>
-      <select id="kind" aria-label="النوع">
-        <option value="">تلفاز + ويب</option>
-        <option value="tv">تلفاز فقط</option>
-        <option value="web">ويب فقط</option>
-        <option value="other">أفلام / OVA</option>
+      <select id="sort" aria-label="الترتيب">
+        <option value="time">⇅ حسب الموعد</option>
+        <option value="time-desc">⇅ الأحدث أولًا</option>
+        <option value="title">⇅ أبجديًا</option>
+        <option value="score">⇅ الأعلى تقييمًا</option>
       </select>
-      <select id="fresh" aria-label="جديد أو إعادة">
-        <option value="">جديد + إعادة</option>
-        <option value="new">جديد فقط</option>
-        <option value="rerun">إعادة فقط</option>
-      </select>
+      <button type="button" id="favs" class="fav-toggle" aria-pressed="false">♥ مفضلتي <span id="favn">0</span></button>
     </div>
-    <div class="row2"><label class="dp">📅 <input id="date" type="date" aria-label="اختر يومًا"></label><a class="chip" href="#/">اليوم</a></div>
-    <p id="count" class="count"></p>
   </section>
 
-  <nav id="future" class="future" hidden></nav>
-  <section id="view"></section>
-  <div class="more"><button id="older" hidden>⬇ عرض أيام أقدم</button></div>
-  <p id="empty" class="empty" hidden>لا توجد نتائج مطابقة في الأيام المحمّلة.</p>
+  <p id="count" class="count" aria-live="polite"></p>
+  <section id="view" class="view"></section>
+  <div class="more"><button id="older" class="btn-grad" hidden>⬇ تحميل أيام أقدم</button></div>
+  <div id="empty" class="empty" hidden><span class="empty-ico">🔍</span><p>لا توجد حلقات مطابقة في الأيام المحمّلة.</p></div>
 </main>
 
 <footer class="foot wrap">
-  <p>الموقع يعرض معلومات الحلقات فقط (العنوان، الرقم، الموسم، الموعد، التسلسل القصصي) مع روابط المنصات الرسمية والقانونية. لا نستضيف ولا نربط أي بث مقرصن.</p>
-  <p>المواعيد قد تتغير حسب المنصة وبلد العرض. جميع الأوقات بتوقيت الرياض (UTC+3).</p>
+  <div class="foot-logo">رسومي</div>
+  <p>الموقع يعرض <b>معلومات الحلقات فقط</b> (العنوان، الرقم، الموسم، الموعد، التسلسل القصصي) مع روابط المنصات الرسمية والقانونية وقواعد البيانات. لا نستضيف ولا نربط أي بث مقرصن.</p>
+  <p>المواعيد قد تتغير حسب المنصة وبلد العرض. جميع الأوقات بتوقيت الرياض (UTC+3). صور الأغلفة من AniList.</p>
 </footer>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-back" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="m-title" tabindex="-1">
+    <button type="button" class="icon-btn modal-x" data-close aria-label="إغلاق">✕</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
 <script src="app.js"></script>
 </body>
 </html>
