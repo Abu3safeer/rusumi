@@ -1602,16 +1602,6 @@
   "air_time_utc": "2026-12-08T09:00:00Z",
   "platforms": [
    {
-    "name": "Tencent Video",
-    "url": "https://v.qq.com/x/cover/mzc00200n53vkqc.html",
-    "level": "series",
-    "region": "unknown",
-    "checked_at_utc": "2026-12-08T09:57:35Z",
-    "verified": true,
-    "note": "series page from AniList; loads (HTTP 200)",
-    "source_url": "https://v.qq.com/x/cover/mzc00200n53vkqc.html"
-   },
-   {
     "name": "WeTV",
     "url": "https://wetv.vip/en/album/trgza49c2hkavdx",
     "level": "series",
@@ -1620,9 +1610,19 @@
     "verified": true,
     "note": "series page from AniList; loads (HTTP 200)",
     "source_url": "https://wetv.vip/en/album/trgza49c2hkavdx"
+   },
+   {
+    "name": "Tencent Video",
+    "url": "https://v.qq.com/x/cover/mzc00200n53vkqc/i4103rtssdm.html",
+    "level": "episode",
+    "region": "CN (mainland China)",
+    "checked_at_utc": "2026-12-08T15:16:07Z",
+    "verified": true,
+    "note": "遮天 第193话 (episode list API)",
+    "source_url": "https://v.qq.com/x/cover/mzc00200n53vkqc.html"
    }
   ],
-  "updated_at_utc": "2026-12-08T09:57:35Z"
+  "updated_at_utc": "2026-12-08T15:16:08Z"
  },
  {
   "anilist_id": 206949,
@@ -1783,5 +1783,45 @@
    }
   ],
   "updated_at_utc": "2026-12-08T14:49:47Z"
+ },
+ {
+  "anilist_id": 207329,
+  "episode": 10,
+  "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+  "title_en": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+  "air_time_utc": "2026-12-08T15:00:00Z",
+  "platforms": [
+   {
+    "name": "Crunchyroll",
+    "url": "https://www.crunchyroll.com/series/GT00384016/",
+    "level": "series",
+    "region": "unknown",
+    "checked_at_utc": "2026-12-08T15:16:08Z",
+    "verified": true,
+    "note": "series page from AniList; loads (HTTP 200)",
+    "source_url": "https://www.crunchyroll.com/series/GT00384016/"
+   },
+   {
+    "name": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tEfeAWq1O5I",
+    "level": "episode",
+    "region": "Asia (Ani-One Asia, geo-restricted)",
+    "checked_at_utc": "2026-12-08T15:16:08Z",
+    "verified": true,
+    "note": "Ani-One Asia: 《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》#10 (繁中字幕 | 日語原聲)【Ani-One Asia】 — matched by number",
+    "source_url": "https://www.youtube.com/playlist?list=PLcCDyXGi-y_w"
+   },
+   {
+    "name": "Bilibili TV",
+    "url": "https://www.bilibili.tv/en/media/2432178",
+    "level": "series",
+    "region": "unknown",
+    "checked_at_utc": "2026-12-08T15:16:09Z",
+    "verified": true,
+    "note": "series page from AniList; loads (HTTP 200)",
+    "source_url": "https://www.bilibili.tv/en/media/2432178"
+   }
+  ],
+  "updated_at_utc": "2026-12-08T15:16:09Z"
  }
 ]

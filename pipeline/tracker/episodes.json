@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T17:46+03:00",
+ "generated_at_riyadh": "2026-12-08T18:12+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 53
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50
+   "observations": 52
   },
   "simkl": {
    "ok": true,
    "observations": 629
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50
   },
   "livechart": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 135
   },
-  "hikka": {
-   "ok": true,
-   "observations": 645
-  },
   "youtube": {
    "ok": true,
    "observations": 202
   },
+  "hikka": {
+   "ok": true,
+   "observations": 645
+  },
   "syoboi": {
    "ok": true,
-   "observations": 470
+   "observations": 466
   },
   "bangumi": {
    "ok": true,
-   "observations": 47
+   "observations": 44
   },
   "tvmaze": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 168,
-   "with_ar": 143
+   "shows": 169,
+   "with_ar": 144
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -5309,7 +5309,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "syoboi",
     "tvmaze"
    ],
@@ -5321,7 +5320,7 @@
      "tvmaze: ترقيم تراكمي: 22 = الحلقة 9 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T14:15:49Z"
   },
@@ -5359,7 +5358,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -5368,7 +5366,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T14:15:49Z"
   },
@@ -5505,7 +5503,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T15:12:26Z"
   },
   {
    "title": "High School Fleet",
@@ -5561,6 +5561,44 @@
     "Fantasy"
    ],
    "is_ecchi": true,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Shin Samurai-den YAIBA",
+   "title_en": "YAIBA: Samurai Legend",
+   "title_ar": "يايبا: أسطورة الساموراي",
+   "anilist_id": 177476,
+   "anidb_id": null,
+   "mal_id": 58812,
+   "episode": 18,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-08T16:05:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "TikTok",
+    "Netflix",
+    "Hulu",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -9424,7 +9462,45 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+   "title_en": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+   "title_ar": "الساحر المطرود صاحب قدرة التعزيز يستمتع بحياته الثانية",
+   "anilist_id": 207329,
+   "anidb_id": null,
+   "mal_id": 63431,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-15T15:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "TikTok",
+    "Crunchyroll",
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T14:46:01Z"
+ "last_checked_utc": "2026-12-08T15:12:26Z"
 }
