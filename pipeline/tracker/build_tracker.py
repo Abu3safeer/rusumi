@@ -10,6 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import crosscheck as CC
 import donghua as DH
+import arabic_titles as AT
 
 UTC = timezone.utc; RIYADH = timezone(timedelta(hours=3))
 ROOT = os.path.dirname(HERE)
@@ -35,7 +36,7 @@ def gql(q, v):
     raise err
 
 META_Q = """query($ids:[Int],$p:Int){Page(page:$p,perPage:50){pageInfo{hasNextPage}
- media(id_in:$ids,type:ANIME){id idMal isAdult genres countryOfOrigin format status episodes title{romaji english native}
+ media(id_in:$ids,type:ANIME){id idMal synonyms isAdult genres countryOfOrigin format status episodes title{romaji english native}
   nextAiringEpisode{episode airingAt} externalLinks{site url}}}}"""
 SEASON_Q = """query($p:Int,$s:MediaSeason,$y:Int,$st:[MediaStatus]){Page(page:$p,perPage:50){pageInfo{hasNextPage}
  media(season:$s,seasonYear:$y,type:ANIME,status_in:$st,isAdult:false){id idMal isAdult genres countryOfOrigin format status episodes
@@ -169,6 +170,7 @@ def main():
     ap.add_argument("--state", default=os.path.join(ROOT, "state"))
     ap.add_argument("--now"); a = ap.parse_args()
     now = datetime.fromisoformat(a.now).astimezone(UTC) if a.now else datetime.now(UTC)
+    a_state = a.state
     status = {}; t0 = time.time()
     wl = discover(a.state, status, now)
     prev = load(a.out, {}); prev_eps = prev.get("episodes", []) if isinstance(prev, dict) else []
@@ -357,6 +359,40 @@ def main():
                 if e.get(f) and not recs[k].get(f): recs[k][f] = e[f]
             continue
         if air >= keep_from and (air < vstart or e.get("is_rerun") or e.get("release_status")): recs[k] = e
+    # released_at_utc = first time the pipeline marked the episode released (Telegram cutover filter uses it)
+    prev_rel = {"%s:%s" % (e.get("anilist_id"), e.get("episode")): e.get("released_at_utc") for e in prev_eps if e.get("released_at_utc")}
+    for k, r in recs.items():
+        if r.get("release_status") == "released" and not r.get("is_rerun"):
+            r["released_at_utc"] = prev_rel.get(k) or r.get("released_at_utc") or now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        else: r.pop("released_at_utc", None)
+    # Arabic titles (no AI): stored > AniList synonym > TMDB ar > Wikidata ar; else publisher falls back to English/romaji
+    try:
+        enr = load(os.path.join(ROOT, "enrichment/enrich.json"), {}).get("series", {})
+        known = {}
+        for r in recs.values():
+            aid = str(r.get("anilist_id"))
+            t = (enr.get(aid) or {}).get("title_ar") or r.get("title_ar") or \
+                ((load(os.path.join(ROOT, "publisher/state/series", aid + ".json"), {}).get("meta") or {}).get("title_ar"))
+            if t: known[aid] = t
+        tm = {}
+        for m in load(os.path.join(ROOT, "matching/matches.json"), []):
+            t = m.get("tmdb") or {}
+            if t.get("tv_id") or t.get("movie_id"): tm[str(m.get("anilist_id"))] = (t.get("tv_id"), t.get("movie_id"))
+        fr = load("/workspace/anime-data-mirrors/Fribb-anime-lists/anime-list-full.json", [])
+        ids = {str(r.get("anilist_id")) for r in recs.values() if r.get("anilist_id")}
+        for f in fr:
+            fa = str(f.get("anilist_id"))
+            if fa in ids and fa not in tm and f.get("themoviedb_id"):
+                t = f["themoviedb_id"]
+                tm[fa] = (t.get("tv"), t.get("movie")) if isinstance(t, dict) else ((t, None) if str(f.get("type", "TV")).upper() != "MOVIE" else (None, t))
+        shows = {x: {"synonyms": (meta.get(int(x)) or {}).get("synonyms") or [], "mal_id": (meta.get(int(x)) or {}).get("idMal")} for x in ids}
+        arm = AT.resolve(shows, a_state, tm, known)
+        for r in recs.values():
+            t = arm.get(str(r.get("anilist_id")))
+            if t and not r.get("title_ar"): r["title_ar"] = t
+        status["arabic_titles"] = {"ok": True, "shows": len(ids), "with_ar": sum(1 for x in ids if arm.get(x))}
+    except Exception as e:
+        status["arabic_titles"] = {"ok": False, "error": "%s: %s" % (type(e).__name__, str(e)[:160])}
     eps = sorted(recs.values(), key=lambda e: (e["air_time_utc"], str(e.get("anilist_id"))))
     # last known released episode per show (rerun detection)
     for e in eps:

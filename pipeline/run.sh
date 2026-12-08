@@ -26,6 +26,8 @@ if [ "$(step match)" = True ]; then
   else (cd "$P/matching" && run match python3 match.py --no-retry); fi
 fi
 [ "$(step links)" = True ] && (cd "$P/links" && run links python3 update_links.py)
+# AI-made Arabic translations from the old enricher bot are kept in the repo (enrichment/translations.json); enrich.py reads cache/translations.json
+mkdir -p "$P/enrichment/cache" && ln -sfn ../translations.json "$P/enrichment/cache/translations.json"
 if [ "$(step enrich)" = True ]; then
   if [ "$ENRICH_FORCE" = 1 ]; then (cd "$P/enrichment" && run enrich python3 enrich.py --scope recent --force)
   else (cd "$P/enrichment" && run enrich python3 enrich.py --scope recent); fi

@@ -113,7 +113,12 @@ def main():
         S = {"since_utc": NOW, "posted": {}}
         if not a.dry_run: save(sp, S); print("telegram: first run, cutover at", NOW, "- nothing backfilled"); return
     since = S["since_utc"] if not a.dry_run else (now - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    todo = [e for e in sorted(elig, key=lambda x: x["air_time_utc"]) if e["air_time_utc"] >= since and "%s:%s" % (e["anilist_id"], e["episode"]) not in S.get("posted", {})]
+    def fresh(e):   # confirmed (first marked released) after cutover, and confirmed within 24h of airing (no old floods)
+        rel = e.get("released_at_utc")
+        if not rel or rel < since: return False
+        p = lambda x: datetime.fromisoformat(x.replace("Z", "+00:00"))
+        return p(rel) - p(e["air_time_utc"]) <= timedelta(hours=int(TG.get("max_confirm_delay_hours", 24)))
+    todo = [e for e in sorted(elig, key=lambda x: x.get("released_at_utc") or "") if fresh(e) and "%s:%s" % (e["anilist_id"], e["episode"]) not in S.get("posted", {})]
     maxn = int(TG.get("max_posts_per_run", 15)); gap = float(TG.get("seconds_between_posts", 4)); sent = 0; err = None
     for e in todo[:maxn]:
         cover, cap, kb = build(e, ctx)
