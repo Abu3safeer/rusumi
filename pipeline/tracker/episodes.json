@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T14:13+03:00",
+ "generated_at_riyadh": "2026-12-08T14:45+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 54
+   "observations": 55
   },
   "simkl": {
    "ok": true,
@@ -31,17 +31,17 @@
    "ok": true,
    "observations": 645
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 469
+  },
   "youtube": {
    "ok": true,
    "observations": 198
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 471
-  },
   "bangumi": {
    "ok": true,
-   "observations": 48
+   "observations": 49
   },
   "tvmaze": {
    "ok": true,
@@ -715,8 +715,8 @@
    ],
    "cross_check": {
     "notes": [
-     "youtube: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 22: TOKYO MX؛ الحلقة 23: Abemaアニメ)"
     ]
    },
@@ -2720,8 +2720,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -2914,8 +2914,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -5151,13 +5151,55 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 6,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-08T12:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
@@ -8982,5 +9024,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T11:13:43Z"
+ "last_checked_utc": "2026-12-08T11:45:39Z"
 }
