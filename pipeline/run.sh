@@ -9,7 +9,7 @@ step(){ python3 -c "import json,sys;print(json.load(open('$P/config.json'))['ste
 sudo mkdir -p /workspace && sudo chown "$(id -u)" /workspace
 for pair in tracker:anime-tracker matching:anime-matching links:anime-platform-links enrichment:anime-enrichment publisher:anime-site-publisher; do
   ln -sfn "$P/${pair%%:*}" "/workspace/${pair##*:}"; done
-mkdir -p "$HOME/mirrors" && ln -sfn "$HOME/mirrors" /workspace/anime-data-mirrors && cp "$P/mirrors/anidb_eid_lookup.py" "$HOME/mirrors/"
+mkdir -p "$HOME/mirrors" && (cd "$HOME/mirrors" && mkdir -p cplieger-animap eiryui-Anime-ID-Mapping-Dump Anime-Lists-anime-lists Fribb-anime-lists Kometa-Team-Anime-IDs anibridge-anibridge-mappings Kanso-Project-database.anime.kanso cedya77-anime-offline-database) && ln -sfn "$HOME/mirrors" /workspace/anime-data-mirrors && cp "$P/mirrors/anidb_eid_lookup.py" "$HOME/mirrors/"
 mkdir -p /workspace/anime-secrets && umask 077 && printf 'TMDB_API_KEY=%s\nTVDB_API_KEY=%s\nOMDB_API_KEY=%s\n' "${TMDB_API_KEY:-}" "${TVDB_API_KEY:-}" "${OMDB_API_KEY:-}" > /workspace/anime-secrets/keys.env; umask 022
 # front end + current published data as the publisher's site/ and tree/
 rm -rf "$P/publisher/site" "$P/publisher/tree"; mkdir -p "$P/publisher/site" "$P/publisher/tree"
@@ -17,12 +17,19 @@ rm -rf "$P/publisher/site" "$P/publisher/tree"; mkdir -p "$P/publisher/site" "$P
 rm -f /tmp/rusumi_steps; declare -A RC; T0=$(date +%s)
 run(){ local name=$1; shift; local t=$(date +%s); echo "::group::$name"; timeout "${STEP_TIMEOUT:-1200}" "$@"; RC[$name]=$?; echo "::endgroup::"; echo "$name rc=${RC[$name]} $(( $(date +%s)-t ))s"; echo "$name ${RC[$name]} $(( $(date +%s)-t ))" >> /tmp/rusumi_steps; }
 [ "$(step tracker)" = True ] && run tracker python3 "$P/tracker/build_tracker.py"
+eval "$(python3 "$P/gaps.py" | tail -1)"; echo "gaps: match=$MATCH_RETRY links=$LINKS_RETRY enrich=$ENRICH_FORCE"
 if [ "$(step match)" = True ]; then
-  [ -f "$HOME/mirrors/Fribb-anime-lists/anime-list-full.json" ] || (cd "$P/matching" && run mirrors python3 match.py --refresh-mirrors)
-  (cd "$P/matching" && run match python3 match.py --no-retry)
+  # mirrors: when missing (cold cache) or weekly (Monday 03h UTC)
+  if [ ! -f "$HOME/mirrors/Fribb-anime-lists/anime-list-full.json" ] || { [ "$(date -u +%u%H)" = "103" ] && [ "$(date -u +%M)" -lt 30 ]; }; then
+    (cd "$P/matching" && run mirrors python3 match.py --refresh-mirrors); fi
+  if [ "$MATCH_RETRY" = 1 ]; then (cd "$P/matching" && run match python3 match.py --retry-incomplete)
+  else (cd "$P/matching" && run match python3 match.py --no-retry); fi
 fi
 [ "$(step links)" = True ] && (cd "$P/links" && run links python3 update_links.py)
-[ "$(step enrich)" = True ] && (cd "$P/enrichment" && run enrich python3 enrich.py)
+if [ "$(step enrich)" = True ]; then
+  if [ "$ENRICH_FORCE" = 1 ]; then (cd "$P/enrichment" && run enrich python3 enrich.py --scope recent --force)
+  else (cd "$P/enrichment" && run enrich python3 enrich.py --scope recent); fi
+fi
 if [ "$(step publish)" = True ]; then
   if [ "$MODE" = live ]; then (cd "$P/publisher" && run publish python3 publish.py)
     gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null 2>&1 || true

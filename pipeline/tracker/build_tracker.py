@@ -9,6 +9,7 @@ from datetime import datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import crosscheck as CC
+import donghua as DH
 
 UTC = timezone.utc; RIYADH = timezone(timedelta(hours=3))
 ROOT = os.path.dirname(HERE)
@@ -113,6 +114,14 @@ def discover(state, status, now):
         for k, v in found.items():
             if k not in old: v["added_utc"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
             else: v["added_utc"] = old[k].get("added_utc")
+        stop = timedelta(days=CFG.get("finished_stop_after_days", 14))
+        for k, v in old.items():
+            if k in found: continue
+            # gone from releasing/season lists = finished or cancelled: keep for `finished_stop_after_days`, then retire (no polling)
+            v = dict(v); v.setdefault("missing_since_utc", now.strftime("%Y-%m-%dT%H:%M:%SZ"))
+            if not v.get("retired_utc") and now - datetime.fromisoformat(v["missing_since_utc"].replace("Z", "+00:00")) > stop:
+                v["retired_utc"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+            found[k] = v
         wl = {"updated_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "shows": found}
         save(wl_p, wl)
     return wl
@@ -166,6 +175,7 @@ def main():
     links = load(a.links, {})
     lastep_p = os.path.join(a.state, "last_episode.json"); lastep = load(lastep_p, {})
     vstart = now - timedelta(hours=CFG["verify_window_hours_back"]); vend = now + timedelta(hours=1)
+    keep_from = now - timedelta(days=CFG["keep_days_back"])
     _, results, allobs = run_cc(vstart.astimezone(RIYADH), vend.astimezone(RIYADH), status)
     up, _, _ = run_cc(vend.astimezone(RIYADH), (now + timedelta(days=CFG["upcoming_days"])).astimezone(RIYADH), {}, only_anilist=True)
     ids = [r["anilist_id"] for r in results] + [o["ids"]["anilist"] for o in up]
@@ -233,8 +243,97 @@ def main():
         rec.update({"new_or_rerun": "new", "is_rerun": False, "verification_level": 0, "confidence": "scheduled",
                     "sources_agreed": ["anilist"], "cross_check": {}, "notes": "auto: scheduled (AniList)"})
         recs[k] = rec
+    # 3b) donghua: official platform lists (platform numbering wins; required for CN releases)
+    dmap = {k: v for k, v in load(os.path.join(HERE, "donghua_map.json"), {}).items() if not k.startswith("_")}
+    auto_p = os.path.join(a.state, "donghua_map_auto.json"); auto = load(auto_p, {})
+    retired = {k for k, v in wl.get("shows", {}).items() if v.get("retired_utc")}
+    cn_ids = [int(k) for k, v in wl.get("shows", {}).items() if v.get("country") == "CN" and k not in retired] \
+             + [i for i, m in meta.items() if m.get("countryOfOrigin") == "CN"]
+    cn_ids = sorted(set(cn_ids) - {int(k) for k in dmap})
+    need = [i for i in cn_ids if str(i) not in auto or (now - datetime.fromisoformat(auto[str(i)].get("checked_utc", "2000-01-01T00:00:00+00:00"))) > timedelta(days=3)]
+    if need:
+        try:
+            for i, m in meta_for(need).items():
+                ent = DH.ids_from_links(m.get("externalLinks"))
+                ent.update({"title": m["title"]["romaji"], "native": m["title"].get("native"), "checked_utc": now.isoformat()})
+                if "youku" in ent: ent["youku_keyword"] = m["title"].get("native") or m["title"]["romaji"]
+                auto[str(i)] = ent
+            save(auto_p, auto)
+        except Exception as e: status["donghua_automap"] = {"ok": False, "error": str(e)[:160]}
+    for k, v in auto.items():
+        if k not in dmap and k not in retired and any(v.get(p) for p in ("tencent", "iqiyi", "youku", "bilibili")): dmap[k] = v
+    dst_p = os.path.join(a.state, "donghua_state.json"); dst = load(dst_p, {}); dn = derr = 0
+    for k, ent in dmap.items():
+        best, obs_, errs = DH.latest_for(ent)
+        if errs: derr += 1
+        if not best: continue
+        aid = int(k); off = int(ent.get("episode_offset") or 0)
+        if not off and not ent.get("anilist_numbering_wrong"):
+            al = [r["episode"] for r in recs.values() if r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and not r.get("is_rerun")
+                  and "anilist" in (r.get("sources_agreed") or []) and r["air_time_utc"] <= now.strftime("%Y-%m-%dT%H:%M:%SZ")]
+            if al and best["episode"] - max(al) > 50:   # platform numbers cumulatively (e.g. 507 = season ep 233)
+                off = best["episode"] - max(al); ent["episode_offset_auto"] = off
+                if k in auto: auto[k]["episode_offset"] = off; save(auto_p, auto)
+        ep = best["episode"] - off
+        st = dst.get(k) or {}
+        if st.get("episode") == ep and st.get("baseline_only"):
+            st["checked_utc"] = now.strftime("%Y-%m-%dT%H:%M:%SZ"); continue
+        if st.get("episode") == ep and st.get("air_utc"):
+            air = datetime.fromisoformat(st["air_utc"].replace("Z", "+00:00"))
+        else:
+            air = None; how = None
+            if best.get("publish_ms"): air = datetime.fromtimestamp(best["publish_ms"] / 1000, UTC); how = "platform publish time"
+            if not air and ent.get("slot_utc"):
+                hh, mm = map(int, ent["slot_utc"].split(":"))
+                cand = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+                if cand > now: cand -= timedelta(days=1)
+                prev_air = datetime.fromisoformat(st["air_utc"].replace("Z", "+00:00")) if st.get("air_utc") else None
+                if not prev_air or cand > prev_air: air = cand; how = "known slot"
+            if not air:
+                cands = []
+                for o in allobs:
+                    if (o.get("anilist_id") or (o.get("ids") or {}).get("anilist")) == aid and o.get("ep") == ep and o.get("air"):
+                        t = o["air"].astimezone(UTC)
+                        if t.astimezone(timezone(timedelta(hours=9))).strftime("%H:%M") == "00:00": continue  # date-only (e.g. Simkl)
+                        cands.append((0 if o["source"] == "animeschedule" else 1, t, o["source"]))
+                if cands: _, air, how = min(cands); how = "time from " + how
+            if not air and st:   # a NEW episode appeared since the last run (runs every 30 min) -> first seen
+                air = now.replace(second=0, microsecond=0); how = "first seen on platform list"
+            if not air:          # first sight of this show with no known time: remember baseline, publish nothing yet
+                dst[k] = {"episode": ep, "platform_episode": best["episode"], "air_utc": None, "baseline_only": True,
+                          "first_seen_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "url": best.get("url"), "platform": best["platform"],
+                          "checked_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ")}
+                continue
+            dst[k] = {"episode": ep, "platform_episode": best["episode"], "air_utc": air.strftime("%Y-%m-%dT%H:%M:%SZ"), "air_source": how,
+                      "first_seen_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "url": best.get("url"), "platform": best["platform"]}
+        dst[k]["checked_utc"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        # AniList-scheduled CN records beyond the platform's latest episode = not released (delayed / wrong numbering)
+        for rk, r in recs.items():
+            if r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and not r.get("is_rerun") and r.get("release_status", "").startswith("held") and r["episode"] > ep:
+                r["release_status"] = "not_released_delayed"; r["notes"] += "; official platform latest = %d" % ep
+        if air < keep_from: continue
+        key = "%s:%s" % (aid, ep)
+        agree = ["platform:" + o["platform"] for o in obs_ if o["episode"] - off == ep]
+        for o in allobs:
+            if (o.get("anilist_id") or (o.get("ids") or {}).get("anilist")) == aid and o.get("ep") == ep and o["source"] not in agree: agree.append(o["source"])
+        if key in recs:
+            r = recs[key]; r["sources_agreed"] = sorted(set(r.get("sources_agreed", []) + agree))
+        else:
+            m = meta.get(aid)
+            if not m:
+                try: m = meta_for([aid]).get(aid); meta[aid] = m
+                except Exception: m = None
+            if not m or adult(m): continue
+            r = base_rec(aid, ep, air.strftime("%Y-%m-%dT%H:%M:%SZ"), m); r["cross_check"] = {}; r["sources_agreed"] = agree
+            recs[key] = r; dn += 1
+        n_ind = len(r["sources_agreed"])
+        r.update({"new_or_rerun": "new", "is_rerun": False, "release_status": "released",
+                  "confidence": "high" if n_ind >= 2 else "medium", "verification_level": 2 if n_ind >= 2 else 1,
+                  "platform_episode": best["episode"], "platform_episode_url": best.get("url"),
+                  "notes": "auto: official platform list (%s) latest = %d%s" % (best["platform"], best["episode"], " (offset %d)" % off if off else "")})
+        r["cross_check"] = dict(r.get("cross_check") or {}, official_platform={"platform": best["platform"], "url": best.get("url"), "episode": best["episode"]})
+    save(dst_p, dst); status["donghua_platforms"] = {"ok": derr == 0, "shows": len(dmap), "new_records": dn, "errors": derr}
     # 4) carry forward older records (keep_days_back) not re-observed; keep human-verified fields
-    keep_from = now - timedelta(days=CFG["keep_days_back"])
     for e in prev_eps:
         k = "%s:%s" % (e.get("anilist_id"), e.get("episode"))
         try: air = datetime.fromisoformat(str(e.get("air_time_utc")).replace("Z", "+00:00"))
