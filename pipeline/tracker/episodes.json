@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T20:55+03:00",
+ "generated_at_riyadh": "2026-12-08T21:26+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
@@ -11,13 +11,13 @@
    "ok": true,
    "observations": 629
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 51
-  },
   "livechart": {
    "ok": true,
    "observations": 122
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 51
   },
   "animeschedule": {
    "ok": true,
@@ -29,15 +29,15 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 644
+   "observations": 643
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 460
   },
   "youtube": {
    "ok": true,
    "observations": 192
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 461
   },
   "bangumi": {
    "ok": true,
@@ -2716,8 +2716,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 35",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -2902,8 +2902,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
@@ -4000,7 +4000,7 @@
     "Crunchyroll",
     "iQ"
    ],
-   "jp_tv_stations": "BS11イレブン",
+   "jp_tv_stations": "TOKYO MX",
    "type": "TV",
    "country": "JP",
    "genres": [
@@ -5139,7 +5139,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -5149,7 +5148,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T12:45:44Z"
   },
@@ -9635,5 +9634,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T17:55:50Z"
+ "last_checked_utc": "2026-12-08T18:26:01Z"
 }
