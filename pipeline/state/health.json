@@ -1,26 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 368,
-  "episodes": 226,
-  "held": 7,
+  "secs": 208,
+  "episodes": 236,
+  "held": 5,
   "watchlist": 299,
   "sources": {
-   "discovery_anilist": {
-    "ok": true,
-    "shows": 299
-   },
-   "discovery_jikan": {
-    "ok": false,
-    "error": "<urlopen error [Errno 101] Network is unreachable>"
-   },
-   "discovery_kitsu": {
-    "ok": true,
-    "confirmed": 63
-   },
    "anilist": {
     "ok": true,
-    "observations": 58
+    "observations": 57
    },
    "simkl": {
     "ok": true,
@@ -34,66 +22,87 @@
     "ok": true,
     "observations": 122
    },
-   "hikka": {
+   "animeschedule": {
     "ok": true,
-    "observations": 645
+    "observations": 506
    },
    "shikimori": {
     "ok": true,
     "observations": 135
    },
-   "syoboi": {
+   "hikka": {
     "ok": true,
-    "observations": 445
+    "observations": 645
    },
    "youtube": {
     "ok": true,
     "observations": 198
    },
+   "syoboi": {
+    "ok": true,
+    "observations": 452
+   },
    "bangumi": {
     "ok": true,
-    "observations": 53
+    "observations": 52
    },
    "tvmaze": {
     "ok": true,
     "observations": 455
    },
-   "animeschedule": {
+   "donghua_platforms": {
     "ok": true,
-    "observations": 506
+    "shows": 24,
+    "new_records": 10,
+    "errors": 0
    }
   }
  },
- "tracker_run_utc": "2026-12-08T08:19:58Z",
- "run_at_utc": "2026-12-08T08:36:36Z",
+ "tracker_run_utc": "2026-12-08T08:38:00Z",
+ "run_at_utc": "2026-12-08T08:45:59Z",
  "mode": "shadow",
- "run_secs": 998,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48018539192",
+ "run_secs": 479,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48021408304",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 367
+   "secs": 208
   },
   "mirrors": {
    "rc": 0,
-   "secs": 6
+   "secs": 12
   },
   "match": {
    "rc": 0,
-   "secs": 28
+   "secs": 45
   },
   "links": {
    "rc": 0,
-   "secs": 11
+   "secs": 32
   },
   "enrich": {
    "rc": 0,
-   "secs": 584
+   "secs": 181
   },
   "publish": {
    "rc": 0,
    "secs": 1
   }
  },
- "ok": true
+ "ok": true,
+ "gaps": {
+  "episodes_with_gaps": 57,
+  "missing": {
+   "anidb_eid": 56,
+   "tvdb": 16,
+   "tmdb": 14,
+   "episode_link": 25,
+   "cover": 3
+  },
+  "due": {
+   "match": 1,
+   "links": 1,
+   "enrich": 1
+  }
+ }
 }

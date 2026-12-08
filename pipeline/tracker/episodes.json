@@ -1,23 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T11:19+03:00",
+ "generated_at_riyadh": "2026-12-08T11:38+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
-  "discovery_anilist": {
-   "ok": true,
-   "shows": 299
-  },
-  "discovery_jikan": {
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  "discovery_kitsu": {
-   "ok": true,
-   "confirmed": 63
-  },
   "anilist": {
    "ok": true,
-   "observations": 58
+   "observations": 57
   },
   "simkl": {
    "ok": true,
@@ -31,33 +19,39 @@
    "ok": true,
    "observations": 122
   },
-  "hikka": {
+  "animeschedule": {
    "ok": true,
-   "observations": 645
+   "observations": 506
   },
   "shikimori": {
    "ok": true,
    "observations": 135
   },
-  "syoboi": {
+  "hikka": {
    "ok": true,
-   "observations": 445
+   "observations": 645
   },
   "youtube": {
    "ok": true,
    "observations": 198
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 452
+  },
   "bangumi": {
    "ok": true,
-   "observations": 53
+   "observations": 52
   },
   "tvmaze": {
    "ok": true,
    "observations": 455
   },
-  "animeschedule": {
+  "donghua_platforms": {
    "ok": true,
-   "observations": 506
+   "shows": 24,
+   "new_records": 10,
+   "errors": 0
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -67,6 +61,185 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
+  {
+   "title": "Yi Nian Yongheng 4",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 199409,
+   "anidb_id": null,
+   "mal_id": 62248,
+   "episode": 22,
+   "episode_total": 46,
+   "air_time_utc": "2026-12-01T10:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/a4103apb41a.html",
+     "episode": 22
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 22,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/a4103apb41a.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 22"
+  },
+  {
+   "title": "Zhe Tian",
+   "title_en": "Shrouding the Heavens",
+   "title_ar": null,
+   "anilist_id": 137671,
+   "anidb_id": null,
+   "mal_id": 51289,
+   "episode": 192,
+   "episode_total": 208,
+   "air_time_utc": "2026-12-02T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200n53vkqc/k4103j2wi2p.html",
+     "episode": 192
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 192,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200n53vkqc/k4103j2wi2p.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 192"
+  },
+  {
+   "title": "Zhu Xian Final",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206189,
+   "anidb_id": null,
+   "mal_id": 62990,
+   "episode": 18,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-03T10:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200w9z1axf/u4103v0a80g.html",
+     "episode": 18
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 18,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200w9z1axf/u4103v0a80g.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 18"
+  },
+  {
+   "title": "Douluo Dalu 2: Jueshi Tangmen",
+   "title_en": "Soul Land 2: The Peerless Tang Clan",
+   "title_ar": null,
+   "anilist_id": 137683,
+   "anidb_id": null,
+   "mal_id": 51836,
+   "episode": 182,
+   "episode_total": 202,
+   "air_time_utc": "2026-12-04T10:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200xf3rir6/z4103mwdur6.html",
+     "episode": 182
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 182,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200xf3rir6/z4103mwdur6.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 182"
+  },
   {
    "title": "Shuiro no Kamen",
    "title_en": "The Vermilion Mask",
@@ -271,6 +444,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "platform:Tencent Video",
     "simkl",
     "tvmaze"
    ],
@@ -280,10 +454,17 @@
     "tvmaze"
    ],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/t4103om55ab.html",
+     "episode": 3
+    }
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, simkl, tvmaze)",
-   "release_status": "held_no_platform_listing"
+   "notes": "auto: official platform list (Tencent Video) latest = 3",
+   "release_status": "released",
+   "platform_episode": 3,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/t4103om55ab.html"
   },
   {
    "title": "Kidou Senshi Gundam Unicorn RE: 0096",
@@ -530,8 +711,8 @@
    ],
    "cross_check": {
     "notes": [
-     "syoboi: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
+     "syoboi: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 22: TOKYO MX؛ الحلقة 23: Abemaアニメ)"
     ]
    },
@@ -581,8 +762,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 180",
-     "syoboi: ترقيم تراكمي: 180 = الحلقة 10 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "syoboi: ترقيم تراكمي: 180 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -1759,14 +1940,22 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "platform:Tencent Video",
     "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002006ukshj8/g4103j6kfy1.html",
+     "episode": 4
+    }
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, simkl)",
-   "release_status": "held_no_platform_listing"
+   "notes": "auto: official platform list (Tencent Video) latest = 4",
+   "release_status": "released",
+   "platform_episode": 4,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006ukshj8/g4103j6kfy1.html"
   },
   {
    "title": "Guangyin Zhi Wai 2",
@@ -2498,9 +2687,9 @@
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 35",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
      "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -2689,8 +2878,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -3090,6 +3279,48 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Ni Tian Zhizun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 136862,
+   "anidb_id": null,
+   "mal_id": 49448,
+   "episode": 573,
+   "episode_total": 580,
+   "air_time_utc": "2026-12-07T02:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200azkttu2/k41031xyztx.html",
+     "episode": 573
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 573,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200azkttu2/k41031xyztx.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 573"
+  },
+  {
    "title": "Xian Ni",
    "title_en": "Renegade Immortal",
    "title_ar": null,
@@ -3122,18 +3353,25 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "platform:Tencent Video",
     "simkl",
-    "tvmaze",
-    "platform:Tencent Video"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "bangumi: ترقيم داخل الموسم: 42 = التراكمي 170"
-    ]
+    ],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200aaogpgh/q41039xk3gs.html",
+     "episode": 170
+    }
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, simkl, tvmaze, platform:Tencent Video)",
-   "release_status": "released"
+   "notes": "auto: official platform list (Tencent Video) latest = 170",
+   "release_status": "released",
+   "platform_episode": 170,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200aaogpgh/q41039xk3gs.html"
   },
   {
    "title": "Yuusanchi! from Yuuhachi",
@@ -4031,6 +4269,49 @@
    "is_rerun": true
   },
   {
+   "title": "Wushen Zhuzai",
+   "title_en": "The God of War Dominates",
+   "title_ar": null,
+   "anilist_id": 117168,
+   "anidb_id": null,
+   "mal_id": 41409,
+   "episode": 716,
+   "episode_total": 272,
+   "air_time_utc": "2026-12-08T01:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/b41030kd77d.html",
+     "episode": 716
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 716,
+   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/b41030kd77d.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 716"
+  },
+  {
    "title": "夜桜さんちの大作戦",
    "title_en": "Mission: Yozakura Family",
    "title_ar": null,
@@ -4055,6 +4336,50 @@
    },
    "notes": "ماراثون إعادة للحلقات 14–27 على Abemaアニメ2 (10:00 JST = 04:00 الرياض)، من Syoboi فقط",
    "is_rerun": true
+  },
+  {
+   "title": "Lian Qi Shiwan Nian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 165524,
+   "anidb_id": null,
+   "mal_id": 54437,
+   "episode": 401,
+   "episode_total": 420,
+   "air_time_utc": "2026-12-08T01:00:00Z",
+   "platform": [
+    "WeTV",
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002006n62s11/i4103xzz0i5.html",
+     "episode": 401
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 401,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006n62s11/i4103xzz0i5.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 401"
   },
   {
    "title": "デュラララ!!×2 承",
@@ -4134,6 +4459,92 @@
    },
    "notes": "ماراثون إعادة للحلقات 1–10 على Abemaアニメ (10:30 JST = 04:30 الرياض)، من Syoboi فقط؛ تعليق Syoboi يذكر أنه بث مكرر",
    "is_rerun": true
+  },
+  {
+   "title": "Wan Jie Du Zun 3",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 185720,
+   "anidb_id": null,
+   "mal_id": 60418,
+   "episode": 233,
+   "episode_total": 280,
+   "air_time_utc": "2026-12-08T02:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/p4103crmq65.html",
+     "episode": 507
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 507,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/p4103crmq65.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 507 (offset 274)"
+  },
+  {
+   "title": "Yi Zhan Cangqiong",
+   "title_en": "GuAn",
+   "title_ar": null,
+   "anilist_id": 206273,
+   "anidb_id": null,
+   "mal_id": 62789,
+   "episode": 21,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-08T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Youku",
+     "url": "https://v.youku.com/v_show/id_XNjU0MDk4OTE1Mg==.html",
+     "episode": 21
+    }
+   },
+   "sources_agreed": [
+    "platform:Youku",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 21,
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjU0MDk4OTE1Mg==.html",
+   "notes": "auto: official platform list (Youku) latest = 21"
   },
   {
    "title": "Jueshi Zhan Hun 2",
@@ -8414,7 +8825,50 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Da Xia Shou Mu Ren",
+   "title_en": "The Guardian of Daxia",
+   "title_ar": null,
+   "anilist_id": 214974,
+   "anidb_id": null,
+   "mal_id": 62218,
+   "episode": 22,
+   "episode_total": 59,
+   "air_time_utc": "2027-02-10T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/p41021vp59i.html",
+     "episode": 22
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "hikka"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 22,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/p41021vp59i.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 22"
   }
  ],
- "last_checked_utc": "2026-12-08T08:19:58Z"
+ "last_checked_utc": "2026-12-08T08:38:00Z"
 }
