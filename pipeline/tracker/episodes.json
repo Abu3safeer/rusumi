@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T00:26+03:00",
+ "generated_at_riyadh": "2026-12-09T00:56+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
@@ -19,17 +19,13 @@
    "ok": true,
    "observations": 122
   },
-  "animeschedule": {
+  "syoboi": {
    "ok": true,
-   "observations": 506
+   "observations": 416
   },
   "shikimori": {
    "ok": true,
    "observations": 145
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 424
   },
   "youtube": {
    "ok": true,
@@ -39,13 +35,17 @@
    "ok": true,
    "observations": 43
   },
+  "animeschedule": {
+   "ok": true,
+   "observations": 506
+  },
   "hikka": {
    "ok": true,
    "observations": 640
   },
   "tvmaze": {
    "ok": true,
-   "observations": 466
+   "observations": 474
   },
   "donghua_platforms": {
    "ok": true,
@@ -2715,9 +2715,9 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 35",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
      "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -9637,5 +9637,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T21:26:05Z"
+ "last_checked_utc": "2026-12-08T21:56:08Z"
 }
