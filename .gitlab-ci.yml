@@ -28,21 +28,13 @@ pages:
       if [ -z "${GH_DISPATCH_TOKEN:-}" ]; then echo "backup trigger: no GH_DISPATCH_TOKEN"; exit 0; fi
       API=https://api.github.com/repos/Abu3safeer/rusumi/actions/workflows/pipeline.yml
       R=$(wget -qO- --header="Authorization: Bearer $GH_DISPATCH_TOKEN" --header="Accept: application/vnd.github+json" "$API/runs?per_page=5" || true)
-      if [ -z "$R" ]; then echo "backup trigger: GitHub API unreachable"; else
+      if [ -z "$R" ]; then echo "backup trigger: GitHub API unreachable"; exit 0; fi
       ACTIVE=$(echo "$R" | tr ',' '\n' | grep -c '"status": *"\(queued\|in_progress\|pending\|waiting\|requested\)"' || true)
       LAST=$(echo "$R" | tr ',' '\n' | grep -o '"created_at": *"[^"]*"' | sed -n '1p' | sed 's/.*"\([^"]*\)"$/\1/')
       AGE=$(( $(date -u +%s) - $(date -u -D '%Y-%m-%dT%H:%M:%SZ' -d "${LAST:-1970-01-01T00:00:00Z}" +%s) ))
       echo "backup trigger: active=$ACTIVE last=$LAST age=${AGE}s"
-      if [ "$ACTIVE" -gt 0 ] || [ "$AGE" -lt 1200 ]; then echo "skip"; else
-        wget -qO- --post-data='{"ref":"main"}' --header="Authorization: Bearer $GH_DISPATCH_TOKEN" --header="Accept: application/vnd.github+json" "$API/dispatches" && echo "dispatched"; fi
-      fi
-      # ---- keeper: restart the self-sustaining GitHub keeper (dispatches the pipeline every 30 min) if none is running ----
-      KAPI=https://api.github.com/repos/Abu3safeer/rusumi/actions/workflows/keeper.yml
-      KR=$(wget -qO- --header="Authorization: Bearer $GH_DISPATCH_TOKEN" --header="Accept: application/vnd.github+json" "$KAPI/runs?per_page=5" || true)
-      KACTIVE=$(echo "$KR" | tr ',' '\n' | grep -c '"status": *"\(queued\|in_progress\|pending\|waiting\|requested\)"' || true)
-      echo "keeper: active=$KACTIVE"
-      if [ -n "$KR" ] && [ "$KACTIVE" -eq 0 ]; then
-        wget -qO- --post-data='{"ref":"main"}' --header="Authorization: Bearer $GH_DISPATCH_TOKEN" --header="Accept: application/vnd.github+json" "$KAPI/dispatches" && echo "keeper dispatched"; fi
+      if [ "$ACTIVE" -gt 0 ] || [ "$AGE" -lt 1200 ]; then echo "skip"; exit 0; fi
+      wget -qO- --post-data='{"ref":"main"}' --header="Authorization: Bearer $GH_DISPATCH_TOKEN" --header="Accept: application/vnd.github+json" "$API/dispatches" && echo "dispatched"
   artifacts:
     paths:
       - public
