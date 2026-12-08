@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T15:15+03:00",
+ "generated_at_riyadh": "2026-12-08T15:45+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
@@ -33,7 +33,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 469
+   "observations": 470
   },
   "youtube": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 164,
+   "shows": 165,
    "with_ar": 142
   }
  },
@@ -5168,7 +5168,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T12:45:44Z"
   },
   {
    "title": "Dokonjou Gaeru",
@@ -5237,7 +5239,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -5246,7 +5247,45 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Kidou Senshi Gundam: Suisei no Majo Season 2",
+   "title_en": "Mobile Suit Gundam: The Witch from Mercury Season 2",
+   "title_ar": null,
+   "anilist_id": 155158,
+   "anidb_id": null,
+   "mal_id": 53199,
+   "episode": 21,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-08T13:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "YouTube",
+    "Netflix",
+    "iQ"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
@@ -9033,7 +9072,42 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Kyouran Reijou Nia Liston",
+   "title_en": "Nia Liston: The Merciless Maiden",
+   "title_ar": "نيا ليستون: الآنسة التي لا ترحم",
+   "anilist_id": 206949,
+   "anidb_id": null,
+   "mal_id": 63382,
+   "episode": 11,
+   "episode_total": 25,
+   "air_time_utc": "2026-12-15T12:25:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "HIDIVE",
+    "Bilibili TV",
+    "iQ"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T12:15:43Z"
+ "last_checked_utc": "2026-12-08T12:45:44Z"
 }
