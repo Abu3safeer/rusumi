@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T01:35+03:00",
+ "generated_at_riyadh": "2026-12-09T02:06+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 50
+   "observations": 49
   },
   "simkl": {
    "ok": true,
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 145
   },
-  "youtube": {
-   "ok": true,
-   "observations": 207
-  },
   "syoboi": {
    "ok": true,
-   "observations": 410
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 40
+   "observations": 404
   },
   "hikka": {
    "ok": true,
-   "observations": 639
+   "observations": 638
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 192
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 39
   },
   "tvmaze": {
    "ok": true,
-   "observations": 474
+   "observations": 509
   },
   "donghua_platforms": {
    "ok": true,
@@ -2716,8 +2716,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 35",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -2902,8 +2902,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
@@ -5683,7 +5683,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -5697,7 +5696,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 8: BSフジ؛ الحلقة 9: フジテレビ). التفسير المرجّح: القنوات (BSフジ) تبث الحلقة 8 بينما القنوات (フジテレビ) تبث الحلقة 9 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 9"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T16:46:03Z"
   },
@@ -5820,7 +5819,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)"
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T23:06:00Z"
   },
   {
    "title": "Yi Nian Yongheng 4",
@@ -9643,7 +9644,41 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "mofusand",
+   "title_en": null,
+   "title_ar": "موفوساند",
+   "anilist_id": 204656,
+   "anidb_id": null,
+   "mal_id": 63151,
+   "episode": 50,
+   "episode_total": null,
+   "air_time_utc": "2026-12-15T23:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "TikTok",
+    "Instagram",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T22:35:53Z"
+ "last_checked_utc": "2026-12-08T23:06:00Z"
 }
