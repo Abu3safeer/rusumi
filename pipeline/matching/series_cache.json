@@ -618,13 +618,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 10,
+     "from_anilist_episode": 11,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 10,
+     "from_anilist_episode": 11,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -639,13 +639,13 @@
     "tvdb": {
      "season": 1,
      "offset": 13,
-     "from_anilist_episode": 9,
+     "from_anilist_episode": 10,
      "mapping": "default season; resolved by air-date"
     },
     "tmdb": {
      "season": 1,
      "offset": 13,
-     "from_anilist_episode": 9,
+     "from_anilist_episode": 10,
      "mapping": "default season + offset 13; resolved by mapped"
     }
    }
@@ -1989,6 +1989,27 @@
   "206189": {
    "series_romaji": "Zhu Xian Final",
    "anidb_aid": 20282
+  },
+  "187990": {
+   "series_romaji": "Battle Spirits [Re] Zekkai no Kuu",
+   "anidb_aid": 19951,
+   "tvdb_series_id": 475488,
+   "tvdb_slug": "battle-spirits",
+   "tmdb_tv_id": 316551,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 10,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 10,
+     "mapping": "default season; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -9391,6 +9412,88 @@
      }
     ]
    }
+  },
+  "187990": {
+   "id": 187990,
+   "title": {
+    "romaji": "Battle Spirits [Re] Zekkai no Kuu",
+    "english": "Battle Spirits [Re] Zekkai No Ku",
+    "native": "Battle Spirits [Re] 絶界の空"
+   },
+   "synonyms": [
+    "Battle Spirits [Re]: ห้วงมิติเขตแดนสัมบูรณ์"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "siteUrl": "https://anilist.co/anime/187990",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 5082,
+       "title": {
+        "romaji": "Battle Spirits: Shounen Toppa Bashin"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 6901,
+       "title": {
+        "romaji": "Battle Spirits: Shounen Gekiha Dan"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 11017,
+       "title": {
+        "romaji": "Battle Spirits: Heroes"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 14913,
+       "title": {
+        "romaji": "Battle Spirits: Sword Eyes"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 19825,
+       "title": {
+        "romaji": "Battle Spirits: Saikyou Ginga Ultimate Zero"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 21020,
+       "title": {
+        "romaji": "Battle Spirits: Burning Soul"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 21635,
+       "title": {
+        "romaji": "Battle Spirits: Double Drive"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -10689,6 +10792,18 @@
    "airingAt": 1796558400,
    "episode": 11,
    "mediaId": 215835
+  },
+  "187990:9": {
+   "id": 425043,
+   "airingAt": 1796133600,
+   "episode": 9,
+   "mediaId": 187990
+  },
+  "187990:10": {
+   "id": 425044,
+   "airingAt": 1797343200,
+   "episode": 10,
+   "mediaId": 187990
   }
  },
  "episode_lists": {
@@ -176412,7 +176527,7 @@
   },
   "tvdb:469167": {
    "official": {
-    "fetched_at": 1796680939.7096107,
+    "fetched_at": 1796739627.2104108,
     "episodes": [
      {
       "season": 1,
@@ -176527,7 +176642,7 @@
   },
   "tmdb:327765": {
    "1": {
-    "fetched_at": 1796680939.710068,
+    "fetched_at": 1796739627.4768503,
     "episodes": [
      {
       "season": 1,
@@ -176630,7 +176745,7 @@
   },
   "tvdb:453057": {
    "official": {
-    "fetched_at": 1796680939.716007,
+    "fetched_at": 1796739626.5383961,
     "episodes": [
      {
       "season": 0,
@@ -177069,7 +177184,7 @@
   },
   "tmdb:261343": {
    "1": {
-    "fetched_at": 1796680939.7171223,
+    "fetched_at": 1796739626.8843932,
     "episodes": [
      {
       "season": 1,
@@ -257718,7 +257833,330 @@
      }
     ]
    }
+  },
+  "tvdb:475488": {
+   "official": {
+    "fetched_at": 1796739625.8089414,
+    "episodes": [
+     {
+      "season": 0,
+      "episode": 1,
+      "id": 12124334,
+      "title": "特別番組～運命の軌跡～",
+      "date": "2026-12-08",
+      "official_season": 0,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11943930,
+      "title": "UNFORGIVEN",
+      "date": "2026-10-06",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 12022267,
+      "title": "THE COLLECTOR",
+      "date": "2026-10-13",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 12022268,
+      "title": "THE PLAYER",
+      "date": "2026-10-20",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 12022269,
+      "title": "ONE SINGS, THE OTHER DOESN'T",
+      "date": "2026-10-27",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 12022270,
+      "title": "THE MIRROR",
+      "date": "2026-11-03",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 12022271,
+      "title": "YOU ONLY LIVE ONCE",
+      "date": "2026-11-10",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 12022272,
+      "title": "TO HAVE AND HAVE NOT",
+      "date": "2026-11-17",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 12022273,
+      "title": "ENTER THE DRAGON",
+      "date": "2026-11-24",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 12022274,
+      "title": "THE SWORD OF DOOM",
+      "date": "2026-12-01",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 12022275,
+      "title": "TBA",
+      "date": "2026-12-15",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 12022276,
+      "title": "TBA",
+      "date": "2026-12-22",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 12022277,
+      "title": "TBA",
+      "date": "2026-12-29",
+      "official_season": 1,
+      "official_number": 12
+     }
+    ]
+   }
+  },
+  "tmdb:316551": {
+   "1": {
+    "fetched_at": 1796739626.160265,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 7038977,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/1",
+      "title": "Unforgiven",
+      "date": "2026-10-06"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 7904489,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/2",
+      "title": "The Collector",
+      "date": "2026-10-13"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 7904490,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/3",
+      "title": "The Player",
+      "date": "2026-10-20"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 7904491,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/4",
+      "title": "One Sings, the Other Doesn’t",
+      "date": "2026-10-27"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 7904492,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/5",
+      "title": "The Mirror",
+      "date": "2026-11-03"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 7904494,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/6",
+      "title": "You Only Live Once",
+      "date": "2026-11-10"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 7904495,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/7",
+      "title": "To Have and Have Not",
+      "date": "2026-11-17"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 7904496,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/8",
+      "title": "Enter the Dragon",
+      "date": "2026-11-24"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 7904497,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/9",
+      "title": "The Sword of Doom",
+      "date": "2026-12-01"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 7904499,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/10",
+      "title": "Episode 10",
+      "date": "2026-12-15"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 7904500,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/11",
+      "title": "Episode 11",
+      "date": "2026-12-22"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 7904501,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/12",
+      "title": "Episode 12",
+      "date": "2026-12-29"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 7904502,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/13",
+      "title": "Episode 13",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 7904503,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/14",
+      "title": "Episode 14",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 7904505,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/15",
+      "title": "Episode 15",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 7904506,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/16",
+      "title": "Episode 16",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 7904507,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/17",
+      "title": "Episode 17",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 7904509,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/18",
+      "title": "Episode 18",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 7904510,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/19",
+      "title": "Episode 19",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 7904511,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/20",
+      "title": "Episode 20",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 7904512,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/21",
+      "title": "Episode 21",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 22,
+      "id": 7904513,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/22",
+      "title": "Episode 22",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 23,
+      "id": 7904514,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/23",
+      "title": "Episode 23",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 24,
+      "id": 7904515,
+      "url": "https://www.themoviedb.org/tv/316551/season/1/episode/24",
+      "title": "Episode 24",
+      "date": null
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-08T16:14:14+03:00"
+ "updated_at_riyadh": "2026-12-08T17:20:27+03:00"
 }
