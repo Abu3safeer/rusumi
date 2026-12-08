@@ -1,9 +1,11 @@
 # GitLab Pages: serve the static site as-is (relative paths work under /<user>/rusumi/)
+# Pre-compress text assets (GitLab Pages serves the .gz copy to clients that accept gzip)
 pages:
   stage: deploy
   script:
     - mkdir -p public
     - find . -maxdepth 1 -mindepth 1 ! -name public ! -name .git ! -name .gitlab-ci.yml -exec cp -r {} public/ \;
+    - find public -type f \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.json' -o -name '*.svg' \) -exec gzip -k -9 -f {} \;
   artifacts:
     paths:
       - public
