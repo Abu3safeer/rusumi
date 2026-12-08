@@ -37,6 +37,7 @@ if [ "$(step publish)" = True ]; then
     gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null 2>&1 || true
     # GitLab = mirror only: push at most every gitlab_mirror.min_interval_hours and only if the site content changed,
     # with ci.skip (the scheduled GitLab "pages" job deploys it).
+    export GITLAB_MIRROR_FORCE="${GITLAB_MIRROR_FORCE:-false}"; [ "$GITLAB_MIRROR_FORCE" = true ] && export GITLAB_MIRROR_FORCE=1
     run gitlab-mirror python3 "$P/gitlab_mirror.py"
   else (cd "$P/publisher" && run publish python3 publish.py --build-only); fi
 fi

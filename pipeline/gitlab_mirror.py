@@ -66,9 +66,10 @@ def main():
     if last:
         age_h = (now - datetime.datetime.strptime(last, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)).total_seconds() / 3600
     changed = cur != S.get("site_hash")
-    if not changed:
+    force = os.environ.get("GITLAB_MIRROR_FORCE") == "1"
+    if not changed and not force:
         res["result"] = "unchanged"
-    elif age_h is not None and age_h < interval:
+    elif not force and age_h is not None and age_h < interval:
         res["result"] = "throttled"; res["next_allowed_utc"] = (datetime.datetime.strptime(last, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC) + datetime.timedelta(hours=interval)).strftime("%Y-%m-%dT%H:%M:%SZ")
     elif "--dry-run" in sys.argv:
         res["result"] = "would_push"

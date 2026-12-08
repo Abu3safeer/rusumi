@@ -14,6 +14,7 @@ pages:
   rules:
     - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && ($CI_PIPELINE_SOURCE == "schedule" || $CI_PIPELINE_SOURCE == "web")'
   script:
+    - set +o pipefail 2>/dev/null || true   # busybox pipelines may SIGPIPE (exit 141)
     - mkdir -p public
     - |
       for f in * .[!.]* ..?*; do
@@ -22,7 +23,6 @@ pages:
         mv "$f" public/
       done
     - find public -type f \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.json' -o -name '*.svg' -o -name '*.webmanifest' \) -exec gzip -k -9 {} +
-    - ls public | tr '\n' ' '; echo
     # ---- backup trigger for the GitHub pipeline (only when GH_DISPATCH_TOKEN is available) ----
     - |
       if [ -z "${GH_DISPATCH_TOKEN:-}" ]; then echo "backup trigger: no GH_DISPATCH_TOKEN"; exit 0; fi
@@ -30,7 +30,7 @@ pages:
       R=$(wget -qO- --header="Authorization: Bearer $GH_DISPATCH_TOKEN" --header="Accept: application/vnd.github+json" "$API/runs?per_page=5" || true)
       if [ -z "$R" ]; then echo "backup trigger: GitHub API unreachable"; exit 0; fi
       ACTIVE=$(echo "$R" | tr ',' '\n' | grep -c '"status": *"\(queued\|in_progress\|pending\|waiting\|requested\)"' || true)
-      LAST=$(echo "$R" | tr ',' '\n' | grep -o '"created_at": *"[^"]*"' | head -1 | sed 's/.*"\([^"]*\)"$/\1/')
+      LAST=$(echo "$R" | tr ',' '\n' | grep -o '"created_at": *"[^"]*"' | sed -n '1p' | sed 's/.*"\([^"]*\)"$/\1/')
       AGE=$(( $(date -u +%s) - $(date -u -D '%Y-%m-%dT%H:%M:%SZ' -d "${LAST:-1970-01-01T00:00:00Z}" +%s) ))
       echo "backup trigger: active=$ACTIVE last=$LAST age=${AGE}s"
       if [ "$ACTIVE" -gt 0 ] || [ "$AGE" -lt 1200 ]; then echo "skip"; exit 0; fi

@@ -2,7 +2,12 @@ name: rusumi-pipeline
 on:
   schedule:
     - cron: "7,37 * * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      gitlab_mirror_force:
+        description: "Force the GitLab mirror push now (ignore the 3 h throttle)"
+        type: boolean
+        default: false
 permissions:
   contents: write
   pages: write
@@ -38,6 +43,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GITLAB_MIRROR_FORCE: ${{ inputs.gitlab_mirror_force || false }}
           REPO_DIR: ${{ github.workspace }}
         run: bash pipeline/run.sh
       - name: Commit pipeline state
