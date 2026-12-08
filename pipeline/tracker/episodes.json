@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T14:06+03:00",
+ "generated_at_riyadh": "2026-12-08T14:13+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
@@ -9,7 +9,7 @@
   },
   "simkl": {
    "ok": true,
-   "observations": 625
+   "observations": 629
   },
   "crunchyroll": {
    "ok": true,
@@ -27,10 +27,6 @@
    "ok": true,
    "observations": 135
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 471
-  },
   "hikka": {
    "ok": true,
    "observations": 645
@@ -38,6 +34,10 @@
   "youtube": {
    "ok": true,
    "observations": 198
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 471
   },
   "bangumi": {
    "ok": true,
@@ -715,8 +715,8 @@
    ],
    "cross_check": {
     "notes": [
-     "syoboi: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
+     "syoboi: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 22: TOKYO MX؛ الحلقة 23: Abemaアニメ)"
     ]
    },
@@ -2720,8 +2720,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -2914,8 +2914,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -8982,5 +8982,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T11:06:33Z"
+ "last_checked_utc": "2026-12-08T11:13:43Z"
 }
