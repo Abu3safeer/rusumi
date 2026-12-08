@@ -64,7 +64,10 @@ main{padding-top:14px;min-height:60vh}
 .cv img{width:100%;height:100%;object-fit:cover;display:block}
 .cv span{position:absolute;inset:0;display:grid;place-items:center;color:var(--mu);font-weight:800;font-size:18px}
 .cv img+span{display:none}
-/* ecchi blur removed (owner t73u): covers show normally for all shows */
+.soft img{filter:blur(9px);transform:scale(1.15)}
+.cv.soft{overflow:hidden}
+@media(hover:hover){.soft:hover img{filter:none;transform:none}}
+.soft.show img{filter:none;transform:none}
 .cv.def img{filter:none;transform:none}
 .cb{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
 .r1{display:flex;align-items:center;gap:8px;flex-wrap:wrap}

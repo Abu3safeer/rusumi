@@ -79,7 +79,7 @@ function lk(e,noExt){
  if(d.firstChild)w.append(d);return w}
 
 /* ---------- covers (local webp thumbnails, AniList URL as fallback) ---------- */
-const isSoft=id=>false;   // owner t73u: no ecchi blur; covers show normally for all shows (ecchi flag kept in data: c/idx.json "e", genres)
+const isSoft=id=>S.ecc.has(String(id));
 const DEF_CV="c/default.webp";
 function cover(id,name,remote,tag){const w=h(tag||"span",{class:"cv"+(isSoft(id)?" soft":""),href:tag?"#/series/"+id:null,"aria-label":tag?name:null});
  const src=(S.have.has(String(id))?"c/"+id+".webp":safe(remote))||DEF_CV;
