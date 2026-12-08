@@ -150,6 +150,7 @@ details.later summary{cursor:pointer;color:var(--mu);margin:8px 0}
  .clk small{display:none}
  .head .cv{width:84px;height:119px}.head h2{font-size:20px}
  .toast{bottom:76px}
+ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 }
 @media(prefers-reduced-motion:no-preference){.btn,.l,.tile{transition:border-color .15s,color .15s}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
