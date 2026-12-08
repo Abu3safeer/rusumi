@@ -82,10 +82,10 @@ function ltr(t){return h("bdi",{dir:"ltr",class:"code",text:t})}
 function lk(e){
  const w=h("div",{class:"lk"}),p=h("div",{class:"lg lg-p","aria-label":"المنصات الرسمية"}),d=h("div",{class:"lg lg-d","aria-label":"قواعد البيانات"});
  e.links.forEach(l=>{const lab=l.lv==="e"?"صفحة الحلقة":l.lv==="s"?"صفحة المسلسل":"الموقع الرسمي";
-  p.append(h(l.url?"a":"span",{class:"pbtn "+(l.lv==="e"?"ep":"sr"),href:l.url||null,target:l.url?"_blank":null,rel:l.url?"noopener noreferrer":null,title:l.name+" — "+lab},
+  p.append(h(l.url?"a":"span",{class:"pbtn "+(l.lv==="e"?"ep":"se"),href:l.url||null,target:l.url?"_blank":null,rel:l.url?"noopener noreferrer":null,title:l.name+" — "+lab},
    h("i",{class:"dot",style:"--pc:"+brand(l.name)}),h("bdi",{dir:"ltr",text:l.name}),h("small",{class:"lv",text:l.lv==="e"?"الحلقة":l.lv==="s"?"المسلسل":"الموقع"})))});
  if(p.firstChild)w.append(p);
- dbs(e).forEach(x=>d.append(x.u?h("a",{class:"dbtn"+(x.s?" sr":""),href:x.u,target:"_blank",rel:"noopener noreferrer",title:x.n+(x.s?" — صفحة العمل (رابط الحلقة لم يُطابق بعد)":" — صفحة الحلقة")},
+ dbs(e).forEach(x=>d.append(x.u?h("a",{class:"dbtn"+(x.s?" se":""),href:x.u,target:"_blank",rel:"noopener noreferrer",title:x.n+(x.s?" — صفحة العمل (رابط الحلقة لم يُطابق بعد)":" — صفحة الحلقة")},
    h("i",{class:"dot db-"+x.n.toLowerCase()}),h("bdi",{dir:"ltr",text:x.n}),x.num?ltr(x.num.replace(/^ح /,"#")):null)
   :h("span",{class:"dbtn na",title:x.n+": لم تُطابق هذه الحلقة بعد"},h("i",{class:"dot"}),h("bdi",{dir:"ltr",text:x.n}),h("small",{class:"lv",text:"غير مطابق"}))));
  w.append(d);return w}
@@ -112,7 +112,7 @@ function card(e,now){const c=clock(e.t),alt=[e.title_en,e.title].filter((x,i,a)=
  return h("article",{class:"card"},cover(e.anilist_id,T(e),e.cover_url,"a"),
   h("div",{class:"cb"},h("div",{class:"r1"},h("span",{class:"tm"},c.hm,h("small",{text:c.ap})),pillEl(e.t),favBtn(e.anilist_id)),
    h("div",{class:"ttl"},h("a",{href:"#/series/"+e.anilist_id,text:T(e)})),alt?h("p",{class:"alt",text:alt}):null,
-   h("div",null,h("span",{class:"tg e",text:"الحلقة "+e.episode+(e.episode_total?" / "+e.episode_total:"")}),e.season?h("span",{class:"tg",text:e.season}):null,e.verification_level>=2?h("span",{class:"tg",text:"✔ موثّقة"}):null),lk(e)))}
+   h("div",null,h("span",{class:"tg e"},"الحلقة ",h("bdi",{dir:"ltr",text:String(e.episode)+(e.episode_total?" / "+e.episode_total:"")})),e.season?h("span",{class:"tg",text:e.season}):null,e.verification_level>=2?h("span",{class:"tg",text:"✔ موثّقة"}):null),lk(e)))}
 function paged(box,items,mk,step){let n=0;const more=h("div",{class:"more"});
  (function next(){items.slice(n,n+step).forEach(x=>box.append(mk(x)));n+=step;more.textContent="";
   if(n<items.length)more.append(h("button",{type:"button",class:"btn",text:"عرض المزيد ("+(items.length-n)+")"}));
