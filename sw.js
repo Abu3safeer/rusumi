@@ -3,7 +3,7 @@
    data/index.json + data/series/*: network-first (always fresh online), cached copy offline
    data/days/*.json?v=<updated>: URL is versioned by the publisher, so cache-first is exact (a new version = a new URL)
    cover images (anilist): cache-first, capped          fonts: stale-while-revalidate */
-var V="rusumi-v1",SHELL=V+"-shell",DATA=V+"-data",IMG=V+"-img",FONT=V+"-font";
+var V="rusumi-v2",SHELL=V+"-shell",DATA=V+"-data",IMG=V+"-img",FONT=V+"-font";
 var CORE=["./","index.html","app.js","style.css","manifest.webmanifest","icon.svg","icon-192.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(SHELL).then(function(c){return Promise.all(CORE.map(function(u){return c.add(new Request(u,{cache:"reload"})).catch(function(){})}))}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf(V)!==0}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});

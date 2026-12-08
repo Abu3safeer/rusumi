@@ -32,7 +32,7 @@ function wallToUtc(k,z){var guess=Date.parse(k+"T00:00:00Z");return guess-offMin
 function rFilesFor(k){var st=wallToUtc(k,TZ),en=wallToUtc(addDays(k,1),TZ)-1,a=rkey(st),b=rkey(en);return a===b?[a]:[a,b]}
 function ensureLocal(k){return Promise.all(rFilesFor(k).map(loadDay))}
 function localEps(k){var out=[],seen={};rFilesFor(k).forEach(function(d){(S.days[d]||[]).forEach(function(e){if(dkey(e.t)===k&&!seen[e.id]){seen[e.id]=1;out.push(e)}})});return out}
-function localCount(k){var f=rFilesFor(k);if(f.length===1){var i=dayInfo(k);return i?i.n:0}
+function localCount(k){var f=rFilesFor(k);if(f.length===1){var i=dayInfo(k);return i?Math.max(0,i.n-((S.days[k]&&S.days[k].hid)||0)):0}
  if(f.some(function(d){return dayInfo(d)&&!S.days[d]}))return null;return localEps(k).length}
 var KIND={tv:"📡 تلفاز",web:"🌐 ويب",movie:"🎬 فيلم",ova:"💿 OVA",special:"✨ خاص",other:"🎬 أخرى"};
 function kg(e){return e.medium==="tv"?"tv":e.medium==="web"?"web":"other"}
@@ -97,9 +97,12 @@ function loadDay(d,force){
  var inf=dayInfo(d);if(!inf){S.days[d]=S.days[d]||[];return Promise.resolve(S.days[d])}
  if(S.pend[d])return S.pend[d];
  return S.pend[d]=getJSON("data/days/"+d+".json?v="+encodeURIComponent(inf.u)).then(function(j){
-  S.days[d]=(j.episodes||[]).map(prep);S.days[d].u=inf.u;delete S.pend[d];wantMedia(S.days[d]);fillPlatforms();return S.days[d]
+  var all=(j.episodes||[]).map(prep);S.days[d]=all.filter(function(e){return !isMarathon(e)});S.days[d].hid=all.length-S.days[d].length;S.days[d].u=inf.u;delete S.pend[d];wantMedia(S.days[d]);fillPlatforms();return S.days[d]
  }).catch(function(){delete S.pend[d];S.days[d]=S.days[d]||[];return S.days[d]});
 }
+// rerun marathons (whole-season blocks like "1-26", or no real number) are not episodes: the reviewer flags them is_rerun:true;
+// older published files only carry is_new:false, so a range/non-numeric episode label with is_new:false is treated the same way
+function isMarathon(e){return e.is_rerun===true||e.is_new===false||(typeof e.new_or_rerun==="string"&&e.new_or_rerun.indexOf("rerun")>=0)}
 function prep(e){
  e.t=Date.parse(e.air_time_utc);
  e.platforms=(e.platforms||[]).map(function(p){return typeof p==="string"?{name:p,url:""}:p});
@@ -283,7 +286,7 @@ function emState(k){var em=$("empty"),x=EM[k]||EM.none;em.hidden=false;em.textCo
 function render(soft){
  var r=S.route,now=Date.now(),nk=today(),root=$("view"),y=window.scrollY;
  S.sig=signature();if(soft)S.first=false;
- root.textContent="";$("older").hidden=true;$("older").disabled=false;
+ placeTools(false);root.textContent="";$("older").hidden=true;$("older").disabled=false;
  document.body.dataset.view=r.v;setDocTitle();
  renderStats(now,nk);if(r.v==="home"||r.v==="day")renderShowcase(now,nk);renderTabs(nk);navState();
  if(r.v==="series"){renderSeries(r.id,root,now)}
@@ -301,7 +304,8 @@ function render(soft){
    $("count").textContent=eps.length+" حلقة مطابقة في "+Object.keys(S.days).length+" يوم محمّل"+(S.fav||favOnly?" · مفضلتي":"");
    if(favOnly&&!Object.keys(FAV).length){root.textContent="";root.appendChild(h("div",{class:"glass pad state"},h("span",{class:"empty-ico","aria-hidden":"true",text:"♡"}),h("h2",{text:"مفضلتك فارغة"}),h("p",{class:"muted",text:"اضغط ♥ على أي حلقة أو عمل لإضافته هنا، وتابعه بسهولة في كل زيارة."}),h("a",{href:"#/shows",class:"btn-grad",text:"📚 تصفّح الأعمال"})));$("count").textContent="";$("empty").hidden=true}
    else if(favOnly&&!eps.length){root.appendChild(h("div",{class:"glass pad state"},h("span",{class:"empty-ico","aria-hidden":"true",text:"♡"}),h("h2",{text:"لا توجد حلقات لأعمالك المفضلة في الأيام المحفوظة"}),h("a",{href:"#/shows",class:"btn-ghost",text:"📚 تصفّح الأعمال"})));$("empty").hidden=true}
-   if(eps.length)$("empty").hidden=true;else emState(S.q||S.pl||S.kind||S.fresh||S.fav?"filtered":"none");
+   if(eps.length||favOnly)$("empty").hidden=true;else emState(S.q||S.pl||S.kind||S.fresh||S.fav?"filtered":"none");
+   if(favOnly)placeTools(true);
   }else{
    var d=selDay(),all=localEps(d);eps=all.filter(match).sort(sorter());
    var l=dlabel(d,nk);
@@ -387,7 +391,7 @@ function fuzzy(q,hay){if(!q)return 1;var toks=q.split(" "),words=hay.split(" "),
  return sc}
 function loadSeriesIndex(){if(SER.idxP)return SER.idxP;
  return SER.idxP=getJSON("data/series/index.json?v="+Math.floor(Date.now()/6e4)).then(function(j){
-  var a=Array.isArray(j)?j:(j&&(j.series||j.items||j.shows))||[];SER.idx=a.filter(function(x){return x&&x.anilist_id!=null});
+  var a=Array.isArray(j)?j:(j&&(j.series||j.items||j.shows))||[];SER.idx=a.filter(function(x){return x&&x.anilist_id!=null&&!(/^\d+\s*[-–—]\s*\d+$/.test(String(x.latest_aired_episode==null?"":x.latest_aired_episode).trim())&&(x.episodes_known||x.episode_count||1)<=1)});
   SER.idx.forEach(function(x){seedMedia(x.anilist_id,{cover_url:x.cover_url,banner_url:x.banner_url})});return SER.idx})
  .catch(function(){SER.idx=null;setTimeout(function(){SER.idxP=null},6e4);return null})}
 function seedMedia(id,si){if(!id||!si)return;var c=si.cover_url||si.cover||"",b=si.banner_url||"";if(!c&&!b)return;
@@ -444,8 +448,8 @@ function renderShows(root,now){
  fill();if(!S.first&&document.activeElement===document.body&&SH.q)inp.focus()}
 // merge an episode list for one show: series file first, enriched by any day-file copy of the same episode
 function seriesEpisodes(id){var map={},sf=SER.files[id],si=null;
- if(sf){si=sf.series_info||sf.info||null;(sf.episodes||[]).forEach(function(x){if(!x||x.episode==null)return;var e={};for(var k in x)e[k]=x[k];
-  e.ep_title=x.title||x.title_en||null;e.title=null;e.anilist_id=id;e.id=x.id||"al"+id+"-e"+x.episode;map[String(x.episode)]=e})}
+ if(sf){si=sf.series_info||sf.info||null;(sf.episodes||[]).forEach(function(x){if(!x||x.episode==null||isMarathon(x)||/^\d+\s*[-–—]\s*\d+$/.test(String(x.episode).trim()))return;var e={};for(var k in x)e[k]=x[k];
+  e.ep_title=x.title||x.title_en||null;e.title=null;e.anilist_id=id;if(si){e.series_info=e.series_info||si;if(!e.title_ar&&si.title_ar)e.title_ar=si.title_ar;if(!e.title_en&&si.title_en)e.title_en=si.title_en}e.id=x.id||"al"+id+"-e"+x.episode;map[String(x.episode)]=e})}
  loaded().forEach(function(d){if(String(d.anilist_id)!==String(id))return;var k=String(d.episode),e=map[k];
   if(!e){map[k]=d;return}for(var f in d)if(f!=="hay"&&f!=="links"&&f!=="t"&&(e[f]==null||(Array.isArray(e[f])&&!e[f].length)))e[f]=d[f];e.id=d.id;map[k]=e});
  var out=Object.keys(map).map(function(k){var e=map[k];if(!e.hay){if(!e.title&&si)e.title=si.title||si.title_romaji;e.air_time_utc=e.air_time_utc||null;prep(e)}return e})
@@ -462,7 +466,7 @@ function epRow(e,now,isNext){var has=!isNaN(e.t),c=has?clock(e.t):null,l=has?dla
 function renderSeries(id,root,now){
  var r=seriesEpisodes(id),eps=r.eps;$("empty").hidden=true;
  root.appendChild(h("a",{href:"#/shows",class:"back",text:"→ كل الأعمال"}));
- if(!eps.length){root.appendChild(h("div",{class:"glass pad state"},h("span",{class:"empty-ico",text:"📭"}),h("h2",{text:"لا توجد حلقات محفوظة لهذا العمل"}),h("p",{class:"muted",text:"قد يكون العمل جديدًا ولم تُضف حلقاته إلى الأرشيف بعد."}),h("a",{href:"#/shows",class:"btn-ghost",text:"📚 تصفّح كل الأعمال"})));return}
+ if(!eps.length){$("empty").hidden=true;root.appendChild(h("div",{class:"glass pad state"},h("span",{class:"empty-ico",text:"📭"}),h("h2",{text:"لا توجد حلقات محفوظة لهذا العمل"}),h("p",{class:"muted",text:"قد يكون العمل جديدًا ولم تُضف حلقاته إلى الأرشيف بعد."}),h("a",{href:"#/shows",class:"btn-ghost",text:"📚 تصفّح كل الأعمال"})));return}
  var e=eps[eps.length-1],si=r.si||e.series_info||{};for(var i=eps.length-1;i>=0;i--)if(eps[i].series_info){si=r.si||eps[i].series_info;e=eps[i];break}
  seedMedia(id,si);var title=si.title_ar||titleOf(e),alt=[si.title_en||e.title_en,si.title||e.title].filter(function(x,i,a){return x&&x!==title&&a.indexOf(x)===i});
  var syn=si.synopsis_ar||si.synopsis_en||"",facts=[];
@@ -518,7 +522,11 @@ function renderWeek(root,now,nk){
   if(!eps.length)list.appendChild(h("p",{class:"muted small wday-empty",text:n?"لا حلقات مطابقة":"—"}));
   eps.forEach(function(e){list.appendChild(wchip(e,now))});
   col.appendChild(list);grid.appendChild(col)});
- root.appendChild(grid);$("count").textContent="";$("empty").hidden=true;$("older").hidden=true}
+ root.appendChild(grid);$("count").textContent="";$("empty").hidden=true;$("older").hidden=true;placeTools(true)}
+// week/favs: move the search+filters tools row below the page header (it lives before #view in the DOM)
+function placeTools(below){var t=document.querySelector("main.wrap>.tools")||($("view").querySelector(":scope>.tools"));if(!t)return;
+ if(below){var hd=$("view").querySelector(":scope>.day-head,:scope>.state");if(hd)hd.after(t);else $("view").prepend(t)}
+ else if(t.parentNode!==$("view").parentNode||t.nextElementSibling!==$("count")){$("count").before(t)}}
 /* ---------- story / watch order ---------- */
 function storyBox(e){var s=e.story,w=h("section",{class:"story"},h("h3",{text:"📖 ترتيب المشاهدة والتسلسل القصصي"}));
  if(!s.before.length&&!s.after.length&&!s.side.length){w.appendChild(h("p",{class:"muted",text:"لا توجد معلومات تسلسل قصصي لهذا العمل حاليًا."}));return w}
@@ -669,7 +677,7 @@ function openEpFromHash(id){
  if(S.open===id&&!$("modal").hidden)return;
  if(findEp(id)){openModal(id,true);return}
  var sid=epSeriesId(id),p=sid?loadSeriesFile(sid):Promise.resolve(null);
- p.then(function(){if(S.route.ep!==id)return;if(findEp(id)){openModal(id,true);return}
+ p.then(function(){if(S.route.ep!==id)return;if(sid)seriesEpisodes(sid);if(findEp(id)){openModal(id,true);return}
   return loadAllDays().then(function(){if(S.route.ep!==id)return;if(findEp(id))openModal(id,true);else toast([h("b",{text:"لم نعثر على هذه الحلقة في البيانات المحفوظة."})])})})}
 function leaveEpHash(){if(S.route&&S.route.ep){var u=S.route;delete S.route.ep;
   history.replaceState(history.state,"",location.pathname+location.search+(u.v==="series"?"#/series/"+u.id:u.v==="shows"?"#/shows":u.v==="day"&&u.d?"#/day/"+u.d:"#/"))}}

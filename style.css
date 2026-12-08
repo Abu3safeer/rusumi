@@ -632,3 +632,31 @@ body[data-view=week] .tabs-bar{display:none}
 }
 .tabs-bar{top:72px}
 @media(max-width:860px){.tabs-bar{top:62px}}
+/* hero on phones: keep the cover visible beside the title (cover-forward) */
+@media(max-width:640px){
+ .spot-in{flex-direction:row;align-items:center;flex-wrap:wrap}
+ .spot-poster{display:block!important;width:104px!important;transform:rotate(-2deg)}
+ .spot-txt{flex:1 1 180px}
+ .spot-txt .digits{justify-content:flex-start}
+}
+body[data-view=series] .statbar,body[data-view=shows] .statbar,body[data-view=favs] .statbar{display:none}
+.ah-bg img{filter:blur(6px) brightness(.62) saturate(1.35)}
+.ah-poster{width:170px!important}
+.ah-in h2{font-family:var(--fd);font-weight:400;font-size:2.3rem;line-height:1.15}
+@media(max-width:520px){.ah-poster{width:110px!important}.ah-in h2{font-size:1.6rem}}
+
+/* ---------- final polish (v3) ---------- */
+.mini-t{display:block;max-width:100%}
+.search input::placeholder{color:var(--mut);opacity:.95}
+.search input{background:color-mix(in srgb,var(--bg2) 72%,transparent)}
+body[data-view=favs] .tabs-bar{display:none}
+body[data-view=shows] .shows-tools .search input{font-size:1.02rem}
+.nav a,.bnav a,.bnav button,.tab,.seg button,.icon-btn,.btn-grad,.btn-ghost{min-height:44px}
+.nav a{display:inline-flex;align-items:center;gap:6px}
+@media(max-width:860px){.search-go{display:none}}
+.eyebrow{white-space:nowrap;border-radius:99px}
+.eyebrow.hot{white-space:normal;text-align:center}
+@media(max-width:420px){.eyebrow.hot{white-space:nowrap;font-size:.78rem;padding:4px 10px}}
+
+/* fix: class display rules (e.g. .empty{display:grid}) overrode the hidden attribute -> duplicate empty state on empty series */
+[hidden]{display:none!important}
