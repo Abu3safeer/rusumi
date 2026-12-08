@@ -233,8 +233,16 @@
      "offset": 0,
      "from_anilist_episode": 12,
      "mapping": "none; resolved by mapped-date-conflict"
+    },
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 12,
+     "mapping": "none; resolved by mapped"
     }
-   }
+   },
+   "tvdb_series_id": 482144,
+   "tvdb_slug": "482144"
   },
   "212308": {
    "series_romaji": "Pan no Akachan (TV)",
@@ -260,8 +268,15 @@
      "offset": 0,
      "from_anilist_episode": 36,
      "mapping": "default season; resolved by mapped"
+    },
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 36,
+     "mapping": "default season; resolved by mapped"
     }
-   }
+   },
+   "tvdb_slug": "rilakkuma"
   },
   "214968": {
    "series_romaji": "Nezumi-kun no Chokki (TV) 2nd Season",
@@ -555,7 +570,7 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 20,
+     "from_anilist_episode": 21,
      "mapping": "none; resolved by mapped"
     },
     "tmdb": {
@@ -10841,7 +10856,7 @@
  "episode_lists": {
   "tvdb:472641": {
    "official": {
-    "fetched_at": 1796723618.1968427,
+    "fetched_at": 1796769040.9082117,
     "episodes": [
      {
       "season": 1,
@@ -10956,7 +10971,7 @@
   },
   "tvdb:431162": {
    "official": {
-    "fetched_at": 1796723618.4236882,
+    "fetched_at": 1796769041.2691808,
     "episodes": [
      {
       "season": 0,
@@ -12160,7 +12175,7 @@
   },
   "tmdb:220542": {
    "0": {
-    "fetched_at": 1796723618.424872,
+    "fetched_at": 1796769041.2894237,
     "episodes": [
      {
       "season": 0,
@@ -13132,7 +13147,7 @@
   },
   "tvdb:461531": {
    "official": {
-    "fetched_at": 1796723622.1033804,
+    "fetched_at": 1796769045.2694538,
     "episodes": [
      {
       "season": 0,
@@ -13265,7 +13280,7 @@
   },
   "tvdb:281405": {
    "official": {
-    "fetched_at": 1796723622.8786688,
+    "fetched_at": 1796769050.2570639,
     "episodes": [
      {
       "season": 0,
@@ -21910,7 +21925,7 @@
     ]
    },
    "absolute": {
-    "fetched_at": 1796723622.893922,
+    "fetched_at": 1796769050.656114,
     "episodes": [
      {
       "season": 1,
@@ -30377,7 +30392,7 @@
   },
   "tmdb:65733": {
    "1": {
-    "fetched_at": 1796723622.9117,
+    "fetched_at": 1796769050.7456343,
     "episodes": [
      {
       "season": 1,
@@ -64603,7 +64618,7 @@
   },
   "tmdb:306565": {
    "1": {
-    "fetched_at": 1796723621.7835531,
+    "fetched_at": 1796769040.5636582,
     "episodes": [
      {
       "season": 1,
@@ -64698,7 +64713,7 @@
   },
   "tmdb:308934": {
    "1": {
-    "fetched_at": 1796723621.8302898,
+    "fetched_at": 1796769044.670012,
     "episodes": [
      {
       "season": 1,
@@ -65089,7 +65104,7 @@
   },
   "tmdb:293124": {
    "1": {
-    "fetched_at": 1796723622.1499681,
+    "fetched_at": 1796769045.3803859,
     "episodes": [
      {
       "season": 1,
@@ -65190,7 +65205,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1796723622.1501656,
+    "fetched_at": 1796769045.400529,
     "episodes": [
      {
       "season": 2,
@@ -65293,7 +65308,7 @@
   },
   "tmdb:339181": {
    "1": {
-    "fetched_at": 1796723622.2534046,
+    "fetched_at": 1796769045.612649,
     "episodes": [
      {
       "season": 1,
@@ -65380,7 +65395,7 @@
   },
   "tvdb:483116": {
    "official": {
-    "fetched_at": 1796723622.3778286,
+    "fetched_at": 1796769045.954668,
     "episodes": [
      {
       "season": 1,
@@ -65423,7 +65438,7 @@
   },
   "tmdb:309202": {
    "1": {
-    "fetched_at": 1796723622.3784003,
+    "fetched_at": 1796769045.9755795,
     "episodes": [
      {
       "season": 1,
@@ -65638,7 +65653,7 @@
   },
   "tvdb:435020": {
    "official": {
-    "fetched_at": 1796723622.5043528,
+    "fetched_at": 1796769046.473926,
     "episodes": [
      {
       "season": 1,
@@ -66941,7 +66956,7 @@
   },
   "tmdb:226688": {
    "1": {
-    "fetched_at": 1796723622.5072165,
+    "fetched_at": 1796769046.5147974,
     "episodes": [
      {
       "season": 1,
@@ -68092,7 +68107,7 @@
   },
   "tvdb:482144": {
    "official": {
-    "fetched_at": 1796723622.52992,
+    "fetched_at": 1796769046.6795356,
     "episodes": [
      {
       "season": 1,
@@ -68189,16 +68204,25 @@
       "episode": 11,
       "id": 12125818,
       "title": "「二つの心、ホントの私」",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "official_season": 1,
       "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 12127420,
+      "title": "TBA",
+      "date": "2026-12-12",
+      "official_season": 1,
+      "official_number": 12
      }
     ]
    }
   },
   "tmdb:334103": {
    "1": {
-    "fetched_at": 1796723622.5304325,
+    "fetched_at": 1796769047.218045,
     "episodes": [
      {
       "season": 1,
@@ -74815,7 +74839,7 @@
   },
   "tvdb:479365": {
    "official": {
-    "fetched_at": 1796723622.5529544,
+    "fetched_at": 1796769047.343003,
     "episodes": [
      {
       "season": 1,
@@ -74867,7 +74891,7 @@
   },
   "tmdb:327228": {
    "1": {
-    "fetched_at": 1796723622.5535696,
+    "fetched_at": 1796769047.3669515,
     "episodes": [
      {
       "season": 1,
@@ -75066,7 +75090,7 @@
   },
   "tvdb:472971": {
    "official": {
-    "fetched_at": 1796723622.5761762,
+    "fetched_at": 1796769047.5322497,
     "episodes": [
      {
       "season": 1,
@@ -75382,13 +75406,22 @@
       "date": "2026-12-05",
       "official_season": 1,
       "official_number": 35
+     },
+     {
+      "season": 1,
+      "episode": 36,
+      "id": 12127419,
+      "title": "気ままにまんぷく日和",
+      "date": "2026-12-12",
+      "official_season": 1,
+      "official_number": 36
      }
     ]
    }
   },
   "tmdb:299144": {
    "1": {
-    "fetched_at": 1796723622.577263,
+    "fetched_at": 1796769047.7623684,
     "episodes": [
      {
       "season": 1,
@@ -75683,7 +75716,7 @@
   },
   "tvdb:435940": {
    "official": {
-    "fetched_at": 1796723621.3452215,
+    "fetched_at": 1796769048.1033611,
     "episodes": [
      {
       "season": 1,
@@ -77328,7 +77361,7 @@
   },
   "tvdb:364325": {
    "official": {
-    "fetched_at": 1796723622.7040684,
+    "fetched_at": 1796769048.2447293,
     "episodes": [
      {
       "season": 1,
@@ -78037,7 +78070,7 @@
   },
   "tmdb:228429": {
    "1": {
-    "fetched_at": 1796723621.3494844,
+    "fetched_at": 1796769048.2835176,
     "episodes": [
      {
       "season": 1,
@@ -79660,7 +79693,7 @@
   },
   "tmdb:106449": {
    "1": {
-    "fetched_at": 1796723622.7389662,
+    "fetched_at": 1796769048.357876,
     "episodes": [
      {
       "season": 1,
@@ -81355,7 +81388,7 @@
   },
   "tmdb:282348": {
    "1": {
-    "fetched_at": 1796723622.7393382,
+    "fetched_at": 1796769048.3770504,
     "episodes": [
      {
       "season": 1,
@@ -81378,7 +81411,7 @@
   },
   "tvdb:79654": {
    "official": {
-    "fetched_at": 1796723622.779761,
+    "fetched_at": 1796769048.9643984,
     "episodes": [
      {
       "season": 0,
@@ -94802,7 +94835,7 @@
     ]
    },
    "absolute": {
-    "fetched_at": 1796723622.7981434,
+    "fetched_at": 1796769049.5546184,
     "episodes": [
      {
       "season": 1,
@@ -107526,7 +107559,7 @@
   },
   "tmdb:30623": {
    "1": {
-    "fetched_at": 1796723622.837978,
+    "fetched_at": 1796769049.704911,
     "episodes": [
      {
       "season": 1,
@@ -134421,7 +134454,7 @@
   },
   "tmdb:337299": {
    "1": {
-    "fetched_at": 1796723619.8300214,
+    "fetched_at": 1796769044.2690313,
     "episodes": [
      {
       "season": 1,
@@ -134524,7 +134557,7 @@
   },
   "tvdb:474655": {
    "official": {
-    "fetched_at": 1796723619.6286323,
+    "fetched_at": 1796769051.3473623,
     "episodes": [
      {
       "season": 1,
@@ -134855,7 +134888,7 @@
   },
   "tmdb:312123": {
    "1": {
-    "fetched_at": 1796723619.6294925,
+    "fetched_at": 1796769051.368968,
     "episodes": [
      {
       "season": 1,
@@ -135150,7 +135183,7 @@
   },
   "tvdb:483316": {
    "official": {
-    "fetched_at": 1796723623.1992857,
+    "fetched_at": 1796769051.4962988,
     "episodes": [
      {
       "season": 1,
@@ -135193,7 +135226,7 @@
   },
   "tmdb:315682": {
    "1": {
-    "fetched_at": 1796723623.1996903,
+    "fetched_at": 1796769051.5155659,
     "episodes": [
      {
       "season": 1,
@@ -135296,7 +135329,7 @@
   },
   "tvdb:400547": {
    "official": {
-    "fetched_at": 1796723619.387845,
+    "fetched_at": 1796769043.6005366,
     "episodes": [
      {
       "season": 0,
@@ -139002,7 +139035,7 @@
   },
   "tmdb:122522": {
    "1": {
-    "fetched_at": 1796723619.396573,
+    "fetched_at": 1796769043.6437814,
     "episodes": [
      {
       "season": 1,
@@ -141785,7 +141818,7 @@
   },
   "tmdb:3127": {
    "1": {
-    "fetched_at": 1796723619.4040978,
+    "fetched_at": 1796769043.6745286,
     "episodes": [
      {
       "season": 1,
@@ -141910,7 +141943,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1796723619.4044366,
+    "fetched_at": 1796769043.691953,
     "episodes": [
      {
       "season": 2,
@@ -142083,7 +142116,7 @@
     ]
    },
    "3": {
-    "fetched_at": 1796723619.4049733,
+    "fetched_at": 1796769043.7135966,
     "episodes": [
      {
       "season": 3,
@@ -142402,7 +142435,7 @@
   },
   "tmdb:96160": {
    "1": {
-    "fetched_at": 1796723619.4052954,
+    "fetched_at": 1796769043.7318418,
     "episodes": [
      {
       "season": 1,
@@ -142505,7 +142538,7 @@
   },
   "tmdb:271333": {
    "1": {
-    "fetched_at": 1796723619.405536,
+    "fetched_at": 1796769043.7506998,
     "episodes": [
      {
       "season": 1,
@@ -142576,7 +142609,7 @@
   },
   "tmdb:338586": {
    "1": {
-    "fetched_at": 1796723619.4123874,
+    "fetched_at": 1796769043.778764,
     "episodes": [
      {
       "season": 1,
@@ -142631,7 +142664,7 @@
   },
   "tvdb:359424": {
    "official": {
-    "fetched_at": 1796723623.4935138,
+    "fetched_at": 1796769052.202434,
     "episodes": [
      {
       "season": 1,
@@ -143565,7 +143598,7 @@
   },
   "tmdb:153485": {
    "1": {
-    "fetched_at": 1796723623.523292,
+    "fetched_at": 1796769052.3304238,
     "episodes": [
      {
       "season": 1,
@@ -164772,7 +164805,7 @@
   },
   "tmdb:46293": {
    "1": {
-    "fetched_at": 1796723623.5260942,
+    "fetched_at": 1796769052.3577602,
     "episodes": [
      {
       "season": 1,
@@ -164793,21 +164826,21 @@
     ]
    },
    "2": {
-    "fetched_at": 1796723623.5261402,
+    "fetched_at": 1796769052.3920333,
     "episodes": []
    },
    "3": {
-    "fetched_at": 1796723623.5261703,
+    "fetched_at": 1796769052.4220243,
     "episodes": []
    },
    "4": {
-    "fetched_at": 1796723623.526196,
+    "fetched_at": 1796769052.4450035,
     "episodes": []
    }
   },
   "tmdb:330505": {
    "1": {
-    "fetched_at": 1796723619.321723,
+    "fetched_at": 1796769043.2709243,
     "episodes": [
      {
       "season": 1,
@@ -164910,7 +164943,7 @@
   },
   "tmdb:52891": {
    "1": {
-    "fetched_at": 1796723618.8990326,
+    "fetched_at": 1796769042.0897193,
     "episodes": [
      {
       "season": 1,
@@ -165011,7 +165044,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1796723618.8992941,
+    "fetched_at": 1796769042.1072981,
     "episodes": [
      {
       "season": 2,
@@ -165112,7 +165145,7 @@
     ]
    },
    "3": {
-    "fetched_at": 1796723618.899559,
+    "fetched_at": 1796769042.126204,
     "episodes": [
      {
       "season": 3,
@@ -165215,7 +165248,7 @@
   },
   "tmdb:41406": {
    "1": {
-    "fetched_at": 1796723618.9002588,
+    "fetched_at": 1796769042.152591,
     "episodes": [
      {
       "season": 1,
@@ -165604,7 +165637,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1796723618.9009118,
+    "fetched_at": 1796769042.172655,
     "episodes": [
      {
       "season": 2,
@@ -166001,7 +166034,7 @@
     ]
    },
    "3": {
-    "fetched_at": 1796723618.9016361,
+    "fetched_at": 1796769042.1939058,
     "episodes": [
      {
       "season": 3,
@@ -166406,7 +166439,7 @@
     ]
    },
    "4": {
-    "fetched_at": 1796723618.902336,
+    "fetched_at": 1796769042.2179792,
     "episodes": [
      {
       "season": 4,
@@ -166819,7 +166852,7 @@
     ]
    },
    "5": {
-    "fetched_at": 1796723618.9030044,
+    "fetched_at": 1796769042.2409005,
     "episodes": [
      {
       "season": 5,
@@ -167224,7 +167257,7 @@
     ]
    },
    "6": {
-    "fetched_at": 1796723618.9036872,
+    "fetched_at": 1796769042.2604241,
     "episodes": [
      {
       "season": 6,
@@ -167637,7 +167670,7 @@
     ]
    },
    "7": {
-    "fetched_at": 1796723618.9043672,
+    "fetched_at": 1796769042.2817686,
     "episodes": [
      {
       "season": 7,
@@ -168050,7 +168083,7 @@
     ]
    },
    "8": {
-    "fetched_at": 1796723618.9050288,
+    "fetched_at": 1796769042.3024938,
     "episodes": [
      {
       "season": 8,
@@ -168455,7 +168488,7 @@
     ]
    },
    "9": {
-    "fetched_at": 1796723618.9056876,
+    "fetched_at": 1796769042.3229954,
     "episodes": [
      {
       "season": 9,
@@ -168852,7 +168885,7 @@
     ]
    },
    "10": {
-    "fetched_at": 1796723618.9063184,
+    "fetched_at": 1796769042.3430364,
     "episodes": [
      {
       "season": 10,
@@ -169235,7 +169268,7 @@
   },
   "tmdb:237150": {
    "1": {
-    "fetched_at": 1796723618.7785208,
+    "fetched_at": 1796769042.3685014,
     "episodes": [
      {
       "season": 1,
@@ -169530,7 +169563,7 @@
   },
   "tmdb:65676": {
    "1": {
-    "fetched_at": 1796723618.907503,
+    "fetched_at": 1796769042.3936021,
     "episodes": [
      {
       "season": 1,
@@ -169639,7 +169672,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1796723618.9080722,
+    "fetched_at": 1796769042.4148078,
     "episodes": [
      {
       "season": 2,
@@ -169748,7 +169781,7 @@
     ]
    },
    "3": {
-    "fetched_at": 1796723618.9085925,
+    "fetched_at": 1796769042.4356403,
     "episodes": [
      {
       "season": 3,
@@ -169851,7 +169884,7 @@
   },
   "tmdb:243216": {
    "1": {
-    "fetched_at": 1796723618.9097056,
+    "fetched_at": 1796769042.4619858,
     "episodes": [
      {
       "season": 1,
@@ -170258,7 +170291,7 @@
   },
   "tvdb:477658": {
    "official": {
-    "fetched_at": 1796723618.702119,
+    "fetched_at": 1796769042.0021503,
     "episodes": [
      {
       "season": 0,
@@ -170481,7 +170514,7 @@
   },
   "tmdb:336654": {
    "0": {
-    "fetched_at": 1796723618.7024038,
+    "fetched_at": 1796769042.0230486,
     "episodes": [
      {
       "season": 0,
@@ -170597,7 +170630,7 @@
   },
   "tvdb:474294": {
    "official": {
-    "fetched_at": 1796723618.5765553,
+    "fetched_at": 1796769041.570324,
     "episodes": [
      {
       "season": 0,
@@ -170820,7 +170853,7 @@
   },
   "tmdb:335790": {
    "0": {
-    "fetched_at": 1796723618.5770097,
+    "fetched_at": 1796769041.5910444,
     "episodes": [
      {
       "season": 0,
@@ -175408,7 +175441,7 @@
   },
   "tvdb:484244": {
    "official": {
-    "fetched_at": 1796724713.7324486,
+    "fetched_at": 1796769053.312342,
     "episodes": [
      {
       "season": 1,
@@ -175576,7 +175609,7 @@
       "season": 1,
       "episode": 19,
       "id": 12121124,
-      "title": "TBA",
+      "title": "リーマンと出勤するおしごと",
       "date": "2026-12-07",
       "official_season": 1,
       "official_number": 19
@@ -175589,13 +175622,22 @@
       "date": "2026-12-11",
       "official_season": 1,
       "official_number": 20
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 12127421,
+      "title": "TBA",
+      "date": "2026-12-14",
+      "official_season": 1,
+      "official_number": 21
      }
     ]
    }
   },
   "tmdb:337456": {
    "1": {
-    "fetched_at": 1796724713.7982986,
+    "fetched_at": 1796769053.7134743,
     "episodes": [
      {
       "season": 1,
@@ -211341,7 +211383,7 @@
   },
   "tvdb:434467": {
    "official": {
-    "fetched_at": 1796724709.0380979,
+    "fetched_at": 1796769044.5414984,
     "episodes": [
      {
       "season": 1,
@@ -211510,7 +211552,7 @@
   },
   "tmdb:337290": {
    "1": {
-    "fetched_at": 1796724709.1171522,
+    "fetched_at": 1796769044.5624945,
     "episodes": [
      {
       "season": 1,
@@ -257462,7 +257504,7 @@
   },
   "tvdb:344220": {
    "official": {
-    "fetched_at": 1796723619.3627293,
+    "fetched_at": 1796769043.4290218,
     "episodes": [
      {
       "season": 0,
@@ -257919,7 +257961,7 @@
   },
   "tmdb:77694": {
    "0": {
-    "fetched_at": 1796723619.3629262,
+    "fetched_at": 1796769043.4492502,
     "episodes": [
      {
       "season": 0,
@@ -258280,5 +258322,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-09T00:29:30+03:00"
+ "updated_at_riyadh": "2026-12-09T01:30:54+03:00"
 }

@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T00:56+03:00",
+ "generated_at_riyadh": "2026-12-09T01:26+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 52
+   "observations": 50
   },
   "simkl": {
    "ok": true,
@@ -21,7 +21,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 416
+   "observations": 413
   },
   "shikimori": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 43
+   "observations": 40
   },
   "animeschedule": {
    "ok": true,
@@ -5778,7 +5778,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, hikka, livechart, simkl)"
+   "notes": "auto: 4 sources agree (anilist, hikka, livechart, simkl)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T22:26:11Z"
   },
   {
    "title": "mofusand",
@@ -5806,13 +5808,20 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)"
   },
   {
    "title": "Yi Nian Yongheng 4",
@@ -9637,5 +9646,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T21:56:08Z"
+ "last_checked_utc": "2026-12-08T22:26:11Z"
 }
