@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T19:20+03:00",
+ "generated_at_riyadh": "2026-12-08T19:46+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 52
+   "observations": 51
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 135
   },
-  "youtube": {
-   "ok": true,
-   "observations": 202
-  },
   "syoboi": {
    "ok": true,
    "observations": 464
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 44
+   "observations": 192
   },
   "hikka": {
    "ok": true,
    "observations": 645
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 43
   },
   "tvmaze": {
    "ok": true,
@@ -2716,8 +2716,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 35",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -2902,8 +2902,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
@@ -5653,7 +5653,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T16:46:03Z"
   },
   {
    "title": "DARK MACHINE: The Animation",
@@ -5702,7 +5704,9 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 8: BSフジ؛ الحلقة 9: フジテレビ). التفسير المرجّح: القنوات (BSフジ) تبث الحلقة 8 بينما القنوات (フジテレビ) تبث الحلقة 9 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 9"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T16:46:03Z"
   },
   {
    "title": "BanG Dream! Ave Mujica",
@@ -9560,7 +9564,78 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Sora wa Akai Kawa no Hotori",
+   "title_en": "Red River",
+   "title_ar": "على ضفاف النهر الأحمر",
+   "anilist_id": 207809,
+   "anidb_id": null,
+   "mal_id": 63489,
+   "episode": 24,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-15T16:35:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "TikTok",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "DARK MACHINE: The Animation",
+   "title_en": "DARK MACHINE THE ANIMATION",
+   "title_ar": "دارك ماشين: الأنمي",
+   "anilist_id": 179876,
+   "anidb_id": null,
+   "mal_id": 59415,
+   "episode": 10,
+   "episode_total": 11,
+   "air_time_utc": "2026-12-15T16:45:00Z",
+   "platform": [
+    "YouTube",
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T16:20:22Z"
+ "last_checked_utc": "2026-12-08T16:46:03Z"
 }
