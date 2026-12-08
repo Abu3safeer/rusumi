@@ -4,6 +4,8 @@ Runs only when config deploy == "live" and telegram.enabled, or with --dry-run (
 Env: TELEGRAM_BOT_TOKEN (never printed). State: state/telegram_posted.json. Health: state/health.json["telegram"].
 Usage: telegram.py [--dry-run] [--test-one]   (--test-one: post+delete one sample marked as test)"""
 import argparse, html, json, os, re, sys, time, urllib.request, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import linkfix   # same link rules as the site (validated pills/chips, dedupe, AniList + MAL)
 from datetime import datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.abspath(__file__)); CFG = json.load(open(os.path.join(HERE, "config.json")))
 TG = CFG.get("telegram", {}); UTC = timezone.utc; RIY = timezone(timedelta(hours=3))
@@ -66,12 +68,9 @@ def build(e, idx, test=False):
     total = e.get("episode_total") or si.get("episode_total") or ix.get("episode_total")
     ep_line = "🎬 الحلقة %s%s" % (e["episode"], (" / %s" % total) if total else "")
     if e.get("season"): ep_line += " · " + str(e["season"])
-    plats = [p for p in (e.get("platform_links") or []) if p.get("url") and p.get("level") == "episode"]
-    if not plats:   # series pages are fine, bare home pages are not useful
-        plats = [p for p in (e.get("platform_links") or []) + (e.get("platforms") or []) if p.get("url") and urllib.parse.urlparse(p["url"]).path.strip("/")]
-    seen = set(); pl = []
-    for p in plats:
-        if p["name"] not in seen: seen.add(p["name"]); pl.append(p)
+    pl = []; seen = set()   # platform pills already validated/deduped by linkfix (episode-level first)
+    for p in sorted(e.get("btn") or [], key=lambda b: 0 if b.get("level") == "episode" else 1):
+        if p.get("url") and not linkfix.syntax(p["url"]) and p["name"] not in seen: seen.add(p["name"]); pl.append(p)
     fmt = si.get("format") or e.get("format") or ""
     is_cn = any(p["name"] in CN_PLAT for p in pl) or si.get("country") == "CN"
     kind = "دونغهوا (%s)" % fmt if is_cn and fmt else ("دونغهوا" if is_cn else fmt)
@@ -94,18 +93,21 @@ def build(e, idx, test=False):
     lines += ["", esc(tags)]
     cap = ("🧪 <b>رسالة تجريبية — ستُحذف</b>\n" if test else "") + "\n".join(lines)
     if len(cap) > 1020: cap = cap[:1000].rsplit("\n", 1)[0]
-    # buttons: row1 platforms, row2 databases, row3 AniList/MAL/site page
-    r1 = [{"text": "▶️ " + p["name"], "url": p["url"]} for p in pl[:3]]
-    r2 = [{"text": n, "url": (e.get(k) or {}).get("url")} for k, n in (("anidb", "AniDB"), ("tvdb", "TVDB"), ("tmdb", "TMDB")) if (e.get(k) or {}).get("url")]
-    r3 = [{"text": "AniList", "url": "https://anilist.co/anime/%s" % aid}]
-    if e.get("mal_id"): r3.append({"text": "MAL", "url": "https://myanimelist.net/anime/%s" % e["mal_id"]})
-    r3.append({"text": "📄 صفحة العمل", "url": SITE + "#/anime/" + aid})
-    rows = [r for r in (r1, r2, r3) if r]
+    # buttons (same rules as the site): row1 platforms, row2 AniDB/TVDB/TMDB, row3 AniList / MAL / site page
+    rows = linkfix.tg_rows(e, SITE)
     ecchi = any(str(x).lower() == "ecchi" for x in si.get("genres") or [])
     cover = None if ecchi else ((si.get("cover_url") or ix.get("cover_url") or "").replace("/cover/medium/", "/cover/large/") or (SITE + "c/default.jpg"))
     return cover, cap, {"inline_keyboard": rows}
 
 def send(chat, cover, cap, kb):
+    r = _send(chat, cover, cap, kb)
+    if not r.get("ok") and "BUTTON" in (r.get("description") or "").upper():      # one bad button url must never lose the post: keep only the site button
+        kb = {"inline_keyboard": [[b for b in row if "#/series/" in b["url"]] for row in kb["inline_keyboard"]]}
+        kb["inline_keyboard"] = [r_ for r_ in kb["inline_keyboard"] if r_]
+        r = _send(chat, cover, cap, kb)
+    return r
+
+def _send(chat, cover, cap, kb):
     if cover:
         r = api("sendPhoto", {"chat_id": chat, "photo": cover, "caption": cap, "parse_mode": "HTML", "reply_markup": kb})
         if r.get("ok") or "rights" in (r.get("description") or "") or "not found" in (r.get("description") or ""): return r
@@ -145,6 +147,21 @@ def main():
             else:
                 print("telegram: could not delete old-format", k, d); break
         if redo: save(sp, S); print("telegram: deleted %d old-format posts for re-posting" % redo)
+    # button upgrade: posts made with an older button version get their caption + inline keyboard edited in place (no delete/repost)
+    bv = int(TG.get("button_version", 1)); fixed = 0
+    if not (a.dry_run or a.test_one):
+        by_key = {"%s:%s" % (e.get("anilist_id"), e.get("episode")): e for e in site}
+        for k, v in sorted(S["posted"].items(), key=lambda kv: kv[1].get("at", "")):
+            if int(v.get("bv", 1)) >= bv or not v.get("msg") or k not in by_key: continue
+            if fixed >= int(TG.get("max_button_fixes_per_run", 30)): break
+            _, cap, kb = build(by_key[k], idx)
+            r = api("editMessageCaption", {"chat_id": chat, "message_id": v["msg"], "caption": cap, "parse_mode": "HTML", "reply_markup": kb})
+            d = r.get("description") or ""
+            if not r.get("ok") and "no caption" in d: r = api("editMessageText", {"chat_id": chat, "message_id": v["msg"], "text": cap, "parse_mode": "HTML", "reply_markup": kb, "disable_web_page_preview": True}); d = r.get("description") or ""
+            if r.get("ok") or "not modified" in d or "not found" in d or "can't be edited" in d: v["bv"] = bv; fixed += 1
+            else: print("telegram: button fix failed", k, d)
+            time.sleep(2)
+        if fixed: save(sp, S); print("telegram: upgraded buttons on %d existing posts" % fixed)
     # queue = every released, already-aired, non-rerun, non-adult episode on the site that was never posted (oldest first)
     q = {}
     for e in site:
@@ -179,12 +196,12 @@ def main():
             err = r.get("description"); print("telegram: send failed:", err)
             if any(x in (err or "") for x in ("rights", "not found", "Unauthorized", "kicked", "administrator")): break
             time.sleep(gap); continue
-        S["posted"]["%s:%s" % (e["anilist_id"], e["episode"])] = {"at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), "msg": r["result"]["message_id"], "v": fv}
+        S["posted"]["%s:%s" % (e["anilist_id"], e["episode"])] = {"at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), "msg": r["result"]["message_id"], "v": fv, "bv": bv}
         sent += 1; save(sp, S); time.sleep(gap)
     if not a.dry_run:
         S["updated_utc"] = NOW; save(sp, S)
         H["telegram"] = {"run_utc": NOW, "sent": sent, "queue_left": max(0, len(todo) - sent), "ok": err is None, "error": err,
-                         "posted_total": len(S["posted"]), "reformatted": redo, "format_version": fv, "chat": chat}
+                         "posted_total": len(S["posted"]), "reformatted": redo, "buttons_fixed": fixed, "format_version": fv, "chat": chat}
         save(H_p, H)
     print("telegram: queue=%d sent=%d left=%d err=%s" % (len(todo), sent, max(0, len(todo) - sent), err))
 

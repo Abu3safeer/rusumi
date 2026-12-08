@@ -52,7 +52,9 @@
   "seconds_between_posts": 4,
   "max_seconds_per_run": 420,
   "_note": "Runs every pipeline run (shadow or live). Queue = all released+aired episodes on the site not in state/telegram_posted.json, oldest first; max 60/run, 4 s apart.",
-  "format_version": 2
+  "format_version": 2,
+  "button_version": 2,
+  "max_button_fixes_per_run": 30
  },
  "gitlab_mirror": {
   "enabled": true,

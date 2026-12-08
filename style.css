@@ -84,7 +84,7 @@ main{padding-top:14px;min-height:60vh}
 .favb{margin-inline-start:auto;border:0;background:none;cursor:pointer;font-size:20px;line-height:1;color:var(--mu);padding:2px 4px}
 .favb[aria-pressed=true]{color:var(--ac)}
 .lk{display:flex;flex-direction:column;gap:6px;margin-top:4px;min-width:0}
-.lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:6px;min-width:0}
+.lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:6px;min-width:0}
 .pbtn,.dbtn{display:flex;align-items:center;gap:7px;min-height:44px;min-width:0;padding:4px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:14px;font-weight:600;line-height:1.25;box-sizing:border-box}
 .pbtn>bdi{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pbtn>.lv{margin-inline-start:auto}
@@ -99,7 +99,7 @@ main{padding-top:14px;min-height:60vh}
 .lg-d{padding-top:6px;border-top:1px dashed var(--line);grid-template-columns:repeat(auto-fit,minmax(min(100%,124px),1fr))}
 .dot{flex:none;width:9px;height:9px;border-radius:50%;background:var(--pc,var(--mu))}
 .dbtn .dot{width:7px;height:7px}
-.db-anidb{background:#e0a800}.db-tvdb{background:#3b8a4d}.db-tmdb{background:#01b4e4}
+.db-anilist{background:#02a9ff}.db-myanimelist{background:#2e51a2}.db-anidb{background:#e0a800}.db-tvdb{background:#3b8a4d}.db-tmdb{background:#01b4e4}
 .code{flex:none;font:600 12px/1 ui-monospace,Menlo,Consolas,monospace;unicode-bidi:isolate;color:var(--tx);background:var(--card);border-radius:5px;padding:3px 5px;white-space:nowrap}
 .more{text-align:center;margin:16px 0}
 .empty{text-align:center;color:var(--mu);padding:30px 10px;border:1px dashed var(--line);border-radius:var(--r)}

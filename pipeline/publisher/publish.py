@@ -10,6 +10,9 @@ Output of the normalized file is always: /workspace/anime-site-publisher/out/epi
 Exit codes: 0 ok / nothing changed, 3 built but no way to push (connector method needed).
 """
 import json, os, re, subprocess, sys, hashlib, datetime, shutil, urllib.request, urllib.error
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import linkfix                                        # link validation / dedupe / AniList+MAL chips (runs every build, every show)
+LF = linkfix.LinkFix()
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 SRC = "/workspace/anime-tracker/episodes.json"
@@ -200,6 +203,10 @@ def normalize():
         ek = aid + ":" + str(e.get("episode"))
         if ek in ep_i: out[-1]["episode_info"] = ep_i[ek]
     out.sort(key=lambda r: (r["air_time_utc"] or "", r["title"] or ""))
+    for r in out:
+        if r.get("anilist_id") is not None and r.get("mal_id"): LF.mal[str(r["anilist_id"])] = r["mal_id"]
+    try: LF.run_episodes([(r, r.get("anilist_id")) for r in out])     # btn (platform pills) + db (AniList/MAL/AniDB/TVDB/TMDB chips)
+    except Exception as ex: print("[linkfix] normalize skipped:", str(ex)[:200])
     return {"schema": 2, "generated_at": src.get("generated_at_riyadh"), "window_riyadh": src.get("window_riyadh"),
             "published_at": datetime.datetime.now(RIYADH).isoformat(timespec="seconds"), "episodes": out}
 
@@ -355,7 +362,7 @@ def setup_platform(kind, tok, cfg):
 
 # ---------------- permanent per-series archive ----------------
 SERIES_STATE = os.path.join(STATE, "series")
-EP_FIELDS = ("episode", "air_time_utc", "title", "anidb", "tvdb", "tmdb", "platform_links", "episode_info", "is_rerun")
+EP_FIELDS = ("episode", "air_time_utc", "title", "anidb", "tvdb", "tmdb", "btn", "db", "episode_info", "is_rerun")
 
 def _iso_utc(v):
     """unix seconds / ms / iso string -> iso utc 'YYYY-MM-DDTHH:MM:SSZ' or None"""
@@ -557,6 +564,7 @@ def current_signature():
     sig = {k: _sha_file(v) for k, v in INPUTS.items()}
     sig["site"] = _site_sha()
     sig["config"] = _sha_file(CFG)
+    sig["linkfix"] = _sha_file(os.path.join(os.path.dirname(BASE), "linkfix.py"))
     sig["riyadh_day"] = datetime.datetime.now(RIYADH).strftime("%Y-%m-%d")   # daily rebuild (today/yesterday, aired/next status)
     sig["aired"] = aired_count()
     return sig
@@ -845,6 +853,11 @@ def main():
         files += fch
         if blocked: print("[adult] excluded ids: %s | episodes removed from day files: %d" % (sorted(blocked), rem))
     except Exception as ex: print("[adult] filter skipped:", str(ex)[:200])
+    try:
+        for f in LF.sanitize_tree(tree, datetime.datetime.now(RIYADH).isoformat(timespec="seconds")):
+            if f not in files: files.append(f)
+    except Exception as ex:
+        import traceback; traceback.print_exc(); print("[linkfix] tree pass skipped:", str(ex)[:200])
     try:
         for f in apply_attribution(tree, cfg):
             if f not in files: files.append(f)

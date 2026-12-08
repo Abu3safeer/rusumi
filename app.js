@@ -61,34 +61,22 @@ function prep(e){if(hidden(e))return null;e.t=Date.parse(e.air_time_utc);const s
  e.title_ar=e.title_ar||si.title_ar;e.cover_url=si.cover_url;if(si.episode_total&&!e.episode_total)e.episode_total=si.episode_total;
  if(si.genres&&si.genres.some(g=>/^ecchi$/i.test(g)))S.ecc.add(String(e.anilist_id));
  e.links=links(e);e.hay=norm([e.title,e.title_en,e.title_ar].join(" ")+" "+e.links.map(l=>l.name).join(" "));return e}
-function links(e){const out=[],seen={};
- (Array.isArray(e.platform_links)?e.platform_links:[]).forEach(p=>{if(p&&p.name&&safe(p.url)){seen[p.name.toLowerCase()]=1;out.push({name:p.name,url:p.url,lv:p.level==="series"?"s":"e"})}});
- (e.platforms||[]).forEach(p=>{if(typeof p==="string")p={name:p};if(!p.name||seen[p.name.toLowerCase()])return;const u=safe(p.url);
-  out.push({name:p.name,url:u,lv:p.level==="episode"?"e":p.level==="series"||(u&&u.replace(/^https?:\/\/[^/]+\/?/,"").length>1)?"s":"h"})});
- return out}
+function links(e){
+ if(Array.isArray(e.btn))return e.btn.filter(p=>p&&p.name&&safe(p.url)).map(p=>({name:p.name,url:p.url,lv:p.level==="episode"?"e":"s",ty:p.type||""}));
+ return[]}
 const sxe=(s,e)=>(nz(s)?"S"+p2(+s||0):"")+(nz(e)?"E"+p2(+e||0):"");
-function dbs(e){const a=e.anidb||{},t=e.tvdb||{},m=e.tmdb||{},o=[];
- let u=a.eid?"https://anidb.net/episode/"+a.eid:safe(a.url);const aid=a.aid||e.anidb_id;if(!u&&aid)u="https://anidb.net/anime/"+aid;
- o.push({n:"AniDB",u,num:nz(a.episode_no)?"ح "+a.episode_no:"",s:!/\/episode\//.test(u||"")});
- u=safe(t.url)||(t.episode_id?"https://thetvdb.com/dereferrer/episode/"+t.episode_id:"");let s=!u;
- if(!u&&(t.series_id||e.tvdb_id))u="https://thetvdb.com/dereferrer/series/"+(t.series_id||e.tvdb_id);
- o.push({n:"TVDB",u,s,num:sxe(nz(t.season)?t.season:t.predicted_season,nz(t.episode)?t.episode:t.predicted_episode)});
- u=safe(m.url);s=false;const tv=m.tv_id||e.tmdb_id;if(!u&&tv){u="https://www.themoviedb.org/tv/"+tv;s=true}if(!u&&m.movie_id)u="https://www.themoviedb.org/movie/"+m.movie_id;
- o.push({n:"TMDB",u,s,num:sxe(nz(m.season)?m.season:m.predicted_season,nz(m.episode)?m.episode:m.predicted_episode)});
- return o}
+function dbs(e){return(Array.isArray(e.db)?e.db:[]).filter(c=>c&&c.n&&safe(c.u)).map(c=>({n:c.n,u:c.u,num:c.x||""}))}
 const BRAND=[["crunchyroll","#f47521"],["youtube","#ff0033"],["netflix","#e50914"],["bilibili","#00a1d6"],["iqiyi","#00cc4c"],["prime","#00a8e1"],["amazon","#00a8e1"],["hidive","#00aeef"],["hulu","#1ce783"],["disney","#3a6bff"],["tencent","#ff7a00"],["wetv","#ff7a00"],["youku","#2a8cff"],["shahid","#0bb8a9"],["tubi","#8b5cff"]];
 function brand(n){n=(n||"").toLowerCase().replace(/\s+/g,"");for(let i=0;i<BRAND.length;i++)if(n.indexOf(BRAND[i][0])>=0)return BRAND[i][1];return"var(--ac)"}
 function ltr(t){return h("bdi",{dir:"ltr",class:"code",text:t})}
-function lk(e){
+function lk(e,noExt){
  const w=h("div",{class:"lk"}),p=h("div",{class:"lg lg-p","aria-label":"المنصات الرسمية"}),d=h("div",{class:"lg lg-d","aria-label":"قواعد البيانات"});
- e.links.slice().sort((x,y)=>(x.lv==="e"?0:1)-(y.lv==="e"?0:1)).forEach(l=>{const lab=l.lv==="e"?"صفحة الحلقة":l.lv==="s"?"صفحة المسلسل":"الموقع الرسمي";
-  p.append(h(l.url?"a":"span",{class:"pbtn "+(l.lv==="e"?"ep":"se"),href:l.url||null,target:l.url?"_blank":null,rel:l.url?"noopener noreferrer":null,title:l.name+" — "+lab},
-   h("i",{class:"dot",style:"--pc:"+brand(l.name)}),h("bdi",{dir:"ltr",text:l.name.replace(/^Amazon /,"")}),h("small",{class:"lv",text:l.lv==="e"?"الحلقة":l.lv==="s"?"المسلسل":"الموقع"})))});
+ e.links.slice().sort((x,y)=>(x.lv==="e"?0:1)-(y.lv==="e"?0:1)).forEach(l=>p.append(h("a",{class:"pbtn "+(l.lv==="e"?"ep":"se"),href:l.url,target:"_blank",rel:"noopener noreferrer",title:l.name+" — "+l.ty},
+   h("i",{class:"dot",style:"--pc:"+brand(l.name)}),h("bdi",{dir:"ltr",text:l.name.replace(/^Amazon /,"")}),h("small",{class:"lv",text:l.ty}))));
  if(p.firstChild)w.append(p);
- dbs(e).forEach(x=>d.append(x.u?h("a",{class:"dbtn"+(x.s?" se":""),href:x.u,target:"_blank",rel:"noopener noreferrer",title:x.n+(x.s?" — صفحة العمل (رابط الحلقة لم يُطابق بعد)":" — صفحة الحلقة")},
-   h("i",{class:"dot db-"+x.n.toLowerCase()}),h("bdi",{dir:"ltr",text:x.n}),x.num?ltr(x.num.replace(/^ح /,"#")):null)
-  :h("span",{class:"dbtn na",title:x.n+": لم تُطابق هذه الحلقة بعد"},h("i",{class:"dot"}),h("bdi",{dir:"ltr",text:x.n}),h("small",{class:"lv",text:"غير مطابق"}))));
- w.append(d);return w}
+ dbs(e).filter(x=>!(noExt&&(x.n==="AniList"||x.n==="MyAnimeList"))).forEach(x=>d.append(h("a",{class:"dbtn",href:x.u,target:"_blank",rel:"noopener noreferrer",title:x.n},
+   h("i",{class:"dot db-"+x.n.toLowerCase()}),h("bdi",{dir:"ltr",text:x.n}),x.num?ltr(x.num):null)));
+ if(d.firstChild)w.append(d);return w}
 
 /* ---------- covers (local webp thumbnails, AniList URL as fallback) ---------- */
 const isSoft=id=>S.ecc.has(String(id));
@@ -206,12 +194,12 @@ function vSeries(root,r){const id=r.id;
   root.append(h("div",{class:"facts"},facts));
   const syn=(si.synopsis_ar||si.synopsis_en||"").replace(/<[^>]+>/g,"");
   if(syn){const p=h("p",{class:syn.length>300?"cl":null,text:syn}),b=syn.length>300?h("button",{type:"button",class:"btn",text:"اقرأ المزيد"}):null;if(b)b.onclick=()=>{b.textContent=p.classList.toggle("cl")?"اقرأ المزيد":"عرض أقل"};root.append(h("div",{class:"syn"},p,b))}
-  root.append(h("p",null,h("a",{class:"dbtn",href:"https://anilist.co/anime/"+id,target:"_blank",rel:"noopener noreferrer",text:"AniList ↗"})," ",first.mal_id?h("a",{class:"dbtn",href:"https://myanimelist.net/anime/"+first.mal_id,target:"_blank",rel:"noopener noreferrer",text:"MyAnimeList ↗"}):null));
+  root.append(h("p",null,h("a",{class:"dbtn",href:"https://anilist.co/anime/"+id,target:"_blank",rel:"noopener noreferrer",text:"AniList ↗"})," ",(first.mal_id||(f&&f.ids&&f.ids.mal))?h("a",{class:"dbtn",href:"https://myanimelist.net/anime/"+(first.mal_id||f.ids.mal),target:"_blank",rel:"noopener noreferrer",text:"MyAnimeList ↗"}):null));
   const nxt=eps.filter(e=>e.t>now).sort((a,b)=>a.t-b.t),nx=nxt[0],aired=eps.filter(e=>e.t<=now||isNaN(e.t)),row=e=>{const c=isNaN(e.t)?null:clock(e.t);
    return h("li",{class:"er"+(e===nx?" next":"")+(String(r.hl)===String(e.episode)?" hl":""),id:"e"+e.episode},h("div",{class:"no"},h("small",{text:"الحلقة"}),String(e.episode)),
     h("div",{class:"cb"},h("div",{class:"r1"},e.ep_title?h("b",{text:e.ep_title}):null,isNaN(e.t)?h("span",{class:"pill",text:"الموعد غير معروف"}):pillEl(e.t)),
      c?h("div",{class:"small",text:FL.format(D0(dkey(e.t)))+" · "+c.hm+" "+c.ap+" ("+tzLabel()+")"}):null,
-     e.links.length||dbs(e).some(d=>d.u)?lk(e):h("div",{class:"small",text:"روابط المنصات وقواعد البيانات لهذه الحلقة لم تُطابق بعد."})))};
+     e.links.length||dbs(e).some(d=>d.n!=="AniList"&&d.n!=="MyAnimeList")?lk(e,true):null))};
   root.append(h("h3",{class:"sec",text:"كل الحلقات ("+eps.length+")"}));
   if(nxt.length){const d=h("details",{class:"later",open:nxt.length<=2||null},h("summary",{text:"🗓 حلقات قادمة ("+nxt.length+")"}),h("ul",{class:"eps"},nxt.map(row)));root.append(d)}
   const box=h("ul",{class:"eps"});root.append(box);
