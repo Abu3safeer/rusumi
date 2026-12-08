@@ -81,9 +81,9 @@ function brand(n){n=(n||"").toLowerCase().replace(/\s+/g,"");for(let i=0;i<BRAND
 function ltr(t){return h("bdi",{dir:"ltr",class:"code",text:t})}
 function lk(e){
  const w=h("div",{class:"lk"}),p=h("div",{class:"lg lg-p","aria-label":"المنصات الرسمية"}),d=h("div",{class:"lg lg-d","aria-label":"قواعد البيانات"});
- e.links.forEach(l=>{const lab=l.lv==="e"?"صفحة الحلقة":l.lv==="s"?"صفحة المسلسل":"الموقع الرسمي";
+ e.links.slice().sort((x,y)=>(x.lv==="e"?0:1)-(y.lv==="e"?0:1)).forEach(l=>{const lab=l.lv==="e"?"صفحة الحلقة":l.lv==="s"?"صفحة المسلسل":"الموقع الرسمي";
   p.append(h(l.url?"a":"span",{class:"pbtn "+(l.lv==="e"?"ep":"se"),href:l.url||null,target:l.url?"_blank":null,rel:l.url?"noopener noreferrer":null,title:l.name+" — "+lab},
-   h("i",{class:"dot",style:"--pc:"+brand(l.name)}),h("bdi",{dir:"ltr",text:l.name}),h("small",{class:"lv",text:l.lv==="e"?"الحلقة":l.lv==="s"?"المسلسل":"الموقع"})))});
+   h("i",{class:"dot",style:"--pc:"+brand(l.name)}),h("bdi",{dir:"ltr",text:l.name.replace(/^Amazon /,"")}),h("small",{class:"lv",text:l.lv==="e"?"الحلقة":l.lv==="s"?"المسلسل":"الموقع"})))});
  if(p.firstChild)w.append(p);
  dbs(e).forEach(x=>d.append(x.u?h("a",{class:"dbtn"+(x.s?" se":""),href:x.u,target:"_blank",rel:"noopener noreferrer",title:x.n+(x.s?" — صفحة العمل (رابط الحلقة لم يُطابق بعد)":" — صفحة الحلقة")},
    h("i",{class:"dot db-"+x.n.toLowerCase()}),h("bdi",{dir:"ltr",text:x.n}),x.num?ltr(x.num.replace(/^ح /,"#")):null)
