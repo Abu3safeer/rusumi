@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T15:45+03:00",
+ "generated_at_riyadh": "2026-12-08T16:10+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 55
+   "observations": 56
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 135
   },
+  "youtube": {
+   "ok": true,
+   "observations": 187
+  },
   "hikka": {
    "ok": true,
    "observations": 645
   },
   "syoboi": {
    "ok": true,
-   "observations": 470
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 198
+   "observations": 471
   },
   "bangumi": {
    "ok": true,
-   "observations": 49
+   "observations": 50
   },
   "tvmaze": {
    "ok": true,
@@ -715,8 +715,8 @@
    ],
    "cross_check": {
     "notes": [
-     "syoboi: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
+     "syoboi: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 22: TOKYO MX؛ الحلقة 23: Abemaアニメ)"
     ]
    },
@@ -2720,8 +2720,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -2914,8 +2914,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -5247,7 +5247,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T13:10:38Z"
   },
   {
    "title": "Kidou Senshi Gundam: Suisei no Majo Season 2",
@@ -5312,13 +5314,27 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 9 = الترقيم التراكمي 22",
+     "syoboi: ترقيم تراكمي: 22 = الحلقة 9 داخل الموسم",
+     "tvmaze: ترقيم تراكمي: 22 = الحلقة 9 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, syoboi, tvmaze)"
   },
   {
    "title": "Choujun! Choujou Senpai",
@@ -5345,13 +5361,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Gensou Suikoden",
@@ -9107,7 +9134,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+   "title_en": "The Cold Sato-san is Only Sweet to Me",
+   "title_ar": "ساتو الباردة لطيفة معي وحدي",
+   "anilist_id": 209502,
+   "anidb_id": null,
+   "mal_id": 63754,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-15T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "TikTok",
+    "Instagram",
+    "Official Site",
+    "Crunchyroll",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T12:45:44Z"
+ "last_checked_utc": "2026-12-08T13:10:38Z"
 }
