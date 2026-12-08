@@ -1,14 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 208,
-  "episodes": 237,
+  "secs": 179,
+  "episodes": 236,
   "held": 5,
   "watchlist": 299,
   "sources": {
    "anilist": {
     "ok": true,
-    "observations": 55
+    "observations": 54
    },
    "simkl": {
     "ok": true,
@@ -36,7 +36,7 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 465
+    "observations": 469
    },
    "youtube": {
     "ok": true,
@@ -44,7 +44,7 @@
    },
    "bangumi": {
     "ok": true,
-    "observations": 51
+    "observations": 48
    },
    "tvmaze": {
     "ok": true,
@@ -53,7 +53,7 @@
    "donghua_platforms": {
     "ok": true,
     "shows": 24,
-    "new_records": 9,
+    "new_records": 10,
     "errors": 0
    },
    "arabic_titles": {
@@ -63,27 +63,27 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-08T09:49:53Z",
- "run_at_utc": "2026-12-08T10:04:15Z",
+ "tracker_run_utc": "2026-12-08T10:08:41Z",
+ "run_at_utc": "2026-12-08T10:12:05Z",
  "mode": "live",
- "run_secs": 862,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48033385035",
+ "run_secs": 204,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48036600814",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 209
+   "secs": 179
   },
   "match": {
    "rc": 0,
-   "secs": 22
+   "secs": 14
   },
   "links": {
    "rc": 0,
-   "secs": 230
+   "secs": 0
   },
   "enrich": {
    "rc": 0,
-   "secs": 163
+   "secs": 0
   },
   "publish": {
    "rc": 0,
@@ -91,28 +91,28 @@
   },
   "telegram": {
    "rc": 0,
-   "secs": 228
+   "secs": 0
   }
  },
  "ok": true,
  "gaps": {
-  "episodes_with_gaps": 59,
+  "episodes_with_gaps": 53,
   "missing": {
-   "anidb_eid": 58,
-   "tvdb": 53,
-   "tmdb": 52,
-   "episode_link": 42,
-   "cover": 5
+   "anidb_eid": 47,
+   "tvdb": 11,
+   "tmdb": 9,
+   "episode_link": 24,
+   "cover": 2
   },
   "due": {
    "match": 1,
-   "links": 1,
-   "enrich": 1
+   "links": 0,
+   "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-08T10:00:27Z",
-  "sent": 51,
+  "run_utc": "2026-12-08T10:12:05Z",
+  "sent": 0,
   "queue_left": 0,
   "ok": true,
   "error": null,

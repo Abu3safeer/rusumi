@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T12:49+03:00",
+ "generated_at_riyadh": "2026-12-08T13:08+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 55
+   "observations": 54
   },
   "simkl": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 465
+   "observations": 469
   },
   "youtube": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 51
+   "observations": 48
   },
   "tvmaze": {
    "ok": true,
@@ -50,7 +50,7 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 9,
+   "new_records": 10,
    "errors": 0
   },
   "arabic_titles": {
@@ -66,51 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Yi Nian Yongheng 4",
-   "title_en": null,
-   "title_ar": "أبدية في لحظة - الموسم الرابع",
-   "anilist_id": 199409,
-   "anidb_id": null,
-   "mal_id": 62248,
-   "episode": 22,
-   "episode_total": 46,
-   "air_time_utc": "2026-12-01T10:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/a4103apb41a.html",
-     "episode": 22
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 22,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/a4103apb41a.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 22",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Zhe Tian",
    "title_en": "Shrouding the Heavens",
@@ -294,6 +249,52 @@
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
+   "title": "Huo Wang",
+   "title_en": null,
+   "title_ar": "هوو وانغ",
+   "anilist_id": 205907,
+   "anidb_id": null,
+   "mal_id": 59637,
+   "episode": 3,
+   "episode_total": 18,
+   "air_time_utc": "2026-12-05T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Horror",
+    "Psychological",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/t4103om55ab.html",
+     "episode": 3
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 3,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/t4103om55ab.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 3",
+   "released_at_utc": "2026-12-08T09:21:33Z"
+  },
+  {
    "title": "Shuiro no Kamen",
    "title_en": "The Vermilion Mask",
    "title_ar": "القناع القرمزي",
@@ -465,62 +466,6 @@
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
-   "title": "Huo Wang",
-   "title_en": null,
-   "title_ar": "هوو وانغ",
-   "anilist_id": 205907,
-   "anidb_id": null,
-   "mal_id": 59637,
-   "episode": 3,
-   "episode_total": 18,
-   "air_time_utc": "2026-12-05T10:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Horror",
-    "Psychological",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "platform:Tencent Video",
-    "simkl",
-    "tvmaze"
-   ],
-   "sources_conflicting": [
-    "bangumi",
-    "simkl",
-    "tvmaze"
-   ],
-   "cross_check": {
-    "notes": [],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/t4103om55ab.html",
-     "episode": 3
-    }
-   },
-   "notes": "auto: official platform list (Tencent Video) latest = 3",
-   "release_status": "released",
-   "platform_episode": 3,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/t4103om55ab.html",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
@@ -9006,5 +8951,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T09:49:53Z"
+ "last_checked_utc": "2026-12-08T10:08:41Z"
 }
