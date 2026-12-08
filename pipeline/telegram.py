@@ -75,66 +75,71 @@ def send(chat, cover, cap, kb):
         if r.get("ok") or "rights" in (r.get("description") or "") or "not found" in (r.get("description") or ""): return r
     return api("sendMessage", {"chat_id": chat, "text": cap, "parse_mode": "HTML", "reply_markup": kb, "disable_web_page_preview": True})
 
+def site_episodes(now_s):
+    """Episodes as they are on the site: tree/data built this run (live) else the published repo data (shadow)."""
+    import glob
+    root = os.path.join(HERE, "publisher/tree/data") if CFG.get("deploy") == "live" and os.path.isdir(os.path.join(HERE, "publisher/tree/data/days")) \
+        else os.path.join(os.path.dirname(HERE), "data")
+    out = []
+    for f in sorted(glob.glob(os.path.join(root, "days", "*.json"))):
+        out += load(f, {}).get("episodes", [])
+    idx = {str(x.get("anilist_id")): x for x in load(os.path.join(root, "series", "index.json"), [])}
+    return out, idx
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--test-one", action="store_true"); a = ap.parse_args()
     now = datetime.now(UTC); NOW = now.strftime("%Y-%m-%dT%H:%M:%SZ")
-    live = CFG.get("deploy") == "live" and TG.get("enabled", True)
-    if not (live or a.dry_run or a.test_one): print("telegram: shadow mode, nothing to do"); return
+    if not TG.get("enabled", True) and not (a.dry_run or a.test_one): print("telegram: disabled in config"); return
+    if not os.environ.get("TELEGRAM_BOT_TOKEN") and not a.dry_run: print("telegram: no token"); return
     chat = TG.get("chat_id") or "@rusumi_channel"
-    eps = load(os.path.join(HERE, "tracker/episodes.json"), {}).get("episodes", [])
-    ctx = {"series": load(os.path.join(HERE, "enrichment/enrich.json"), {}).get("series", {}),
-           "links": {"%s:%s" % (l.get("anilist_id"), l.get("episode")): l for l in load(os.path.join(HERE, "links/links.json"), [])},
-           "pub": {}, "index": {str(x.get("anilist_id")): x for x in load(os.path.join(os.path.dirname(HERE), "data/series/index.json"), [])}}
-    pdir = os.path.join(HERE, "publisher/state/series")
+    site, idx = site_episodes(NOW)
     blocked = {str(x) for x in load(os.path.join(HERE, "publisher/config.json"), {}).get("blocked_anilist_ids", [])}
-    sp = os.path.join(HERE, "state/telegram_posted.json"); S = load(sp, {})
-    elig = []
-    for e in eps:
-        if e.get("release_status") != "released" or e.get("is_rerun") or not isinstance(e.get("episode"), int) or not e.get("anilist_id"): continue
-        aid = str(e["anilist_id"]); si = ctx["series"].get(aid) or {}
-        if aid in blocked or si.get("is_adult") or any(g.lower() == "hentai" for g in (si.get("genres") or e.get("genres") or [])): continue
-        if e["air_time_utc"] > NOW: continue
-        elig.append(e)
-    for e in elig:
-        aid = str(e["anilist_id"])
-        if aid not in ctx["pub"]: ctx["pub"][aid] = load(os.path.join(pdir, aid + ".json"), {})
+    sp = os.path.join(HERE, "state/telegram_posted.json"); S = load(sp, {}); S.setdefault("posted", {})
+    # queue = every released, already-aired, non-rerun, non-adult episode on the site that was never posted (oldest first)
+    q = {}
+    for e in site:
+        if not e.get("anilist_id") or not isinstance(e.get("episode"), int): continue
+        if e.get("is_rerun") or e.get("release_status") not in (None, "released") or e.get("air_time_utc", "9") > NOW: continue
+        aid = str(e["anilist_id"]); si = e.get("series_info") or {}
+        if aid in blocked or si.get("is_adult") or any(str(g).lower() == "hentai" for g in si.get("genres") or []): continue
+        k = "%s:%s" % (aid, e["episode"])
+        if k not in S["posted"]: q[k] = e
+    todo = sorted(q.values(), key=lambda e: (e["air_time_utc"], e["anilist_id"], e["episode"]))
+    def prep(e, test=False):
+        aid = str(e["anilist_id"]); si = dict(e.get("series_info") or {})
+        if not si.get("cover_url") and (idx.get(aid) or {}).get("cover_url"): si["cover_url"] = idx[aid]["cover_url"]
+        rec = {"anilist_id": e["anilist_id"], "episode": e["episode"], "title": e.get("title") or e.get("title_en") or "", "title_en": e.get("title_en"),
+               "title_ar": e.get("title_ar") or si.get("title_ar"), "air_time_utc": e["air_time_utc"], "platform": [], "genres": si.get("genres") or []}
+        ctx = {"series": {aid: si}, "pub": {}, "index": idx,
+               "links": {"%s:%s" % (aid, e["episode"]): {"platforms": [p for p in e.get("platform_links") or [] if p.get("url")]}}}
+        return build(rec, ctx, test=test)
     H_p = os.path.join(HERE, "state/health.json"); H = load(H_p, {})
     if a.test_one:
-        pick = os.environ.get("TG_TEST_PICK")
-        e = [x for x in elig if "%s:%s" % (x["anilist_id"], x["episode"]) == pick][0] if pick else sorted(elig, key=lambda x: x["air_time_utc"])[-1]
-        cover, cap, kb = build(e, ctx, test=True); r = send(chat, cover, cap, kb)
-        print("test send ok=%s desc=%s msg=%s" % (r.get("ok"), r.get("description"), (r.get("result") or {}).get("message_id")))
-        print(cap); print(json.dumps(kb, ensure_ascii=False)); print("photo:", cover)
-        if r.get("ok") and "--keep" not in sys.argv:
-            time.sleep(int(os.environ.get("TG_TEST_HOLD", "20")))
-            d = api("deleteMessage", {"chat_id": chat, "message_id": r["result"]["message_id"]}); print("deleted:", d.get("ok"))
+        e = todo[-1] if todo else sorted(site, key=lambda x: x.get("air_time_utc", ""))[-1]
+        cover, cap, kb = prep(e, test=True); r = send(chat, cover, cap, kb)
+        print("test send ok=%s desc=%s" % (r.get("ok"), r.get("description"))); print(cap)
+        if r.get("ok"):
+            time.sleep(int(os.environ.get("TG_TEST_HOLD", "20"))); print("deleted:", api("deleteMessage", {"chat_id": chat, "message_id": r["result"]["message_id"]}).get("ok"))
         return
-    if not S.get("since_utc"):   # first live run: no backfill
-        S = {"since_utc": NOW, "posted": {}}
-        if not a.dry_run: save(sp, S); print("telegram: first run, cutover at", NOW, "- nothing backfilled"); return
-    since = S["since_utc"] if not a.dry_run else (now - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    def fresh(e):   # confirmed (first marked released) after cutover, and confirmed within 24h of airing (no old floods)
-        rel = e.get("released_at_utc")
-        if not rel or rel < since: return False
-        p = lambda x: datetime.fromisoformat(x.replace("Z", "+00:00"))
-        return p(rel) - p(e["air_time_utc"]) <= timedelta(hours=int(TG.get("max_confirm_delay_hours", 24)))
-    todo = [e for e in sorted(elig, key=lambda x: x.get("released_at_utc") or "") if fresh(e) and "%s:%s" % (e["anilist_id"], e["episode"]) not in S.get("posted", {})]
-    maxn = int(TG.get("max_posts_per_run", 15)); gap = float(TG.get("seconds_between_posts", 4)); sent = 0; err = None
+    maxn = int(TG.get("max_posts_per_run", 60)); gap = float(TG.get("seconds_between_posts", 4)); sent = 0; err = None
+    budget = time.time() + float(TG.get("max_seconds_per_run", 420))
     for e in todo[:maxn]:
-        cover, cap, kb = build(e, ctx)
-        if a.dry_run: print("----", "photo:" if cover else "text-only", cover); print(cap); print(json.dumps(kb, ensure_ascii=False)); continue
+        if time.time() > budget: break
+        cover, cap, kb = prep(e)
+        if a.dry_run: print("----", "photo:" if cover else "text-only", cover); print(cap); continue
         r = send(chat, cover, cap, kb)
         if not r.get("ok"):
             err = r.get("description"); print("telegram: send failed:", err)
             if any(x in (err or "") for x in ("rights", "not found", "Unauthorized", "kicked", "administrator")): break
-            continue
-        S.setdefault("posted", {})["%s:%s" % (e["anilist_id"], e["episode"])] = {"at": NOW, "msg": r["result"]["message_id"]}
+            time.sleep(gap); continue
+        S["posted"]["%s:%s" % (e["anilist_id"], e["episode"])] = {"at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), "msg": r["result"]["message_id"]}
         sent += 1; save(sp, S); time.sleep(gap)
     if not a.dry_run:
-        cut = (now - timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%SZ")
-        S["posted"] = {k: v for k, v in S.get("posted", {}).items() if v.get("at", NOW) >= cut}; save(sp, S)
-        H["telegram"] = {"run_utc": NOW, "sent": sent, "pending": max(0, len(todo) - sent), "ok": err is None, "error": err}; save(H_p, H)
-    print("telegram: eligible=%d todo=%d sent=%d err=%s" % (len(elig), len(todo), sent, err))
+        S["updated_utc"] = NOW; save(sp, S)
+        H["telegram"] = {"run_utc": NOW, "sent": sent, "queue_left": max(0, len(todo) - sent), "ok": err is None, "error": err,
+                         "posted_total": len(S["posted"]), "chat": chat}
+        save(H_p, H)
+    print("telegram: queue=%d sent=%d left=%d err=%s" % (len(todo), sent, max(0, len(todo) - sent), err))
 
 if __name__ == "__main__":
     main()
