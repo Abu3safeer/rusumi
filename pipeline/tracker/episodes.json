@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T16:15+03:00",
+ "generated_at_riyadh": "2026-12-08T16:45+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
@@ -33,11 +33,11 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 187
+   "observations": 192
   },
   "syoboi": {
    "ok": true,
-   "observations": 471
+   "observations": 470
   },
   "bangumi": {
    "ok": true,
@@ -5159,7 +5159,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -5168,7 +5167,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T12:45:44Z"
   },
@@ -5237,6 +5236,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -5247,7 +5247,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T13:10:38Z"
   },
@@ -5409,13 +5409,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze",
+    "youtube"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
   },
   {
    "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
@@ -9172,5 +9183,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T13:15:45Z"
+ "last_checked_utc": "2026-12-08T13:45:47Z"
 }
