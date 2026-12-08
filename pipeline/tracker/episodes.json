@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T14:55+03:00",
+ "generated_at_riyadh": "2026-12-08T15:15+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
@@ -27,13 +27,13 @@
    "ok": true,
    "observations": 135
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 468
-  },
   "hikka": {
    "ok": true,
    "observations": 645
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 469
   },
   "youtube": {
    "ok": true,
@@ -5229,13 +5229,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
@@ -9024,5 +9035,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T11:55:05Z"
+ "last_checked_utc": "2026-12-08T12:15:43Z"
 }

@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 217,
+  "secs": 222,
   "episodes": 238,
   "held": 5,
   "watchlist": 299,
@@ -30,13 +30,13 @@
     "ok": true,
     "observations": 135
    },
-   "syoboi": {
-    "ok": true,
-    "observations": 468
-   },
    "hikka": {
     "ok": true,
     "observations": 645
+   },
+   "syoboi": {
+    "ok": true,
+    "observations": 469
    },
    "youtube": {
     "ok": true,
@@ -63,15 +63,15 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-08T11:55:05Z",
- "run_at_utc": "2026-12-08T11:58:50Z",
+ "tracker_run_utc": "2026-12-08T12:15:43Z",
+ "run_at_utc": "2026-12-08T12:19:33Z",
  "mode": "live",
- "run_secs": 226,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48054352748",
+ "run_secs": 230,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48057773180",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 218
+   "secs": 222
   },
   "match": {
    "rc": 0,
@@ -87,11 +87,11 @@
   },
   "publish": {
    "rc": 0,
-   "secs": 3
+   "secs": 5
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 3
+   "secs": 1
   },
   "telegram": {
    "rc": 0,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-08T11:58:50Z",
+  "run_utc": "2026-12-08T12:19:33Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -127,9 +127,9 @@
   "chat": "@rusumi_channel"
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-08T11:58:47Z",
+  "checked_utc": "2026-12-08T12:19:32Z",
   "site_hash": "c89846e4590099b2",
-  "result": "pushed",
+  "result": "unchanged",
   "last_push_utc": "2026-12-08T11:58:47Z"
  }
 }
