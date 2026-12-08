@@ -1,0 +1,51 @@
+# Self-sustaining keeper: dispatches rusumi-pipeline every 30 minutes (GitHub's own `schedule` trigger is unreliable).
+# One keeper job lives ~5h40m, then dispatches a fresh copy of itself before exiting (runner limit is 6 h).
+# concurrency group "rusumi-keeper" => at most one keeper running (+ one pending successor).
+# If the keeper dies, the GitLab 2-hour mirror job restarts it.
+# Uses the built-in GITHUB_TOKEN (actions: write is enough for workflow_dispatch). Public repo => free.
+name: rusumi-keeper
+on:
+  workflow_dispatch: {}
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: rusumi-keeper
+  cancel-in-progress: false
+jobs:
+  keeper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      INTERVAL: 1800          # 30 min between pipeline dispatches
+      LIFETIME: 20400         # 5 h 40 min, then hand over to a new keeper
+    steps:
+      - name: Keep the pipeline running every 30 minutes
+        run: |
+          set -u
+          START=$(date -u +%s)
+          active_runs() {  # $1 = workflow file
+            gh api "repos/$GH_REPO/actions/workflows/$1/runs?per_page=10" \
+              --jq '[.workflow_runs[] | select(.status=="queued" or .status=="in_progress" or .status=="pending" or .status=="waiting" or .status=="requested")] | length' 2>/dev/null || echo "?"
+          }
+          while true; do
+            NOW=$(date -u +%s); ELAPSED=$((NOW - START))
+            if [ "$ELAPSED" -ge "$LIFETIME" ]; then
+              K=$(active_runs keeper.yml)
+              # this run itself counts as active; a pending successor also counts
+              if [ "$K" != "?" ] && [ "$K" -ge 2 ]; then echo "successor already pending"; else
+                gh workflow run keeper.yml --ref main && echo "successor keeper dispatched"; fi
+              exit 0
+            fi
+            A=$(active_runs pipeline.yml)
+            if [ "$A" = "0" ]; then
+              gh workflow run pipeline.yml --ref main && echo "$(date -u +%FT%TZ) pipeline dispatched (elapsed ${ELAPSED}s)"
+            else
+              echo "$(date -u +%FT%TZ) pipeline active=$A -> skip"
+            fi
+            REMAIN=$((LIFETIME - ($(date -u +%s) - START)))
+            [ "$REMAIN" -le 0 ] && continue
+            if [ "$REMAIN" -lt "$INTERVAL" ]; then sleep "$REMAIN"; else sleep "$INTERVAL"; fi
+          done
