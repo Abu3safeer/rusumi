@@ -38,35 +38,71 @@ def hashtag(s):
     import unicodedata
     s = "".join(c for c in unicodedata.normalize("NFC", s or "") if unicodedata.category(c) != "Mn")
     t = re.sub(r"[^\w]+", "_", s, flags=re.UNICODE).strip("_")
-    return "#" + t[:40] if t else ""
+    return ("#" + t[:32].rstrip("_")) if t else ""
 
 def fmt_time(iso):
     t = datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(RIY)
     h = t.hour % 12 or 12; ampm = "ص" if t.hour < 12 else "م"
     return "%s %d %s · %d:%02d %s (بتوقيت الرياض)" % (DAYS[t.weekday()], t.day, MONTHS[t.month - 1], h, t.minute, ampm)
 
-def build(e, ctx, test=False):
-    aid = str(e["anilist_id"]); si = ctx["series"].get(aid) or {}; meta = (ctx["pub"].get(aid) or {}).get("meta") or {}
-    idx = ctx["index"].get(aid) or {}
-    name = e.get("title_ar") or si.get("title_ar") or meta.get("title_ar") or idx.get("title_ar") or e.get("title_en") or e["title"]
-    orig = e["title"] if e["title"] != name else (e.get("title_en") or "")
-    k = "%s:%s" % (aid, e["episode"]); lk = ctx["links"].get(k) or {}
-    btn = []; seen = set()
-    for p in lk.get("platforms") or []:
-        if p.get("level") == "episode" and p.get("url") and p["url"] not in seen:
-            btn.append({"text": "▶️ " + p["name"], "url": p["url"]}); seen.add(p["url"])
-    if e.get("platform_episode_url") and e["platform_episode_url"] not in seen:
-        pl = ((e.get("cross_check") or {}).get("official_platform") or {}).get("platform") or "المنصة الرسمية"
-        btn.append({"text": "▶️ " + pl, "url": e["platform_episode_url"]})
-    plats = list(dict.fromkeys(b["text"][3:] for b in btn)) or [p for p in (e.get("platform") or [])][:3]
-    rows = [btn[i:i + 2] for i in range(0, min(len(btn), 4), 2)] + [[{"text": "📄 صفحة العمل", "url": SITE + "#/anime/" + aid}]]
-    tags = " ".join(dict.fromkeys(x for x in (hashtag(name), hashtag(e.get("title_en") or ""), hashtag(e["title"])) if x))
-    cap = ("🧪 <b>رسالة تجريبية — سيتم حذفها</b>\n\n" if test else "") + \
-          "<b>%s</b>%s\n\n🎬 الحلقة %s\n🕒 %s\n📺 %s\n\n%s" % (
-        esc(name), ("\n<i>%s</i>" % esc(orig)) if orig else "", e["episode"], fmt_time(e["air_time_utc"]),
-        esc("، ".join(plats) if plats else "—"), esc(tags))
-    ecchi = e.get("is_ecchi") or any(g.lower() == "ecchi" for g in (si.get("genres") or e.get("genres") or []))
-    cover = None if ecchi else (si.get("cover_url") or "").replace("/cover/medium/", "/cover/large/") or None
+GENRES_AR = {"Action": "أكشن", "Adventure": "مغامرة", "Comedy": "كوميديا", "Drama": "دراما", "Ecchi": "إيتشي", "Fantasy": "فانتازيا",
+             "Horror": "رعب", "Mahou Shoujo": "فتيات سحريات", "Mecha": "ميكا", "Music": "موسيقى", "Mystery": "غموض", "Psychological": "نفسي",
+             "Romance": "رومانسي", "Sci-Fi": "خيال علمي", "Slice of Life": "شريحة من الحياة", "Sports": "رياضة", "Supernatural": "خارق للطبيعة",
+             "Thriller": "إثارة"}
+STATUS_AR = {"RELEASING": "يُعرض الآن", "FINISHED": "مكتمل", "NOT_YET_RELEASED": "لم يبدأ", "HIATUS": "متوقف مؤقتًا", "CANCELLED": "ملغي"}
+CN_PLAT = {"Tencent Video", "iQIYI", "Youku", "Youku TV", "Bilibili"}   # mainland platforms (exact names)
+
+def short_date(iso):
+    t = datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(RIY)
+    h = t.hour % 12 or 12
+    return "%s %d %s %d:%02d %s" % (DAYS[t.weekday()], t.day, MONTHS[t.month - 1], h, t.minute, "ص" if t.hour < 12 else "م")
+
+def build(e, idx, test=False):
+    """e = an episode as published on the site (data/days). Returns (cover_url|None, caption_html, reply_markup)."""
+    aid = str(e["anilist_id"]); si = e.get("series_info") or {}; ix = idx.get(aid) or {}
+    name = e.get("title_ar") or si.get("title_ar") or ix.get("title_ar") or e.get("title_en") or e.get("title") or ""
+    orig = e.get("title") if e.get("title") and e.get("title") != name else (e.get("title_en") if e.get("title_en") != name else "")
+    if orig and len(orig) > 80: orig = orig[:78].rsplit(" ", 1)[0] + "…"
+    total = e.get("episode_total") or si.get("episode_total") or ix.get("episode_total")
+    ep_line = "🎬 الحلقة %s%s" % (e["episode"], (" / %s" % total) if total else "")
+    if e.get("season"): ep_line += " · " + str(e["season"])
+    plats = [p for p in (e.get("platform_links") or []) if p.get("url") and p.get("level") == "episode"]
+    if not plats:   # series pages are fine, bare home pages are not useful
+        plats = [p for p in (e.get("platform_links") or []) + (e.get("platforms") or []) if p.get("url") and urllib.parse.urlparse(p["url"]).path.strip("/")]
+    seen = set(); pl = []
+    for p in plats:
+        if p["name"] not in seen: seen.add(p["name"]); pl.append(p)
+    fmt = si.get("format") or e.get("format") or ""
+    is_cn = any(p["name"] in CN_PLAT for p in pl) or si.get("country") == "CN"
+    kind = "دونغهوا (%s)" % fmt if is_cn and fmt else ("دونغهوا" if is_cn else fmt)
+    lines = ["<b>%s</b>" % esc(name)] + (["<i>%s</i>" % esc(orig)] if orig else []) + ["", esc(ep_line), "🕒 " + esc(fmt_time(e["air_time_utc"]))]
+    studios = ", ".join((si.get("studios") or [])[:2])
+    if kind or studios: lines.append("📺 " + esc(" · ".join(x for x in (kind, studios) if x)))
+    g = [GENRES_AR.get(x, x) for x in (si.get("genres") or []) if x.lower() != "hentai"][:4]
+    if g: lines.append("🏷 " + esc("، ".join(g)))
+    sc = []
+    if si.get("score_anilist"): sc.append("AniList %s%%" % si["score_anilist"])
+    if si.get("score_mal"): sc.append("MAL %s" % si["score_mal"])
+    if sc: lines.append("⭐ " + esc(" · ".join(sc)))
+    st = STATUS_AR.get(si.get("status") or ix.get("status") or "")
+    nxt = ""
+    if ix.get("next_episode") and ix.get("next_air_time_utc") and isinstance(ix["next_episode"], int) and ix["next_episode"] > e["episode"]:
+        nxt = "الحلقة %s: %s" % (ix["next_episode"], short_date(ix["next_air_time_utc"]))
+    if st or nxt: lines.append("📅 " + esc(" · ".join(x for x in (st, ("القادمة " + nxt) if nxt else "") if x)))
+    if pl: lines.append("▶️ " + esc("، ".join(p["name"] for p in pl[:4])))
+    tags = " ".join(dict.fromkeys(x for x in (hashtag(name), hashtag(e.get("title_en") or e.get("title") or "")) if x))
+    lines += ["", esc(tags)]
+    cap = ("🧪 <b>رسالة تجريبية — ستُحذف</b>\n" if test else "") + "\n".join(lines)
+    if len(cap) > 1020: cap = cap[:1000].rsplit("\n", 1)[0]
+    # buttons: row1 platforms, row2 databases, row3 AniList/MAL/site page
+    r1 = [{"text": "▶️ " + p["name"], "url": p["url"]} for p in pl[:3]]
+    r2 = [{"text": n, "url": (e.get(k) or {}).get("url")} for k, n in (("anidb", "AniDB"), ("tvdb", "TVDB"), ("tmdb", "TMDB")) if (e.get(k) or {}).get("url")]
+    r3 = [{"text": "AniList", "url": "https://anilist.co/anime/%s" % aid}]
+    if e.get("mal_id"): r3.append({"text": "MAL", "url": "https://myanimelist.net/anime/%s" % e["mal_id"]})
+    r3.append({"text": "📄 صفحة العمل", "url": SITE + "#/anime/" + aid})
+    rows = [r for r in (r1, r2, r3) if r]
+    ecchi = any(str(x).lower() == "ecchi" for x in si.get("genres") or [])
+    cover = None if ecchi else ((si.get("cover_url") or ix.get("cover_url") or "").replace("/cover/medium/", "/cover/large/") or None)
     return cover, cap, {"inline_keyboard": rows}
 
 def send(chat, cover, cap, kb):
@@ -106,18 +142,15 @@ def main():
         if k not in S["posted"]: q[k] = e
     todo = sorted(q.values(), key=lambda e: (e["air_time_utc"], e["anilist_id"], e["episode"]))
     def prep(e, test=False):
-        aid = str(e["anilist_id"]); si = dict(e.get("series_info") or {})
-        if not si.get("cover_url") and (idx.get(aid) or {}).get("cover_url"): si["cover_url"] = idx[aid]["cover_url"]
-        rec = {"anilist_id": e["anilist_id"], "episode": e["episode"], "title": e.get("title") or e.get("title_en") or "", "title_en": e.get("title_en"),
-               "title_ar": e.get("title_ar") or si.get("title_ar"), "air_time_utc": e["air_time_utc"], "platform": [], "genres": si.get("genres") or []}
-        ctx = {"series": {aid: si}, "pub": {}, "index": idx,
-               "links": {"%s:%s" % (aid, e["episode"]): {"platforms": [p for p in e.get("platform_links") or [] if p.get("url")]}}}
-        return build(rec, ctx, test=test)
+        return build(e, idx, test=test)
     H_p = os.path.join(HERE, "state/health.json"); H = load(H_p, {})
     if a.test_one:
         e = todo[-1] if todo else sorted(site, key=lambda x: x.get("air_time_utc", ""))[-1]
+        pick = os.environ.get("TG_TEST_PICK")
+        if pick: e = [x for x in site if x.get("id") == pick][0]
         cover, cap, kb = prep(e, test=True); r = send(chat, cover, cap, kb)
-        print("test send ok=%s desc=%s" % (r.get("ok"), r.get("description"))); print(cap)
+        print("test send ok=%s desc=%s photo=%s" % (r.get("ok"), r.get("description"), bool((r.get("result") or {}).get("photo"))))
+        print(cap); print(json.dumps(kb, ensure_ascii=False, indent=0)); print("cover:", cover)
         if r.get("ok"):
             time.sleep(int(os.environ.get("TG_TEST_HOLD", "20"))); print("deleted:", api("deleteMessage", {"chat_id": chat, "message_id": r["result"]["message_id"]}).get("ok"))
         return
@@ -126,7 +159,7 @@ def main():
     for e in todo[:maxn]:
         if time.time() > budget: break
         cover, cap, kb = prep(e)
-        if a.dry_run: print("----", "photo:" if cover else "text-only", cover); print(cap); continue
+        if a.dry_run: print("----", "photo:" if cover else "text-only", cover, len(cap)); print(cap); print(json.dumps(kb, ensure_ascii=False)); continue
         r = send(chat, cover, cap, kb)
         if not r.get("ok"):
             err = r.get("description"); print("telegram: send failed:", err)
