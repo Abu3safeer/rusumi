@@ -278,7 +278,7 @@ def main():
         st = dst.get(k) or {}
         if st.get("episode") == ep and st.get("baseline_only"):
             st["checked_utc"] = now.strftime("%Y-%m-%dT%H:%M:%SZ"); continue
-        if st.get("episode") == ep and st.get("air_utc"):
+        if st.get("episode") == ep and st.get("air_utc") and st["air_utc"] <= now.strftime("%Y-%m-%dT%H:%M:%SZ"):
             air = datetime.fromisoformat(st["air_utc"].replace("Z", "+00:00"))
         else:
             air = None; how = None
@@ -290,11 +290,16 @@ def main():
                 prev_air = datetime.fromisoformat(st["air_utc"].replace("Z", "+00:00")) if st.get("air_utc") else None
                 if not prev_air or cand > prev_air: air = cand; how = "known slot"
             if not air:
+                al_rec = recs.get("%s:%s" % (aid, ep))
+                if al_rec and "anilist" in (al_rec.get("sources_agreed") or []) and al_rec["air_time_utc"] <= now.strftime("%Y-%m-%dT%H:%M:%SZ"):
+                    air = datetime.fromisoformat(al_rec["air_time_utc"].replace("Z", "+00:00")); how = "AniList schedule"
+            if not air:
                 cands = []
                 for o in allobs:
                     if (o.get("anilist_id") or (o.get("ids") or {}).get("anilist")) == aid and o.get("ep") == ep and o.get("air"):
                         t = o["air"].astimezone(UTC)
                         if t.astimezone(timezone(timedelta(hours=9))).strftime("%H:%M") == "00:00": continue  # date-only (e.g. Simkl)
+                        if t > now + timedelta(hours=1) or t < now - timedelta(days=8): continue  # implausible for a just-listed episode
                         cands.append((0 if o["source"] == "animeschedule" else 1, t, o["source"]))
                 if cands: _, air, how = min(cands); how = "time from " + how
             if not air and st:   # a NEW episode appeared since the last run (runs every 30 min) -> first seen
@@ -311,6 +316,9 @@ def main():
         for rk, r in recs.items():
             if r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and not r.get("is_rerun") and r.get("release_status", "").startswith("held") and r["episode"] > ep:
                 r["release_status"] = "not_released_delayed"; r["notes"] += "; official platform latest = %d" % ep
+        for rk in [rk for rk, r in recs.items() if r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and r["episode"] < ep
+                   and r.get("air_time_utc", "") > now.strftime("%Y-%m-%dT%H:%M:%SZ") and not r.get("is_rerun")]:
+            del recs[rk]   # AniList schedules a number the platform already passed -> its numbering is off
         if air < keep_from: continue
         key = "%s:%s" % (aid, ep)
         agree = ["platform:" + o["platform"] for o in obs_ if o["episode"] - off == ep]

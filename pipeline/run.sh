@@ -35,6 +35,8 @@ if [ "$(step publish)" = True ]; then
     gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null 2>&1 || true
   else (cd "$P/publisher" && run publish python3 publish.py --build-only); fi
 fi
+# Telegram channel: live mode only (telegram.py itself refuses to send in shadow mode)
+[ "$MODE" = live ] && run telegram python3 "$P/telegram.py"
 python3 - "$P" "$MODE" "$T0" <<'PY'
 import json,os,sys,time,glob
 P,mode,t0=sys.argv[1],sys.argv[2],int(sys.argv[3]); hp=os.path.join(P,"state","health.json")

@@ -5,12 +5,50 @@
  "keep_days_back": 7,
  "min_sources_released": 2,
  "donghua_require_platform": true,
- "sources": {"livechart": true, "syoboi": true, "crunchyroll": true, "simkl": true, "tvmaze": true,
-             "animeschedule": true, "bangumi": true, "hikka": true, "shikimori": true, "youtube": true,
-             "jikan": true, "kitsu": true},
- "discovery": {"anilist_seasons": true, "jikan_seasons": true, "kitsu_seasons": true},
- "gap_backoff_hours": [1, 3, 12, 24, 24, 24, 48, 72],
+ "sources": {
+  "livechart": true,
+  "syoboi": true,
+  "crunchyroll": true,
+  "simkl": true,
+  "tvmaze": true,
+  "animeschedule": true,
+  "bangumi": true,
+  "hikka": true,
+  "shikimori": true,
+  "youtube": true,
+  "jikan": true,
+  "kitsu": true
+ },
+ "discovery": {
+  "anilist_seasons": true,
+  "jikan_seasons": true,
+  "kitsu_seasons": true
+ },
+ "gap_backoff_hours": [
+  1,
+  3,
+  12,
+  24,
+  24,
+  24,
+  48,
+  72
+ ],
  "gap_give_up_days": 30,
  "finished_stop_after_days": 14,
- "steps": {"tracker": true, "match": true, "links": true, "enrich": true, "publish": true}
+ "steps": {
+  "tracker": true,
+  "match": true,
+  "links": true,
+  "enrich": true,
+  "publish": true
+ },
+ "telegram": {
+  "enabled": true,
+  "chat_id": "@rusumi_channel",
+  "chat_id_numeric": -1006027459814,
+  "site_url": "https://abu3safeer.github.io/rusumi/",
+  "max_posts_per_run": 15,
+  "seconds_between_posts": 4
+ }
 }
