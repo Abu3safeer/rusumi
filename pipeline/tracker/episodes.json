@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T19:55+03:00",
+ "generated_at_riyadh": "2026-12-08T20:25+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 51
   },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 51
+  },
   "simkl": {
    "ok": true,
    "observations": 629
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50
   },
   "livechart": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 464
+   "observations": 462
   },
   "bangumi": {
    "ok": true,
@@ -3765,7 +3765,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -3773,11 +3772,9 @@
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)"
-    ]
+    "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
@@ -3849,7 +3846,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -3862,12 +3858,11 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 10: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 9 بينما القنوات (Abemaアニメ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze, youtube) تعرض الحلقة 10",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 10: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 9 بينما القنوات (Abemaアニメ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 10",
      "Bangumi يعرض الحلقة [9] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
@@ -4005,7 +4000,7 @@
     "Crunchyroll",
     "iQ"
    ],
-   "jp_tv_stations": "BS11イレブン",
+   "jp_tv_stations": "TOKYO MX",
    "type": "TV",
    "country": "JP",
    "genres": [
@@ -5307,6 +5302,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "syoboi",
@@ -5316,11 +5312,13 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 9 = الترقيم التراكمي 22",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 16)",
+     "crunchyroll: ترقيم تراكمي: 22 = الحلقة 9 داخل الموسم",
      "syoboi: ترقيم تراكمي: 22 = الحلقة 9 داخل الموسم",
      "tvmaze: ترقيم تراكمي: 22 = الحلقة 9 داخل الموسم"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T14:15:49Z"
   },
@@ -5490,6 +5488,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -5501,7 +5500,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T15:12:26Z"
   },
@@ -9637,5 +9636,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T16:55:46Z"
+ "last_checked_utc": "2026-12-08T17:25:50Z"
 }
