@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T18:46+03:00",
+ "generated_at_riyadh": "2026-12-08T19:16+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 53
+   "observations": 52
   },
   "simkl": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 45
+   "observations": 44
   },
   "tvmaze": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 169,
-   "with_ar": 144
+   "shows": 170,
+   "with_ar": 145
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -5492,7 +5492,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze",
@@ -5502,7 +5501,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T15:12:26Z"
   },
@@ -5704,6 +5703,42 @@
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "BanG Dream! Ave Mujica",
+   "title_en": "Ave Mujica - The Die is Cast -",
+   "title_ar": "بانج دريم",
+   "anilist_id": 169295,
+   "anidb_id": null,
+   "mal_id": 56653,
+   "episode": 10,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-08T17:05:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube",
+    "Twitter",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "日本テレビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Music",
+    "Psychological"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Chibi Godzilla no Gyakushuu Season 4",
@@ -9527,5 +9562,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T15:46:00Z"
+ "last_checked_utc": "2026-12-08T16:16:05Z"
 }
