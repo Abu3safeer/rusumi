@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T12:06+03:00",
+ "generated_at_riyadh": "2026-12-08T12:21+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
@@ -27,10 +27,6 @@
    "ok": true,
    "observations": 135
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 459
-  },
   "hikka": {
    "ok": true,
    "observations": 645
@@ -38,6 +34,10 @@
   "youtube": {
    "ok": true,
    "observations": 198
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 460
   },
   "bangumi": {
    "ok": true,
@@ -52,6 +52,11 @@
    "shows": 24,
    "new_records": 10,
    "errors": 0
+  },
+  "arabic_titles": {
+   "ok": true,
+   "shows": 164,
+   "with_ar": 50
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -103,7 +108,8 @@
    "verification_level": 2,
    "platform_episode": 22,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/a4103apb41a.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 22"
+   "notes": "auto: official platform list (Tencent Video) latest = 22",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Zhe Tian",
@@ -148,7 +154,8 @@
    "verification_level": 2,
    "platform_episode": 192,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200n53vkqc/k4103j2wi2p.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 192"
+   "notes": "auto: official platform list (Tencent Video) latest = 192",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Da Xia Shou Mu Ren",
@@ -191,7 +198,8 @@
    "verification_level": 2,
    "platform_episode": 22,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/p41021vp59i.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 22"
+   "notes": "auto: official platform list (Tencent Video) latest = 22",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Zhu Xian Final",
@@ -234,12 +242,13 @@
    "verification_level": 2,
    "platform_episode": 18,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200w9z1axf/u4103v0a80g.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 18"
+   "notes": "auto: official platform list (Tencent Video) latest = 18",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Douluo Dalu 2: Jueshi Tangmen",
    "title_en": "Soul Land 2: The Peerless Tang Clan",
-   "title_ar": null,
+   "title_ar": "دولو داليو 2",
    "anilist_id": 137683,
    "anidb_id": null,
    "mal_id": 51836,
@@ -281,12 +290,13 @@
    "verification_level": 2,
    "platform_episode": 182,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200xf3rir6/z4103mwdur6.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 182"
+   "notes": "auto: official platform list (Tencent Video) latest = 182",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Shuiro no Kamen",
    "title_en": "The Vermilion Mask",
-   "title_ar": null,
+   "title_ar": "القناع القرمزي",
    "anilist_id": 195571,
    "anidb_id": null,
    "mal_id": 61999,
@@ -326,12 +336,13 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Meitantei Conan",
    "title_en": "Detective Conan",
-   "title_ar": null,
+   "title_ar": "المحقق كونان",
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
@@ -377,7 +388,8 @@
     ]
    },
    "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Norimono Man: Mobile Land no Car-kun",
@@ -452,7 +464,8 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Huo Wang",
@@ -507,12 +520,13 @@
    "notes": "auto: official platform list (Tencent Video) latest = 3",
    "release_status": "released",
    "platform_episode": 3,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/t4103om55ab.html"
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/t4103om55ab.html",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Kidou Senshi Gundam Unicorn RE: 0096",
    "title_en": "MOBILE SUIT GUNDAM UNICORN RE:0096",
-   "title_ar": null,
+   "title_ar": "كاندام يونيكورن آر إي 0096",
    "anilist_id": 21658,
    "anidb_id": null,
    "mal_id": 32792,
@@ -547,7 +561,7 @@
   {
    "title": "Kidou Senshi Gundam SEED DESTINY",
    "title_en": "Mobile Suit Gundam Seed Destiny",
-   "title_ar": null,
+   "title_ar": "البدلة المتنقلة جاندام سيد ديستني",
    "anilist_id": 94,
    "anidb_id": null,
    "mal_id": 94,
@@ -622,7 +636,8 @@
     "notes": []
    },
    "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
@@ -675,7 +690,8 @@
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Grow Up Show: Himawari no Circus-dan",
@@ -754,18 +770,19 @@
    ],
    "cross_check": {
     "notes": [
-     "syoboi: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
+     "syoboi: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 22: TOKYO MX؛ الحلقة 23: Abemaアニメ)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Black Clover 2nd Season",
    "title_en": "Black Clover Season 2",
-   "title_ar": null,
+   "title_ar": "بلاك كلوفر (الموسم 2)",
    "anilist_id": 195604,
    "anidb_id": null,
    "mal_id": 61967,
@@ -810,7 +827,8 @@
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "#Zombie Sagashitemasu",
@@ -856,7 +874,8 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Vertex Force",
@@ -899,7 +918,8 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Kidou Senshi V Gundam",
@@ -1012,7 +1032,8 @@
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
@@ -1061,7 +1082,8 @@
     ]
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Seitokai ni mo Ana wa Aru!",
@@ -1110,12 +1132,13 @@
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Mahou no Princess Minky Momo",
    "title_en": "Fairy Princess Minky Momo",
-   "title_ar": null,
+   "title_ar": "مغامرات حنين",
    "anilist_id": 518,
    "anidb_id": null,
    "mal_id": 518,
@@ -1147,7 +1170,7 @@
   {
    "title": "Ranma 1/2 (2024) 3rd Season",
    "title_en": "Ranma1/2 (2024) Season 3",
-   "title_ar": null,
+   "title_ar": "رانما 1/2 (الموسم 3)",
    "anilist_id": 209872,
    "anidb_id": null,
    "mal_id": 63801,
@@ -1190,7 +1213,8 @@
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Kimi ga Shinu made Koi wo Shitai",
@@ -1270,12 +1294,13 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Lupin III: PART 5",
    "title_en": "Lupin the 3rd Part V",
-   "title_ar": null,
+   "title_ar": "لوبين الثالث",
    "anilist_id": 100957,
    "anidb_id": null,
    "mal_id": 35857,
@@ -1383,7 +1408,7 @@
   {
    "title": "Anne Shirley",
    "title_en": "Anne Shirley",
-   "title_ar": null,
+   "title_ar": "آن شيرلي",
    "anilist_id": 184639,
    "anidb_id": null,
    "mal_id": 60334,
@@ -1460,7 +1485,8 @@
     ]
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Yuruyuru Zukan",
@@ -1495,7 +1521,8 @@
     "notes": []
    },
    "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Tanuki to Kitsune (TV)",
@@ -1534,7 +1561,8 @@
     "notes": []
    },
    "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, livechart)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Koupen-chan",
@@ -1575,12 +1603,13 @@
     "notes": []
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
    "title_en": null,
-   "title_ar": null,
+   "title_ar": "شينكانسن هينكي روبو شينكاليون",
    "anilist_id": 100620,
    "anidb_id": null,
    "mal_id": 36531,
@@ -1614,7 +1643,7 @@
   {
    "title": "Meitantei Precure!",
    "title_en": "Star Detective Precure!",
-   "title_ar": null,
+   "title_ar": "ميتانتي بريكيور",
    "anilist_id": 202957,
    "anidb_id": null,
    "mal_id": 63042,
@@ -1653,7 +1682,8 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Glass no Kamen",
@@ -1721,12 +1751,13 @@
     "notes": []
    },
    "notes": "auto: 5 sources agree (anilist, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Kimetsu no Yaiba: Yuukaku-hen",
    "title_en": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
-   "title_ar": null,
+   "title_ar": "قاتل الشياطين",
    "anilist_id": 142329,
    "anidb_id": null,
    "mal_id": 47778,
@@ -1799,7 +1830,8 @@
     "notes": []
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Pop Pap Polters",
@@ -1882,7 +1914,7 @@
   {
    "title": "PUI PUI Molcar: DRIVING SCHOOL",
    "title_en": "Pui Pui Molcar Driving School",
-   "title_ar": null,
+   "title_ar": "بوي بوي مولكار",
    "anilist_id": 150188,
    "anidb_id": null,
    "mal_id": 51986,
@@ -1998,7 +2030,8 @@
    "notes": "auto: official platform list (Tencent Video) latest = 4",
    "release_status": "released",
    "platform_episode": 4,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006ukshj8/g4103j6kfy1.html"
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006ukshj8/g4103j6kfy1.html",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Guangyin Zhi Wai 2",
@@ -2048,7 +2081,7 @@
   {
    "title": "Ao no Hako Season 2",
    "title_en": "Blue Box Season 2",
-   "title_ar": null,
+   "title_ar": "الصندوق الأزرق (الموسم 2)",
    "anilist_id": 189123,
    "anidb_id": null,
    "mal_id": 61323,
@@ -2092,12 +2125,13 @@
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Aoashi 2nd Season",
    "title_en": "Aoashi Season 2",
-   "title_ar": null,
+   "title_ar": "أواشي",
    "anilist_id": 191788,
    "anidb_id": null,
    "mal_id": 61603,
@@ -2138,7 +2172,8 @@
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
@@ -2188,12 +2223,13 @@
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Diamond no Ace act II: Second Season Part 2",
    "title_en": "Ace of the Diamond act II -Second Season-",
-   "title_ar": null,
+   "title_ar": "دايا نو إيس",
    "anilist_id": 213658,
    "anidb_id": null,
    "mal_id": 64505,
@@ -2230,7 +2266,8 @@
     ]
    },
    "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Holo no Graffiti",
@@ -2269,12 +2306,13 @@
     "notes": []
    },
    "notes": "auto: 2 sources agree (anilist, animeschedule)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Sazae-san",
    "title_en": null,
-   "title_ar": null,
+   "title_ar": "سازاي سان",
    "anilist_id": 2406,
    "anidb_id": null,
    "mal_id": 2406,
@@ -2379,7 +2417,8 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
@@ -2426,7 +2465,8 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Oji-san wa Kawaii Mono ga Osuki.",
@@ -2471,7 +2511,8 @@
     "notes": []
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Mahou no Shimai LuluttoLilly Part 2",
@@ -2519,7 +2560,8 @@
     ]
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "TANK CHAIR: Sensha Isu",
@@ -2565,12 +2607,13 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Dragon Ball Super: Beerus",
    "title_en": "Dragon Ball Super: Beerus",
-   "title_ar": null,
+   "title_ar": "دراغون بول سوبر: بيروس",
    "anilist_id": 206814,
    "anidb_id": null,
    "mal_id": 63367,
@@ -2612,12 +2655,13 @@
     "notes": []
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen",
    "title_en": "MASHLE: MAGIC AND MUSCLES Season 2",
-   "title_ar": null,
+   "title_ar": "ماشل",
    "anilist_id": 166610,
    "anidb_id": null,
    "mal_id": 55813,
@@ -2654,7 +2698,7 @@
   {
    "title": "BAKI-DOU",
    "title_en": "BAKI-DOU: The Invincible Samurai",
-   "title_ar": null,
+   "title_ar": "باكي دو: الساموراي الذي لا يُقهر",
    "anilist_id": 176509,
    "anidb_id": null,
    "mal_id": 58573,
@@ -2731,12 +2775,13 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
@@ -2783,7 +2828,8 @@
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
@@ -2831,12 +2877,13 @@
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Tempal: Item no Chikara",
    "title_en": "Overgeared",
-   "title_ar": null,
+   "title_ar": "تمبال: قوة الأدوات",
    "anilist_id": 212888,
    "anidb_id": null,
    "mal_id": 64340,
@@ -2877,12 +2924,13 @@
     "notes": []
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Hotel Inhumans 2nd Season",
    "title_en": "HOTEL INHUMANS Season 2",
-   "title_ar": null,
+   "title_ar": "فندق اللاإنسانيين",
    "anilist_id": 199426,
    "anidb_id": null,
    "mal_id": 62590,
@@ -2921,17 +2969,18 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
    "title_en": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
-   "title_ar": null,
+   "title_ar": "حصلت على مهارة غش في عالم آخر، وأصبحت لا مثيل لي في العالم الحقيقي أيضًا.",
    "anilist_id": 153845,
    "anidb_id": null,
    "mal_id": 52830,
@@ -3010,7 +3059,8 @@
     "notes": []
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Kanojo no Tomodachi",
@@ -3054,7 +3104,8 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Kanojo no Tomodachi Mini Anime Gekijou",
@@ -3094,7 +3145,8 @@
     "notes": []
    },
    "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Dark Summoner to Dekiteiru",
@@ -3139,12 +3191,13 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "SLAM DUNK",
    "title_en": "Slam Dunk",
-   "title_ar": null,
+   "title_ar": "سلام دانك",
    "anilist_id": 170,
    "anidb_id": null,
    "mal_id": 170,
@@ -3255,12 +3308,13 @@
     "notes": []
    },
    "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Yami Shibai 15",
    "title_en": "Theatre of Darkness: Yamishibai 15",
-   "title_ar": null,
+   "title_ar": "ياميشيباي: قصص الأشباح اليابانية",
    "anilist_id": 194088,
    "anidb_id": null,
    "mal_id": 61793,
@@ -3295,7 +3349,7 @@
   {
    "title": "NG Kishi Ramune & 40",
    "title_en": "NG Knight Lamune & 40",
-   "title_ar": null,
+   "title_ar": "اللعبة الكبرى",
    "anilist_id": 2084,
    "anidb_id": null,
    "mal_id": 2084,
@@ -3399,12 +3453,13 @@
    "verification_level": 2,
    "platform_episode": 573,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200azkttu2/k41031xyztx.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 573"
+   "notes": "auto: official platform list (Tencent Video) latest = 573",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Xian Ni",
    "title_en": "Renegade Immortal",
-   "title_ar": null,
+   "title_ar": "شيان ني",
    "anilist_id": 137653,
    "anidb_id": 18237,
    "mal_id": 55809,
@@ -3452,7 +3507,8 @@
    "notes": "auto: official platform list (Tencent Video) latest = 170",
    "release_status": "released",
    "platform_episode": 170,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200aaogpgh/q41039xk3gs.html"
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200aaogpgh/q41039xk3gs.html",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Yi Zhan Cangqiong",
@@ -3495,7 +3551,8 @@
    "verification_level": 2,
    "platform_episode": 21,
    "platform_episode_url": "https://v.youku.com/v_show/id_XNjU0MDk4OTE1Mg==.html",
-   "notes": "auto: official platform list (Youku) latest = 21"
+   "notes": "auto: official platform list (Youku) latest = 21",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Yuusanchi! from Yuuhachi",
@@ -3537,12 +3594,13 @@
     "notes": []
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Maomao no Hitorigoto 3rd Season",
    "title_en": null,
-   "title_ar": null,
+   "title_ar": "مذكرات الصيدلانية",
    "anilist_id": 218532,
    "anidb_id": null,
    "mal_id": 65119,
@@ -3576,7 +3634,8 @@
     ]
    },
    "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Hotaru no Yomeiri: Choitashi",
@@ -3613,12 +3672,13 @@
     "notes": []
    },
    "notes": "auto: 2 sources agree (anilist, livechart)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "UFO Robo Grendizer",
    "title_en": "UFO Robo Grendizer",
-   "title_ar": null,
+   "title_ar": "مغامرات الفضاء - جريندايزر",
    "anilist_id": 1985,
    "anidb_id": null,
    "mal_id": 1985,
@@ -3646,7 +3706,7 @@
   {
    "title": "Mahou no Princess Minky Momo",
    "title_en": "Fairy Princess Minky Momo",
-   "title_ar": null,
+   "title_ar": "مغامرات حنين",
    "anilist_id": 518,
    "anidb_id": null,
    "mal_id": 518,
@@ -3709,7 +3769,7 @@
   {
    "title": "Basilisk: Kouga Ninpouchou",
    "title_en": "Basilisk",
-   "title_ar": null,
+   "title_ar": "باسيليسك",
    "anilist_id": 67,
    "anidb_id": null,
    "mal_id": 67,
@@ -3786,7 +3846,8 @@
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Dokonjou Gaeru",
@@ -3875,7 +3936,8 @@
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "PSYЯEN",
@@ -3925,7 +3987,8 @@
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Dogul Wang",
@@ -4065,7 +4128,7 @@
   {
    "title": "One Punch Man 3",
    "title_en": "One-Punch Man Season 3",
-   "title_ar": null,
+   "title_ar": "ون بنش مان 3",
    "anilist_id": 153800,
    "anidb_id": null,
    "mal_id": 52807,
@@ -4103,7 +4166,7 @@
   {
    "title": "Captain Tsubasa (2018)",
    "title_en": "Captain Tsubasa (2018)",
-   "title_ar": null,
+   "title_ar": "كابتن ماجد",
    "anilist_id": 100745,
    "anidb_id": null,
    "mal_id": 36934,
@@ -4179,7 +4242,8 @@
     "notes": []
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released"
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai 2",
@@ -4218,7 +4282,7 @@
   {
    "title": "Hotel Inhumans",
    "title_en": "HOTEL INHUMANS",
-   "title_ar": null,
+   "title_ar": "فندق اللاإنسانيين",
    "anilist_id": 184034,
    "anidb_id": null,
    "mal_id": 60260,
@@ -4433,7 +4497,8 @@
    "verification_level": 2,
    "platform_episode": 716,
    "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/b41030kd77d.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 716"
+   "notes": "auto: official platform list (Tencent Video) latest = 716",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "夜桜さんちの大作戦",
@@ -4503,12 +4568,13 @@
    "verification_level": 2,
    "platform_episode": 401,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc002006n62s11/i4103xzz0i5.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 401"
+   "notes": "auto: official platform list (Tencent Video) latest = 401",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "デュラララ!!×2 承",
    "title_en": "Durarara!!x2 Shou",
-   "title_ar": null,
+   "title_ar": "دورارارا !!",
    "anilist_id": 20652,
    "anidb_id": null,
    "mal_id": null,
@@ -4625,7 +4691,8 @@
    "verification_level": 2,
    "platform_episode": 507,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/p4103crmq65.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 507 (offset 274)"
+   "notes": "auto: official platform list (Tencent Video) latest = 507 (offset 274)",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Jueshi Zhan Hun 2",
@@ -4754,7 +4821,7 @@
   {
    "title": "SPY×FAMILY",
    "title_en": "SPY x FAMILY",
-   "title_ar": null,
+   "title_ar": "عائلة × جاسوس",
    "anilist_id": 140960,
    "anidb_id": 16947,
    "mal_id": 50265,
@@ -4793,7 +4860,7 @@
   {
    "title": "ホテル・インヒューマンズ 第2期",
    "title_en": "HOTEL INHUMANS Season 2",
-   "title_ar": null,
+   "title_ar": "فندق اللاإنسانيين",
    "anilist_id": 199426,
    "anidb_id": 19621,
    "mal_id": 62590,
@@ -4826,7 +4893,7 @@
   {
    "title": "名探偵コナン",
    "title_en": "Detective Conan",
-   "title_ar": null,
+   "title_ar": "المحقق كونان",
    "anilist_id": 235,
    "anidb_id": 266,
    "mal_id": 235,
@@ -4957,7 +5024,7 @@
   {
    "title": "逆境無頼カイジ",
    "title_en": "Kaiji - Ultimate Survivor",
-   "title_ar": null,
+   "title_ar": "كايجي",
    "anilist_id": 3002,
    "anidb_id": 5427,
    "mal_id": 3002,
@@ -4999,7 +5066,7 @@
   {
    "title": "Digimon Adventure",
    "title_en": "Digimon: Digital Monsters",
-   "title_ar": null,
+   "title_ar": "أبطال الديجيتال",
    "anilist_id": 552,
    "anidb_id": null,
    "mal_id": 552,
@@ -5454,7 +5521,7 @@
   {
    "title": "Tantei wa Mou, Shindeiru. Season 2",
    "title_en": "The Detective Is Already Dead Season 2",
-   "title_ar": null,
+   "title_ar": "المحقق ميّت بالفعل (الموسم 2)",
    "anilist_id": 152677,
    "anidb_id": 17527,
    "mal_id": 52480,
@@ -5630,7 +5697,7 @@
   {
    "title": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
    "title_en": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
-   "title_ar": null,
+   "title_ar": "أمير التنس الجديد",
    "anilist_id": 199068,
    "anidb_id": 20348,
    "mal_id": 62534,
@@ -5665,7 +5732,7 @@
   {
    "title": "Tensei Shitara Ken Deshita 2nd Season",
    "title_en": "Reincarnated as a Sword Season 2",
-   "title_ar": null,
+   "title_ar": "تينسي شيتارا كين ديشيتا",
    "anilist_id": 159042,
    "anidb_id": 17789,
    "mal_id": 53913,
@@ -5870,7 +5937,7 @@
   {
    "title": "FX Senshi Kurumi-chan",
    "title_en": "FX Fighter Kurumi-chan",
-   "title_ar": null,
+   "title_ar": "المحاربة كُرومي-تشان في تداول العملات",
    "anilist_id": 206401,
    "anidb_id": 19847,
    "mal_id": 63337,
@@ -5904,7 +5971,7 @@
   {
    "title": "Girls und Panzer: Motto Love Love Sakusen desu!",
    "title_en": null,
-   "title_ar": null,
+   "title_ar": "فتيات ودبابات",
    "anilist_id": 188034,
    "anidb_id": 19220,
    "mal_id": 61227,
@@ -6270,7 +6337,7 @@
   {
    "title": "Pocket Monsters (2023)",
    "title_en": "Pokémon Horizons: The Series",
-   "title_ar": null,
+   "title_ar": "بوكيمون (2023)",
    "anilist_id": 158871,
    "anidb_id": 17777,
    "mal_id": 53876,
@@ -6336,7 +6403,7 @@
   {
    "title": "BEYBLADE X",
    "title_en": "BEYBLADE X",
-   "title_ar": null,
+   "title_ar": "بي بليد إكس",
    "anilist_id": 165159,
    "anidb_id": 18181,
    "mal_id": 56566,
@@ -6440,7 +6507,7 @@
   {
    "title": "Kusuriya no Hitorigoto 3rd Season",
    "title_en": "The Apothecary Diaries Season 3",
-   "title_ar": null,
+   "title_ar": "يوميات صيدلانية (الموسم 3)",
    "anilist_id": 195516,
    "anidb_id": 19444,
    "mal_id": 61987,
@@ -6475,7 +6542,7 @@
   {
    "title": "Tougen Anki: Nikko・Kegon no Taki-hen",
    "title_en": "TOUGEN ANKI: Nikko Kegon Falls Arc",
-   "title_ar": null,
+   "title_ar": "تُوغن أنكي",
    "anilist_id": 204650,
    "anidb_id": 19795,
    "mal_id": 63181,
@@ -6581,7 +6648,7 @@
   {
    "title": "Tokyo Revengers: Santen Sensou-hen",
    "title_en": "Tokyo Revengers: War of the Three Titans Arc",
-   "title_ar": null,
+   "title_ar": "طوكيو ريفينجرز: حرب الآلهة الثلاثة",
    "anilist_id": 178083,
    "anidb_id": 18693,
    "mal_id": 59088,
@@ -6818,7 +6885,7 @@
   {
    "title": "Douluo Dalu 2: Jueshi Tangmen",
    "title_en": "Soul Land 2: The Peerless Tang Clan",
-   "title_ar": null,
+   "title_ar": "دولو داليو 2",
    "anilist_id": 137683,
    "anidb_id": 18071,
    "mal_id": 51836,
@@ -6917,7 +6984,7 @@
   {
    "title": "Crayon Shin-chan",
    "title_en": "Shin Chan",
-   "title_ar": null,
+   "title_ar": "كرايون شينشان",
    "anilist_id": 966,
    "anidb_id": 708,
    "mal_id": 966,
@@ -6951,7 +7018,7 @@
   {
    "title": "Doraemon (2005)",
    "title_en": null,
-   "title_ar": null,
+   "title_ar": "دورايمون (2005)",
    "anilist_id": 8687,
    "anidb_id": 4635,
    "mal_id": 8687,
@@ -6988,7 +7055,7 @@
   {
    "title": "Shuiro no Kamen",
    "title_en": "The Vermilion Mask",
-   "title_ar": null,
+   "title_ar": "القناع القرمزي",
    "anilist_id": 195571,
    "anidb_id": 19448,
    "mal_id": 61999,
@@ -7023,7 +7090,7 @@
   {
    "title": "Meitantei Conan",
    "title_en": "Detective Conan",
-   "title_ar": null,
+   "title_ar": "المحقق كونان",
    "anilist_id": 235,
    "anidb_id": 266,
    "mal_id": 235,
@@ -7237,7 +7304,7 @@
   {
    "title": "Black Clover 2nd Season",
    "title_en": "Black Clover Season 2",
-   "title_ar": null,
+   "title_ar": "بلاك كلوفر (الموسم 2)",
    "anilist_id": 195604,
    "anidb_id": 19433,
    "mal_id": 61967,
@@ -7449,7 +7516,7 @@
   {
    "title": "Ranma 1/2 (2024) 3rd Season",
    "title_en": "Ranma1/2 (2024) Season 3",
-   "title_ar": null,
+   "title_ar": "رانما 1/2 (الموسم 3)",
    "anilist_id": 209872,
    "anidb_id": 19972,
    "mal_id": 63801,
@@ -7647,7 +7714,7 @@
   {
    "title": "Meitantei Precure!",
    "title_en": "Star Detective Precure!",
-   "title_ar": null,
+   "title_ar": "ميتانتي بريكيور",
    "anilist_id": 202957,
    "anidb_id": 19742,
    "mal_id": 63042,
@@ -7873,7 +7940,7 @@
   {
    "title": "Ao no Hako Season 2",
    "title_en": "Blue Box Season 2",
-   "title_ar": null,
+   "title_ar": "الصندوق الأزرق (الموسم 2)",
    "anilist_id": 189123,
    "anidb_id": 19249,
    "mal_id": 61323,
@@ -7909,7 +7976,7 @@
   {
    "title": "Aoashi 2nd Season",
    "title_en": "Aoashi Season 2",
-   "title_ar": null,
+   "title_ar": "أواشي",
    "anilist_id": 191788,
    "anidb_id": 19318,
    "mal_id": 61603,
@@ -7979,7 +8046,7 @@
   {
    "title": "Diamond no Ace act II: Second Season Part 2",
    "title_en": "Ace of the Diamond act II -Second Season-",
-   "title_ar": null,
+   "title_ar": "دايا نو إيس",
    "anilist_id": 213658,
    "anidb_id": 20143,
    "mal_id": 64505,
@@ -8043,7 +8110,7 @@
   {
    "title": "Sazae-san",
    "title_en": null,
-   "title_ar": null,
+   "title_ar": "سازاي سان",
    "anilist_id": 2406,
    "anidb_id": 1830,
    "mal_id": 2406,
@@ -8219,7 +8286,7 @@
   {
    "title": "Dragon Ball Super: Beerus",
    "title_en": "Dragon Ball Super: Beerus",
-   "title_ar": null,
+   "title_ar": "دراغون بول سوبر: بيروس",
    "anilist_id": 206814,
    "anidb_id": 19859,
    "mal_id": 63367,
@@ -8358,7 +8425,7 @@
   {
    "title": "Tempal: Item no Chikara",
    "title_en": "Overgeared",
-   "title_ar": null,
+   "title_ar": "تمبال: قوة الأدوات",
    "anilist_id": 212888,
    "anidb_id": 20077,
    "mal_id": 64340,
@@ -8395,7 +8462,7 @@
   {
    "title": "Hotel Inhumans 2nd Season",
    "title_en": "HOTEL INHUMANS Season 2",
-   "title_ar": null,
+   "title_ar": "فندق اللاإنسانيين",
    "anilist_id": 199426,
    "anidb_id": 19621,
    "mal_id": 62590,
@@ -8601,7 +8668,7 @@
   {
    "title": "Xian Ni",
    "title_en": "Renegade Immortal",
-   "title_ar": null,
+   "title_ar": "شيان ني",
    "anilist_id": 137653,
    "anidb_id": null,
    "mal_id": 55809,
@@ -8669,7 +8736,7 @@
   {
    "title": "Maomao no Hitorigoto 3rd Season",
    "title_en": null,
-   "title_ar": null,
+   "title_ar": "مذكرات الصيدلانية",
    "anilist_id": 218532,
    "anidb_id": null,
    "mal_id": 65119,
@@ -8876,5 +8943,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T09:06:32Z"
+ "last_checked_utc": "2026-12-08T09:21:33Z"
 }

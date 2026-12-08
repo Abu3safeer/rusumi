@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 252,
+  "secs": 216,
   "episodes": 236,
   "held": 5,
   "watchlist": 299,
@@ -30,10 +30,6 @@
     "ok": true,
     "observations": 135
    },
-   "syoboi": {
-    "ok": true,
-    "observations": 459
-   },
    "hikka": {
     "ok": true,
     "observations": 645
@@ -41,6 +37,10 @@
    "youtube": {
     "ok": true,
     "observations": 198
+   },
+   "syoboi": {
+    "ok": true,
+    "observations": 460
    },
    "bangumi": {
     "ok": true,
@@ -55,18 +55,23 @@
     "shows": 24,
     "new_records": 10,
     "errors": 0
+   },
+   "arabic_titles": {
+    "ok": true,
+    "shows": 164,
+    "with_ar": 50
    }
   }
  },
- "tracker_run_utc": "2026-12-08T09:06:32Z",
- "run_at_utc": "2026-12-08T09:10:46Z",
+ "tracker_run_utc": "2026-12-08T09:21:33Z",
+ "run_at_utc": "2026-12-08T09:26:05Z",
  "mode": "shadow",
- "run_secs": 254,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48025980756",
+ "run_secs": 272,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48028538094",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 253
+   "secs": 217
   },
   "match": {
    "rc": 0,
@@ -78,11 +83,15 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "publish": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
+  },
+  "telegram": {
+   "rc": 0,
+   "secs": 54
   }
  },
  "ok": true,
@@ -100,5 +109,14 @@
    "links": 0,
    "enrich": 0
   }
+ },
+ "telegram": {
+  "run_utc": "2026-12-08T09:25:11Z",
+  "sent": 12,
+  "queue_left": 0,
+  "ok": true,
+  "error": null,
+  "posted_total": 12,
+  "chat": "@rusumi_channel"
  }
 }
