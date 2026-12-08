@@ -1,30 +1,30 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 261,
-  "episodes": 247,
+  "secs": 213,
+  "episodes": 248,
   "held": 5,
   "watchlist": 299,
   "sources": {
    "anilist": {
     "ok": true,
-    "observations": 56
-   },
-   "simkl": {
-    "ok": true,
-    "observations": 629
+    "observations": 53
    },
    "crunchyroll": {
     "ok": true,
     "observations": 50
    },
-   "animeschedule": {
+   "simkl": {
     "ok": true,
-    "observations": 506
+    "observations": 629
    },
    "livechart": {
     "ok": true,
     "observations": 122
+   },
+   "animeschedule": {
+    "ok": true,
+    "observations": 506
    },
    "shikimori": {
     "ok": true,
@@ -40,15 +40,15 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 471
+    "observations": 470
    },
    "bangumi": {
     "ok": true,
-    "observations": 50
+    "observations": 47
    },
    "tvmaze": {
     "ok": true,
-    "observations": 455
+    "observations": 456
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,31 +63,31 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-08T14:15:49Z",
- "run_at_utc": "2026-12-08T14:20:54Z",
+ "tracker_run_utc": "2026-12-08T14:46:01Z",
+ "run_at_utc": "2026-12-08T14:50:01Z",
  "mode": "live",
- "run_secs": 305,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48079312764",
+ "run_secs": 240,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48085250199",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 261
+   "secs": 214
   },
   "match": {
    "rc": 0,
-   "secs": 18
+   "secs": 11
   },
   "links": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "enrich": {
    "rc": 0,
-   "secs": 7
+   "secs": 0
   },
   "publish": {
    "rc": 0,
-   "secs": 9
+   "secs": 5
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -95,17 +95,17 @@
   },
   "telegram": {
    "rc": 0,
-   "secs": 9
+   "secs": 4
   }
  },
  "ok": true,
  "gaps": {
-  "episodes_with_gaps": 57,
+  "episodes_with_gaps": 58,
   "missing": {
-   "anidb_eid": 51,
+   "anidb_eid": 52,
    "tvdb": 11,
    "tmdb": 9,
-   "episode_link": 28,
+   "episode_link": 29,
    "cover": 2
   },
   "due": {
@@ -115,20 +115,20 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-08T14:20:46Z",
-  "sent": 2,
+  "run_utc": "2026-12-08T14:49:56Z",
+  "sent": 1,
   "queue_left": 0,
   "ok": true,
   "error": null,
-  "posted_total": 67,
+  "posted_total": 68,
   "reformatted": 0,
   "buttons_fixed": 0,
   "format_version": 2,
   "chat": "@rusumi_channel"
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-08T14:20:45Z",
-  "site_hash": "a2c4c4bddc50951b",
+  "checked_utc": "2026-12-08T14:49:56Z",
+  "site_hash": "e21b12fe945fc61c",
   "result": "throttled",
   "next_allowed_utc": "2026-12-08T14:58:47Z",
   "last_push_utc": "2026-12-08T11:58:47Z"

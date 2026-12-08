@@ -1,27 +1,27 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T17:15+03:00",
+ "generated_at_riyadh": "2026-12-08T17:46+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 56
-  },
-  "simkl": {
-   "ok": true,
-   "observations": 629
+   "observations": 53
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
+  "simkl": {
    "ok": true,
-   "observations": 506
+   "observations": 629
   },
   "livechart": {
    "ok": true,
    "observations": 122
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 506
   },
   "shikimori": {
    "ok": true,
@@ -37,15 +37,15 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 471
+   "observations": 470
   },
   "bangumi": {
    "ok": true,
-   "observations": 50
+   "observations": 47
   },
   "tvmaze": {
    "ok": true,
-   "observations": 455
+   "observations": 456
   },
   "donghua_platforms": {
    "ok": true,
@@ -2893,7 +2893,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "syoboi",
     "tvmaze",
@@ -2907,7 +2906,7 @@
      "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
@@ -5357,6 +5356,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -5368,7 +5368,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T14:15:49Z"
   },
@@ -5418,7 +5418,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-08T14:46:01Z"
   },
   {
    "title": "Future Card Buddyfight",
@@ -9385,7 +9387,44 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Gensou Suikoden",
+   "title_en": "Suikoden",
+   "title_ar": "سويكودن",
+   "anilist_id": 187316,
+   "anidb_id": null,
+   "mal_id": 61140,
+   "episode": 11,
+   "episode_total": 23,
+   "air_time_utc": "2026-12-15T14:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Official Site",
+    "YouTube",
+    "YouTube",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T14:15:49Z"
+ "last_checked_utc": "2026-12-08T14:46:01Z"
 }
