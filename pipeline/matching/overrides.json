@@ -1,0 +1,88 @@
+{
+  "about": "Manual corrections, applied LAST by match.py on every run (including --full), so they are never reverted. Key: anilist_id + episode (AniList numbering). Fields under anidb/tvdb/tmdb overwrite the computed ones.",
+  "overrides": [
+    {
+      "anilist_id": 209219,
+      "episode": 10,
+      "tvdb": {
+        "episode_id": 12020436,
+        "season_number": 1,
+        "episode_number": 10,
+        "episode_title": "So What's Wrong with a Noble Picking a Fight with Me?",
+        "episode_title_original": "貴族に喧嘩売られてるけど質問ある？",
+        "episode_url": "https://thetvdb.com/series/tengobu-anime/episodes/12020436",
+        "air_date": "2026-12-14",
+        "match_confidence": "high"
+      },
+      "note": "TVDB S1E10 (12020436). TVDB dates it 2026-12-14 because it follows the delayed TV broadcast; the episode released on platforms on 2026-12-07 is episode 10 (Crunchyroll, Ani-One, Bilibili, TMDB S1E10 agree). Previous automatic match S1E9 (12020435) was wrong."
+    },
+    {
+      "anilist_id": 217787,
+      "episode": 11,
+      "tmdb": {
+        "series_id": 315682,
+        "season_number": 1,
+        "episode_number": 10,
+        "episode_id": 7913513,
+        "episode_title": "Episode 10",
+        "episode_url": "https://www.themoviedb.org/tv/315682/season/1/episode/10",
+        "air_date": "2026-12-13",
+        "match_confidence": "medium"
+      },
+      "note": "TMDB S1E10. The official site (ppp-anime.jp) says the 2026-11-01 broadcast was cancelled and episode 5 aired 2026-11-08, but AniList's schedule counts a phantom episode on 2026-11-01, so AniList E11 = real episode 10 = TMDB S1E10 (dated 2026-12-13). Syoboi also counts 10."
+    },
+    {
+      "anilist_id": 185720,
+      "episode": 233,
+      "tvdb": {
+        "series_id": 403310,
+        "season_number": 1,
+        "episode_number": 507,
+        "episode_id": 12095012,
+        "episode_title": "第507集",
+        "episode_title_original": "第507集",
+        "episode_url": "https://thetvdb.com/series/403310-/episodes/12095012",
+        "air_date": "2026-12-08",
+        "match_confidence": "medium"
+      },
+      "tmdb": {
+        "series_id": 122612,
+        "season_number": 1,
+        "episode_number": 507,
+        "episode_id": 8167791,
+        "episode_title": "Episode 507",
+        "episode_url": "https://www.themoviedb.org/tv/122612/season/1/episode/507",
+        "air_date": "2026-12-08",
+        "match_confidence": "medium"
+      },
+      "note": "TVDB/TMDB keep 万界独尊 as one cumulative season: season-3 episode 233 = cumulative 507 (season 1 = 50 + season 2 = 224 episodes on AniList; 274 + 233 = 507). TVDB S1E507, TMDB S1E507 and AniDB episode 233 (eid 319536) are all dated 2026-12-08."
+    }
+  ],
+  "series_rules": [
+    {
+      "anilist_id": 213188,
+      "series": "Jueshi Zhan Hun 2 (绝世战魂 第2季)",
+      "use_reviewer_episode_number": true,
+      "tvdb": {
+        "series_id": 449165,
+        "season": 2,
+        "offset": 0
+      },
+      "tmdb": {
+        "tv_id": 252788,
+        "season": 2,
+        "offset": 0
+      },
+      "retire_missing": true,
+      "note": "this series is mapped by release date, not by episode number: the TVDB episode is the one dated on the row's air date (Asia/Riyadh, then UTC), and TMDB uses the same season/episode as that TVDB episode (TMDB has no dates for S2E41 onward). Neither the reviewer's number nor AniList's number is used to pick the TVDB/TMDB episode; the row keeps the reviewer's episode number as its key. The official episode number is pending the reviewer's check.",
+      "match_by": "air_date"
+    }
+  ],
+  "retired": [
+    {
+      "anilist_id": 213188,
+      "episode": 27,
+      "reason": "replaced by reviewer-corrected episode 41 (2026-12-08)"
+    }
+  ]
+}

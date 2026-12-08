@@ -1,0 +1,50 @@
+name: rusumi-pipeline
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: rusumi-pipeline
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet requests pillow
+      - name: Restore HTTP caches + GitHub mirrors
+        uses: actions/cache@v4
+        with:
+          path: |
+            pipeline/tracker/cache
+            pipeline/matching/cache
+            pipeline/enrichment/cache
+            ~/mirrors
+          key: rusumi-cache-${{ github.run_id }}
+          restore-keys: rusumi-cache-
+      - name: Run pipeline (no AI)
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          TVDB_API_KEY: ${{ secrets.TVDB_API_KEY }}
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          REPO_DIR: ${{ github.workspace }}
+        run: bash pipeline/run.sh
+      - name: Commit pipeline state
+        run: |
+          git config user.name rusumi-pipeline
+          git config user.email pipeline@users.noreply.github.com
+          git add -A pipeline
+          git diff --cached --quiet && exit 0
+          git commit -q -m "pipeline state $(date -u +%FT%TZ)"
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; sleep $((i*7)); done
+          exit 1
