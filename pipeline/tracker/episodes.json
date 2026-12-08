@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T23:56+03:00",
- "window_riyadh": "2026-12-01..2026-12-15",
+ "generated_at_riyadh": "2026-12-09T00:26+03:00",
+ "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 51
+   "observations": 52
   },
   "simkl": {
    "ok": true,
@@ -25,23 +25,23 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 135
+   "observations": 145
   },
   "syoboi": {
    "ok": true,
-   "observations": 437
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 641
+   "observations": 424
   },
   "youtube": {
    "ok": true,
-   "observations": 192
+   "observations": 207
   },
   "bangumi": {
    "ok": true,
    "observations": 43
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 640
   },
   "tvmaze": {
    "ok": true,
@@ -5485,7 +5485,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -5496,7 +5495,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T15:12:26Z"
   },
@@ -5767,13 +5766,19 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "hikka",
+    "livechart",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 4 sources agree (anilist, hikka, livechart, simkl)"
   },
   {
    "title": "mofusand",
@@ -9632,5 +9637,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T20:56:04Z"
+ "last_checked_utc": "2026-12-08T21:26:05Z"
 }
