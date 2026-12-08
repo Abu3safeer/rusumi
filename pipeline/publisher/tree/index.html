@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>رسومي — أحدث حلقات الأنمي بتوقيت الرياض</title>
+<meta name="description" content="رسومي: جدول أحدث حلقات الأنمي بتوقيت الرياض أو بتوقيتك، مع عدّاد تنازلي لكل حلقة، وروابط المنصات الرسمية وقواعد البيانات AniDB وTVDB وTMDB.">
+<meta name="theme-color" content="#0e1020">
+<meta name="robots" content="index,follow">
+<meta name="color-scheme" content="dark light">
+<link rel="canonical" id="canon" href="https://rusumi-30ebe3.gitlab.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="رسومي">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:title" content="رسومي — أحدث حلقات الأنمي بتوقيت الرياض">
+<meta property="og:description" content="جدول أحدث حلقات الأنمي بتوقيت الرياض أو بتوقيتك، مع عدّاد تنازلي لكل حلقة، وصفحة لكل عمل بكل حلقاته ومواعيدها، وروابط المنصات الرسمية وقواعد البيانات AniDB وTVDB وTMDB.">
+<meta property="og:url" content="https://rusumi-30ebe3.gitlab.io/">
+<meta property="og:image" content="https://rusumi-30ebe3.gitlab.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="رسومي — أحدث حلقات الأنمي">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="رسومي — أحدث حلقات الأنمي بتوقيت الرياض">
+<meta name="twitter:description" content="جدول أحدث حلقات الأنمي، عدّاد تنازلي لكل حلقة، وصفحة لكل عمل بكل حلقاته ومواعيدها.">
+<meta name="twitter:image" content="https://rusumi-30ebe3.gitlab.io/og.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("rusumi:theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div id="tz-banner" class="tzb" role="region" aria-label="المنطقة الزمنية" hidden>
+  <p id="tz-banner-t"></p>
+  <div><button type="button" id="tz-yes" class="btn pri">نعم، استخدم توقيتي</button> <button type="button" id="tz-no" class="btn">لا، أبقِ توقيت الرياض</button></div>
+</div>
+<header class="top">
+  <div class="wrap bar">
+    <a href="#/" class="logo" aria-label="رسومي — الرئيسية"><b>✿</b> رسومي</a>
+    <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
+      <a href="#/" data-n="home">اليوم</a><a href="#/week" data-n="week">الأسبوعي</a><a href="#/shows" data-n="shows">الأعمال</a><a href="#/favs" data-n="favs">المفضلة <i id="favn" hidden></i></a>
+    </nav>
+    <div class="tools">
+      <button type="button" id="tz-btn" class="btn clk" aria-haspopup="dialog" aria-expanded="false" title="تغيير المنطقة الزمنية"><span id="clock">--:--</span> <small id="tz-name"></small></button>
+      <button id="theme" class="btn ico" type="button" aria-label="تبديل الوضع الفاتح/الداكن">☾</button>
+    </div>
+    <div id="tz-pop" class="pop" role="dialog" aria-label="اختيار المنطقة الزمنية" hidden>
+      <input id="tz-q" type="search" placeholder="ابحث عن مدينة أو منطقة…" autocomplete="off">
+      <ul id="tz-list" class="tzl"></ul>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <h1 class="sr">رسومي — أحدث حلقات الأنمي</h1>
+  <section id="view" aria-live="polite" aria-busy="true"><p class="muted">جارٍ التحميل…</p></section>
+</main>
+<footer class="wrap foot">
+  <p>الموقع يعرض <b>معلومات الحلقات فقط</b> (العنوان، الرقم، الموعد) مع روابط المنصات الرسمية وقواعد البيانات. لا نستضيف ولا نربط أي بث مقرصن.</p>
+  <p id="credits">المصادر: AniList، AniDB، TMDB، TheTVDB</p>
+  <p class="small">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+  <p class="small">المواعيد قد تتغير حسب المنصة وبلد العرض. جميع الأوقات <span id="foot-tz">بتوقيت الرياض</span>. <span id="updated"></span></p>
+</footer>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

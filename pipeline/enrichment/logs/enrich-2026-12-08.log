@@ -1,0 +1,10 @@
+2026-12-08 08:26:51,451 WARNING skipping 6 input rows without anilist_id (cannot be keyed): [('Nichijou', '1-26'), ('無脳魔女 ブレインレス・ウィッチ', '1-15'), ('Hanakappa', 'غير معروف'), ('真夜中ハートチューン', '1-12'), ('Ikkyū-san', '274-277'), ("So What's Wrong with Getting Reborn as a Goblin?", '1-10')]
+2026-12-08 08:26:51,452 INFO run start scope=all items=220
+2026-12-08 08:26:57,957 INFO AniList: fetching 156 series
+2026-12-08 08:31:56,569 WARNING Jikan network error on /anime/2084: ConnectionError
+2026-12-08 08:32:24,583 WARNING Jikan network error on /anime/2084: ConnectionError
+2026-12-08 08:32:52,605 WARNING Jikan network error on /anime/2084: ConnectionError
+2026-12-08 08:32:52,606 ERROR Jikan unreachable (3 network failures) - skipping Jikan for this run
+2026-12-08 08:36:35,248 INFO external: tmdb/tvdb http calls=742, episodes with ext data=90
+2026-12-08 08:36:35,311 INFO hold 213188: upcoming schedule on hold (delayed); slots after episode 40 removed
+2026-12-08 08:36:35,377 INFO done: series=162 (changed 156) episodes=226 (changed 137) pending_translations=433 anilist ok/fail=112/0 jikan ok/fail=0/0 jikan_unreachable=True

@@ -1,0 +1,99 @@
+{
+ "tracker": {
+  "ok": true,
+  "secs": 368,
+  "episodes": 226,
+  "held": 7,
+  "watchlist": 299,
+  "sources": {
+   "discovery_anilist": {
+    "ok": true,
+    "shows": 299
+   },
+   "discovery_jikan": {
+    "ok": false,
+    "error": "<urlopen error [Errno 101] Network is unreachable>"
+   },
+   "discovery_kitsu": {
+    "ok": true,
+    "confirmed": 63
+   },
+   "anilist": {
+    "ok": true,
+    "observations": 58
+   },
+   "simkl": {
+    "ok": true,
+    "observations": 625
+   },
+   "crunchyroll": {
+    "ok": true,
+    "observations": 50
+   },
+   "livechart": {
+    "ok": true,
+    "observations": 122
+   },
+   "hikka": {
+    "ok": true,
+    "observations": 645
+   },
+   "shikimori": {
+    "ok": true,
+    "observations": 135
+   },
+   "syoboi": {
+    "ok": true,
+    "observations": 445
+   },
+   "youtube": {
+    "ok": true,
+    "observations": 198
+   },
+   "bangumi": {
+    "ok": true,
+    "observations": 53
+   },
+   "tvmaze": {
+    "ok": true,
+    "observations": 455
+   },
+   "animeschedule": {
+    "ok": true,
+    "observations": 506
+   }
+  }
+ },
+ "tracker_run_utc": "2026-12-08T08:19:58Z",
+ "run_at_utc": "2026-12-08T08:36:36Z",
+ "mode": "shadow",
+ "run_secs": 998,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48018539192",
+ "steps": {
+  "tracker": {
+   "rc": 0,
+   "secs": 367
+  },
+  "mirrors": {
+   "rc": 0,
+   "secs": 6
+  },
+  "match": {
+   "rc": 0,
+   "secs": 28
+  },
+  "links": {
+   "rc": 0,
+   "secs": 11
+  },
+  "enrich": {
+   "rc": 0,
+   "secs": 584
+  },
+  "publish": {
+   "rc": 0,
+   "secs": 1
+  }
+ },
+ "ok": true
+}

@@ -1,0 +1,7 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>رسومي</title>
+<script>
+// Pages fallback: send unknown paths to the SPA root (hash routing keeps deep links working)
+var p=location.pathname.split('/').filter(Boolean),gh=/github\.io$/.test(location.hostname),root=gh&&p.length?'/'+p[0]+'/':'/';
+var rest=p.slice(gh?1:0).join('/');
+location.replace(root+(rest?'#/'+rest:'#/'));
+</script><body><a href="./">رسومي</a></body></html>
