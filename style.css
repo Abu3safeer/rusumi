@@ -82,13 +82,22 @@ main{padding-top:14px;min-height:60vh}
 .tg.e{color:var(--ac);border-color:var(--ac);font-weight:700}
 .favb{margin-inline-start:auto;border:0;background:none;cursor:pointer;font-size:20px;line-height:1;color:var(--mu);padding:2px 4px}
 .favb[aria-pressed=true]{color:var(--ac)}
-.lk{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
-.l{font-size:12px;border:1px solid var(--line);border-radius:7px;padding:1px 8px;background:var(--bg);white-space:nowrap}
-.l:hover{border-color:var(--ac);color:var(--ac)}
-.l.e{border-color:var(--ac);color:var(--ac);font-weight:700}
-.l.s{color:var(--mu)}
-.l.m{opacity:.5;border-style:dashed}
-.l em{font-style:normal;color:var(--mu);font-size:11px;margin-inline-start:3px;direction:ltr;display:inline-block}
+.lk{display:flex;flex-direction:column;gap:6px;margin-top:4px;min-width:0}
+.lg{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.pbtn,.dbtn{display:inline-flex;align-items:center;gap:7px;min-height:42px;max-width:100%;padding:4px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:14px;font-weight:600;line-height:1.2;box-sizing:border-box}
+.pbtn:hover,.dbtn:hover{border-color:var(--ac)}
+.pbtn.ep{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 10%,var(--bg))}
+.pbtn.sr{color:var(--tx)}
+.pbtn .lv,.dbtn .lv{font-size:11px;font-weight:500;color:var(--mu);padding-inline-start:7px;border-inline-start:1px solid var(--line)}
+.pbtn.ep .lv{color:var(--ac)}
+.dbtn{min-height:36px;font-size:13px;font-weight:500;color:var(--mu);padding:0 10px;gap:6px}
+.dbtn .lv{font-size:10px}
+.dbtn.na{opacity:.55;border-style:dashed}
+.lg-d{padding-top:6px;border-top:1px dashed var(--line)}
+.dot{flex:none;width:9px;height:9px;border-radius:50%;background:var(--pc,var(--mu))}
+.dbtn .dot{width:7px;height:7px}
+.db-anidb{background:#e0a800}.db-tvdb{background:#3b8a4d}.db-tmdb{background:#01b4e4}
+.code{font:600 12px/1 ui-monospace,Menlo,Consolas,monospace;unicode-bidi:isolate;color:var(--tx);background:var(--card);border-radius:5px;padding:2px 5px}
 .more{text-align:center;margin:16px 0}
 .empty{text-align:center;color:var(--mu);padding:30px 10px;border:1px dashed var(--line);border-radius:var(--r)}
 /* shows */

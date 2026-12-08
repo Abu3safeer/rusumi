@@ -76,12 +76,19 @@ function dbs(e){const a=e.anidb||{},t=e.tvdb||{},m=e.tmdb||{},o=[];
  u=safe(m.url);s=false;const tv=m.tv_id||e.tmdb_id;if(!u&&tv){u="https://www.themoviedb.org/tv/"+tv;s=true}if(!u&&m.movie_id)u="https://www.themoviedb.org/movie/"+m.movie_id;
  o.push({n:"TMDB",u,s,num:sxe(nz(m.season)?m.season:m.predicted_season,nz(m.episode)?m.episode:m.predicted_episode)});
  return o}
-function lk(e){const w=h("div",{class:"lk"});
- e.links.forEach(l=>w.append(h(l.url?"a":"span",{class:"l "+(l.lv==="e"?"e":"s"),href:l.url||null,target:l.url?"_blank":null,rel:l.url?"noopener noreferrer":null,
-  title:l.name+(l.lv==="e"?" — صفحة الحلقة":l.lv==="s"?" — صفحة المسلسل":" — الموقع الرسمي")},(l.lv==="e"?"▶ ":"")+l.name,l.lv==="s"?h("em",{text:"العمل"}):null)));
- dbs(e).forEach(d=>w.append(d.u?h("a",{class:"l"+(d.s?" s":""),href:d.u,target:"_blank",rel:"noopener noreferrer",title:d.n+(d.s?" — صفحة العمل (رابط الحلقة لم يُطابق بعد)":" — صفحة الحلقة")},d.n,d.num?h("em",{text:d.num}):null)
-  :h("span",{class:"l m",title:d.n+": لم تُطابق هذه الحلقة بعد",text:d.n+" —"})));
- return w}
+const BRAND=[["crunchyroll","#f47521"],["youtube","#ff0033"],["netflix","#e50914"],["bilibili","#00a1d6"],["iqiyi","#00cc4c"],["prime","#00a8e1"],["amazon","#00a8e1"],["hidive","#00aeef"],["hulu","#1ce783"],["disney","#3a6bff"],["tencent","#ff7a00"],["wetv","#ff7a00"],["youku","#2a8cff"],["shahid","#0bb8a9"],["tubi","#8b5cff"]];
+function brand(n){n=(n||"").toLowerCase().replace(/\s+/g,"");for(let i=0;i<BRAND.length;i++)if(n.indexOf(BRAND[i][0])>=0)return BRAND[i][1];return"var(--ac)"}
+function ltr(t){return h("bdi",{dir:"ltr",class:"code",text:t})}
+function lk(e){
+ const w=h("div",{class:"lk"}),p=h("div",{class:"lg lg-p","aria-label":"المنصات الرسمية"}),d=h("div",{class:"lg lg-d","aria-label":"قواعد البيانات"});
+ e.links.forEach(l=>{const lab=l.lv==="e"?"صفحة الحلقة":l.lv==="s"?"صفحة المسلسل":"الموقع الرسمي";
+  p.append(h(l.url?"a":"span",{class:"pbtn "+(l.lv==="e"?"ep":"sr"),href:l.url||null,target:l.url?"_blank":null,rel:l.url?"noopener noreferrer":null,title:l.name+" — "+lab},
+   h("i",{class:"dot",style:"--pc:"+brand(l.name)}),h("bdi",{dir:"ltr",text:l.name}),h("small",{class:"lv",text:l.lv==="e"?"الحلقة":l.lv==="s"?"المسلسل":"الموقع"})))});
+ if(p.firstChild)w.append(p);
+ dbs(e).forEach(x=>d.append(x.u?h("a",{class:"dbtn"+(x.s?" sr":""),href:x.u,target:"_blank",rel:"noopener noreferrer",title:x.n+(x.s?" — صفحة العمل (رابط الحلقة لم يُطابق بعد)":" — صفحة الحلقة")},
+   h("i",{class:"dot db-"+x.n.toLowerCase()}),h("bdi",{dir:"ltr",text:x.n}),x.num?ltr(x.num.replace(/^ح /,"#")):null)
+  :h("span",{class:"dbtn na",title:x.n+": لم تُطابق هذه الحلقة بعد"},h("i",{class:"dot"}),h("bdi",{dir:"ltr",text:x.n}),h("small",{class:"lv",text:"غير مطابق"}))));
+ w.append(d);return w}
 
 /* ---------- covers (local webp thumbnails, AniList URL as fallback) ---------- */
 const isSoft=id=>S.ecc.has(String(id));
@@ -197,7 +204,7 @@ function vSeries(root,r){const id=r.id;
   root.append(h("div",{class:"facts"},facts));
   const syn=(si.synopsis_ar||si.synopsis_en||"").replace(/<[^>]+>/g,"");
   if(syn){const p=h("p",{class:syn.length>300?"cl":null,text:syn}),b=syn.length>300?h("button",{type:"button",class:"btn",text:"اقرأ المزيد"}):null;if(b)b.onclick=()=>{b.textContent=p.classList.toggle("cl")?"اقرأ المزيد":"عرض أقل"};root.append(h("div",{class:"syn"},p,b))}
-  root.append(h("p",null,h("a",{class:"l",href:"https://anilist.co/anime/"+id,target:"_blank",rel:"noopener noreferrer",text:"AniList ↗"})," ",first.mal_id?h("a",{class:"l",href:"https://myanimelist.net/anime/"+first.mal_id,target:"_blank",rel:"noopener noreferrer",text:"MyAnimeList ↗"}):null));
+  root.append(h("p",null,h("a",{class:"dbtn",href:"https://anilist.co/anime/"+id,target:"_blank",rel:"noopener noreferrer",text:"AniList ↗"})," ",first.mal_id?h("a",{class:"dbtn",href:"https://myanimelist.net/anime/"+first.mal_id,target:"_blank",rel:"noopener noreferrer",text:"MyAnimeList ↗"}):null));
   const nxt=eps.filter(e=>e.t>now).sort((a,b)=>a.t-b.t),nx=nxt[0],aired=eps.filter(e=>e.t<=now||isNaN(e.t)),row=e=>{const c=isNaN(e.t)?null:clock(e.t);
    return h("li",{class:"er"+(e===nx?" next":"")+(String(r.hl)===String(e.episode)?" hl":""),id:"e"+e.episode},h("div",{class:"no"},h("small",{text:"الحلقة"}),String(e.episode)),
     h("div",{class:"cb"},h("div",{class:"r1"},e.ep_title?h("b",{text:e.ep_title}):null,isNaN(e.t)?h("span",{class:"pill",text:"الموعد غير معروف"}):pillEl(e.t)),
