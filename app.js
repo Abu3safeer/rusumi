@@ -92,10 +92,12 @@ function lk(e){
 
 /* ---------- covers (local webp thumbnails, AniList URL as fallback) ---------- */
 const isSoft=id=>S.ecc.has(String(id));
+const DEF_CV="c/default.webp";
 function cover(id,name,remote,tag){const w=h(tag||"span",{class:"cv"+(isSoft(id)?" soft":""),href:tag?"#/series/"+id:null,"aria-label":tag?name:null});
- const ph=h("span",{text:(name||"?").replace(/[^A-Za-z0-9\u0600-\u06FF]/g,"").slice(0,2).toUpperCase(),"aria-hidden":"true"}),src=S.have.has(String(id))?"c/"+id+".webp":safe(remote);
- if(src){const im=h("img",{src,alt:"",width:75,height:106,loading:"lazy",decoding:"async",referrerpolicy:"no-referrer"});im.onerror=()=>im.remove();w.append(im)}
- w.append(ph);return w}
+ const src=(S.have.has(String(id))?"c/"+id+".webp":safe(remote))||DEF_CV;
+ const im=h("img",{src,alt:"",width:75,height:106,loading:"lazy",decoding:"async",referrerpolicy:"no-referrer"});
+ im.onerror=()=>{if(im.getAttribute("src")!==DEF_CV){im.src=DEF_CV;w.classList.add("def")}else im.onerror=null};if(src===DEF_CV)w.classList.add("def");
+ w.append(im);return w}
 const loadEcchi=()=>S.eccp||(S.eccp=json("c/idx.json?v="+minute()).then(j=>{(j.c||[]).forEach(x=>S.have.add(String(x)));(j.e||[]).forEach(x=>S.ecc.add(String(x)))}).catch(()=>{}));
 
 /* ---------- status pills ---------- */

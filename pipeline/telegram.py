@@ -102,7 +102,7 @@ def build(e, idx, test=False):
     r3.append({"text": "📄 صفحة العمل", "url": SITE + "#/anime/" + aid})
     rows = [r for r in (r1, r2, r3) if r]
     ecchi = any(str(x).lower() == "ecchi" for x in si.get("genres") or [])
-    cover = None if ecchi else ((si.get("cover_url") or ix.get("cover_url") or "").replace("/cover/medium/", "/cover/large/") or None)
+    cover = None if ecchi else ((si.get("cover_url") or ix.get("cover_url") or "").replace("/cover/medium/", "/cover/large/") or (SITE + "c/default.jpg"))
     return cover, cap, {"inline_keyboard": rows}
 
 def send(chat, cover, cap, kb):
