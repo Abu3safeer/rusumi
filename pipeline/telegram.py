@@ -142,13 +142,12 @@ def build(e, idx, test=False):
     cap = fit_caption(cap)
     # buttons (same rules as the site): row1 platforms, row2 AniDB/TVDB/TMDB, row3 AniList / MAL / site page
     rows = linkfix.tg_rows(e, SITE)
-    ecchi = is_ecchi(aid, si, ix)
-    cover = None if ecchi else (show_cover(aid, si, ix) or DEFAULT_URL)
+    cover = show_cover(aid, si, ix) or DEFAULT_URL   # owner t72u: photos for ALL shows, ecchi included (database covers are censored/safe)
     return cover, cap, {"inline_keyboard": rows}
 
-# ---------------- photos: every non-ecchi post must carry an image ----------------
+# ---------------- photos: every post must carry an image (ecchi included, owner t72u) ----------------
 # Order: the show's cover (by URL) -> a resized copy of the show's cover uploaded as a file -> the default Rusumi logo.
-# Text-only is used ONLY for ecchi shows. Why each fallback happened is logged in health.json["telegram"]["photo_fallbacks"].
+# No text-only posts at all. Why each fallback happened is logged in health.json["telegram"]["photo_fallbacks"].
 ROOT = os.path.dirname(HERE)
 DEFAULT_URL = SITE + "c/default.jpg"
 UA = {"User-Agent": "Mozilla/5.0 (rusumi-telegram)"}
@@ -266,8 +265,8 @@ def _caption_err(desc):
     return "caption is too long" in d or "message is too long" in d
 
 def send(chat, cover, cap, kb, ecchi=False, aid=None, key=None):
-    """Send one post. Non-ecchi: always a photo (cover URL -> uploaded resized cover -> default logo), never text-only.
-    Returns the API response; response["_photo"] = "cover_url" | "cover_upload" | "default_logo" | None (ecchi text)."""
+    """Send one post: always a photo (cover URL -> uploaded resized cover -> default logo), never text-only (ecchi included).
+    Returns the API response; response["_photo"] = "cover_url" | "cover_upload" | "default_logo"."""
     r = _send(chat, cover, cap, kb, ecchi, aid, key)
     if not r.get("ok") and "BUTTON" in (r.get("description") or "").upper():      # one bad button url must never lose the post: keep only the site button
         kb = {"inline_keyboard": [[b for b in row if "#/series/" in b["url"]] for row in kb["inline_keyboard"]]}
@@ -277,9 +276,6 @@ def send(chat, cover, cap, kb, ecchi=False, aid=None, key=None):
 
 def _send(chat, cover, cap, kb, ecchi=False, aid=None, key=None):
     cap = fit_caption(cap)
-    if ecchi:
-        r = api("sendMessage", {"chat_id": chat, "text": cap, "parse_mode": "HTML", "reply_markup": kb, "disable_web_page_preview": True})
-        r["_photo"] = None; return r
     reasons = []
     base = {"chat_id": chat, "parse_mode": "HTML", "reply_markup": kb}
     def photo_url(u):
@@ -408,12 +404,12 @@ def main():
             else: print("telegram: button fix failed", k, d)
             time.sleep(2)
         if fixed: save(sp, S); print("telegram: upgraded buttons on %d existing posts" % fixed)
-    # photo repair: non-ecchi posts that went out as TEXT (e.g. the cover URL was rejected by Telegram) are deleted and
+    # photo repair: posts that went out as TEXT (e.g. the cover URL was rejected by Telegram, or old ecchi text-only posts) are deleted and
     # re-queued, so the normal queue re-posts them with a photo. Telegram cannot turn a text message into a photo message.
     repaired = 0; photo_checked = 0
     if not (a.dry_run or a.test_one) and TG.get("photo_repair", True):
         import concurrent.futures as cf
-        todo_chk = [(k, v) for k, v in S["posted"].items() if v.get("msg") and not v.get("photo")]
+        todo_chk = [(k, v) for k, v in S["posted"].items() if v.get("msg") and (not v.get("photo") or v.get("photo") == "ecchi_text")]
         kinds = {}
         if todo_chk:
             with cf.ThreadPoolExecutor(6) as ex:
@@ -422,8 +418,6 @@ def main():
             kind = kinds.get(k); e = by_key.get(k)
             if kind == "photo": v["photo"] = "present"; photo_checked += 1; continue
             if kind != "text" or e is None: continue
-            aid = k.split(":")[0]; si = e.get("series_info") or {}
-            if is_ecchi(aid, si, idx.get(aid) or {}): v["photo"] = "ecchi_text"; continue
             if repaired >= int(TG.get("max_photo_repairs_per_run", 15)): break
             r = api("deleteMessage", {"chat_id": chat, "message_id": v.get("msg")})
             d = (r.get("description") or "")
@@ -433,7 +427,7 @@ def main():
             else:
                 print("telegram: could not delete text-only post", k, d)
         save(sp, S)
-        if repaired: print("telegram: deleted %d text-only non-ecchi posts for re-posting with a photo" % repaired)
+        if repaired: print("telegram: deleted %d text-only posts for re-posting with a photo" % repaired)
     q = {}
     for e in site:
         if not e.get("anilist_id") or not isinstance(e.get("episode"), int): continue
@@ -463,7 +457,7 @@ def main():
     for e in todo[:maxn]:
         if time.time() > budget: break
         cover, cap, kb = prep(e)
-        if a.dry_run: print("----", "text-only (ecchi)" if ecchi_of(e) else "photo:", cover, u16len(cap)); print(cap); print(json.dumps(kb, ensure_ascii=False)); continue
+        if a.dry_run: print("----", "photo:", cover, u16len(cap)); print(cap); print(json.dumps(kb, ensure_ascii=False)); continue
         k = "%s:%s" % (e["anilist_id"], e["episode"])
         r = send(chat, cover, cap, kb, ecchi=ecchi_of(e), aid=str(e["anilist_id"]), key=k)
         if not r.get("ok"):
@@ -471,7 +465,7 @@ def main():
             if any(x in (err or "") for x in ("rights", "not found", "Unauthorized", "kicked", "administrator")): break
             time.sleep(gap); continue
         ent = {"at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), "msg": r["result"]["message_id"], "v": fv, "bv": bv,
-               "photo": r.get("_photo") or ("ecchi_text" if ecchi_of(e) else None)}
+               "photo": r.get("_photo")}
         S["posted"][k] = ent
         if k in S.get("photo_repairs", {}): S["photo_repairs"][k].update({"new_msg": ent["msg"], "new_photo": ent["photo"], "reposted_at": ent["at"]})
         sent += 1; save(sp, S); time.sleep(gap)
