@@ -51,6 +51,7 @@
   "max_posts_per_run": 60,
   "seconds_between_posts": 4,
   "max_seconds_per_run": 420,
-  "_note": "Runs every pipeline run (shadow or live). Queue = all released+aired episodes on the site not in state/telegram_posted.json, oldest first; max 60/run, 4 s apart."
+  "_note": "Runs every pipeline run (shadow or live). Queue = all released+aired episodes on the site not in state/telegram_posted.json, oldest first; max 60/run, 4 s apart.",
+  "format_version": 2
  }
 }

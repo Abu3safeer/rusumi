@@ -131,6 +131,20 @@ def main():
     site, idx = site_episodes(NOW)
     blocked = {str(x) for x in load(os.path.join(HERE, "publisher/config.json"), {}).get("blocked_anilist_ids", [])}
     sp = os.path.join(HERE, "state/telegram_posted.json"); S = load(sp, {}); S.setdefault("posted", {})
+    # format upgrade: posts made with an older caption format (v < format_version) are deleted and re-queued, so they
+    # come back in the current format through the normal oldest-first queue. Entries without "v" count as version 1.
+    fv = int(TG.get("format_version", 1)); redo = 0
+    if not (a.dry_run or a.test_one):
+        for k, v in sorted(S["posted"].items(), key=lambda kv: kv[1].get("at", "")):
+            if int(v.get("v", 1)) >= fv: continue
+            r = api("deleteMessage", {"chat_id": chat, "message_id": v.get("msg")}) if v.get("msg") else {"ok": True}
+            d = (r.get("description") or "")
+            if r.get("ok") or "not found" in d or "can't be deleted" in d:
+                S.setdefault("reformatted", {})[k] = {"old_msg": v.get("msg"), "deleted": bool(r.get("ok")), "at": NOW}
+                del S["posted"][k]; redo += 1; time.sleep(1)
+            else:
+                print("telegram: could not delete old-format", k, d); break
+        if redo: save(sp, S); print("telegram: deleted %d old-format posts for re-posting" % redo)
     # queue = every released, already-aired, non-rerun, non-adult episode on the site that was never posted (oldest first)
     q = {}
     for e in site:
@@ -165,12 +179,12 @@ def main():
             err = r.get("description"); print("telegram: send failed:", err)
             if any(x in (err or "") for x in ("rights", "not found", "Unauthorized", "kicked", "administrator")): break
             time.sleep(gap); continue
-        S["posted"]["%s:%s" % (e["anilist_id"], e["episode"])] = {"at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), "msg": r["result"]["message_id"]}
+        S["posted"]["%s:%s" % (e["anilist_id"], e["episode"])] = {"at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), "msg": r["result"]["message_id"], "v": fv}
         sent += 1; save(sp, S); time.sleep(gap)
     if not a.dry_run:
         S["updated_utc"] = NOW; save(sp, S)
         H["telegram"] = {"run_utc": NOW, "sent": sent, "queue_left": max(0, len(todo) - sent), "ok": err is None, "error": err,
-                         "posted_total": len(S["posted"]), "chat": chat}
+                         "posted_total": len(S["posted"]), "reformatted": redo, "format_version": fv, "chat": chat}
         save(H_p, H)
     print("telegram: queue=%d sent=%d left=%d err=%s" % (len(todo), sent, max(0, len(todo) - sent), err))
 
