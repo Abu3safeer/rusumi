@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T12:21+03:00",
+ "generated_at_riyadh": "2026-12-08T12:41+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 56
+   "observations": 55
   },
   "simkl": {
    "ok": true,
@@ -31,17 +31,17 @@
    "ok": true,
    "observations": 645
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 464
+  },
   "youtube": {
    "ok": true,
    "observations": 198
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 460
-  },
   "bangumi": {
    "ok": true,
-   "observations": 52
+   "observations": 51
   },
   "tvmaze": {
    "ok": true,
@@ -56,7 +56,7 @@
   "arabic_titles": {
    "ok": true,
    "shows": 164,
-   "with_ar": 50
+   "with_ar": 74
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -642,7 +642,7 @@
   {
    "title": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
    "title_en": "A Tale of the Secret Saint",
-   "title_ar": null,
+   "title_ar": "حكاية القدّيسة المتخفّية",
    "anilist_id": 187402,
    "anidb_id": null,
    "mal_id": 61153,
@@ -770,8 +770,8 @@
    ],
    "cross_check": {
     "notes": [
-     "youtube: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 22: TOKYO MX؛ الحلقة 23: Abemaアニメ)"
     ]
    },
@@ -2775,8 +2775,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -2969,8 +2969,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -3513,7 +3513,7 @@
   {
    "title": "Yi Zhan Cangqiong",
    "title_en": "GuAn",
-   "title_ar": null,
+   "title_ar": "ضربة تشقّ السماء",
    "anilist_id": 206273,
    "anidb_id": null,
    "mal_id": 62789,
@@ -3557,7 +3557,7 @@
   {
    "title": "Yuusanchi! from Yuuhachi",
    "title_en": "YU-SANCHi! from YU-HACHi",
-   "title_ar": null,
+   "title_ar": "يوسانتشي! من يوهاتشي",
    "anilist_id": 214593,
    "anidb_id": 20463,
    "mal_id": 64717,
@@ -3640,7 +3640,7 @@
   {
    "title": "Hotaru no Yomeiri: Choitashi",
    "title_en": null,
-   "title_ar": null,
+   "title_ar": "زفاف اليراعة: إضافات قصيرة",
    "anilist_id": 218938,
    "anidb_id": null,
    "mal_id": 65184,
@@ -3805,7 +3805,7 @@
   {
    "title": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
    "title_en": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-   "title_ar": null,
+   "title_ar": "مرحبًا، أنا ساحرة… وحبيبي يطلب مني جرعة حب!",
    "anilist_id": 207191,
    "anidb_id": 19876,
    "mal_id": 63409,
@@ -3883,7 +3883,7 @@
   {
    "title": "Tensei Goblin Dakedo Shitsumon Aru?",
    "title_en": "So What's Wrong with Getting Reborn as a Goblin?",
-   "title_ar": null,
+   "title_ar": "وُلدت من جديد غوبلن… ألديكم أسئلة؟",
    "anilist_id": 209219,
    "anidb_id": 19942,
    "mal_id": 63712,
@@ -3942,7 +3942,7 @@
   {
    "title": "PSYЯEN",
    "title_en": "PSYREN",
-   "title_ar": null,
+   "title_ar": "سايرن",
    "anilist_id": 204011,
    "anidb_id": 19765,
    "mal_id": 63098,
@@ -4199,7 +4199,7 @@
   {
    "title": "Mahou Shoujo Ikusei Keikaku: restart",
    "title_en": "MAGICAL GIRL RAISING PROJECT restart",
-   "title_ar": null,
+   "title_ar": "مشروع تنشئة الفتيات السحريات: البداية من جديد",
    "anilist_id": 160803,
    "anidb_id": 17839,
    "mal_id": 54344,
@@ -4454,12 +4454,13 @@
     "note": "crosscheck.py misparsed Syoboi range #1～#12 as episode 1; direct Syoboi SubTitle is #1～#12"
    },
    "notes": "ماراثون إعادة للحلقات 1–12 على قناة ABEMA (ABEMA特設その他 / 異世界・ファンタジー3)، من Syoboi فقط (العلم 9 = كتلة ماراثون/إعادة). البداية 09:30 JST = 00:30 UTC = 03:30 الرياض. المسلسل انتهى سابقاً (12 حلقة، صيف 2026؛ البث الأصلي الأول 6 يوليو 2026 على AT-X). crosscheck.py قرأ النطاق #1～#12 على أنه الحلقة 1، والقراءة المباشرة من Syoboi تؤكد النطاق 1–12. العنوان العربي غير معروف. لم يظهر في AniList airing ولا LiveChart ولا Crunchyroll RSS في هذه النافذة.",
-   "is_rerun": true
+   "is_rerun": true,
+   "title_ar": "القدّيسة المنبوذة ورحلتها لتذوّق الطعام في عالم آخر"
   },
   {
    "title": "Wushen Zhuzai",
    "title_en": "The God of War Dominates",
-   "title_ar": null,
+   "title_ar": "إله الحرب المسيطر",
    "anilist_id": 117168,
    "anidb_id": null,
    "mal_id": 41409,
@@ -4503,7 +4504,7 @@
   {
    "title": "夜桜さんちの大作戦",
    "title_en": "Mission: Yozakura Family",
-   "title_ar": null,
+   "title_ar": "مهمة: عائلة يوزاكورا",
    "anilist_id": 158898,
    "anidb_id": null,
    "mal_id": null,
@@ -4529,7 +4530,7 @@
   {
    "title": "Lian Qi Shiwan Nian",
    "title_en": null,
-   "title_ar": null,
+   "title_ar": "مئة ألف عام من تكرير التشي",
    "anilist_id": 165524,
    "anidb_id": null,
    "mal_id": 54437,
@@ -4600,7 +4601,7 @@
   {
    "title": "金田一少年の事件簿",
    "title_en": "The File of Young Kindaichi",
-   "title_ar": null,
+   "title_ar": "قضايا الفتى كيندائيشي",
    "anilist_id": 2076,
    "anidb_id": null,
    "mal_id": null,
@@ -4653,7 +4654,7 @@
   {
    "title": "Wan Jie Du Zun 3",
    "title_en": null,
-   "title_ar": null,
+   "title_ar": "سيّد العوالم العشرة آلاف - الموسم الثالث",
    "anilist_id": 185720,
    "anidb_id": null,
    "mal_id": 60418,
@@ -4697,7 +4698,7 @@
   {
    "title": "Jueshi Zhan Hun 2",
    "title_en": null,
-   "title_ar": null,
+   "title_ar": "روح المحارب الفريدة - الموسم الثاني",
    "anilist_id": 213188,
    "anidb_id": null,
    "mal_id": 64388,
@@ -4816,7 +4817,8 @@
    "release_status": "not_released_delayed",
    "last_official_episode": 40,
    "last_official_episode_cumulative": 220,
-   "last_official_publish": "2026-11-10 10:00 China (02:00 UTC)"
+   "last_official_publish": "2026-11-10 10:00 China (02:00 UTC)",
+   "title_ar": "روح المحارب الفريدة - الموسم الثاني"
   },
   {
    "title": "SPY×FAMILY",
@@ -4930,7 +4932,7 @@
   {
    "title": "転生した大聖女は、聖女であることをひた隠す",
    "title_en": "A Tale of the Secret Saint",
-   "title_ar": null,
+   "title_ar": "حكاية القدّيسة المتخفّية",
    "anilist_id": 187402,
    "anidb_id": 19201,
    "mal_id": 61153,
@@ -4976,7 +4978,7 @@
   {
    "title": "憂国のモリアーティ",
    "title_en": "Moriarty the Patriot",
-   "title_ar": null,
+   "title_ar": "موريارتي الوطني",
    "anilist_id": 114124,
    "anidb_id": 15324,
    "mal_id": 40911,
@@ -5103,7 +5105,7 @@
   {
    "title": "Kyouran Reijou Nia Liston",
    "title_en": "Nia Liston: The Merciless Maiden",
-   "title_ar": null,
+   "title_ar": "نيا ليستون: الآنسة التي لا ترحم",
    "anilist_id": 206949,
    "anidb_id": 19865,
    "mal_id": 63382,
@@ -5138,7 +5140,7 @@
   {
    "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
    "title_en": "The Cold Sato-san is Only Sweet to Me",
-   "title_ar": null,
+   "title_ar": "ساتو الباردة لطيفة معي وحدي",
    "anilist_id": 209502,
    "anidb_id": 19955,
    "mal_id": 63754,
@@ -5174,7 +5176,7 @@
   {
    "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
    "title_en": "Chitose Is in the Ramune Bottle 2nd Cour",
-   "title_ar": null,
+   "title_ar": "تشيتوسي في زجاجة الرامونه - الجزء الثاني",
    "anilist_id": 198727,
    "anidb_id": 20240,
    "mal_id": 62484,
@@ -5207,7 +5209,7 @@
   {
    "title": "Choujun! Choujou Senpai",
    "title_en": "Super Psychic Policeman Chojo",
-   "title_ar": null,
+   "title_ar": "الشرطي الخارق تشوجو",
    "anilist_id": 200294,
    "anidb_id": 19649,
    "mal_id": 62696,
@@ -5240,7 +5242,7 @@
   {
    "title": "Gensou Suikoden",
    "title_en": "Suikoden",
-   "title_ar": null,
+   "title_ar": "سويكودن",
    "anilist_id": 187316,
    "anidb_id": 19194,
    "mal_id": 61140,
@@ -5277,7 +5279,7 @@
   {
    "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
    "title_en": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-   "title_ar": null,
+   "title_ar": "الساحر المطرود صاحب قدرة التعزيز يستمتع بحياته الثانية",
    "anilist_id": 207329,
    "anidb_id": 19881,
    "mal_id": 63431,
@@ -5315,7 +5317,7 @@
   {
    "title": "Sora wa Akai Kawa no Hotori",
    "title_en": "Red River",
-   "title_ar": null,
+   "title_ar": "على ضفاف النهر الأحمر",
    "anilist_id": 207809,
    "anidb_id": 19894,
    "mal_id": 63489,
@@ -5352,7 +5354,7 @@
   {
    "title": "DARK MACHINE: The Animation",
    "title_en": "DARK MACHINE THE ANIMATION",
-   "title_ar": null,
+   "title_ar": "دارك ماشين: الأنمي",
    "anilist_id": 179876,
    "anidb_id": 18777,
    "mal_id": 59415,
@@ -6136,7 +6138,7 @@
   {
    "title": "Yuusanchi! from Yuuhachi",
    "title_en": "YU-SANCHi! from YU-HACHi",
-   "title_ar": null,
+   "title_ar": "يوسانتشي! من يوهاتشي",
    "anilist_id": 214593,
    "anidb_id": 20463,
    "mal_id": 64717,
@@ -7232,7 +7234,7 @@
   {
    "title": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
    "title_en": "A Tale of the Secret Saint",
-   "title_ar": null,
+   "title_ar": "حكاية القدّيسة المتخفّية",
    "anilist_id": 187402,
    "anidb_id": 19201,
    "mal_id": 61153,
@@ -8703,7 +8705,7 @@
   {
    "title": "Yuusanchi! from Yuuhachi",
    "title_en": "YU-SANCHi! from YU-HACHi",
-   "title_ar": null,
+   "title_ar": "يوسانتشي! من يوهاتشي",
    "anilist_id": 214593,
    "anidb_id": null,
    "mal_id": 64717,
@@ -8767,7 +8769,7 @@
   {
    "title": "Hotaru no Yomeiri: Choitashi",
    "title_en": null,
-   "title_ar": null,
+   "title_ar": "زفاف اليراعة: إضافات قصيرة",
    "anilist_id": 218938,
    "anidb_id": null,
    "mal_id": 65184,
@@ -8799,7 +8801,7 @@
   {
    "title": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
    "title_en": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-   "title_ar": null,
+   "title_ar": "مرحبًا، أنا ساحرة… وحبيبي يطلب مني جرعة حب!",
    "anilist_id": 207191,
    "anidb_id": null,
    "mal_id": 63409,
@@ -8832,7 +8834,7 @@
   {
    "title": "Tensei Goblin Dakedo Shitsumon Aru?",
    "title_en": "So What's Wrong with Getting Reborn as a Goblin?",
-   "title_ar": null,
+   "title_ar": "وُلدت من جديد غوبلن… ألديكم أسئلة؟",
    "anilist_id": 209219,
    "anidb_id": null,
    "mal_id": 63712,
@@ -8872,7 +8874,7 @@
   {
    "title": "PSYЯEN",
    "title_en": "PSYREN",
-   "title_ar": null,
+   "title_ar": "سايرن",
    "anilist_id": 204011,
    "anidb_id": null,
    "mal_id": 63098,
@@ -8908,7 +8910,7 @@
   {
    "title": "Mahou Shoujo Ikusei Keikaku: restart",
    "title_en": "MAGICAL GIRL RAISING PROJECT restart",
-   "title_ar": null,
+   "title_ar": "مشروع تنشئة الفتيات السحريات: البداية من جديد",
    "anilist_id": 160803,
    "anidb_id": null,
    "mal_id": 54344,
@@ -8943,5 +8945,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T09:21:33Z"
+ "last_checked_utc": "2026-12-08T09:41:47Z"
 }
