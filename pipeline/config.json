@@ -53,5 +53,13 @@
   "max_seconds_per_run": 420,
   "_note": "Runs every pipeline run (shadow or live). Queue = all released+aired episodes on the site not in state/telegram_posted.json, oldest first; max 60/run, 4 s apart.",
   "format_version": 2
+ },
+ "gitlab_mirror": {
+  "enabled": true,
+  "min_interval_hours": 3,
+  "gitlab_owner": "Abu3safeer",
+  "repo": "rusumi",
+  "branch": "main",
+  "_note": "GitLab only mirrors the site GitHub produced. Push <= once per 3 h and only if site content changed; pushed with ci.skip. GitLab Pages is deployed by the scheduled GitLab pipeline (every 2 h), which also backup-triggers the GitHub workflow."
  }
 }

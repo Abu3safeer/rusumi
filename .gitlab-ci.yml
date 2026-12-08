@@ -1,13 +1,40 @@
-# GitLab Pages: serve the static site as-is (relative paths work under /<user>/rusumi/)
-# Pre-compress text assets (GitLab Pages serves the .gz copy to clients that accept gzip)
+# GitLab is only a MIRROR of the site that the GitHub Actions pipeline (Abu3safeer/rusumi) already produced.
+# This job does no data processing: it moves the site files into public/ and pre-compresses text assets
+# (GitLab Pages serves the .gz copy to clients that accept gzip). Image alpine = busybox tools only, no installs.
+#
+# Pushes from the GitHub pipeline use the push option ci.skip, so they start no pipeline here.
+# This pipeline runs on a schedule (every 2 h) and deploys the latest GitLab main to Pages; the same job also
+# backup-triggers the GitHub workflow (GitHub's own cron is unreliable), so one GitLab job serves both purposes.
+# Cost: 12 scheduled jobs/day x 1 billed minute (rounded up per job) = ~360 compute minutes/month.
 pages:
   stage: deploy
+  image: alpine:3.20
+  interruptible: true
+  timeout: 3m
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && ($CI_PIPELINE_SOURCE == "schedule" || $CI_PIPELINE_SOURCE == "web")'
   script:
     - mkdir -p public
-    - find . -maxdepth 1 -mindepth 1 ! -name public ! -name .git ! -name .gitlab-ci.yml -exec cp -r {} public/ \;
-    - find public -type f \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.json' -o -name '*.svg' \) -exec gzip -k -9 -f {} \;
+    - |
+      for f in * .[!.]* ..?*; do
+        [ -e "$f" ] || continue
+        case "$f" in public|.git|.gitlab-ci.yml) continue ;; esac
+        mv "$f" public/
+      done
+    - find public -type f \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.json' -o -name '*.svg' -o -name '*.webmanifest' \) -exec gzip -k -9 {} +
+    - ls public | tr '\n' ' '; echo
+    # ---- backup trigger for the GitHub pipeline (only when GH_DISPATCH_TOKEN is available) ----
+    - |
+      if [ -z "${GH_DISPATCH_TOKEN:-}" ]; then echo "backup trigger: no GH_DISPATCH_TOKEN"; exit 0; fi
+      API=https://api.github.com/repos/Abu3safeer/rusumi/actions/workflows/pipeline.yml
+      R=$(wget -qO- --header="Authorization: Bearer $GH_DISPATCH_TOKEN" --header="Accept: application/vnd.github+json" "$API/runs?per_page=5" || true)
+      if [ -z "$R" ]; then echo "backup trigger: GitHub API unreachable"; exit 0; fi
+      ACTIVE=$(echo "$R" | tr ',' '\n' | grep -c '"status": *"\(queued\|in_progress\|pending\|waiting\|requested\)"' || true)
+      LAST=$(echo "$R" | tr ',' '\n' | grep -o '"created_at": *"[^"]*"' | head -1 | sed 's/.*"\([^"]*\)"$/\1/')
+      AGE=$(( $(date -u +%s) - $(date -u -D '%Y-%m-%dT%H:%M:%SZ' -d "${LAST:-1970-01-01T00:00:00Z}" +%s) ))
+      echo "backup trigger: active=$ACTIVE last=$LAST age=${AGE}s"
+      if [ "$ACTIVE" -gt 0 ] || [ "$AGE" -lt 1200 ]; then echo "skip"; exit 0; fi
+      wget -qO- --post-data='{"ref":"main"}' --header="Authorization: Bearer $GH_DISPATCH_TOKEN" --header="Accept: application/vnd.github+json" "$API/dispatches" && echo "dispatched"
   artifacts:
     paths:
       - public
-  rules:
-    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

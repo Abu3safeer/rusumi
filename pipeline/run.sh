@@ -35,6 +35,9 @@ fi
 if [ "$(step publish)" = True ]; then
   if [ "$MODE" = live ]; then (cd "$P/publisher" && run publish python3 publish.py)
     gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null 2>&1 || true
+    # GitLab = mirror only: push at most every gitlab_mirror.min_interval_hours and only if the site content changed,
+    # with ci.skip (the scheduled GitLab "pages" job deploys it).
+    run gitlab-mirror python3 "$P/gitlab_mirror.py"
   else (cd "$P/publisher" && run publish python3 publish.py --build-only); fi
 fi
 # Telegram channel: posts every released episode on the site not posted yet (queue drains ~60/run), then only new ones

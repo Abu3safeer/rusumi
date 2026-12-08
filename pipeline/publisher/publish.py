@@ -283,6 +283,9 @@ def sync_site(tree):
 def sh(*a, cwd=None, check=True):
     return subprocess.run(a, cwd=cwd, check=check, capture_output=True, text=True)
 
+try: PIPE_CFG = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json")))
+except Exception: PIPE_CFG = {}
+
 def tokens():
     gh = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if not gh and shutil.which("gh"):
@@ -851,7 +854,10 @@ def main():
     with open(os.path.join(OUT, "changed.txt"), "w") as f: f.write("\n".join(files))
     if build_only or dry: return 0
     gh, gl = tokens(); rc = 0
-    for kind, tok in (("github", gh), ("gitlab", gl)):
+    # GitLab is only a mirror of what GitHub produced: pushed separately by pipeline/gitlab_mirror.py, throttled
+    # (at most once per gitlab_mirror.min_interval_hours, only when the site content changed).
+    kinds = ("github",) if PIPE_CFG.get("gitlab_mirror", {}).get("enabled", False) else ("github", "gitlab")
+    for kind, tok in ((k, gh if k == "github" else gl) for k in kinds):
         if not tok: print("[%s] SKIPPED: no token (see README)" % kind); rc = rc or 3; continue
         if kind == "gitlab":
             owner = cfg.get("gitlab_owner") or ""
