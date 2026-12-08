@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-08T11:38+03:00",
+ "generated_at_riyadh": "2026-12-08T11:50+03:00",
  "window_riyadh": "2026-12-01..2026-12-15",
  "sources": {
   "anilist": {
@@ -27,6 +27,10 @@
    "ok": true,
    "observations": 135
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 452
+  },
   "hikka": {
    "ok": true,
    "observations": 645
@@ -34,10 +38,6 @@
   "youtube": {
    "ok": true,
    "observations": 198
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 452
   },
   "bangumi": {
    "ok": true,
@@ -711,8 +711,8 @@
    ],
    "cross_check": {
     "notes": [
-     "youtube: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 22: TOKYO MX؛ الحلقة 23: Abemaアニメ)"
     ]
    },
@@ -2688,8 +2688,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -2878,8 +2878,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -3124,6 +3124,44 @@
     "Drama",
     "Slice of Life",
     "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "MARRIAGETOXIN",
+   "title_en": "MARRIAGETOXIN",
+   "title_ar": null,
+   "anilist_id": 199547,
+   "anidb_id": null,
+   "mal_id": 62601,
+   "episode": 9,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-06T17:52:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Instagram",
+    "Crunchyroll",
+    "YouTube",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": "関西テレビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Romance"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -4951,6 +4989,49 @@
    ],
    "cross_check": {},
    "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Da Xia Shou Mu Ren",
+   "title_en": "The Guardian of Daxia",
+   "title_ar": null,
+   "anilist_id": 214974,
+   "anidb_id": null,
+   "mal_id": 62218,
+   "episode": 22,
+   "episode_total": 59,
+   "air_time_utc": "2026-12-08T08:50:00Z",
+   "platform": [
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/p41021vp59i.html",
+     "episode": 22
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "hikka"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 22,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/p41021vp59i.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 22"
   },
   {
    "title": "Kyouran Reijou Nia Liston",
@@ -8793,82 +8874,7 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Jueshi Zhan Hun 2",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 213188,
-   "anidb_id": null,
-   "mal_id": 64388,
-   "episode": 28,
-   "episode_total": 100,
-   "air_time_utc": "2026-12-15T02:00:00Z",
-   "platform": [
-    "iQIYI"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Da Xia Shou Mu Ren",
-   "title_en": "The Guardian of Daxia",
-   "title_ar": null,
-   "anilist_id": 214974,
-   "anidb_id": null,
-   "mal_id": 62218,
-   "episode": 22,
-   "episode_total": 59,
-   "air_time_utc": "2027-02-10T02:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/p41021vp59i.html",
-     "episode": 22
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "hikka"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 22,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/p41021vp59i.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 22"
   }
  ],
- "last_checked_utc": "2026-12-08T08:38:00Z"
+ "last_checked_utc": "2026-12-08T08:50:30Z"
 }

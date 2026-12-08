@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 208,
+  "secs": 233,
   "episodes": 236,
   "held": 5,
   "watchlist": 299,
@@ -30,6 +30,10 @@
     "ok": true,
     "observations": 135
    },
+   "syoboi": {
+    "ok": true,
+    "observations": 452
+   },
    "hikka": {
     "ok": true,
     "observations": 645
@@ -37,10 +41,6 @@
    "youtube": {
     "ok": true,
     "observations": 198
-   },
-   "syoboi": {
-    "ok": true,
-    "observations": 452
    },
    "bangumi": {
     "ok": true,
@@ -58,31 +58,27 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-08T08:38:00Z",
- "run_at_utc": "2026-12-08T08:45:59Z",
+ "tracker_run_utc": "2026-12-08T08:50:30Z",
+ "run_at_utc": "2026-12-08T08:54:44Z",
  "mode": "shadow",
- "run_secs": 479,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48021408304",
+ "run_secs": 255,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48023361629",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 208
-  },
-  "mirrors": {
-   "rc": 0,
-   "secs": 12
+   "secs": 234
   },
   "match": {
    "rc": 0,
-   "secs": 45
+   "secs": 16
   },
   "links": {
    "rc": 0,
-   "secs": 32
+   "secs": 4
   },
   "enrich": {
    "rc": 0,
-   "secs": 181
+   "secs": 0
   },
   "publish": {
    "rc": 0,
@@ -91,18 +87,18 @@
  },
  "ok": true,
  "gaps": {
-  "episodes_with_gaps": 57,
+  "episodes_with_gaps": 55,
   "missing": {
-   "anidb_eid": 56,
-   "tvdb": 16,
-   "tmdb": 14,
+   "anidb_eid": 48,
+   "tvdb": 12,
+   "tmdb": 10,
    "episode_link": 25,
-   "cover": 3
+   "cover": 2
   },
   "due": {
    "match": 1,
-   "links": 1,
-   "enrich": 1
+   "links": 0,
+   "enrich": 0
   }
  }
 }
