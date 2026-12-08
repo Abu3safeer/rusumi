@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T02:06+03:00",
+ "generated_at_riyadh": "2026-12-09T02:36+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 49
-  },
-  "simkl": {
-   "ok": true,
-   "observations": 629
+   "observations": 48
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50
+  },
+  "simkl": {
+   "ok": true,
+   "observations": 632
   },
   "livechart": {
    "ok": true,
@@ -27,10 +27,6 @@
    "ok": true,
    "observations": 145
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 404
-  },
   "hikka": {
    "ok": true,
    "observations": 638
@@ -39,9 +35,13 @@
    "ok": true,
    "observations": 192
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 397
+  },
   "bangumi": {
    "ok": true,
-   "observations": 39
+   "observations": 38
   },
   "tvmaze": {
    "ok": true,
@@ -2716,8 +2716,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 35",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -2902,8 +2902,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
@@ -5302,6 +5302,7 @@
     "bangumi",
     "crunchyroll",
     "livechart",
+    "simkl",
     "syoboi",
     "tvmaze"
    ],
@@ -5315,7 +5316,7 @@
      "tvmaze: ترقيم تراكمي: 22 = الحلقة 9 داخل الموسم"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T14:15:49Z"
   },
@@ -9680,5 +9681,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-08T23:06:00Z"
+ "last_checked_utc": "2026-12-08T23:36:06Z"
 }
