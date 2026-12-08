@@ -262,6 +262,7 @@ def main():
         except Exception as e: status["donghua_automap"] = {"ok": False, "error": str(e)[:160]}
     for k, v in auto.items():
         if k not in dmap and k not in retired and any(v.get(p) for p in ("tencent", "iqiyi", "youku", "bilibili")): dmap[k] = v
+    ENR = load("/workspace/anime-enrichment/enrich.json", {}).get("series", {}) or load(os.path.join(ROOT, "enrichment/enrich.json"), {}).get("series", {})
     dst_p = os.path.join(a.state, "donghua_state.json"); dst = load(dst_p, {}); dn = derr = 0
     for k, ent in dmap.items():
         best, obs_, errs = DH.latest_for(ent)
@@ -286,9 +287,14 @@ def main():
             if not air and ent.get("slot_utc"):
                 hh, mm = map(int, ent["slot_utc"].split(":"))
                 cand = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
-                if cand > now: cand -= timedelta(days=1)
+                wd = ent.get("weekdays_utc")   # 0=Mon..6=Sun; absent = any day
+                while cand > now or (wd and cand.weekday() not in wd): cand -= timedelta(days=1)
                 prev_air = datetime.fromisoformat(st["air_utc"].replace("Z", "+00:00")) if st.get("air_utc") else None
                 if not prev_air or cand > prev_air: air = cand; how = "known slot"
+            if not air:
+                for it in ((ENR.get(str(aid)) or {}).get("airing_schedule") or []):
+                    if isinstance(it, dict) and it.get("episode") == ep and it.get("air_time_utc") and it["air_time_utc"] <= now.strftime("%Y-%m-%dT%H:%M:%SZ"):
+                        air = datetime.fromisoformat(it["air_time_utc"].replace("Z", "+00:00")); how = "AniList schedule (enrich)"; break
             if not air:
                 al_rec = recs.get("%s:%s" % (aid, ep))
                 if al_rec and "anilist" in (al_rec.get("sources_agreed") or []) and al_rec["air_time_utc"] <= now.strftime("%Y-%m-%dT%H:%M:%SZ"):
@@ -302,7 +308,7 @@ def main():
                         if t > now + timedelta(hours=1) or t < now - timedelta(days=8): continue  # implausible for a just-listed episode
                         cands.append((0 if o["source"] == "animeschedule" else 1, t, o["source"]))
                 if cands: _, air, how = min(cands); how = "time from " + how
-            if not air and st:   # a NEW episode appeared since the last run (runs every 30 min) -> first seen
+            if not air and st and st.get("episode") != ep:   # a NEW episode appeared since the last run (runs every 30 min) -> first seen
                 air = now.replace(second=0, microsecond=0); how = "first seen on platform list"
             if not air:          # first sight of this show with no known time: remember baseline, publish nothing yet
                 dst[k] = {"episode": ep, "platform_episode": best["episode"], "air_utc": None, "baseline_only": True,
