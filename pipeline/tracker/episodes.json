@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T04:36+03:00",
+ "generated_at_riyadh": "2026-12-09T05:06+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 47
+   "observations": 44
   },
   "simkl": {
    "ok": true,
@@ -27,35 +27,35 @@
    "ok": true,
    "observations": 145
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 387
+  },
   "hikka": {
    "ok": true,
    "observations": 638
   },
   "youtube": {
    "ok": true,
-   "observations": 192
+   "observations": 177
   },
-  "syoboi": {
+  "bangumi": {
    "ok": true,
-   "observations": 384
+   "observations": 36
   },
   "tvmaze": {
    "ok": true,
    "observations": 386
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 38
-  },
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 10,
+   "new_records": 11,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 170,
+   "shows": 171,
    "with_ar": 145
   }
  },
@@ -66,52 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Zhe Tian",
-   "title_en": "Shrouding the Heavens",
-   "title_ar": null,
-   "anilist_id": 137671,
-   "anidb_id": null,
-   "mal_id": 51289,
-   "episode": 192,
-   "episode_total": 208,
-   "air_time_utc": "2026-12-02T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200n53vkqc/k4103j2wi2p.html",
-     "episode": 192
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 192,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200n53vkqc/k4103j2wi2p.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 192",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Da Xia Shou Mu Ren",
    "title_en": "The Guardian of Daxia",
@@ -466,6 +420,50 @@
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
+   "released_at_utc": "2026-12-08T09:21:33Z"
+  },
+  {
+   "title": "Wu Dong Qiankun 7",
+   "title_en": null,
+   "title_ar": "وو دونغ تشيان كون - الموسم السابع",
+   "anilist_id": 206215,
+   "anidb_id": null,
+   "mal_id": 62717,
+   "episode": 4,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-05T10:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002006ukshj8/g4103j6kfy1.html",
+     "episode": 4
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 4,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006ukshj8/g4103j6kfy1.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 4",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
@@ -1931,54 +1929,6 @@
    "release_status": "held_no_platform_listing"
   },
   {
-   "title": "Wu Dong Qiankun 7",
-   "title_en": null,
-   "title_ar": "وو دونغ تشيان كون - الموسم السابع",
-   "anilist_id": 206215,
-   "anidb_id": null,
-   "mal_id": 62717,
-   "episode": 4,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-06T02:00:00Z",
-   "platform": [
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc002006ukshj8/g4103j6kfy1.html",
-     "episode": 4
-    }
-   },
-   "notes": "auto: official platform list (Tencent Video) latest = 4",
-   "release_status": "released",
-   "platform_episode": 4,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006ukshj8/g4103j6kfy1.html",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
    "title": "Guangyin Zhi Wai 2",
    "title_en": "Beyond Time's Gaze 2",
    "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
@@ -2716,8 +2666,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 35",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -2902,8 +2852,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
@@ -5907,15 +5857,68 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
+    "hikka",
+    "platform:Tencent Video",
     "simkl"
    ],
    "sources_conflicting": [
     "hikka"
    ],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/q4103si55ma.html",
+     "episode": 23
+    }
    },
-   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)"
+   "notes": "auto: official platform list (Tencent Video) latest = 23",
+   "release_status": "released",
+   "platform_episode": 23,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/q4103si55ma.html",
+   "released_at_utc": "2026-12-09T02:06:15Z"
+  },
+  {
+   "title": "Aofeng",
+   "title_en": "Allure of the Warring Goddess",
+   "title_ar": null,
+   "anilist_id": 215298,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 15,
+   "episode_total": null,
+   "air_time_utc": "2026-12-09T02:06:00Z",
+   "platform": [
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200939kix6/s4103sp3jry.html",
+     "episode": 15
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 15,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200939kix6/s4103sp3jry.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 15",
+   "released_at_utc": "2026-12-09T02:06:15Z"
   },
   {
    "title": "Tantei wa Mou, Shindeiru. Season 2",
@@ -9692,7 +9695,72 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yi Nian Yongheng 4",
+   "title_en": null,
+   "title_ar": "أبدية في لحظة - الموسم الرابع",
+   "anilist_id": 199409,
+   "anidb_id": null,
+   "mal_id": 62248,
+   "episode": 24,
+   "episode_total": 46,
+   "air_time_utc": "2026-12-16T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Da Xia Shou Mu Ren",
+   "title_en": "The Guardian of Daxia",
+   "title_ar": "حارس مقابر داشيا",
+   "anilist_id": 214974,
+   "anidb_id": null,
+   "mal_id": 62218,
+   "episode": 25,
+   "episode_total": 59,
+   "air_time_utc": "2026-12-16T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T01:36:09Z"
+ "last_checked_utc": "2026-12-09T02:06:15Z"
 }
