@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T10:38+03:00",
+ "generated_at_riyadh": "2026-12-09T11:09+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 43
+   "observations": 41
   },
   "simkl": {
    "ok": true,
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 145
   },
-  "hikka": {
-   "ok": true,
-   "observations": 635
-  },
   "syoboi": {
    "ok": true,
-   "observations": 389
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 35
-  },
-  "tvmaze": {
-   "ok": true,
-   "observations": 386
+   "observations": 396
   },
   "youtube": {
    "ok": true,
-   "observations": 0
+   "observations": 167
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 633
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 33
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 391
   },
   "donghua_platforms": {
    "ok": true,
@@ -2304,13 +2304,14 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi"
+    "syoboi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
@@ -2397,13 +2398,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
@@ -2656,17 +2658,19 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi"
+    "syoboi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 35",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
@@ -2841,16 +2845,18 @@
     "bangumi",
     "livechart",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
@@ -3462,13 +3468,14 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl"
+    "simkl",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
@@ -3792,7 +3799,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [
     "bangumi",
@@ -3800,11 +3808,11 @@
    ],
    "cross_check": {
     "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 10: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 9 بينما القنوات (Abemaアニメ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 10",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 10: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 9 بينما القنوات (Abemaアニメ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 10",
      "Bangumi يعرض الحلقة [9] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
@@ -4103,13 +4111,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
@@ -5344,13 +5353,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T14:46:01Z"
   },
@@ -5429,13 +5439,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T15:12:26Z"
   },
@@ -5792,7 +5803,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "platform:Tencent Video",
     "simkl",
@@ -5848,9 +5858,7 @@
     "platform:Tencent Video",
     "simkl"
    ],
-   "sources_conflicting": [
-    "hikka"
-   ],
+   "sources_conflicting": [],
    "cross_check": {
     "notes": [],
     "official_platform": {
@@ -9777,5 +9785,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T07:38:25Z"
+ "last_checked_utc": "2026-12-09T08:09:25Z"
 }
