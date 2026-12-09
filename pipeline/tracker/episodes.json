@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T00:45+03:00",
+ "generated_at_riyadh": "2026-12-10T01:14+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
@@ -27,10 +27,6 @@
    "ok": true,
    "observations": 157
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 371
-  },
   "hikka": {
    "ok": true,
    "observations": 624
@@ -38,6 +34,10 @@
   "youtube": {
    "ok": true,
    "observations": 142
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 366
   },
   "bangumi": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 179,
+   "shows": 180,
    "with_ar": 146
   }
  },
@@ -6799,6 +6799,34 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Mahou no Angel Sweet Mint",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 2040,
+   "anidb_id": null,
+   "mal_id": 2040,
+   "episode": 16,
+   "episode_total": 47,
+   "air_time_utc": "2026-12-09T23:00:00Z",
+   "platform": [],
+   "jp_tv_stations": "TOKYO MX2",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mahou Shoujo"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Da Xia Shou Mu Ren",
    "title_en": "The Guardian of Daxia",
    "title_ar": "حارس مقابر داشيا",
@@ -10604,5 +10632,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T21:45:55Z"
+ "last_checked_utc": "2026-12-09T22:14:57Z"
 }
