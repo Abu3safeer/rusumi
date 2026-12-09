@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T19:28+03:00",
+ "generated_at_riyadh": "2026-12-09T20:00+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
@@ -19,21 +19,21 @@
    "ok": true,
    "observations": 122
   },
-  "hikka": {
+  "animeschedule": {
    "ok": true,
-   "observations": 633
+   "observations": 507
   },
   "shikimori": {
    "ok": true,
    "observations": 145
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 507
-  },
   "syoboi": {
    "ok": true,
-   "observations": 415
+   "observations": 412
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 633
   },
   "youtube": {
    "ok": true,
@@ -6533,6 +6533,7 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
@@ -6707,7 +6708,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -6716,7 +6716,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T15:31:37Z"
   },
@@ -6755,7 +6755,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -6767,7 +6766,7 @@
      "syoboi: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T16:00:11Z"
   },
@@ -10649,5 +10648,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T16:28:53Z"
+ "last_checked_utc": "2026-12-09T17:00:14Z"
 }
