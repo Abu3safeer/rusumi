@@ -1,8 +1,8 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 175,
-  "episodes": 278,
+  "secs": 155,
+  "episodes": 277,
   "held": 6,
   "watchlist": 299,
   "sources": {
@@ -18,17 +18,17 @@
     "ok": true,
     "observations": 50
    },
-   "livechart": {
-    "ok": true,
-    "observations": 122
-   },
    "animeschedule": {
     "ok": true,
-    "observations": 507
+    "observations": 248
+   },
+   "livechart": {
+    "ok": true,
+    "observations": 120
    },
    "shikimori": {
     "ok": true,
-    "observations": 145
+    "observations": 157
    },
    "youtube": {
     "ok": true,
@@ -36,11 +36,11 @@
    },
    "hikka": {
     "ok": true,
-    "observations": 629
+    "observations": 627
    },
    "syoboi": {
     "ok": true,
-    "observations": 384
+    "observations": 373
    },
    "bangumi": {
     "ok": true,
@@ -48,7 +48,7 @@
    },
    "tvmaze": {
     "ok": true,
-    "observations": 390
+    "observations": 625
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,15 +63,15 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-09T20:48:43Z",
- "run_at_utc": "2026-12-09T20:51:46Z",
+ "tracker_run_utc": "2026-12-09T21:17:14Z",
+ "run_at_utc": "2026-12-09T21:20:14Z",
  "mode": "live",
- "run_secs": 183,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48401883726",
+ "run_secs": 181,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48407321553",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 175
+   "secs": 156
   },
   "match": {
    "rc": 0,
@@ -83,7 +83,7 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 0
+   "secs": 15
   },
   "publish": {
    "rc": 0,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-09T20:51:46Z",
+  "run_utc": "2026-12-09T21:20:14Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,9 +130,10 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-09T20:51:46Z",
-  "site_hash": "7f00c3943d19d50e",
-  "result": "unchanged",
+  "checked_utc": "2026-12-09T21:20:14Z",
+  "site_hash": "2827300c090dd074",
+  "result": "throttled",
+  "next_allowed_utc": "2026-12-09T23:23:07Z",
   "last_push_utc": "2026-12-09T20:23:07Z"
  }
 }

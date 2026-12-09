@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T23:48+03:00",
- "window_riyadh": "2026-12-02..2026-12-16",
+ "generated_at_riyadh": "2026-12-10T00:17+03:00",
+ "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
    "ok": true,
@@ -15,17 +15,17 @@
    "ok": true,
    "observations": 50
   },
-  "livechart": {
-   "ok": true,
-   "observations": 122
-  },
   "animeschedule": {
    "ok": true,
-   "observations": 507
+   "observations": 248
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 120
   },
   "shikimori": {
    "ok": true,
-   "observations": 145
+   "observations": 157
   },
   "youtube": {
    "ok": true,
@@ -33,11 +33,11 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 629
+   "observations": 627
   },
   "syoboi": {
    "ok": true,
-   "observations": 384
+   "observations": 373
   },
   "bangumi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 390
+   "observations": 625
   },
   "donghua_platforms": {
    "ok": true,
@@ -141,8 +141,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -189,8 +188,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -454,8 +452,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -3293,8 +3290,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -3337,7 +3333,6 @@
    "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
     "bangumi",
     "platform:Tencent Video",
     "simkl",
@@ -3391,8 +3386,7 @@
    },
    "sources_agreed": [
     "platform:Youku",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -3433,7 +3427,6 @@
    "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
     "bangumi",
     "livechart",
     "simkl",
@@ -3443,7 +3436,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
@@ -6195,8 +6188,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -6572,7 +6565,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -6584,7 +6576,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T15:02:39Z"
   },
@@ -10475,43 +10467,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Magic Knight Rayearth (2026)",
-   "title_en": "Magic Knight Rayearth (2026)",
-   "title_ar": "فرسان السحر رايإيرث (2026)",
-   "anilist_id": 178868,
-   "anidb_id": null,
-   "mal_id": 59204,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-16T14:45:00Z",
-   "platform": [
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "TikTok",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Mahou Shoujo",
-    "Mecha"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
    "title_en": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
    "title_ar": "أمير التنس 2 - كأس العالم U-17: مباراة اختيار تشكيلة النهائي",
@@ -10652,5 +10607,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T20:48:43Z"
+ "last_checked_utc": "2026-12-09T21:17:14Z"
 }
