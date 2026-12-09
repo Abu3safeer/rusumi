@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T14:09+03:00",
+ "generated_at_riyadh": "2026-12-09T14:38+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 39
+   "observations": 40
   },
   "simkl": {
    "ok": true,
-   "observations": 635
+   "observations": 638
   },
   "crunchyroll": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 145
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 421
+   "observations": 167
   },
   "hikka": {
    "ok": true,
    "observations": 633
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 167
+   "observations": 421
   },
   "bangumi": {
    "ok": true,
-   "observations": 33
+   "observations": 34
   },
   "tvmaze": {
    "ok": true,
@@ -2667,8 +2667,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 35",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -2853,8 +2853,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
@@ -6181,13 +6181,57 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 8,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-09T12:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "GelPiyo 2",
@@ -9996,5 +10040,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T11:09:17Z"
+ "last_checked_utc": "2026-12-09T11:38:55Z"
 }
