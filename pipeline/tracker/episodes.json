@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T11:40+03:00",
+ "generated_at_riyadh": "2026-12-09T12:09+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 40
+   "observations": 39
   },
   "simkl": {
    "ok": true,
@@ -23,17 +23,17 @@
    "ok": true,
    "observations": 507
   },
-  "syoboi": {
+  "shikimori": {
    "ok": true,
-   "observations": 403
+   "observations": 145
   },
   "hikka": {
    "ok": true,
    "observations": 633
   },
-  "shikimori": {
+  "syoboi": {
    "ok": true,
-   "observations": 145
+   "observations": 407
   },
   "youtube": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 173,
+   "shows": 174,
    "with_ar": 146
   }
  },
@@ -5978,6 +5978,38 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "ClassicaLoid",
+   "title_en": "ClassicaLoid",
+   "title_ar": null,
+   "anilist_id": 21250,
+   "anidb_id": null,
+   "mal_id": 31157,
+   "episode": 11,
+   "episode_total": 25,
+   "air_time_utc": "2026-12-09T10:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Music"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Tantei wa Mou, Shindeiru. Season 2",
    "title_en": "The Detective Is Already Dead Season 2",
    "title_ar": "المحقق ميّت بالفعل (الموسم 2)",
@@ -9819,5 +9851,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T08:40:10Z"
+ "last_checked_utc": "2026-12-09T09:09:35Z"
 }
