@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T12:38+03:00",
+ "generated_at_riyadh": "2026-12-09T13:07+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
@@ -29,7 +29,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 412
+   "observations": 418
   },
   "hikka": {
    "ok": true,
@@ -45,17 +45,17 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 391
+   "observations": 390
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 11,
+   "new_records": 12,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 175,
+   "shows": 176,
    "with_ar": 146
   }
  },
@@ -6010,6 +6010,51 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Lingjing Xingzhe",
+   "title_en": "Spiritual Realm Walker",
+   "title_ar": null,
+   "anilist_id": 216620,
+   "anidb_id": null,
+   "mal_id": 62734,
+   "episode": 16,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-09T10:07:00Z",
+   "platform": [
+    "Tencent Video",
+    "WeTV",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc0020082u0tna/e4103w62csf.html",
+     "episode": 16
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 16,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc0020082u0tna/e4103w62csf.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 16",
+   "released_at_utc": "2026-12-09T10:07:47Z"
+  },
+  {
    "title": "Kimi to Idol Precure♪",
    "title_en": "You and Idol Precure ♪",
    "title_ar": null,
@@ -9887,5 +9932,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T09:38:14Z"
+ "last_checked_utc": "2026-12-09T10:07:47Z"
 }
