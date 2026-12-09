@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T17:04+03:00",
+ "generated_at_riyadh": "2026-12-09T17:33+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 40
+   "observations": 37
   },
   "simkl": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 418
+   "observations": 412
   },
   "hikka": {
    "ok": true,
@@ -37,11 +37,11 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 149
+   "observations": 152
   },
   "bangumi": {
    "ok": true,
-   "observations": 36
+   "observations": 32
   },
   "tvmaze": {
    "ok": true,
@@ -2591,39 +2591,6 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
-   "title": "BAKI-DOU",
-   "title_en": "BAKI-DOU: The Invincible Samurai",
-   "title_ar": "باكي دو: الساموراي الذي لا يُقهر",
-   "anilist_id": 176509,
-   "anidb_id": null,
-   "mal_id": 58573,
-   "episode": 23,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-06T14:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Netflix"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
    "title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
    "title_en": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
    "title_ar": "نبيل متجسّد يرتقي بمهارة التقييم - الموسم الثالث",
@@ -4120,6 +4087,39 @@
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T09:21:33Z"
+  },
+  {
+   "title": "BAKI-DOU",
+   "title_en": "BAKI-DOU: The Invincible Samurai",
+   "title_ar": "باكي دو: الساموراي الذي لا يُقهر",
+   "anilist_id": 176509,
+   "anidb_id": null,
+   "mal_id": 58573,
+   "episode": 23,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-07T17:05:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Netflix"
+   ],
+   "jp_tv_stations": "テレビ愛知",
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai 2",
@@ -6644,13 +6644,28 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: ABCテレビ / TOKYO MX؛ الحلقة 11: Abemaアニメ). التفسير المرجّح: القنوات (ABCテレビ / TOKYO MX) تبث الحلقة 10 بينما القنوات (Abemaアニメ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 11"
+    ]
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Juuou Mujin Dandivine",
@@ -6677,13 +6692,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
@@ -10386,5 +10412,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T14:04:15Z"
+ "last_checked_utc": "2026-12-09T14:33:29Z"
 }
