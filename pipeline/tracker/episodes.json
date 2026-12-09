@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T18:31+03:00",
+ "generated_at_riyadh": "2026-12-09T19:00+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 35
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50
-  },
   "simkl": {
    "ok": true,
    "observations": 638
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50
   },
   "livechart": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 413
+   "observations": 416
   },
   "bangumi": {
    "ok": true,
@@ -6526,7 +6526,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -6539,7 +6538,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T15:02:39Z"
   },
@@ -6578,7 +6577,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -6589,7 +6587,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T15:02:39Z"
   },
@@ -6659,7 +6657,6 @@
     "animeschedule",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -6673,7 +6670,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: ABCテレビ / TOKYO MX؛ الحلقة 11: Abemaアニメ). التفسير المرجّح: القنوات (ABCテレビ / TOKYO MX) تبث الحلقة 10 بينما القنوات (Abemaアニメ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 11"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T15:31:37Z"
   },
@@ -6770,7 +6767,9 @@
      "syoboi: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-09T16:00:11Z"
   },
   {
    "title": "Mahou Shoujo ni Akogarete",
@@ -10613,7 +10612,42 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+   "title_en": "A Returner's Magic Should be Special Season 2",
+   "title_ar": "سحر العائد مميز - الموسم الثاني",
+   "anilist_id": 172192,
+   "anidb_id": null,
+   "mal_id": 57612,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-16T15:45:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T15:31:37Z"
+ "last_checked_utc": "2026-12-09T16:00:11Z"
 }
