@@ -11,13 +11,17 @@ on:
 permissions:
   contents: write
   pages: write
-concurrency:
-  group: rusumi-pipeline
-  cancel-in-progress: false
+# Trigger design (no runner idles): each run, when finished, starts a job in environment "rusumi-wait"
+# (protection rule: 25 min wait timer = GitHub holds the job as "waiting", NO runner is used or billed), then
+# dispatches the next run. The chain heals itself; GitHub cron + the GitLab 2-hourly watchdog restart it if broken.
+# Concurrency is per JOB (not per workflow) so a run that is only waiting never blocks a new run.
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 55
+    concurrency:
+      group: rusumi-pipeline
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 1 }
@@ -54,4 +58,30 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -q -m "pipeline state $(date -u +%FT%TZ)"
           for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; sleep $((i*7)); done
+          exit 1
+  next:
+    # chain: wait 25 min (environment timer, no runner), then dispatch the next run
+    needs: update
+    if: ${{ always() && needs.update.result != 'cancelled' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: rusumi-wait
+    permissions:
+      actions: write
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ME: ${{ github.run_id }}
+    steps:
+      - name: Dispatch the next pipeline run (unless a newer run already carries the chain)
+        run: |
+          set -u
+          NEWER=$(gh api "repos/$GH_REPO/actions/workflows/pipeline.yml/runs?per_page=30" 2>/dev/null | jq --argjson me "$ME" '[.workflow_runs[] | select(.id > $me and (.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="pending" or .status=="requested"))] | length' 2>/dev/null || echo "?")
+          [ -n "$NEWER" ] || NEWER="?"
+          if [ "$NEWER" != "?" ] && [ "$NEWER" -gt 0 ]; then echo "a newer run is active ($NEWER) -> it carries the chain"; exit 0; fi
+          for i in 1 2 3 4; do
+            gh workflow run pipeline.yml --ref main && { echo "next run dispatched"; exit 0; }
+            sleep $((i*10))
+          done
           exit 1
