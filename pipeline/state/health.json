@@ -1,14 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 175,
-  "episodes": 259,
+  "secs": 209,
+  "episodes": 260,
   "held": 5,
   "watchlist": 299,
   "sources": {
    "anilist": {
     "ok": true,
-    "observations": 39
+    "observations": 38
    },
    "simkl": {
     "ok": true,
@@ -30,13 +30,13 @@
     "ok": true,
     "observations": 145
    },
+   "syoboi": {
+    "ok": true,
+    "observations": 412
+   },
    "hikka": {
     "ok": true,
     "observations": 633
-   },
-   "syoboi": {
-    "ok": true,
-    "observations": 407
    },
    "youtube": {
     "ok": true,
@@ -58,32 +58,32 @@
    },
    "arabic_titles": {
     "ok": true,
-    "shows": 174,
+    "shows": 175,
     "with_ar": 146
    }
   }
  },
- "tracker_run_utc": "2026-12-09T09:09:35Z",
- "run_at_utc": "2026-12-09T09:12:46Z",
+ "tracker_run_utc": "2026-12-09T09:38:14Z",
+ "run_at_utc": "2026-12-09T09:42:15Z",
  "mode": "live",
- "run_secs": 191,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48267827142",
+ "run_secs": 241,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48272741747",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 176
+   "secs": 209
   },
   "match": {
    "rc": 0,
-   "secs": 0
+   "secs": 16
   },
   "links": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "enrich": {
    "rc": 0,
-   "secs": 7
+   "secs": 6
   },
   "publish": {
    "rc": 0,
@@ -91,7 +91,7 @@
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "telegram": {
    "rc": 0,
@@ -109,13 +109,13 @@
    "cover": 2
   },
   "due": {
-   "match": 0,
+   "match": 1,
    "links": 0,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-09T09:12:46Z",
+  "run_utc": "2026-12-09T09:42:15Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-09T09:12:46Z",
-  "site_hash": "84334a3ef8b1725b",
+  "checked_utc": "2026-12-09T09:42:14Z",
+  "site_hash": "e84b3fcab6f238e3",
   "result": "throttled",
   "next_allowed_utc": "2026-12-09T09:42:35Z",
   "last_push_utc": "2026-12-09T06:42:35Z"
