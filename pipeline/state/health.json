@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 108,
+  "secs": 180,
   "episodes": 278,
   "held": 6,
   "watchlist": 299,
@@ -10,13 +10,13 @@
     "ok": true,
     "observations": 31
    },
-   "simkl": {
-    "ok": true,
-    "observations": 638
-   },
    "crunchyroll": {
     "ok": true,
     "observations": 50
+   },
+   "simkl": {
+    "ok": true,
+    "observations": 638
    },
    "animeschedule": {
     "ok": true,
@@ -30,17 +30,17 @@
     "ok": true,
     "observations": 157
    },
-   "hikka": {
-    "ok": true,
-    "observations": 624
-   },
    "youtube": {
     "ok": true,
     "observations": 142
    },
+   "hikka": {
+    "ok": true,
+    "observations": 624
+   },
    "syoboi": {
     "ok": true,
-    "observations": 366
+    "observations": 358
    },
    "bangumi": {
     "ok": true,
@@ -63,15 +63,15 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-09T22:14:57Z",
- "run_at_utc": "2026-12-09T22:16:56Z",
+ "tracker_run_utc": "2026-12-09T22:42:20Z",
+ "run_at_utc": "2026-12-09T22:47:00Z",
  "mode": "live",
- "run_secs": 119,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48418071639",
+ "run_secs": 280,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48423004386",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 108
+   "secs": 180
   },
   "match": {
    "rc": 0,
@@ -79,23 +79,23 @@
   },
   "links": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "enrich": {
    "rc": 0,
-   "secs": 4
+   "secs": 93
   },
   "publish": {
    "rc": 0,
-   "secs": 4
+   "secs": 5
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   }
  },
  "ok": true,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-09T22:16:56Z",
+  "run_utc": "2026-12-09T22:47:00Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,7 +130,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-09T22:16:55Z",
+  "checked_utc": "2026-12-09T22:46:59Z",
   "site_hash": "b15b795d303a0245",
   "result": "throttled",
   "next_allowed_utc": "2026-12-09T23:23:07Z",
