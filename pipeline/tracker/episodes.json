@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T13:40+03:00",
+ "generated_at_riyadh": "2026-12-09T14:09+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 38
+   "observations": 39
   },
   "simkl": {
    "ok": true,
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 145
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 167
+   "observations": 421
   },
   "hikka": {
    "ok": true,
    "observations": 633
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 420
+   "observations": 167
   },
   "bangumi": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 176,
+   "shows": 177,
    "with_ar": 146
   }
  },
@@ -204,7 +204,7 @@
   },
   {
    "title": "Huo Wang",
-   "title_en": null,
+   "title_en": "Huo Wang",
    "title_ar": "هوو وانغ",
    "anilist_id": 205907,
    "anidb_id": null,
@@ -214,7 +214,8 @@
    "air_time_utc": "2026-12-05T02:00:00Z",
    "platform": [
     "Tencent Video",
-    "Weibo"
+    "Weibo",
+    "Crunchyroll"
    ],
    "jp_tv_stations": null,
    "type": "ONA",
@@ -2666,8 +2667,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 35",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -2852,8 +2853,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
@@ -6091,6 +6092,68 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 7,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-09T12:00:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Datte Boku wa",
+   "title_en": "Because I Am...",
+   "title_ar": null,
+   "anilist_id": 220813,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 1,
+   "episode_total": 1,
+   "air_time_utc": "2026-12-09T12:02:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "MUSIC",
+   "country": "JP",
+   "genres": [],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "low",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 1 sources agree (anilist)"
+  },
+  {
    "title": "Tantei wa Mou, Shindeiru. Season 2",
    "title_en": "The Detective Is Already Dead Season 2",
    "title_ar": "المحقق ميّت بالفعل (الموسم 2)",
@@ -7733,7 +7796,7 @@
   },
   {
    "title": "Huo Wang",
-   "title_en": null,
+   "title_en": "Huo Wang",
    "title_ar": "هوو وانغ",
    "anilist_id": 205907,
    "anidb_id": null,
@@ -7743,7 +7806,8 @@
    "air_time_utc": "2026-12-12T10:00:00Z",
    "platform": [
     "Tencent Video",
-    "Weibo"
+    "Weibo",
+    "Crunchyroll"
    ],
    "jp_tv_stations": null,
    "type": "ONA",
@@ -9932,5 +9996,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T10:40:48Z"
+ "last_checked_utc": "2026-12-09T11:09:17Z"
 }

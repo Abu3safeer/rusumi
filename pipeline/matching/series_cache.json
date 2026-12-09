@@ -148,7 +148,16 @@
   },
   "204656": {
    "series_romaji": "mofusand",
-   "anidb_aid": 19783
+   "anidb_aid": 19783,
+   "tmdb_tv_id": 308934,
+   "numbering": {
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 49,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   },
   "199409": {
    "series_romaji": "Yi Nian Yongheng 4",
@@ -202,8 +211,16 @@
      "offset": 0,
      "from_anilist_episode": 11,
      "mapping": "none; resolved by mapped"
+    },
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 11,
+     "mapping": "none; resolved by mapped"
     }
-   }
+   },
+   "tvdb_series_id": 483116,
+   "tvdb_slug": "483116"
   },
   "146004": {
    "series_romaji": "Girigiri Warukunai Watame"
@@ -352,13 +369,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 36,
+     "from_anilist_episode": 37,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 36,
+     "from_anilist_episode": 37,
      "mapping": "default season; resolved by mapped"
     }
    }
@@ -2067,6 +2084,9 @@
      "mapping": "none; resolved by mapped"
     }
    }
+  },
+  "220813": {
+   "series_romaji": "Datte Boku wa"
   }
  },
  "anilist_media": {
@@ -9595,6 +9615,32 @@
      }
     ]
    }
+  },
+  "220813": {
+   "id": 220813,
+   "title": {
+    "romaji": "Datte Boku wa",
+    "english": "Because I Am...",
+    "native": "だって僕は"
+   },
+   "synonyms": [],
+   "format": "MUSIC",
+   "episodes": 1,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/220813",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 118123,
+       "title": {
+        "romaji": "Holo no Graffiti"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -10941,12 +10987,18 @@
    "airingAt": 1797375600,
    "episode": 50,
    "mediaId": 204656
+  },
+  "220813:1": {
+   "id": 425208,
+   "airingAt": 1796817720,
+   "episode": 1,
+   "mediaId": 220813
   }
  },
  "episode_lists": {
   "tvdb:472641": {
    "official": {
-    "fetched_at": 1796769040.9082117,
+    "fetched_at": 1796814777.8832228,
     "episodes": [
      {
       "season": 1,
@@ -11061,7 +11113,7 @@
   },
   "tvdb:431162": {
    "official": {
-    "fetched_at": 1796769041.2691808,
+    "fetched_at": 1796814778.2064357,
     "episodes": [
      {
       "season": 0,
@@ -12265,7 +12317,7 @@
   },
   "tmdb:220542": {
    "0": {
-    "fetched_at": 1796769041.2894237,
+    "fetched_at": 1796814778.2876396,
     "episodes": [
      {
       "season": 0,
@@ -13237,7 +13289,7 @@
   },
   "tvdb:461531": {
    "official": {
-    "fetched_at": 1796769045.2694538,
+    "fetched_at": 1796814784.2137353,
     "episodes": [
      {
       "season": 0,
@@ -13370,7 +13422,7 @@
   },
   "tvdb:281405": {
    "official": {
-    "fetched_at": 1796769050.2570639,
+    "fetched_at": 1796814788.091462,
     "episodes": [
      {
       "season": 0,
@@ -22015,7 +22067,7 @@
     ]
    },
    "absolute": {
-    "fetched_at": 1796769050.656114,
+    "fetched_at": 1796814788.4209905,
     "episodes": [
      {
       "season": 1,
@@ -30482,7 +30534,7 @@
   },
   "tmdb:65733": {
    "1": {
-    "fetched_at": 1796769050.7456343,
+    "fetched_at": 1796814788.739821,
     "episodes": [
      {
       "season": 1,
@@ -64708,7 +64760,7 @@
   },
   "tmdb:306565": {
    "1": {
-    "fetched_at": 1796769040.5636582,
+    "fetched_at": 1796814777.644083,
     "episodes": [
      {
       "season": 1,
@@ -64803,7 +64855,7 @@
   },
   "tmdb:308934": {
    "1": {
-    "fetched_at": 1796769044.670012,
+    "fetched_at": 1796814777.2801023,
     "episodes": [
      {
       "season": 1,
@@ -65188,13 +65240,21 @@
       "url": "https://www.themoviedb.org/tv/308934/season/1/episode/48",
       "title": "The Secret Treat Spot",
       "date": "2026-12-02"
+     },
+     {
+      "season": 1,
+      "episode": 49,
+      "id": 8235637,
+      "url": "https://www.themoviedb.org/tv/308934/season/1/episode/49",
+      "title": "Wishing for Warmth",
+      "date": "2026-12-09"
      }
     ]
    }
   },
   "tmdb:293124": {
    "1": {
-    "fetched_at": 1796769045.3803859,
+    "fetched_at": 1796814784.3774302,
     "episodes": [
      {
       "season": 1,
@@ -65295,7 +65355,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1796769045.400529,
+    "fetched_at": 1796814784.4556544,
     "episodes": [
      {
       "season": 2,
@@ -65398,7 +65458,7 @@
   },
   "tmdb:339181": {
    "1": {
-    "fetched_at": 1796769045.612649,
+    "fetched_at": 1796814784.711196,
     "episodes": [
      {
       "season": 1,
@@ -65485,7 +65545,7 @@
   },
   "tvdb:483116": {
    "official": {
-    "fetched_at": 1796769045.954668,
+    "fetched_at": 1796814784.9806297,
     "episodes": [
      {
       "season": 1,
@@ -65522,13 +65582,85 @@
       "date": "2026-10-23",
       "official_season": 1,
       "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 12128207,
+      "title": "パンどろぼうとカバのいちだいじ",
+      "date": "2026-10-30",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 12128208,
+      "title": "パンどろぼうvsにせパンどろぼう",
+      "date": "2026-11-06",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 12128209,
+      "title": "パンどろぼうとおとりさくせん",
+      "date": "2026-11-13",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 12128210,
+      "title": "パンどろぼうとほしぶどうのパン",
+      "date": "2026-11-20",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 12128211,
+      "title": "パンどろぼうとじまんのひげ",
+      "date": "2026-11-27",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 12128212,
+      "title": "パンどろぼうとリボンちゃんのプレゼント",
+      "date": "2026-12-04",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 12128213,
+      "title": "パンどろぼうとながれぼし",
+      "date": "2026-12-11",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 12128214,
+      "title": "パンどろぼう",
+      "date": "2026-12-18",
+      "official_season": 1,
+      "official_number": 12
      }
     ]
    }
   },
   "tmdb:309202": {
    "1": {
-    "fetched_at": 1796769045.9755795,
+    "fetched_at": 1796814785.2238371,
     "episodes": [
      {
       "season": 1,
@@ -65743,7 +65875,7 @@
   },
   "tvdb:435020": {
    "official": {
-    "fetched_at": 1796769046.473926,
+    "fetched_at": 1796814785.4883628,
     "episodes": [
      {
       "season": 1,
@@ -67046,7 +67178,7 @@
   },
   "tmdb:226688": {
    "1": {
-    "fetched_at": 1796769046.5147974,
+    "fetched_at": 1796814785.6410437,
     "episodes": [
      {
       "season": 1,
@@ -74929,7 +75061,7 @@
   },
   "tvdb:479365": {
    "official": {
-    "fetched_at": 1796769047.343003,
+    "fetched_at": 1796814785.7166016,
     "episodes": [
      {
       "season": 1,
@@ -74981,7 +75113,7 @@
   },
   "tmdb:327228": {
    "1": {
-    "fetched_at": 1796769047.3669515,
+    "fetched_at": 1796814785.7941732,
     "episodes": [
      {
       "season": 1,
@@ -75806,7 +75938,7 @@
   },
   "tvdb:435940": {
    "official": {
-    "fetched_at": 1796769048.1033611,
+    "fetched_at": 1796814786.093241,
     "episodes": [
      {
       "season": 1,
@@ -77451,7 +77583,7 @@
   },
   "tvdb:364325": {
    "official": {
-    "fetched_at": 1796769048.2447293,
+    "fetched_at": 1796814786.1357133,
     "episodes": [
      {
       "season": 1,
@@ -78160,7 +78292,7 @@
   },
   "tmdb:228429": {
    "1": {
-    "fetched_at": 1796769048.2835176,
+    "fetched_at": 1796814786.236101,
     "episodes": [
      {
       "season": 1,
@@ -79783,7 +79915,7 @@
   },
   "tmdb:106449": {
    "1": {
-    "fetched_at": 1796769048.357876,
+    "fetched_at": 1796814786.3662875,
     "episodes": [
      {
       "season": 1,
@@ -81478,7 +81610,7 @@
   },
   "tmdb:282348": {
    "1": {
-    "fetched_at": 1796769048.3770504,
+    "fetched_at": 1796814786.4412498,
     "episodes": [
      {
       "season": 1,
@@ -81501,7 +81633,7 @@
   },
   "tvdb:79654": {
    "official": {
-    "fetched_at": 1796769048.9643984,
+    "fetched_at": 1796814786.9366012,
     "episodes": [
      {
       "season": 0,
@@ -94925,7 +95057,7 @@
     ]
    },
    "absolute": {
-    "fetched_at": 1796769049.5546184,
+    "fetched_at": 1796814787.2948189,
     "episodes": [
      {
       "season": 1,
@@ -107649,7 +107781,7 @@
   },
   "tmdb:30623": {
    "1": {
-    "fetched_at": 1796769049.704911,
+    "fetched_at": 1796814787.7439458,
     "episodes": [
      {
       "season": 1,
@@ -134544,7 +134676,7 @@
   },
   "tmdb:337299": {
    "1": {
-    "fetched_at": 1796769044.2690313,
+    "fetched_at": 1796814782.1466048,
     "episodes": [
      {
       "season": 1,
@@ -134647,7 +134779,7 @@
   },
   "tvdb:474655": {
    "official": {
-    "fetched_at": 1796769051.3473623,
+    "fetched_at": 1796814789.2449987,
     "episodes": [
      {
       "season": 1,
@@ -134972,13 +135104,22 @@
       "date": "2026-12-06",
       "official_season": 1,
       "official_number": 36
+     },
+     {
+      "season": 1,
+      "episode": 37,
+      "id": 12128086,
+      "title": "ハイセンス☆クリスマス",
+      "date": "2026-12-13",
+      "official_season": 1,
+      "official_number": 37
      }
     ]
    }
   },
   "tmdb:312123": {
    "1": {
-    "fetched_at": 1796769051.368968,
+    "fetched_at": 1796814789.4629107,
     "episodes": [
      {
       "season": 1,
@@ -135267,13 +135408,21 @@
       "url": "https://www.themoviedb.org/tv/312123/season/1/episode/36",
       "title": "Goddess's Request",
       "date": "2026-12-06"
+     },
+     {
+      "season": 1,
+      "episode": 37,
+      "id": 8235801,
+      "url": "https://www.themoviedb.org/tv/312123/season/1/episode/37",
+      "title": "High Sense ☆ Christmas",
+      "date": "2026-12-13"
      }
     ]
    }
   },
   "tvdb:483316": {
    "official": {
-    "fetched_at": 1796769051.4962988,
+    "fetched_at": 1796814789.5377738,
     "episodes": [
      {
       "season": 1,
@@ -135316,7 +135465,7 @@
   },
   "tmdb:315682": {
    "1": {
-    "fetched_at": 1796769051.5155659,
+    "fetched_at": 1796814789.618788,
     "episodes": [
      {
       "season": 1,
@@ -135419,7 +135568,7 @@
   },
   "tvdb:400547": {
    "official": {
-    "fetched_at": 1796769043.6005366,
+    "fetched_at": 1796814781.2275846,
     "episodes": [
      {
       "season": 0,
@@ -139125,7 +139274,7 @@
   },
   "tmdb:122522": {
    "1": {
-    "fetched_at": 1796769043.6437814,
+    "fetched_at": 1796814781.3210394,
     "episodes": [
      {
       "season": 1,
@@ -141908,7 +142057,7 @@
   },
   "tmdb:3127": {
    "1": {
-    "fetched_at": 1796769043.6745286,
+    "fetched_at": 1796814781.4117775,
     "episodes": [
      {
       "season": 1,
@@ -142033,7 +142182,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1796769043.691953,
+    "fetched_at": 1796814781.4891102,
     "episodes": [
      {
       "season": 2,
@@ -142206,7 +142355,7 @@
     ]
    },
    "3": {
-    "fetched_at": 1796769043.7135966,
+    "fetched_at": 1796814781.5688317,
     "episodes": [
      {
       "season": 3,
@@ -142525,7 +142674,7 @@
   },
   "tmdb:96160": {
    "1": {
-    "fetched_at": 1796769043.7318418,
+    "fetched_at": 1796814781.6458168,
     "episodes": [
      {
       "season": 1,
@@ -142628,7 +142777,7 @@
   },
   "tmdb:271333": {
    "1": {
-    "fetched_at": 1796769043.7506998,
+    "fetched_at": 1796814781.731731,
     "episodes": [
      {
       "season": 1,
@@ -142699,7 +142848,7 @@
   },
   "tmdb:338586": {
    "1": {
-    "fetched_at": 1796769043.778764,
+    "fetched_at": 1796814781.8174026,
     "episodes": [
      {
       "season": 1,
@@ -142754,7 +142903,7 @@
   },
   "tvdb:359424": {
    "official": {
-    "fetched_at": 1796769052.202434,
+    "fetched_at": 1796814790.178704,
     "episodes": [
      {
       "season": 1,
@@ -143688,7 +143837,7 @@
   },
   "tmdb:153485": {
    "1": {
-    "fetched_at": 1796769052.3304238,
+    "fetched_at": 1796814790.4647212,
     "episodes": [
      {
       "season": 1,
@@ -164895,7 +165044,7 @@
   },
   "tmdb:46293": {
    "1": {
-    "fetched_at": 1796769052.3577602,
+    "fetched_at": 1796814790.5458906,
     "episodes": [
      {
       "season": 1,
@@ -164916,21 +165065,21 @@
     ]
    },
    "2": {
-    "fetched_at": 1796769052.3920333,
+    "fetched_at": 1796814790.6221354,
     "episodes": []
    },
    "3": {
-    "fetched_at": 1796769052.4220243,
+    "fetched_at": 1796814790.7003202,
     "episodes": []
    },
    "4": {
-    "fetched_at": 1796769052.4450035,
+    "fetched_at": 1796814790.7790124,
     "episodes": []
    }
   },
   "tmdb:330505": {
    "1": {
-    "fetched_at": 1796769043.2709243,
+    "fetched_at": 1796814780.911415,
     "episodes": [
      {
       "season": 1,
@@ -165033,7 +165182,7 @@
   },
   "tmdb:52891": {
    "1": {
-    "fetched_at": 1796769042.0897193,
+    "fetched_at": 1796814779.2553596,
     "episodes": [
      {
       "season": 1,
@@ -165134,7 +165283,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1796769042.1072981,
+    "fetched_at": 1796814779.3326921,
     "episodes": [
      {
       "season": 2,
@@ -165235,7 +165384,7 @@
     ]
    },
    "3": {
-    "fetched_at": 1796769042.126204,
+    "fetched_at": 1796814779.4126282,
     "episodes": [
      {
       "season": 3,
@@ -165338,7 +165487,7 @@
   },
   "tmdb:41406": {
    "1": {
-    "fetched_at": 1796769042.152591,
+    "fetched_at": 1796814779.4889834,
     "episodes": [
      {
       "season": 1,
@@ -165727,7 +165876,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1796769042.172655,
+    "fetched_at": 1796814779.5688798,
     "episodes": [
      {
       "season": 2,
@@ -166124,7 +166273,7 @@
     ]
    },
    "3": {
-    "fetched_at": 1796769042.1939058,
+    "fetched_at": 1796814779.6507363,
     "episodes": [
      {
       "season": 3,
@@ -166529,7 +166678,7 @@
     ]
    },
    "4": {
-    "fetched_at": 1796769042.2179792,
+    "fetched_at": 1796814779.732827,
     "episodes": [
      {
       "season": 4,
@@ -166942,7 +167091,7 @@
     ]
    },
    "5": {
-    "fetched_at": 1796769042.2409005,
+    "fetched_at": 1796814779.8155434,
     "episodes": [
      {
       "season": 5,
@@ -167347,7 +167496,7 @@
     ]
    },
    "6": {
-    "fetched_at": 1796769042.2604241,
+    "fetched_at": 1796814779.8965895,
     "episodes": [
      {
       "season": 6,
@@ -167760,7 +167909,7 @@
     ]
    },
    "7": {
-    "fetched_at": 1796769042.2817686,
+    "fetched_at": 1796814779.9780216,
     "episodes": [
      {
       "season": 7,
@@ -168173,7 +168322,7 @@
     ]
    },
    "8": {
-    "fetched_at": 1796769042.3024938,
+    "fetched_at": 1796814780.059371,
     "episodes": [
      {
       "season": 8,
@@ -168578,7 +168727,7 @@
     ]
    },
    "9": {
-    "fetched_at": 1796769042.3229954,
+    "fetched_at": 1796814780.139017,
     "episodes": [
      {
       "season": 9,
@@ -168975,7 +169124,7 @@
     ]
    },
    "10": {
-    "fetched_at": 1796769042.3430364,
+    "fetched_at": 1796814780.21964,
     "episodes": [
      {
       "season": 10,
@@ -169358,7 +169507,7 @@
   },
   "tmdb:237150": {
    "1": {
-    "fetched_at": 1796769042.3685014,
+    "fetched_at": 1796814780.302127,
     "episodes": [
      {
       "season": 1,
@@ -169653,7 +169802,7 @@
   },
   "tmdb:65676": {
    "1": {
-    "fetched_at": 1796769042.3936021,
+    "fetched_at": 1796814780.3841038,
     "episodes": [
      {
       "season": 1,
@@ -169762,7 +169911,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1796769042.4148078,
+    "fetched_at": 1796814780.4673507,
     "episodes": [
      {
       "season": 2,
@@ -169871,7 +170020,7 @@
     ]
    },
    "3": {
-    "fetched_at": 1796769042.4356403,
+    "fetched_at": 1796814780.5446875,
     "episodes": [
      {
       "season": 3,
@@ -169974,7 +170123,7 @@
   },
   "tmdb:243216": {
    "1": {
-    "fetched_at": 1796769042.4619858,
+    "fetched_at": 1796814780.69449,
     "episodes": [
      {
       "season": 1,
@@ -170381,7 +170530,7 @@
   },
   "tvdb:477658": {
    "official": {
-    "fetched_at": 1796769042.0021503,
+    "fetched_at": 1796814779.0576644,
     "episodes": [
      {
       "season": 0,
@@ -170604,7 +170753,7 @@
   },
   "tmdb:336654": {
    "0": {
-    "fetched_at": 1796769042.0230486,
+    "fetched_at": 1796814779.1351306,
     "episodes": [
      {
       "season": 0,
@@ -170720,7 +170869,7 @@
   },
   "tvdb:474294": {
    "official": {
-    "fetched_at": 1796769041.570324,
+    "fetched_at": 1796814778.5020866,
     "episodes": [
      {
       "season": 0,
@@ -170943,7 +171092,7 @@
   },
   "tmdb:335790": {
    "0": {
-    "fetched_at": 1796769041.5910444,
+    "fetched_at": 1796814778.5887437,
     "episodes": [
      {
       "season": 0,
@@ -211473,7 +211622,7 @@
   },
   "tvdb:434467": {
    "official": {
-    "fetched_at": 1796769044.5414984,
+    "fetched_at": 1796814782.3605328,
     "episodes": [
      {
       "season": 1,
@@ -211642,7 +211791,7 @@
   },
   "tmdb:337290": {
    "1": {
-    "fetched_at": 1796769044.5624945,
+    "fetched_at": 1796814782.44003,
     "episodes": [
      {
       "season": 1,
@@ -257594,7 +257743,7 @@
   },
   "tvdb:344220": {
    "official": {
-    "fetched_at": 1796769043.4290218,
+    "fetched_at": 1796814781.030024,
     "episodes": [
      {
       "season": 0,
@@ -258051,7 +258200,7 @@
   },
   "tmdb:77694": {
    "0": {
-    "fetched_at": 1796769043.4492502,
+    "fetched_at": 1796814781.1088507,
     "episodes": [
      {
       "season": 0,
@@ -258975,7 +259124,212 @@
     "fetched_at": 1796811089.6195428,
     "episodes": []
    }
+  },
+  "tmdb:261301": {
+   "1": {
+    "fetched_at": 1796814783.3592706,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 5525291,
+      "url": "https://www.themoviedb.org/tv/261301/season/1/episode/1",
+      "title": "Liam Tries Using Magic for the First Time",
+      "date": "2025-01-07"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 5881391,
+      "url": "https://www.themoviedb.org/tv/261301/season/1/episode/2",
+      "title": "Liam Tries Becoming an Adventurer",
+      "date": "2025-01-07"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 5881610,
+      "url": "https://www.themoviedb.org/tv/261301/season/1/episode/3",
+      "title": "Liam Tries Talking to a Dragon Fiend",
+      "date": "2025-01-14"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 5881611,
+      "url": "https://www.themoviedb.org/tv/261301/season/1/episode/4",
+      "title": "Liam Tries Taking an Elf Familiar",
+      "date": "2025-01-21"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 5881612,
+      "url": "https://www.themoviedb.org/tv/261301/season/1/episode/5",
+      "title": "Liam Tries Getting Engaged to the Princess",
+      "date": "2025-01-28"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 5881613,
+      "url": "https://www.themoviedb.org/tv/261301/season/1/episode/6",
+      "title": "Liam Tries Making Incredible Armor",
+      "date": "2025-02-04"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 5882098,
+      "url": "https://www.themoviedb.org/tv/261301/season/1/episode/7",
+      "title": "Liam Tries Fighting Dracula",
+      "date": "2025-02-11"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 5882099,
+      "url": "https://www.themoviedb.org/tv/261301/season/1/episode/8",
+      "title": "Liam Tries Becoming King of the Promised Land",
+      "date": "2025-02-18"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 5882100,
+      "url": "https://www.themoviedb.org/tv/261301/season/1/episode/9",
+      "title": "Liam Tries Talking to a Girl",
+      "date": "2025-02-25"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 5882101,
+      "url": "https://www.themoviedb.org/tv/261301/season/1/episode/10",
+      "title": "Liam Tries Creating and Playing in an Ocean",
+      "date": "2025-03-04"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 5882102,
+      "url": "https://www.themoviedb.org/tv/261301/season/1/episode/11",
+      "title": "Liam Tries Building a Magic City",
+      "date": "2025-03-11"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 5882103,
+      "url": "https://www.themoviedb.org/tv/261301/season/1/episode/12",
+      "title": "The Kingdom of Liam Radon",
+      "date": "2025-03-18"
+     }
+    ]
+   }
+  },
+  "tmdb:78544": {
+   "1": {
+    "fetched_at": 1796814783.5154018,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 1464644,
+      "url": "https://www.themoviedb.org/tv/78544/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2017-04-13"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 1464645,
+      "url": "https://www.themoviedb.org/tv/78544/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2017-04-20"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 1464646,
+      "url": "https://www.themoviedb.org/tv/78544/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2017-04-27"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 1464647,
+      "url": "https://www.themoviedb.org/tv/78544/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2017-05-04"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 1464648,
+      "url": "https://www.themoviedb.org/tv/78544/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2017-05-11"
+     }
+    ]
+   }
+  },
+  "tmdb:74094": {
+   "1": {
+    "fetched_at": 1796814783.7485068,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 1370819,
+      "url": "https://www.themoviedb.org/tv/74094/season/1/episode/1",
+      "title": "Spring, First Love, Color of Cherry Blossoms",
+      "date": "2017-11-25"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 1397259,
+      "url": "https://www.themoviedb.org/tv/74094/season/1/episode/2",
+      "title": "Summer, Fireworks, Color of Love",
+      "date": "2017-11-25"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 1403318,
+      "url": "https://www.themoviedb.org/tv/74094/season/1/episode/3",
+      "title": "Secret, Solitude, Color of Twilight",
+      "date": "2017-12-09"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 1403319,
+      "url": "https://www.themoviedb.org/tv/74094/season/1/episode/4",
+      "title": "Study Abroad, Map of the Future, Color of the Heart",
+      "date": "2017-12-09"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 1408770,
+      "url": "https://www.themoviedb.org/tv/74094/season/1/episode/5",
+      "title": "First Snow, Dreams, Color of Tears",
+      "date": "2017-12-23"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 1412186,
+      "url": "https://www.themoviedb.org/tv/74094/season/1/episode/6",
+      "title": "Graduation, Adventures, Color of the Future",
+      "date": "2017-12-30"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-09T13:11:38+03:00"
+ "updated_at_riyadh": "2026-12-09T14:13:12+03:00"
 }
