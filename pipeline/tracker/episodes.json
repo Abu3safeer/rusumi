@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T17:33+03:00",
+ "generated_at_riyadh": "2026-12-09T18:02+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 37
+   "observations": 35
   },
   "simkl": {
    "ok": true,
@@ -31,13 +31,13 @@
    "ok": true,
    "observations": 412
   },
+  "youtube": {
+   "ok": true,
+   "observations": 142
+  },
   "hikka": {
    "ok": true,
    "observations": 633
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 152
   },
   "bangumi": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 178,
+   "shows": 179,
    "with_ar": 146
   }
  },
@@ -5759,6 +5759,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl"
    ],
@@ -5766,7 +5767,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, simkl)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T23:06:00Z"
   },
@@ -6195,8 +6196,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -6535,7 +6536,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-09T15:02:39Z"
   },
   {
    "title": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
@@ -6583,7 +6586,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-09T15:02:39Z"
   },
   {
    "title": "Abenobashi Mahou☆Shoutengai",
@@ -6738,13 +6743,62 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
+     "syoboi: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Mahou Shoujo ni Akogarete",
+   "title_en": "Gushing Over Magical Girls",
+   "title_ar": null,
+   "anilist_id": 162780,
+   "anidb_id": null,
+   "mal_id": 54722,
+   "episode": 10,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-09T16:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "HIDIVE"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Mahou Shoujo",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Da Xia Shou Mu Ren",
@@ -10410,7 +10464,79 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Magic Knight Rayearth (2026)",
+   "title_en": "Magic Knight Rayearth (2026)",
+   "title_ar": "فرسان السحر رايإيرث (2026)",
+   "anilist_id": 178868,
+   "anidb_id": null,
+   "mal_id": 59204,
+   "episode": 11,
+   "episode_total": null,
+   "air_time_utc": "2026-12-16T14:45:00Z",
+   "platform": [
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "TikTok",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Mecha"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
+   "title_en": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
+   "title_ar": "أمير التنس 2 - كأس العالم U-17: مباراة اختيار تشكيلة النهائي",
+   "anilist_id": 199068,
+   "anidb_id": null,
+   "mal_id": 62534,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-16T15:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "YouTube",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T14:33:29Z"
+ "last_checked_utc": "2026-12-09T15:02:39Z"
 }
