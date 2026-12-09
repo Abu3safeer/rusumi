@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T18:02+03:00",
+ "generated_at_riyadh": "2026-12-09T18:31+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 35
   },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50
+  },
   "simkl": {
    "ok": true,
    "observations": 638
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 51
   },
   "livechart": {
    "ok": true,
@@ -27,10 +27,6 @@
    "ok": true,
    "observations": 145
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 412
-  },
   "youtube": {
    "ok": true,
    "observations": 142
@@ -38,6 +34,10 @@
   "hikka": {
    "ok": true,
    "observations": 633
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 413
   },
   "bangumi": {
    "ok": true,
@@ -6196,8 +6196,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -6523,6 +6523,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -6533,10 +6534,12 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T15:02:39Z"
   },
@@ -6670,7 +6673,9 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: ABCテレビ / TOKYO MX؛ الحلقة 11: Abemaアニメ). التفسير المرجّح: القنوات (ABCテレビ / TOKYO MX) تبث الحلقة 10 بينما القنوات (Abemaアニメ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 11"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-09T15:31:37Z"
   },
   {
    "title": "Juuou Mujin Dandivine",
@@ -6714,7 +6719,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-09T15:31:37Z"
   },
   {
    "title": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
@@ -10536,7 +10543,77 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Tensei Shitara Ken Deshita 2nd Season",
+   "title_en": "Reincarnated as a Sword Season 2",
+   "title_ar": "تجسدتُ في سيف - الموسم الثاني",
+   "anilist_id": 159042,
+   "anidb_id": null,
+   "mal_id": 53913,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-16T15:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "HIDIVE",
+    "Amazon Prime Video",
+    "iQ",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Juuou Mujin Dandivine",
+   "title_en": "Dandivine",
+   "title_ar": "داندي ڤاين",
+   "anilist_id": 213068,
+   "anidb_id": null,
+   "mal_id": 64344,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-16T15:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Mecha"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T15:02:39Z"
+ "last_checked_utc": "2026-12-09T15:31:37Z"
 }
