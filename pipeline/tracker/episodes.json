@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T11:09+03:00",
+ "generated_at_riyadh": "2026-12-09T11:40+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 41
+   "observations": 40
   },
   "simkl": {
    "ok": true,
@@ -23,21 +23,21 @@
    "ok": true,
    "observations": 507
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 145
-  },
   "syoboi": {
    "ok": true,
-   "observations": 396
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 167
+   "observations": 403
   },
   "hikka": {
    "ok": true,
    "observations": 633
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 145
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 167
   },
   "bangumi": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 172,
-   "with_ar": 145
+   "shows": 173,
+   "with_ar": 146
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -5944,6 +5944,40 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Ojamajo Doremi Sharp",
+   "title_en": null,
+   "title_ar": "دروبي مع دوريمي",
+   "anilist_id": 351,
+   "anidb_id": null,
+   "mal_id": 351,
+   "episode": 2,
+   "episode_total": 49,
+   "air_time_utc": "2026-12-09T09:30:00Z",
+   "platform": [
+    "Twitter"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Tantei wa Mou, Shindeiru. Season 2",
    "title_en": "The Detective Is Already Dead Season 2",
    "title_ar": "المحقق ميّت بالفعل (الموسم 2)",
@@ -9785,5 +9819,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T08:09:25Z"
+ "last_checked_utc": "2026-12-09T08:40:10Z"
 }
