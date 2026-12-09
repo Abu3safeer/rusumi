@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T15:36+03:00",
+ "generated_at_riyadh": "2026-12-09T16:06+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 41
+   "observations": 40
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 145
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 421
+  },
   "youtube": {
    "ok": true,
-   "observations": 166
+   "observations": 156
   },
   "hikka": {
    "ok": true,
    "observations": 633
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 424
-  },
   "bangumi": {
    "ok": true,
-   "observations": 35
+   "observations": 34
   },
   "tvmaze": {
    "ok": true,
@@ -2667,8 +2667,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 35",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -2853,8 +2853,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
-     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "youtube: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
@@ -6273,7 +6273,9 @@
      "livechart: ترقيم تراكمي: 18 = الحلقة 8 داخل الموسم"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, bangumi, livechart)"
+   "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-09T13:06:37Z"
   },
   {
    "title": "Sasaki to Pii-chan Season 2",
@@ -6308,6 +6310,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -6318,10 +6321,14 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-09T13:06:37Z"
   },
   {
    "title": "Sekai Saikyou no Majo, Hajimemashita",
@@ -6357,6 +6364,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -6368,10 +6376,14 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
+   "notes": "auto: 11 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-09T13:06:37Z"
   },
   {
    "title": "Ponkotsu Quest: Maou to Haken no Mamono-tachi",
@@ -10144,7 +10156,110 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "GelPiyo 2",
+   "title_en": null,
+   "title_ar": "جيلبيو 2",
+   "anilist_id": 217282,
+   "anidb_id": null,
+   "mal_id": 65409,
+   "episode": 9,
+   "episode_total": null,
+   "air_time_utc": "2026-12-16T12:54:00Z",
+   "platform": [
+    "Instagram",
+    "Twitter",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Sasaki to Pii-chan Season 2",
+   "title_en": "Sasaki and Peeps Season 2",
+   "title_ar": "ساساكي وبيي-تشان - الموسم الثاني",
+   "anilist_id": 176314,
+   "anidb_id": null,
+   "mal_id": 58518,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-16T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Mahou Shoujo"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Sekai Saikyou no Majo, Hajimemashita",
+   "title_en": "The World's Strongest Witch",
+   "title_ar": "بدأتُ حياتي كأقوى ساحرة في العالم",
+   "anilist_id": 211778,
+   "anidb_id": null,
+   "mal_id": 64084,
+   "episode": 11,
+   "episode_total": null,
+   "air_time_utc": "2026-12-16T13:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "Bilibili TV",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T12:36:57Z"
+ "last_checked_utc": "2026-12-09T13:06:37Z"
 }
