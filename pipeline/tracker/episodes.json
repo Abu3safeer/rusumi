@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-09T16:35+03:00",
+ "generated_at_riyadh": "2026-12-09T17:04+03:00",
  "window_riyadh": "2026-12-02..2026-12-16",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 39
+   "observations": 40
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 145
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 418
+  },
   "hikka": {
    "ok": true,
    "observations": 633
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 422
-  },
   "youtube": {
    "ok": true,
-   "observations": 142
+   "observations": 149
   },
   "bangumi": {
    "ok": true,
-   "observations": 33
+   "observations": 36
   },
   "tvmaze": {
    "ok": true,
@@ -6312,7 +6312,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -6325,7 +6324,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T13:06:37Z"
   },
@@ -6366,7 +6365,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze",
@@ -6380,7 +6378,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 11 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T13:06:37Z"
   },
@@ -6518,13 +6516,26 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
@@ -6553,13 +6564,56 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Abenobashi Mahou☆Shoutengai",
+   "title_en": "Magical Shopping Arcade Abenobashi",
+   "title_ar": null,
+   "anilist_id": 306,
+   "anidb_id": null,
+   "mal_id": 306,
+   "episode": 12,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-09T15:00:00Z",
+   "platform": [],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Fantasy"
+   ],
+   "is_ecchi": true,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Tensei Shitara Ken Deshita 2nd Season",
@@ -10332,5 +10386,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-09T13:35:42Z"
+ "last_checked_utc": "2026-12-09T14:04:15Z"
 }
