@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T16:52+03:00",
+ "generated_at_riyadh": "2026-12-10T17:21+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 30
+   "observations": 36
   },
   "simkl": {
    "ok": true,
@@ -15,21 +15,17 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 248
-  },
   "livechart": {
    "ok": true,
    "observations": 120
   },
+  "animeschedule": {
+   "ok": true,
+   "observations": 249
+  },
   "shikimori": {
    "ok": true,
    "observations": 158
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 112
   },
   "hikka": {
    "ok": true,
@@ -37,11 +33,15 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 389
+   "observations": 387
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 147
   },
   "bangumi": {
    "ok": true,
-   "observations": 26
+   "observations": 29
   },
   "tvmaze": {
    "ok": true,
@@ -6088,8 +6088,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -6651,8 +6651,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
@@ -7285,13 +7285,27 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 25",
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 11 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Tetsuryou! meet with Tetsudou Musume",
@@ -7318,13 +7332,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Kusuriya no Hitorigoto: Bouhi no Hihou",
@@ -7351,13 +7376,17 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 2 sources agree (anilist, simkl)"
   },
   {
    "title": "Kizu darake Seijo yori Houfuku wo Komete Season2",
@@ -7384,13 +7413,23 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Yuusanchi! from Yuuhachi",
@@ -7418,12 +7457,45 @@
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
-   "confidence": "scheduled",
+   "confidence": "low",
    "sources_agreed": [
     "anilist"
    ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 1 sources agree (anilist)"
+  },
+  {
+   "title": "Abenobashi Mahou☆Shoutengai",
+   "title_en": "Magical Shopping Arcade Abenobashi",
+   "title_ar": null,
+   "anilist_id": 306,
+   "anidb_id": null,
+   "mal_id": 306,
+   "episode": 13,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-10T15:00:00Z",
+   "platform": [],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Fantasy"
+   ],
+   "is_ecchi": true,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
@@ -11068,5 +11140,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T13:52:49Z"
+ "last_checked_utc": "2026-12-10T14:21:44Z"
 }
