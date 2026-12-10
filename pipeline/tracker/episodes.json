@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T11:33+03:00",
+ "generated_at_riyadh": "2026-12-10T12:02+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 30
+   "observations": 29
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 158
   },
+  "hikka": {
+   "ok": true,
+   "observations": 624
+  },
   "youtube": {
    "ok": true,
-   "observations": 116
+   "observations": 111
   },
   "syoboi": {
    "ok": true,
    "observations": 379
   },
-  "hikka": {
-   "ok": true,
-   "observations": 624
-  },
   "bangumi": {
    "ok": true,
-   "observations": 27
+   "observations": 26
   },
   "tvmaze": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 181,
+   "shows": 182,
    "with_ar": 146
   }
  },
@@ -6061,7 +6061,7 @@
    "title_ar": null,
    "anilist_id": 220813,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65672,
    "episode": 1,
    "episode_total": 1,
    "air_time_utc": "2026-12-09T12:02:00Z",
@@ -6130,8 +6130,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -6854,6 +6854,38 @@
     ]
    },
    "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
+  },
+  {
+   "title": "Aikatsu on Parade!",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 111082,
+   "anidb_id": null,
+   "mal_id": 40266,
+   "episode": 17,
+   "episode_total": 25,
+   "air_time_utc": "2026-12-10T09:53:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Music",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Sylvanian Families: Freya no Colorful Everyday",
@@ -10663,5 +10695,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T08:33:47Z"
+ "last_checked_utc": "2026-12-10T09:02:37Z"
 }
