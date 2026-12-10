@@ -1,11 +1,23 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T03:38+03:00",
+ "generated_at_riyadh": "2026-12-10T04:06+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 299
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 63
+  },
   "anilist": {
    "ok": true,
-   "observations": 31
+   "observations": 32
   },
   "simkl": {
    "ok": true,
@@ -27,21 +39,21 @@
    "ok": true,
    "observations": 156
   },
-  "hikka": {
-   "ok": true,
-   "observations": 624
-  },
   "syoboi": {
    "ok": true,
-   "observations": 346
+   "observations": 344
   },
   "youtube": {
    "ok": true,
    "observations": 142
   },
+  "hikka": {
+   "ok": true,
+   "observations": 624
+  },
   "bangumi": {
    "ok": true,
-   "observations": 28
+   "observations": 30
   },
   "tvmaze": {
    "ok": true,
@@ -6850,13 +6862,18 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -10632,5 +10649,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T00:38:12Z"
+ "last_checked_utc": "2026-12-10T01:06:42Z"
 }
