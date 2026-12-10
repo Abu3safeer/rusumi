@@ -1,14 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 170,
-  "episodes": 288,
+  "secs": 173,
+  "episodes": 290,
   "held": 6,
   "watchlist": 299,
   "sources": {
    "anilist": {
     "ok": true,
-    "observations": 29
+    "observations": 30
    },
    "simkl": {
     "ok": true,
@@ -16,7 +16,7 @@
    },
    "crunchyroll": {
     "ok": true,
-    "observations": 51
+    "observations": 50
    },
    "animeschedule": {
     "ok": true,
@@ -40,7 +40,7 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 388
+    "observations": 389
    },
    "bangumi": {
     "ok": true,
@@ -58,24 +58,24 @@
    },
    "arabic_titles": {
     "ok": true,
-    "shows": 184,
-    "with_ar": 146
+    "shows": 185,
+    "with_ar": 147
    }
   }
  },
- "tracker_run_utc": "2026-12-10T13:24:21Z",
- "run_at_utc": "2026-12-10T13:27:23Z",
+ "tracker_run_utc": "2026-12-10T13:52:49Z",
+ "run_at_utc": "2026-12-10T13:56:18Z",
  "mode": "live",
- "run_secs": 182,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48555859080",
+ "run_secs": 210,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48561171998",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 169
+   "secs": 174
   },
   "match": {
    "rc": 0,
-   "secs": 0
+   "secs": 22
   },
   "links": {
    "rc": 0,
@@ -87,7 +87,7 @@
   },
   "publish": {
    "rc": 0,
-   "secs": 6
+   "secs": 7
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -109,13 +109,13 @@
    "cover": 1
   },
   "due": {
-   "match": 0,
-   "links": 0,
+   "match": 1,
+   "links": 1,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-10T13:27:23Z",
+  "run_utc": "2026-12-10T13:56:17Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-10T13:27:23Z",
-  "site_hash": "6a3389fb8c488b30",
+  "checked_utc": "2026-12-10T13:56:17Z",
+  "site_hash": "006ce71cc45602a3",
   "result": "throttled",
   "next_allowed_utc": "2026-12-10T15:58:46Z",
   "last_push_utc": "2026-12-10T12:58:46Z"
