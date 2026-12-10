@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 165,
+  "secs": 192,
   "episodes": 279,
   "held": 6,
   "watchlist": 299,
@@ -16,15 +16,15 @@
    },
    "crunchyroll": {
     "ok": true,
-    "observations": 51
-   },
-   "livechart": {
-    "ok": true,
-    "observations": 120
+    "observations": 50
    },
    "animeschedule": {
     "ok": true,
     "observations": 248
+   },
+   "livechart": {
+    "ok": true,
+    "observations": 120
    },
    "shikimori": {
     "ok": true,
@@ -34,13 +34,13 @@
     "ok": true,
     "observations": 116
    },
+   "syoboi": {
+    "ok": true,
+    "observations": 373
+   },
    "hikka": {
     "ok": true,
     "observations": 624
-   },
-   "syoboi": {
-    "ok": true,
-    "observations": 364
    },
    "bangumi": {
     "ok": true,
@@ -63,27 +63,27 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-10T07:53:51Z",
- "run_at_utc": "2026-12-10T07:56:55Z",
+ "tracker_run_utc": "2026-12-10T08:22:27Z",
+ "run_at_utc": "2026-12-10T08:26:03Z",
  "mode": "live",
- "run_secs": 184,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48499593442",
+ "run_secs": 216,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48503945112",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 165
+   "secs": 192
   },
   "match": {
    "rc": 0,
-   "secs": 12
+   "secs": 15
   },
   "links": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "enrich": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "publish": {
    "rc": 0,
@@ -95,7 +95,7 @@
   },
   "telegram": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   }
  },
  "ok": true,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-10T07:56:54Z",
+  "run_utc": "2026-12-10T08:26:03Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,7 +130,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-10T07:56:54Z",
+  "checked_utc": "2026-12-10T08:26:03Z",
   "site_hash": "32d9ee054d30966e",
   "result": "throttled",
   "next_allowed_utc": "2026-12-10T09:28:51Z",
