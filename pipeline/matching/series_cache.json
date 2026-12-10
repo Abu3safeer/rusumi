@@ -2087,6 +2087,10 @@
   },
   "220813": {
    "series_romaji": "Datte Boku wa"
+  },
+  "206283": {
+   "series_romaji": "Diyi Xulie 2",
+   "anidb_aid": 19264
   }
  },
  "anilist_media": {
@@ -9641,6 +9645,44 @@
      }
     ]
    }
+  },
+  "206283": {
+   "id": 206283,
+   "title": {
+    "romaji": "Diyi Xulie 2",
+    "english": "The First Order 2",
+    "native": "第一序列2"
+   },
+   "synonyms": [
+    "Di Yi Xulie 2nd Season",
+    "第一序列 第二季"
+   ],
+   "format": "ONA",
+   "episodes": 26,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/206283",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 141857,
+       "title": {
+        "romaji": "Diyi Xulie"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 140154,
+       "title": {
+        "romaji": "Diyi Xulie"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -11005,6 +11047,12 @@
    "airingAt": 1797425640,
    "episode": 9,
    "mediaId": 217282
+  },
+  "206283:1": {
+   "id": 421394,
+   "airingAt": 1797476400,
+   "episode": 1,
+   "mediaId": 206283
   }
  },
  "episode_lists": {
@@ -259355,5 +259403,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-10T05:40:42+03:00"
+ "updated_at_riyadh": "2026-12-10T06:09:18+03:00"
 }
