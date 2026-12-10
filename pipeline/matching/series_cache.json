@@ -185,7 +185,7 @@
     "tmdb": {
      "season": 2,
      "offset": 0,
-     "from_anilist_episode": 11,
+     "from_anilist_episode": 12,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -593,7 +593,7 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 21,
+     "from_anilist_episode": 22,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -944,13 +944,13 @@
     "tvdb": {
      "season": 2,
      "offset": 0,
-     "from_anilist_episode": 11,
+     "from_anilist_episode": 12,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 14,
-     "from_anilist_episode": 11,
+     "from_anilist_episode": 12,
      "mapping": "default season; TMDB has one combined season -> +14 (TVDB seasons 1-1); resolved by mapped"
     }
    }
@@ -965,13 +965,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 10,
+     "from_anilist_episode": 11,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 10,
+     "from_anilist_episode": 11,
      "mapping": "default season; resolved by mapped"
     }
    }
@@ -2091,6 +2091,9 @@
   "206283": {
    "series_romaji": "Diyi Xulie 2",
    "anidb_aid": 19264
+  },
+  "220855": {
+   "series_romaji": "Tirori Mix (2026)"
   }
  },
  "anilist_media": {
@@ -9683,6 +9686,32 @@
      }
     ]
    }
+  },
+  "220855": {
+   "id": 220855,
+   "title": {
+    "romaji": "Tirori Mix (2026)",
+    "english": null,
+    "native": "ティロリミックス (2026)"
+   },
+   "synonyms": [],
+   "format": "MUSIC",
+   "episodes": 1,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/220855",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 188122,
+       "title": {
+        "romaji": "Tirori Mix (2025)"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -11101,6 +11130,60 @@
    "airingAt": 1797517800,
    "episode": 11,
    "mediaId": 188034
+  },
+  "199594:9": {
+   "id": 418968,
+   "airingAt": 1796310000,
+   "episode": 9,
+   "mediaId": 199594
+  },
+  "199594:11": {
+   "id": 418970,
+   "airingAt": 1797519600,
+   "episode": 11,
+   "mediaId": 199594
+  },
+  "214593:18": {
+   "id": 419744,
+   "airingAt": 1796310000,
+   "episode": 18,
+   "mediaId": 214593
+  },
+  "214593:22": {
+   "id": 419748,
+   "airingAt": 1797519600,
+   "episode": 22,
+   "mediaId": 214593
+  },
+  "212144:10": {
+   "id": 421810,
+   "airingAt": 1796310000,
+   "episode": 10,
+   "mediaId": 212144
+  },
+  "212144:12": {
+   "id": 421812,
+   "airingAt": 1797519600,
+   "episode": 12,
+   "mediaId": 212144
+  },
+  "213805:10": {
+   "id": 424269,
+   "airingAt": 1796309760,
+   "episode": 10,
+   "mediaId": 213805
+  },
+  "213805:12": {
+   "id": 424271,
+   "airingAt": 1797519360,
+   "episode": 12,
+   "mediaId": 213805
+  },
+  "220855:1": {
+   "id": 425229,
+   "airingAt": 1796954400,
+   "episode": 1,
+   "mediaId": 220855
   }
  },
  "episode_lists": {
@@ -175804,7 +175887,7 @@
   },
   "tvdb:484244": {
    "official": {
-    "fetched_at": 1796769053.312342,
+    "fetched_at": 1796916166.982525,
     "episodes": [
      {
       "season": 1,
@@ -176000,7 +176083,7 @@
   },
   "tmdb:337456": {
    "1": {
-    "fetched_at": 1796769053.7134743,
+    "fetched_at": 1796916167.2069824,
     "episodes": [
      {
       "season": 1,
@@ -182740,7 +182823,7 @@
   },
   "tvdb:459627": {
    "official": {
-    "fetched_at": 1796680945.5201955,
+    "fetched_at": 1796916165.4013615,
     "episodes": [
      {
       "season": 1,
@@ -182962,7 +183045,7 @@
       "season": 2,
       "episode": 11,
       "id": 12083163,
-      "title": "TBA",
+      "title": "週末",
       "date": "2026-12-10",
       "official_season": 2,
       "official_number": 11
@@ -182990,7 +183073,7 @@
   },
   "tmdb:283428": {
    "1": {
-    "fetched_at": 1796680945.5242648,
+    "fetched_at": 1796916165.9910574,
     "episodes": [
      {
       "season": 1,
@@ -183221,8 +183304,17 @@
   },
   "tvdb:468785": {
    "official": {
-    "fetched_at": 1796680945.5413785,
+    "fetched_at": 1796916166.3026311,
     "episodes": [
+     {
+      "season": 0,
+      "episode": 1,
+      "id": 12127424,
+      "title": "TVアニメ「てつりょー！meet with 鉄道むすめ」放送直前SP",
+      "date": "2026-10-02",
+      "official_season": 0,
+      "official_number": 1
+     },
      {
       "season": 1,
       "episode": 1,
@@ -183336,7 +183428,7 @@
   },
   "tmdb:302020": {
    "1": {
-    "fetched_at": 1796680945.5429533,
+    "fetched_at": 1796916166.8420517,
     "episodes": [
      {
       "season": 1,
@@ -259459,5 +259551,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-10T17:53:24+03:00"
+ "updated_at_riyadh": "2026-12-10T18:22:47+03:00"
 }
