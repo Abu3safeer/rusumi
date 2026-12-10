@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T12:31+03:00",
+ "generated_at_riyadh": "2026-12-10T13:00+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "animeschedule": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 381
+   "observations": 386
   },
   "bangumi": {
    "ok": true,
@@ -66,49 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Zhu Xian Final",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 206189,
-   "anidb_id": null,
-   "mal_id": 62990,
-   "episode": 18,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-03T10:00:00Z",
-   "platform": [
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200w9z1axf/u4103v0a80g.html",
-     "episode": 18
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 18,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200w9z1axf/u4103v0a80g.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 18",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Douluo Dalu 2: Jueshi Tangmen",
    "title_en": "Soul Land 2: The Peerless Tang Clan",
@@ -6131,8 +6088,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -6889,6 +6846,49 @@
    ],
    "cross_check": {},
    "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Zhu Xian Final",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206189,
+   "anidb_id": null,
+   "mal_id": 62990,
+   "episode": 19,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-10T10:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200w9z1axf/u4103tqxda5.html",
+     "episode": 19
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 19,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200w9z1axf/u4103tqxda5.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 19",
+   "released_at_utc": "2026-12-10T10:00:23Z"
   },
   {
    "title": "Sylvanian Families: Freya no Colorful Everyday",
@@ -10771,5 +10771,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T09:31:11Z"
+ "last_checked_utc": "2026-12-10T10:00:23Z"
 }

@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 178,
+  "secs": 173,
   "episodes": 282,
   "held": 6,
   "watchlist": 299,
@@ -16,7 +16,7 @@
    },
    "crunchyroll": {
     "ok": true,
-    "observations": 51
+    "observations": 50
    },
    "animeschedule": {
     "ok": true,
@@ -40,7 +40,7 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 381
+    "observations": 386
    },
    "bangumi": {
     "ok": true,
@@ -63,15 +63,15 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-10T09:31:11Z",
- "run_at_utc": "2026-12-10T09:34:52Z",
+ "tracker_run_utc": "2026-12-10T10:00:23Z",
+ "run_at_utc": "2026-12-10T10:06:16Z",
  "mode": "live",
- "run_secs": 221,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48515320324",
+ "run_secs": 354,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48520381321",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 179
+   "secs": 174
   },
   "match": {
    "rc": 0,
@@ -79,19 +79,19 @@
   },
   "links": {
    "rc": 0,
-   "secs": 0
+   "secs": 26
   },
   "enrich": {
    "rc": 0,
-   "secs": 9
+   "secs": 125
   },
   "publish": {
    "rc": 0,
-   "secs": 8
+   "secs": 6
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 2
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
@@ -110,17 +110,17 @@
   },
   "due": {
    "match": 1,
-   "links": 1,
-   "enrich": 0
+   "links": 0,
+   "enrich": 1
   }
  },
  "telegram": {
-  "run_utc": "2026-12-10T09:34:47Z",
+  "run_utc": "2026-12-10T10:06:11Z",
   "sent": 1,
   "queue_left": 0,
   "ok": true,
   "error": null,
-  "posted_total": 88,
+  "posted_total": 89,
   "reformatted": 0,
   "buttons_fixed": 0,
   "format_version": 2,
@@ -130,9 +130,10 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-10T09:34:45Z",
-  "site_hash": "638a9486964166db",
-  "result": "pushed",
+  "checked_utc": "2026-12-10T10:06:11Z",
+  "site_hash": "c1cad777ac0e5387",
+  "result": "throttled",
+  "next_allowed_utc": "2026-12-10T12:34:45Z",
   "last_push_utc": "2026-12-10T09:34:45Z"
  }
 }
