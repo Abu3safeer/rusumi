@@ -1,8 +1,8 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 168,
-  "episodes": 299,
+  "secs": 197,
+  "episodes": 300,
   "held": 7,
   "watchlist": 299,
   "sources": {
@@ -18,13 +18,13 @@
     "ok": true,
     "observations": 50
    },
-   "animeschedule": {
-    "ok": true,
-    "observations": 249
-   },
    "livechart": {
     "ok": true,
     "observations": 120
+   },
+   "animeschedule": {
+    "ok": true,
+    "observations": 249
    },
    "shikimori": {
     "ok": true,
@@ -34,13 +34,13 @@
     "ok": true,
     "observations": 162
    },
-   "hikka": {
-    "ok": true,
-    "observations": 621
-   },
    "syoboi": {
     "ok": true,
     "observations": 386
+   },
+   "hikka": {
+    "ok": true,
+    "observations": 621
    },
    "bangumi": {
     "ok": true,
@@ -58,44 +58,44 @@
    },
    "arabic_titles": {
     "ok": true,
-    "shows": 187,
+    "shows": 188,
     "with_ar": 147
    }
   }
  },
- "tracker_run_utc": "2026-12-10T15:50:08Z",
- "run_at_utc": "2026-12-10T15:53:28Z",
+ "tracker_run_utc": "2026-12-10T16:18:58Z",
+ "run_at_utc": "2026-12-10T16:24:44Z",
  "mode": "live",
- "run_secs": 200,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48584863789",
+ "run_secs": 347,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48591121891",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 168
+   "secs": 198
   },
   "match": {
    "rc": 0,
-   "secs": 17
+   "secs": 15
   },
   "links": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "enrich": {
    "rc": 0,
-   "secs": 1
+   "secs": 114
   },
   "publish": {
    "rc": 0,
-   "secs": 6
+   "secs": 7
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 0
+   "secs": 11
   },
   "telegram": {
    "rc": 0,
-   "secs": 4
+   "secs": 0
   }
  },
  "ok": true,
@@ -115,8 +115,8 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-10T15:53:24Z",
-  "sent": 1,
+  "run_utc": "2026-12-10T16:24:44Z",
+  "sent": 0,
   "queue_left": 0,
   "ok": true,
   "error": null,
@@ -130,10 +130,9 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-10T15:53:24Z",
-  "site_hash": "275417f3b6ba16eb",
-  "result": "throttled",
-  "next_allowed_utc": "2026-12-10T15:58:46Z",
-  "last_push_utc": "2026-12-10T12:58:46Z"
+  "checked_utc": "2026-12-10T16:24:33Z",
+  "site_hash": "687faaa39b626224",
+  "result": "pushed",
+  "last_push_utc": "2026-12-10T16:24:33Z"
  }
 }
