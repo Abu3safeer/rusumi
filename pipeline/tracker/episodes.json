@@ -1,27 +1,27 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T01:06+03:00",
+ "generated_at_riyadh": "2026-12-11T01:35+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 37
   },
-  "simkl": {
-   "ok": true,
-   "observations": 640
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50
   },
-  "livechart": {
+  "simkl": {
    "ok": true,
-   "observations": 119
+   "observations": 640
   },
   "animeschedule": {
    "ok": true,
    "observations": 249
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 119
   },
   "shikimori": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 616
+   "observations": 615
   },
   "syoboi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 709
+   "observations": 723
   },
   "donghua_platforms": {
    "ok": true,
@@ -6647,8 +6647,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
@@ -7618,7 +7618,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -7632,7 +7631,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T16:50:17Z"
   },
@@ -11542,5 +11541,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T22:06:42Z"
+ "last_checked_utc": "2026-12-10T22:35:16Z"
 }
