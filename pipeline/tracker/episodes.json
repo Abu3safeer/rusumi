@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T18:19+03:00",
+ "generated_at_riyadh": "2026-12-10T18:50+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 37
+   "observations": 38
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 158
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 385
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 622
-  },
   "youtube": {
    "ok": true,
    "observations": 162
   },
+  "hikka": {
+   "ok": true,
+   "observations": 621
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 386
+  },
   "bangumi": {
    "ok": true,
-   "observations": 30
+   "observations": 31
   },
   "tvmaze": {
    "ok": true,
@@ -6798,12 +6798,11 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
-    "hikka"
+    "animeschedule"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -6811,7 +6810,7 @@
      "livechart: LiveChart يدرج السلسلة كاملة في صفحة واحدة (PetitCure ~Precure Fairies~) ويرقّم تراكمياً: 88 مقابل 11 داخل الموسم — لا يوجد مصدر يعطي فرق الترقيم، فلا يُحتسب كتعارض ولا كتأييد"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "notes": "auto: 2 sources agree (anilist, animeschedule)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T09:31:11Z"
   },
@@ -7555,7 +7554,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 21)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-10T15:50:08Z"
   },
   {
    "title": "Isekai no Sata wa Shachiku Shidai",
@@ -7619,13 +7620,26 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Mazenchu",
@@ -11390,7 +11404,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+   "title_en": "The Exiled Heavy Knight Knows How to Game the System",
+   "title_ar": "الفارس الثقيل المنفي يتقن خبايا اللعبة",
+   "anilist_id": 180136,
+   "anidb_id": null,
+   "mal_id": 59741,
+   "episode": 25,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-17T15:26:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "YouTube",
+    "Bilibili TV",
+    "iQ"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T15:19:12Z"
+ "last_checked_utc": "2026-12-10T15:50:08Z"
 }
