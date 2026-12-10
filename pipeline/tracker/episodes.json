@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T12:02+03:00",
+ "generated_at_riyadh": "2026-12-10T12:31+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 29
+   "observations": 30
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 158
   },
-  "hikka": {
-   "ok": true,
-   "observations": 624
-  },
   "youtube": {
    "ok": true,
    "observations": 111
   },
+  "hikka": {
+   "ok": true,
+   "observations": 624
+  },
   "syoboi": {
    "ok": true,
-   "observations": 379
+   "observations": 381
   },
   "bangumi": {
    "ok": true,
-   "observations": 26
+   "observations": 27
   },
   "tvmaze": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 182,
+   "shows": 183,
    "with_ar": 146
   }
  },
@@ -5224,7 +5224,8 @@
    "platform": [
     "Official Site",
     "Twitter",
-    "Crunchyroll"
+    "Crunchyroll",
+    "YouTube"
    ],
    "jp_tv_stations": "AT-X / Abemaアニメ / UHB北海道文化放送 / フジテレビ",
    "type": "TV",
@@ -6853,7 +6854,9 @@
      "livechart: LiveChart يدرج السلسلة كاملة في صفحة واحدة (PetitCure ~Precure Fairies~) ويرقّم تراكمياً: 88 مقابل 11 داخل الموسم — لا يوجد مصدر يعطي فرق الترقيم، فلا يُحتسب كتعارض ولا كتأييد"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-10T09:31:11Z"
   },
   {
    "title": "Aikatsu on Parade!",
@@ -6915,13 +6918,53 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "livechart"
+   ],
+   "sources_conflicting": [
+    "bangumi"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 2 sources agree (anilist, livechart)"
+  },
+  {
+   "title": "Mahoutsukai Precure!",
+   "title_en": "Witchy Precure!",
+   "title_ar": null,
+   "anilist_id": 21506,
+   "anidb_id": null,
+   "mal_id": 31884,
+   "episode": 6,
+   "episode_total": 50,
+   "air_time_utc": "2026-12-10T10:31:00Z",
+   "platform": [
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "FX Senshi Kurumi-chan",
@@ -10084,7 +10127,8 @@
    "platform": [
     "Official Site",
     "Twitter",
-    "Crunchyroll"
+    "Crunchyroll",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -10693,7 +10737,39 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "PetitCure: Precure Fairies Season 4",
+   "title_en": null,
+   "title_ar": "بيتي كيور: جنيّات بريكيور - الموسم الرابع",
+   "anilist_id": 217624,
+   "anidb_id": null,
+   "mal_id": 65095,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-17T09:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T09:02:37Z"
+ "last_checked_utc": "2026-12-10T09:31:11Z"
 }
