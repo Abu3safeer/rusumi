@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T17:21+03:00",
+ "generated_at_riyadh": "2026-12-10T17:50+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 36
+   "observations": 37
   },
   "simkl": {
    "ok": true,
@@ -13,19 +13,23 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
-  },
-  "livechart": {
-   "ok": true,
-   "observations": 120
+   "observations": 51
   },
   "animeschedule": {
    "ok": true,
    "observations": 249
   },
+  "livechart": {
+   "ok": true,
+   "observations": 120
+  },
   "shikimori": {
    "ok": true,
    "observations": 158
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 162
   },
   "hikka": {
    "ok": true,
@@ -35,13 +39,9 @@
    "ok": true,
    "observations": 387
   },
-  "youtube": {
-   "ok": true,
-   "observations": 147
-  },
   "bangumi": {
    "ok": true,
-   "observations": 29
+   "observations": 30
   },
   "tvmaze": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 185,
+   "shows": 186,
    "with_ar": 147
   }
  },
@@ -7256,7 +7256,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, syoboi)"
+   "notes": "auto: 2 sources agree (anilist, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-10T14:50:21Z"
   },
   {
    "title": "Koori no Jouheki 2nd Season",
@@ -7525,13 +7527,61 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 21)"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Isekai no Sata wa Shachiku Shidai",
+   "title_en": "Isekai Office Worker: The Other World's Books Depend on the Bean Counter",
+   "title_ar": null,
+   "anilist_id": 183661,
+   "anidb_id": null,
+   "mal_id": 60226,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-10T15:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
@@ -11138,7 +11188,38 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Girls und Panzer: Motto Love Love Sakusen desu!",
+   "title_en": null,
+   "title_ar": "فتيات ودبابات: المزيد من خطط الحب!",
+   "anilist_id": 188034,
+   "anidb_id": null,
+   "mal_id": 61227,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-17T14:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T14:21:44Z"
+ "last_checked_utc": "2026-12-10T14:50:21Z"
 }
