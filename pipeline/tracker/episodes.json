@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T15:26+03:00",
+ "generated_at_riyadh": "2026-12-10T15:55+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 31
+   "observations": 30
   },
   "simkl": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
+   "observations": 51
   },
   "animeschedule": {
    "ok": true,
@@ -31,17 +31,17 @@
    "ok": true,
    "observations": 122
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 390
+  },
   "hikka": {
    "ok": true,
    "observations": 624
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 391
-  },
   "bangumi": {
    "ok": true,
-   "observations": 28
+   "observations": 27
   },
   "tvmaze": {
    "ok": true,
@@ -7031,6 +7031,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -7043,7 +7044,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
+   "notes": "auto: 11 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-10T12:55:11Z"
   },
   {
    "title": "Dokonjou Gaeru",
@@ -10917,7 +10920,41 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "FX Senshi Kurumi-chan",
+   "title_en": "FX Fighter Kurumi-chan",
+   "title_ar": "المقاتلة كورومي-تشان في سوق الفوركس",
+   "anilist_id": 206401,
+   "anidb_id": null,
+   "mal_id": 63337,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-17T12:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T12:26:36Z"
+ "last_checked_utc": "2026-12-10T12:55:11Z"
 }
