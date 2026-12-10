@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T14:57+03:00",
+ "generated_at_riyadh": "2026-12-10T15:26+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
@@ -15,21 +15,17 @@
    "ok": true,
    "observations": 50
   },
-  "livechart": {
-   "ok": true,
-   "observations": 120
-  },
   "animeschedule": {
    "ok": true,
    "observations": 248
   },
+  "livechart": {
+   "ok": true,
+   "observations": 120
+  },
   "shikimori": {
    "ok": true,
    "observations": 158
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 390
   },
   "youtube": {
    "ok": true,
@@ -38,6 +34,10 @@
   "hikka": {
    "ok": true,
    "observations": 624
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 391
   },
   "bangumi": {
    "ok": true,
@@ -7077,6 +7077,42 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Medalist",
+   "title_en": "Medalist",
+   "title_ar": null,
+   "anilist_id": 165171,
+   "anidb_id": null,
+   "mal_id": 55318,
+   "episode": 11,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-10T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Hulu",
+    "Disney Plus",
+    "Hulu"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Psychological",
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Girls und Panzer: Motto Love Love Sakusen desu!",
    "title_en": null,
    "title_ar": "فتيات ودبابات",
@@ -10883,5 +10919,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T11:57:50Z"
+ "last_checked_utc": "2026-12-10T12:26:36Z"
 }
