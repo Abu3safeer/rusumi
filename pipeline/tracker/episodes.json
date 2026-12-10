@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T19:18+03:00",
+ "generated_at_riyadh": "2026-12-10T19:50+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
@@ -13,19 +13,23 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
-  },
-  "livechart": {
-   "ok": true,
-   "observations": 120
+   "observations": 51
   },
   "animeschedule": {
    "ok": true,
    "observations": 249
   },
+  "livechart": {
+   "ok": true,
+   "observations": 120
+  },
   "shikimori": {
    "ok": true,
    "observations": 158
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 621
   },
   "youtube": {
    "ok": true,
@@ -34,10 +38,6 @@
   "syoboi": {
    "ok": true,
    "observations": 386
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 621
   },
   "bangumi": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 188,
+   "shows": 189,
    "with_ar": 147
   }
  },
@@ -6650,8 +6650,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
@@ -7113,6 +7113,43 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "BanG Dream! Yume∞Mita",
+   "title_en": "BanG Dream! YUME∞MITA",
+   "title_ar": null,
+   "anilist_id": 198376,
+   "anidb_id": null,
+   "mal_id": 62430,
+   "episode": 11,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-10T14:00:00Z",
+   "platform": [
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Golden Kamuy 4th Season",
    "title_en": "Golden Kamuy Season 4",
    "title_ar": "غولدن كاموي",
@@ -7270,43 +7307,6 @@
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T15:19:12Z"
-  },
-  {
-   "title": "BanG Dream! Yume∞Mita",
-   "title_en": "BanG Dream! YUME∞MITA",
-   "title_ar": null,
-   "anilist_id": 198376,
-   "anidb_id": null,
-   "mal_id": 62430,
-   "episode": 11,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-10T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Tetsuryou! meet with Tetsudou Musume",
@@ -7541,7 +7541,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -7554,7 +7553,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 21)"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T15:50:08Z"
   },
@@ -7639,7 +7638,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-10T16:50:17Z"
   },
   {
    "title": "Apocalypse Hotel",
@@ -7664,6 +7665,41 @@
     "Comedy",
     "Sci-Fi",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Yasei no Last Boss ga Arawareta!",
+   "title_en": "A Wild Last Boss Appeared!",
+   "title_ar": null,
+   "anilist_id": 180523,
+   "anidb_id": null,
+   "mal_id": 59644,
+   "episode": 10,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-10T17:20:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "ファミリー劇場",
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -11475,7 +11511,42 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+   "title_en": "The Iceblade Sorcerer Shall Rule the World II",
+   "title_ar": "ساحر سيف الجليد سيحكم العالم - الجزء الثاني",
+   "anilist_id": 212503,
+   "anidb_id": null,
+   "mal_id": 64254,
+   "episode": 11,
+   "episode_total": null,
+   "air_time_utc": "2026-12-17T16:28:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T16:18:58Z"
+ "last_checked_utc": "2026-12-10T16:50:17Z"
 }
