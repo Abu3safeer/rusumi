@@ -1,8 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T00:06+03:00",
+ "generated_at_riyadh": "2026-12-11T00:35+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 298
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 63
+  },
   "anilist": {
    "ok": true,
    "observations": 37
@@ -21,23 +33,23 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 118
+   "observations": 119
   },
   "shikimori": {
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 362
+   "observations": 151
   },
   "hikka": {
    "ok": true,
-   "observations": 617
+   "observations": 616
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 152
+   "observations": 352
   },
   "bangumi": {
    "ok": true,
@@ -7532,7 +7544,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -7546,7 +7557,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 21)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T15:50:08Z"
   },
@@ -11543,5 +11554,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T21:06:06Z"
+ "last_checked_utc": "2026-12-10T21:35:36Z"
 }
