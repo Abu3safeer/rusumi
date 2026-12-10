@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T19:50+03:00",
+ "generated_at_riyadh": "2026-12-10T20:19+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 38
+   "observations": 37
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50
   },
   "simkl": {
    "ok": true,
    "observations": 640
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 51
   },
   "animeschedule": {
    "ok": true,
@@ -33,19 +33,19 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 162
+   "observations": 152
   },
   "syoboi": {
    "ok": true,
-   "observations": 386
+   "observations": 383
   },
   "bangumi": {
    "ok": true,
-   "observations": 31
+   "observations": 30
   },
   "tvmaze": {
    "ok": true,
-   "observations": 570
+   "observations": 567
   },
   "donghua_platforms": {
    "ok": true,
@@ -5148,7 +5148,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -5159,12 +5158,11 @@
     "notes": [
      "Bangumi: الموسم الحلقة 9 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 16)",
-     "crunchyroll: ترقيم تراكمي: 22 = الحلقة 9 داخل الموسم",
      "syoboi: ترقيم تراكمي: 22 = الحلقة 9 داخل الموسم",
      "tvmaze: ترقيم تراكمي: 22 = الحلقة 9 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T14:15:49Z"
   },
@@ -5333,7 +5331,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -5344,7 +5341,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T15:12:26Z"
   },
@@ -6650,8 +6647,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
@@ -7625,6 +7622,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -7635,10 +7633,12 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T16:50:17Z"
   },
@@ -11548,5 +11548,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T16:50:17Z"
+ "last_checked_utc": "2026-12-10T17:19:16Z"
 }
