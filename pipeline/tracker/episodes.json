@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T11:22+03:00",
+ "generated_at_riyadh": "2026-12-10T11:33+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 29
+   "observations": 30
   },
   "simkl": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
+   "observations": 51
   },
   "animeschedule": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 373
+   "observations": 379
   },
   "hikka": {
    "ok": true,
@@ -6840,13 +6840,20 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "livechart: LiveChart يدرج السلسلة كاملة في صفحة واحدة (PetitCure ~Precure Fairies~) ويرقّم تراكمياً: 88 مقابل 11 داخل الموسم — لا يوجد مصدر يعطي فرق الترقيم، فلا يُحتسب كتعارض ولا كتأييد"
+    ]
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
   },
   {
    "title": "Sylvanian Families: Freya no Colorful Everyday",
@@ -10656,5 +10663,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T08:22:27Z"
+ "last_checked_utc": "2026-12-10T08:33:47Z"
 }
