@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T14:29+03:00",
+ "generated_at_riyadh": "2026-12-10T14:57+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 30
+   "observations": 31
   },
   "simkl": {
    "ok": true,
@@ -13,35 +13,35 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
-  },
-  "animeschedule": {
-   "ok": true,
-   "observations": 248
+   "observations": 50
   },
   "livechart": {
    "ok": true,
    "observations": 120
   },
+  "animeschedule": {
+   "ok": true,
+   "observations": 248
+  },
   "shikimori": {
    "ok": true,
    "observations": 158
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 390
+  },
   "youtube": {
    "ok": true,
-   "observations": 111
+   "observations": 122
   },
   "hikka": {
    "ok": true,
    "observations": 624
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 389
-  },
   "bangumi": {
    "ok": true,
-   "observations": 27
+   "observations": 28
   },
   "tvmaze": {
    "ok": true,
@@ -7025,13 +7025,56 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze",
+    "youtube"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 10,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-10T12:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Girls und Panzer: Motto Love Love Sakusen desu!",
@@ -10840,5 +10883,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T11:29:10Z"
+ "last_checked_utc": "2026-12-10T11:57:50Z"
 }
