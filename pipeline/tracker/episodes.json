@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T13:00+03:00",
+ "generated_at_riyadh": "2026-12-10T13:31+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 158
   },
-  "youtube": {
-   "ok": true,
-   "observations": 111
-  },
   "hikka": {
    "ok": true,
    "observations": 624
   },
+  "youtube": {
+   "ok": true,
+   "observations": 111
+  },
   "syoboi": {
    "ok": true,
-   "observations": 386
+   "observations": 388
   },
   "bangumi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 569
+   "observations": 570
   },
   "donghua_platforms": {
    "ok": true,
@@ -6088,8 +6088,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -6930,7 +6930,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, livechart)"
+   "notes": "auto: 2 sources agree (anilist, livechart)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-10T10:31:46Z"
   },
   {
    "title": "Mahoutsukai Precure!",
@@ -10769,7 +10771,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Sylvanian Families: Freya no Colorful Everyday",
+   "title_en": null,
+   "title_ar": "عائلات سيلفانيان: أيام فريا الملوّنة",
+   "anilist_id": 218942,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-17T10:19:00Z",
+   "platform": [
+    "Instagram",
+    "YouTube",
+    "Official Site",
+    "Facebook",
+    "Twitter",
+    "TikTok"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T10:00:23Z"
+ "last_checked_utc": "2026-12-10T10:31:46Z"
 }
