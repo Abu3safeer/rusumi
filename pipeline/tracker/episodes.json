@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-10T04:39+03:00",
+ "generated_at_riyadh": "2026-12-10T05:07+03:00",
  "window_riyadh": "2026-12-03..2026-12-17",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 32
+   "observations": 30
   },
   "simkl": {
    "ok": true,
@@ -13,35 +13,35 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
-  },
-  "animeschedule": {
-   "ok": true,
-   "observations": 248
+   "observations": 51
   },
   "livechart": {
    "ok": true,
    "observations": 120
   },
+  "animeschedule": {
+   "ok": true,
+   "observations": 248
+  },
   "shikimori": {
    "ok": true,
    "observations": 156
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 344
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 131
   },
   "hikka": {
    "ok": true,
    "observations": 624
   },
-  "youtube": {
-   "ok": true,
-   "observations": 142
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 343
-  },
   "bangumi": {
    "ok": true,
-   "observations": 30
+   "observations": 28
   },
   "tvmaze": {
    "ok": true,
@@ -50,7 +50,7 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 12,
+   "new_records": 13,
    "errors": 0
   },
   "arabic_titles": {
@@ -66,50 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Da Xia Shou Mu Ren",
-   "title_en": "The Guardian of Daxia",
-   "title_ar": "حارس مقابر داشيا",
-   "anilist_id": 214974,
-   "anidb_id": null,
-   "mal_id": 62218,
-   "episode": 22,
-   "episode_total": 59,
-   "air_time_utc": "2026-12-03T02:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/p41021vp59i.html",
-     "episode": 22
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "hikka"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 22,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/p41021vp59i.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 22",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Zhu Xian Final",
    "title_en": null,
@@ -3303,59 +3259,6 @@
    "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
-   "title": "Xian Ni",
-   "title_en": "Renegade Immortal",
-   "title_ar": "شيان ني",
-   "anilist_id": 137653,
-   "anidb_id": 18237,
-   "mal_id": 55809,
-   "episode": 170,
-   "episode_total": 180,
-   "air_time_utc": "2026-12-07T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "platform:Tencent Video",
-    "simkl",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "bangumi: ترقيم داخل الموسم: 42 = التراكمي 170"
-    ],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200aaogpgh/q41039xk3gs.html",
-     "episode": 170
-    }
-   },
-   "notes": "auto: official platform list (Tencent Video) latest = 170",
-   "release_status": "released",
-   "platform_episode": 170,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200aaogpgh/q41039xk3gs.html",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
    "title": "Yi Zhan Cangqiong",
    "title_en": "GuAn",
    "title_ar": "ضربة تشقّ السماء",
@@ -4519,6 +4422,53 @@
    },
    "notes": "ماراثون إعادة للحلقات 1–10 على Abemaアニメ (10:30 JST = 04:30 الرياض)، من Syoboi فقط؛ تعليق Syoboi يذكر أنه بث مكرر",
    "is_rerun": true
+  },
+  {
+   "title": "Xian Ni",
+   "title_en": "Renegade Immortal",
+   "title_ar": "شيان ني",
+   "anilist_id": 137653,
+   "anidb_id": 18237,
+   "mal_id": 55809,
+   "episode": 170,
+   "episode_total": 180,
+   "air_time_utc": "2026-12-08T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200aaogpgh/q41039xk3gs.html",
+     "episode": 170
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "tvmaze"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 170,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200aaogpgh/q41039xk3gs.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 170",
+   "released_at_utc": "2026-12-08T09:21:33Z"
   },
   {
    "title": "Wan Jie Du Zun 3",
@@ -5846,23 +5796,15 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "hikka",
-    "platform:Tencent Video",
-    "simkl"
+    "simkl",
+    "platform:Tencent Video"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": [],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/q4103si55ma.html",
-     "episode": 23
-    }
+    "notes": []
    },
-   "notes": "auto: official platform list (Tencent Video) latest = 23",
+   "notes": "auto: 4 sources agree (anilist, bangumi, simkl, platform:Tencent Video)",
    "release_status": "released",
-   "platform_episode": 23,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/q4103si55ma.html",
    "released_at_utc": "2026-12-09T02:06:15Z"
   },
   {
@@ -6855,13 +6797,24 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
+    "hikka",
+    "platform:Tencent Video",
     "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/f4103o9yfm8.html",
+     "episode": 24
+    }
    },
-   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)"
+   "notes": "auto: official platform list (Tencent Video) latest = 24",
+   "release_status": "released",
+   "platform_episode": 24,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/f4103o9yfm8.html",
+   "released_at_utc": "2026-12-10T02:07:10Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -10635,7 +10588,39 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Da Xia Shou Mu Ren",
+   "title_en": "The Guardian of Daxia",
+   "title_ar": "حارس مقابر داشيا",
+   "anilist_id": 214974,
+   "anidb_id": null,
+   "mal_id": 62218,
+   "episode": 26,
+   "episode_total": 59,
+   "air_time_utc": "2026-12-17T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T01:39:42Z"
+ "last_checked_utc": "2026-12-10T02:07:10Z"
 }
