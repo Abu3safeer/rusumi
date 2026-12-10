@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 179,
+  "secs": 164,
   "episodes": 278,
   "held": 6,
   "watchlist": 299,
@@ -18,17 +18,21 @@
     "ok": true,
     "observations": 50
    },
-   "animeschedule": {
-    "ok": true,
-    "observations": 248
-   },
    "livechart": {
     "ok": true,
     "observations": 120
    },
+   "animeschedule": {
+    "ok": true,
+    "observations": 248
+   },
    "shikimori": {
     "ok": true,
-    "observations": 157
+    "observations": 156
+   },
+   "syoboi": {
+    "ok": true,
+    "observations": 350
    },
    "youtube": {
     "ok": true,
@@ -38,17 +42,13 @@
     "ok": true,
     "observations": 624
    },
-   "syoboi": {
-    "ok": true,
-    "observations": 350
-   },
    "bangumi": {
     "ok": true,
     "observations": 28
    },
    "tvmaze": {
     "ok": true,
-    "observations": 667
+    "observations": 569
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,15 +63,15 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-09T23:41:18Z",
- "run_at_utc": "2026-12-09T23:44:30Z",
+ "tracker_run_utc": "2026-12-10T00:09:54Z",
+ "run_at_utc": "2026-12-10T00:12:44Z",
  "mode": "live",
- "run_secs": 192,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48432770519",
+ "run_secs": 170,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48437181454",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 179
+   "secs": 165
   },
   "match": {
    "rc": 0,
@@ -83,15 +83,15 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "publish": {
    "rc": 0,
-   "secs": 7
+   "secs": 3
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 3
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-09T23:44:30Z",
+  "run_utc": "2026-12-10T00:12:44Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,9 +130,9 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-09T23:44:27Z",
+  "checked_utc": "2026-12-10T00:12:44Z",
   "site_hash": "d0041cb41eba40d3",
-  "result": "pushed",
+  "result": "unchanged",
   "last_push_utc": "2026-12-09T23:44:27Z"
  }
 }
