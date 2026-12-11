@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T16:36+03:00",
+ "generated_at_riyadh": "2026-12-11T17:05+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
@@ -15,33 +15,33 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 249
-  },
   "livechart": {
    "ok": true,
    "observations": 119
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 249
   },
   "shikimori": {
    "ok": true,
    "observations": 158
   },
-  "hikka": {
+  "syoboi": {
    "ok": true,
-   "observations": 613
+   "observations": 405
   },
   "youtube": {
    "ok": true,
    "observations": 152
   },
-  "syoboi": {
+  "hikka": {
    "ok": true,
-   "observations": 406
+   "observations": 613
   },
   "bangumi": {
    "ok": true,
-   "observations": 39
+   "observations": 38
   },
   "tvmaze": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 196,
+   "shows": 198,
    "with_ar": 149
   }
  },
@@ -8272,6 +8272,46 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "DemVAMPS",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 218039,
+   "anidb_id": null,
+   "mal_id": 65170,
+   "episode": 1,
+   "episode_total": null,
+   "air_time_utc": "2026-12-11T11:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Instagram",
+    "YouTube",
+    "TikTok",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "low",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 1 sources agree (anilist)",
+   "release_status": "held_low_confidence"
+  },
+  {
    "title": "Demons' Crest",
    "title_en": "Devils' Crest",
    "title_ar": "شعار الشياطين",
@@ -8506,7 +8546,9 @@
      "syoboi: ترقيم تراكمي: 59 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-11T14:05:15Z"
   },
   {
    "title": "Tougen Anki: Nikko・Kegon no Taki-hen",
@@ -8607,6 +8649,39 @@
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
+   "title": "Love Hina",
+   "title_en": "Love Hina",
+   "title_ar": null,
+   "anilist_id": 189,
+   "anidb_id": null,
+   "mal_id": 189,
+   "episode": 1,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-11T15:00:00Z",
+   "platform": [
+    "OceanVeil"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Uchi no Otouto-domo ga Sumimasen",
    "title_en": "Please Excuse My Younger Brothers",
    "title_ar": "اعذروا إخوتي الصغار",
@@ -8632,13 +8707,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Tokyo Revengers: Santen Sensou-hen",
@@ -12299,7 +12385,42 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Kusuriya no Hitorigoto 3rd Season",
+   "title_en": "The Apothecary Diaries Season 3",
+   "title_ar": "يوميات الصيدلانية - الموسم الثالث",
+   "anilist_id": 195516,
+   "anidb_id": null,
+   "mal_id": 61987,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-18T14:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "Netflix",
+    "TikTok"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T13:36:10Z"
+ "last_checked_utc": "2026-12-11T14:05:15Z"
 }
