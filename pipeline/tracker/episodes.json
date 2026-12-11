@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T15:09+03:00",
+ "generated_at_riyadh": "2026-12-11T15:38+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 45
+   "observations": 44
   },
   "simkl": {
    "ok": true,
@@ -15,21 +15,17 @@
    "ok": true,
    "observations": 50
   },
-  "livechart": {
-   "ok": true,
-   "observations": 119
-  },
   "animeschedule": {
    "ok": true,
    "observations": 249
   },
+  "livechart": {
+   "ok": true,
+   "observations": 119
+  },
   "shikimori": {
    "ok": true,
    "observations": 158
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 408
   },
   "youtube": {
    "ok": true,
@@ -39,13 +35,17 @@
    "ok": true,
    "observations": 613
   },
-  "bangumi": {
+  "syoboi": {
    "ok": true,
-   "observations": 38
+   "observations": 407
   },
   "tvmaze": {
    "ok": true,
    "observations": 656
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 37
   },
   "donghua_platforms": {
    "ok": true,
@@ -6036,8 +6036,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -6599,8 +6599,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
@@ -8388,7 +8388,9 @@
      "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 13) — لا يُحتسب"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, simkl, syoboi)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-11T12:38:37Z"
   },
   {
    "title": "Dokonjou Gaeru",
@@ -12191,7 +12193,40 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Aoki Denshou: Welsh & Shedar",
+   "title_en": "Welsh & Shedar",
+   "title_ar": "الأسطورة الزرقاء: ويلش وشيدار",
+   "anilist_id": 216895,
+   "anidb_id": null,
+   "mal_id": 65009,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-18T12:25:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T12:09:39Z"
+ "last_checked_utc": "2026-12-11T12:38:37Z"
 }
