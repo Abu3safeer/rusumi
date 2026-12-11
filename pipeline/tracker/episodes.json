@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T02:34+03:00",
+ "generated_at_riyadh": "2026-12-11T03:02+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 37
+   "observations": 38
   },
   "simkl": {
    "ok": true,
@@ -15,37 +15,37 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 249
-  },
   "livechart": {
    "ok": true,
    "observations": 119
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 249
   },
   "shikimori": {
    "ok": true,
    "observations": 159
   },
-  "hikka": {
-   "ok": true,
-   "observations": 615
-  },
   "youtube": {
    "ok": true,
    "observations": 151
   },
+  "hikka": {
+   "ok": true,
+   "observations": 615
+  },
   "syoboi": {
    "ok": true,
-   "observations": 341
+   "observations": 342
   },
   "bangumi": {
    "ok": true,
-   "observations": 30
+   "observations": 31
   },
   "tvmaze": {
    "ok": true,
-   "observations": 772
+   "observations": 636
   },
   "donghua_platforms": {
    "ok": true,
@@ -4414,8 +4414,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "tvmaze"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -7730,12 +7729,15 @@
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
-   "confidence": "scheduled",
+   "confidence": "low",
    "sources_agreed": [
     "anilist"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 1 sources agree (anilist)"
   },
   {
    "title": "Tirori Mix (2026)",
@@ -11541,5 +11543,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-10T23:34:21Z"
+ "last_checked_utc": "2026-12-11T00:02:39Z"
 }
