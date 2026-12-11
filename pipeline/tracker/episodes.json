@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T02:21+03:00",
+ "generated_at_riyadh": "2026-12-12T02:50+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 43
+   "observations": 46
   },
   "simkl": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
+   "observations": 51
   },
   "animeschedule": {
    "ok": true,
@@ -33,15 +33,15 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 369
+   "observations": 364
   },
   "youtube": {
    "ok": true,
-   "observations": 115
+   "observations": 136
   },
   "bangumi": {
    "ok": true,
-   "observations": 34
+   "observations": 36
   },
   "tvmaze": {
    "ok": true,
@@ -6547,6 +6547,7 @@
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "syoboi: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم"
     ]
    },
@@ -9031,7 +9032,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-11T23:50:43Z"
   },
   {
    "title": "Oshiri Tantei 9",
@@ -9092,13 +9095,23 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E12 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
+    ]
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)"
   },
   {
    "title": "Nezumi-kun no Chokki (TV) 2nd Season",
@@ -9123,13 +9136,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 3) — لا يُحتسب"
+    ]
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)"
   },
   {
    "title": "Keroro Gunsou☆",
@@ -9157,13 +9181,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Zeri Feisheng",
@@ -12833,5 +12868,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T23:21:22Z"
+ "last_checked_utc": "2026-12-11T23:50:43Z"
 }
