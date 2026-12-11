@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T03:58+03:00",
+ "generated_at_riyadh": "2026-12-11T04:27+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 38
+   "observations": 39
   },
   "simkl": {
    "ok": true,
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 159
   },
+  "youtube": {
+   "ok": true,
+   "observations": 151
+  },
   "hikka": {
    "ok": true,
    "observations": 615
   },
   "syoboi": {
    "ok": true,
-   "observations": 339
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 151
+   "observations": 336
   },
   "bangumi": {
    "ok": true,
@@ -7761,12 +7761,15 @@
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
-   "confidence": "scheduled",
+   "confidence": "low",
    "sources_agreed": [
     "anilist"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 1 sources agree (anilist)"
   },
   {
    "title": "Zhen Hun Jie 5",
@@ -11576,5 +11579,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T00:58:53Z"
+ "last_checked_utc": "2026-12-11T01:27:19Z"
 }
