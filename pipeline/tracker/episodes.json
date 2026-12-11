@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T01:23+03:00",
+ "generated_at_riyadh": "2026-12-12T01:52+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 43
+   "observations": 44
   },
   "simkl": {
    "ok": true,
@@ -13,27 +13,27 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
-  },
-  "animeschedule": {
-   "ok": true,
-   "observations": 249
+   "observations": 51
   },
   "livechart": {
    "ok": true,
    "observations": 120
   },
+  "animeschedule": {
+   "ok": true,
+   "observations": 249
+  },
   "shikimori": {
    "ok": true,
    "observations": 159
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 376
+  },
   "hikka": {
    "ok": true,
    "observations": 601
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 383
   },
   "youtube": {
    "ok": true,
@@ -7924,7 +7924,7 @@
     "Twitter",
     "Official Site"
    ],
-   "jp_tv_stations": "テレビ愛知",
+   "jp_tv_stations": "テレビ東京",
    "type": "TV",
    "country": "JP",
    "genres": [
@@ -9016,13 +9016,21 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)"
   },
   {
    "title": "Rilakkuma",
@@ -12758,5 +12766,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T22:23:51Z"
+ "last_checked_utc": "2026-12-11T22:52:33Z"
 }
