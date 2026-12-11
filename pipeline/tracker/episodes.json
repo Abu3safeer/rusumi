@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T04:27+03:00",
+ "generated_at_riyadh": "2026-12-11T04:57+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
@@ -21,11 +21,15 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 119
+   "observations": 118
   },
   "shikimori": {
    "ok": true,
    "observations": 159
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 338
   },
   "youtube": {
    "ok": true,
@@ -34,10 +38,6 @@
   "hikka": {
    "ok": true,
    "observations": 615
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 336
   },
   "bangumi": {
    "ok": true,
@@ -50,12 +50,12 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 13,
+   "new_records": 14,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 189,
+   "shows": 190,
    "with_ar": 147
   }
  },
@@ -6083,8 +6083,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -7739,6 +7739,91 @@
    },
    "notes": "auto: 1 sources agree (anilist)",
    "release_status": "held_low_confidence"
+  },
+  {
+   "title": "Wu Shang Shen Di 2",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 134107,
+   "anidb_id": null,
+   "mal_id": 48956,
+   "episode": 665,
+   "episode_total": 620,
+   "air_time_utc": "2026-12-11T01:57:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200ilydv1a/g41036cj88h.html",
+     "episode": 665
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 665,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200ilydv1a/g41036cj88h.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 665",
+   "released_at_utc": "2026-12-11T01:57:50Z"
+  },
+  {
+   "title": "Ni Tian Zhizun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 136862,
+   "anidb_id": null,
+   "mal_id": 49448,
+   "episode": 574,
+   "episode_total": 580,
+   "air_time_utc": "2026-12-11T02:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200azkttu2/i4103igv3j9.html",
+     "episode": 574
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 574,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200azkttu2/i4103igv3j9.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 574",
+   "released_at_utc": "2026-12-11T01:57:50Z"
   },
   {
    "title": "Tirori Mix (2026)",
@@ -11579,5 +11664,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T01:27:19Z"
+ "last_checked_utc": "2026-12-11T01:57:50Z"
 }
