@@ -1,8 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T20:29+03:00",
+ "generated_at_riyadh": "2026-12-11T20:57+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 298
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 63
+  },
   "anilist": {
    "ok": true,
    "observations": 43
@@ -13,23 +25,19 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
-  },
-  "livechart": {
-   "ok": true,
-   "observations": 119
+   "observations": 51
   },
   "animeschedule": {
    "ok": true,
    "observations": 249
   },
+  "livechart": {
+   "ok": true,
+   "observations": 119
+  },
   "shikimori": {
    "ok": true,
    "observations": 159
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 415
   },
   "youtube": {
    "ok": true,
@@ -38,6 +46,10 @@
   "hikka": {
    "ok": true,
    "observations": 610
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 420
   },
   "bangumi": {
    "ok": true,
@@ -50,7 +62,7 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 13,
+   "new_records": 12,
    "errors": 0
   },
   "arabic_titles": {
@@ -8591,8 +8603,8 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
@@ -12716,5 +12728,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T17:29:33Z"
+ "last_checked_utc": "2026-12-11T17:57:25Z"
 }
