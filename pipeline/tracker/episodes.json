@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T15:38+03:00",
+ "generated_at_riyadh": "2026-12-11T16:07+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
@@ -15,37 +15,37 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 249
-  },
   "livechart": {
    "ok": true,
    "observations": 119
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 249
   },
   "shikimori": {
    "ok": true,
    "observations": 158
   },
-  "youtube": {
-   "ok": true,
-   "observations": 152
-  },
   "hikka": {
    "ok": true,
    "observations": 613
   },
+  "youtube": {
+   "ok": true,
+   "observations": 152
+  },
   "syoboi": {
    "ok": true,
-   "observations": 407
-  },
-  "tvmaze": {
-   "ok": true,
-   "observations": 656
+   "observations": 405
   },
   "bangumi": {
    "ok": true,
    "observations": 37
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 656
   },
   "donghua_platforms": {
    "ok": true,
@@ -8486,13 +8486,28 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 59",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "syoboi: ترقيم تراكمي: 59 = الحلقة 11 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Tougen Anki: Nikko・Kegon no Taki-hen",
@@ -12228,5 +12243,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T12:38:37Z"
+ "last_checked_utc": "2026-12-11T13:07:29Z"
 }
