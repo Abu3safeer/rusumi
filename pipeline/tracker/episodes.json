@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T13:42+03:00",
+ "generated_at_riyadh": "2026-12-11T14:11+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 43
+   "observations": 44
   },
   "simkl": {
    "ok": true,
@@ -23,14 +23,6 @@
    "ok": true,
    "observations": 119
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 159
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 152
-  },
   "hikka": {
    "ok": true,
    "observations": 613
@@ -39,9 +31,17 @@
    "ok": true,
    "observations": 402
   },
+  "youtube": {
+   "ok": true,
+   "observations": 152
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 159
+  },
   "bangumi": {
    "ok": true,
-   "observations": 35
+   "observations": 36
   },
   "tvmaze": {
    "ok": true,
@@ -8070,7 +8070,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -8078,7 +8077,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T10:13:07Z"
   },
@@ -8296,13 +8295,52 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "simkl"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl)"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 11,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-11T12:00:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Aoki Denshou: Welsh & Shedar",
@@ -12039,5 +12077,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T10:42:38Z"
+ "last_checked_utc": "2026-12-11T11:11:06Z"
 }
