@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T12:15+03:00",
+ "generated_at_riyadh": "2026-12-11T12:44+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 159
   },
-  "youtube": {
-   "ok": true,
-   "observations": 152
-  },
   "hikka": {
    "ok": true,
    "observations": 613
   },
+  "youtube": {
+   "ok": true,
+   "observations": 152
+  },
   "syoboi": {
    "ok": true,
-   "observations": 389
-  },
-  "tvmaze": {
-   "ok": true,
-   "observations": 656
+   "observations": 392
   },
   "bangumi": {
    "ok": true,
    "observations": 35
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 656
   },
   "donghua_platforms": {
    "ok": true,
@@ -6083,8 +6083,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -8080,7 +8080,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-11T09:44:11Z"
   },
   {
    "title": "Pocket Monsters (2023)",
@@ -8208,6 +8210,40 @@
     ]
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, shikimori, simkl, syoboi)"
+  },
+  {
+   "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
+   "title_en": null,
+   "title_ar": "شينكانسن هينكي روبو شينكاليون",
+   "anilist_id": 100620,
+   "anidb_id": null,
+   "mal_id": 36531,
+   "episode": 36,
+   "episode_total": 76,
+   "air_time_utc": "2026-12-11T10:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Facebook",
+    "Instagram"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Mecha"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Demons' Crest",
@@ -11847,7 +11883,39 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Pan Dorobou",
+   "title_en": null,
+   "title_ar": "لصّ الخبز",
+   "anilist_id": 194207,
+   "anidb_id": null,
+   "mal_id": 62039,
+   "episode": 12,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-18T09:40:00Z",
+   "platform": [
+    "Official Site",
+    "Instagram",
+    "Twitter"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T09:15:36Z"
+ "last_checked_utc": "2026-12-11T09:44:11Z"
 }
