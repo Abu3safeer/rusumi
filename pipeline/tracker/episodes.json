@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T14:40+03:00",
+ "generated_at_riyadh": "2026-12-11T15:09+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
@@ -15,29 +15,29 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 249
-  },
   "livechart": {
    "ok": true,
    "observations": 119
   },
+  "animeschedule": {
+   "ok": true,
+   "observations": 249
+  },
   "shikimori": {
    "ok": true,
-   "observations": 159
+   "observations": 158
   },
-  "hikka": {
+  "syoboi": {
    "ok": true,
-   "observations": 613
+   "observations": 408
   },
   "youtube": {
    "ok": true,
    "observations": 152
   },
-  "syoboi": {
+  "hikka": {
    "ok": true,
-   "observations": 403
+   "observations": 613
   },
   "bangumi": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 194,
+   "shows": 195,
    "with_ar": 149
   }
  },
@@ -8311,7 +8311,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-11T12:09:39Z"
   },
   {
    "title": "Dokonjou Gaeru",
@@ -8407,6 +8409,42 @@
    "country": "JP",
    "genres": [
     "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Ibitte Konai Gibo to Gishi",
+   "title_en": "My Stepmother and Stepsisters Aren’t Wicked",
+   "title_ar": null,
+   "anilist_id": 196356,
+   "anidb_id": null,
+   "mal_id": 62102,
+   "episode": 9,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-11T13:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "iQ",
+    "Amazon Prime Video",
+    "YouTube",
+    "YouTube"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -12119,7 +12157,41 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Demons' Crest",
+   "title_en": "Devils' Crest",
+   "title_ar": "شعار الشياطين",
+   "anilist_id": 203275,
+   "anidb_id": null,
+   "mal_id": 63045,
+   "episode": 8,
+   "episode_total": null,
+   "air_time_utc": "2026-12-18T12:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Prime Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T11:40:53Z"
+ "last_checked_utc": "2026-12-11T12:09:39Z"
 }
