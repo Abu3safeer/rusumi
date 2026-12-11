@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T17:35+03:00",
+ "generated_at_riyadh": "2026-12-11T18:06+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 45
-  },
-  "simkl": {
-   "ok": true,
-   "observations": 647
+   "observations": 44
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50
+  },
+  "simkl": {
+   "ok": true,
+   "observations": 647
   },
   "livechart": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 158
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 403
-  },
   "youtube": {
    "ok": true,
-   "observations": 132
+   "observations": 122
   },
   "hikka": {
    "ok": true,
    "observations": 613
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 405
+  },
   "bangumi": {
    "ok": true,
-   "observations": 38
+   "observations": 36
   },
   "tvmaze": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 199,
-   "with_ar": 150
+   "shows": 200,
+   "with_ar": 151
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -8532,9 +8532,9 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8543,11 +8543,12 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 59",
+     "crunchyroll: ترقيم تراكمي: 59 = الحلقة 11 داخل الموسم",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)",
      "syoboi: ترقيم تراكمي: 59 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T14:05:15Z"
   },
@@ -8729,7 +8730,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-11T15:06:12Z"
   },
   {
    "title": "Yu☆Gi☆Oh! GO RUSH!!",
@@ -8786,6 +8789,45 @@
    "genres": [
     "Action",
     "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "ONE PIECE",
+   "title_en": "ONE PIECE",
+   "title_ar": "ون بيس",
+   "anilist_id": 21,
+   "anidb_id": null,
+   "mal_id": 21,
+   "episode": 1000,
+   "episode_total": null,
+   "air_time_utc": "2026-12-11T16:00:00Z",
+   "platform": [
+    "Crunchyroll",
+    "Official Site",
+    "Hulu",
+    "Netflix",
+    "Bilibili TV",
+    "iQ"
+   ],
+   "jp_tv_stations": "BSフジ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -12564,7 +12606,41 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Uchi no Otouto-domo ga Sumimasen",
+   "title_en": "Please Excuse My Younger Brothers",
+   "title_ar": "اعذروا إخوتي الصغار",
+   "anilist_id": 203490,
+   "anidb_id": null,
+   "mal_id": 63061,
+   "episode": 24,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-18T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T14:35:03Z"
+ "last_checked_utc": "2026-12-11T15:06:12Z"
 }
