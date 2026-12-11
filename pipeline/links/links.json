@@ -2858,16 +2858,6 @@
   "air_time_utc": "2026-12-11T14:00:00Z",
   "platforms": [
    {
-    "name": "Crunchyroll",
-    "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
-    "level": "series",
-    "region": "unknown",
-    "checked_at_utc": "2026-12-11T14:09:11Z",
-    "verified": true,
-    "note": "series page from AniList; loads (HTTP 200)",
-    "source_url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries"
-   },
-   {
     "name": "Netflix",
     "url": "https://www.netflix.com/us/title/81712068",
     "level": "series",
@@ -2876,9 +2866,19 @@
     "verified": true,
     "note": "series page from AniList; loads (HTTP 200)",
     "source_url": "https://www.netflix.com/us/title/81712068"
+   },
+   {
+    "name": "Crunchyroll",
+    "url": "https://www.crunchyroll.com/watch/GE00384337JAJP/the-banquet",
+    "level": "episode",
+    "region": "SA (ar-SA feed)",
+    "checked_at_utc": "2026-12-11T20:01:56Z",
+    "verified": true,
+    "note": "watch page HTTP 200; episode identity from Crunchyroll RSS: The Apothecary Diaries Season 3 ep 59 audio ja-JP; matched by air-date (platform numbers it 59); Arabic subs",
+    "source_url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries"
    }
   ],
-  "updated_at_utc": "2026-12-11T14:09:11Z"
+  "updated_at_utc": "2026-12-11T20:01:56Z"
  },
  {
   "anilist_id": 204650,
