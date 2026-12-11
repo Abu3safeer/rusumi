@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T23:56+03:00",
- "window_riyadh": "2026-12-04..2026-12-18",
+ "generated_at_riyadh": "2026-12-12T00:25+03:00",
+ "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
@@ -13,11 +13,11 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "livechart": {
    "ok": true,
-   "observations": 119
+   "observations": 120
   },
   "animeschedule": {
    "ok": true,
@@ -29,11 +29,11 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 603
+   "observations": 602
   },
   "syoboi": {
    "ok": true,
-   "observations": 405
+   "observations": 402
   },
   "youtube": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 656
+   "observations": 660
   },
   "donghua_platforms": {
    "ok": true,
@@ -6546,8 +6546,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "syoboi: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم"
     ]
    },
@@ -7790,14 +7790,15 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "shikimori",
     "platform:Bilibili"
    ],
-   "sources_conflicting": [],
+   "sources_conflicting": [
+    "bangumi"
+   ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, shikimori, platform:Bilibili)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, platform:Bilibili)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T03:28:13Z"
   },
@@ -8241,17 +8242,19 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 1 sources agree (anilist)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, livechart)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-11T21:25:44Z"
   },
   {
    "title": "Demons' Crest",
@@ -8587,8 +8590,8 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
@@ -8665,7 +8668,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8675,7 +8677,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T15:06:12Z"
   },
@@ -12712,5 +12714,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T20:56:13Z"
+ "last_checked_utc": "2026-12-11T21:25:44Z"
 }
