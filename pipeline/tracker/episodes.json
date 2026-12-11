@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T18:06+03:00",
+ "generated_at_riyadh": "2026-12-11T18:35+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 44
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50
+   "observations": 45
   },
   "simkl": {
    "ok": true,
    "observations": 647
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50
   },
   "livechart": {
    "ok": true,
@@ -27,6 +27,10 @@
    "ok": true,
    "observations": 158
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 406
+  },
   "youtube": {
    "ok": true,
    "observations": 122
@@ -35,13 +39,9 @@
    "ok": true,
    "observations": 613
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 405
-  },
   "bangumi": {
    "ok": true,
-   "observations": 36
+   "observations": 37
   },
   "tvmaze": {
    "ok": true,
@@ -1199,42 +1199,6 @@
     "Comedy",
     "Drama",
     "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Anne Shirley",
-   "title_en": "Anne Shirley",
-   "title_ar": "آن شيرلي",
-   "anilist_id": 184639,
-   "anidb_id": null,
-   "mal_id": 60334,
-   "episode": 10,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-05T20:10:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Instagram",
-    "YouTube",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "フジテレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
     "Slice of Life"
    ],
    "is_ecchi": false,
@@ -5434,7 +5398,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -5444,7 +5407,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T16:46:03Z"
   },
@@ -5480,7 +5443,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -5491,10 +5453,10 @@
    ],
    "cross_check": {
     "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 8: BSフジ؛ الحلقة 9: フジテレビ). التفسير المرجّح: القنوات (BSフジ) تبث الحلقة 8 بينما القنوات (フジテレビ) تبث الحلقة 9 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 9"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 8: BSフジ؛ الحلقة 9: フジテレビ). التفسير المرجّح: القنوات (BSフジ) تبث الحلقة 8 بينما القنوات (フジテレビ) تبث الحلقة 9 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 9"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T16:46:03Z"
   },
@@ -6027,7 +5989,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6036,12 +5997,12 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T12:36:57Z"
   },
@@ -6150,7 +6111,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6159,12 +6119,10 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T13:06:37Z"
   },
@@ -6202,7 +6160,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6212,12 +6169,10 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T13:06:37Z"
   },
@@ -8543,6 +8498,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 59",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 57)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 56)",
      "crunchyroll: ترقيم تراكمي: 59 = الحلقة 11 داخل الموسم",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)",
      "syoboi: ترقيم تراكمي: 59 = الحلقة 11 داخل الموسم"
@@ -8589,7 +8546,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -8597,7 +8553,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T14:35:03Z"
   },
@@ -8636,7 +8592,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8650,7 +8605,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: AT-X؛ الحلقة 10: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 9 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 10"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T14:35:03Z"
   },
@@ -8841,6 +8796,42 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Anne Shirley",
+   "title_en": "Anne Shirley",
+   "title_ar": "آن شيرلي",
+   "anilist_id": 184639,
+   "anidb_id": null,
+   "mal_id": 60334,
+   "episode": 10,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-11T16:15:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Instagram",
+    "YouTube",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "UHB北海道文化放送",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Tokyo Revengers: Santen Sensou-hen",
    "title_en": "Tokyo Revengers: War of the Three Titans Arc",
    "title_ar": "طوكيو ريفينجرز: حرب الآلهة الثلاثة",
@@ -8869,13 +8860,26 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 61",
+     "syoboi: ترقيم تراكمي: 61 = الحلقة 11 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Ghost Meets Gal!",
@@ -12642,5 +12646,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T15:06:12Z"
+ "last_checked_utc": "2026-12-11T15:35:12Z"
 }
