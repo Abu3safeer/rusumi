@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T20:57+03:00",
+ "generated_at_riyadh": "2026-12-11T21:03+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "discovery_anilist": {
@@ -25,7 +25,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "animeschedule": {
    "ok": true,
@@ -45,19 +45,19 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 610
+   "observations": 608
   },
   "syoboi": {
    "ok": true,
-   "observations": 420
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 35
+   "observations": 419
   },
   "tvmaze": {
    "ok": true,
    "observations": 655
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 35
   },
   "donghua_platforms": {
    "ok": true,
@@ -6559,7 +6559,6 @@
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "syoboi: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم"
     ]
    },
@@ -8297,7 +8296,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl"
    ],
@@ -8305,7 +8303,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T12:09:39Z"
   },
@@ -12728,5 +12726,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T17:57:25Z"
+ "last_checked_utc": "2026-12-11T18:03:17Z"
 }
