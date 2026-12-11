@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T10:16+03:00",
+ "generated_at_riyadh": "2026-12-11T10:44+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
@@ -15,37 +15,37 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 249
-  },
   "livechart": {
    "ok": true,
    "observations": 119
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 249
   },
   "shikimori": {
    "ok": true,
    "observations": 159
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 151
+   "observations": 380
   },
   "hikka": {
    "ok": true,
    "observations": 614
   },
-  "syoboi": {
+  "bangumi": {
    "ok": true,
-   "observations": 369
+   "observations": 33
   },
   "tvmaze": {
    "ok": true,
    "observations": 636
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 33
+   "observations": 45
   },
   "donghua_platforms": {
    "ok": true,
@@ -5248,14 +5248,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T14:46:01Z"
   },
@@ -6083,8 +6082,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -7029,14 +7028,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T12:55:11Z"
   },
@@ -7336,14 +7334,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T15:19:12Z"
   },
@@ -7912,6 +7909,38 @@
    "episode": 15,
    "episode_total": 50,
    "air_time_utc": "2026-12-11T08:00:00Z",
+   "platform": [
+    "Official Site"
+   ],
+   "jp_tv_stations": "東映チャンネル",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Mahou Shoujo"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Hana no Ko Lunlun",
+   "title_en": "Angel",
+   "title_ar": "سوسن الزهرة الجميلة",
+   "anilist_id": 2230,
+   "anidb_id": null,
+   "mal_id": 2230,
+   "episode": 16,
+   "episode_total": 50,
+   "air_time_utc": "2026-12-11T08:30:00Z",
    "platform": [
     "Official Site"
    ],
@@ -11742,5 +11771,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T07:16:11Z"
+ "last_checked_utc": "2026-12-11T07:44:57Z"
 }
