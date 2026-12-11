@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T03:30+03:00",
+ "generated_at_riyadh": "2026-12-11T03:58+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
@@ -15,25 +15,25 @@
    "ok": true,
    "observations": 50
   },
-  "livechart": {
-   "ok": true,
-   "observations": 118
-  },
   "animeschedule": {
    "ok": true,
    "observations": 249
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 119
   },
   "shikimori": {
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 340
-  },
   "hikka": {
    "ok": true,
    "observations": 615
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 339
   },
   "youtube": {
    "ok": true,
@@ -7737,7 +7737,8 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 1 sources agree (anilist)"
+   "notes": "auto: 1 sources agree (anilist)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Tirori Mix (2026)",
@@ -11541,7 +11542,39 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Mazenchu",
+   "title_en": null,
+   "title_ar": "مازينتشو",
+   "anilist_id": 217577,
+   "anidb_id": null,
+   "mal_id": 65007,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-18T00:50:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Instagram"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T00:30:09Z"
+ "last_checked_utc": "2026-12-11T00:58:53Z"
 }
