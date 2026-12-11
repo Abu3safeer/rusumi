@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T05:59+03:00",
+ "generated_at_riyadh": "2026-12-11T06:28+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
@@ -21,27 +21,27 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 119
+   "observations": 118
   },
   "shikimori": {
    "ok": true,
    "observations": 159
   },
-  "youtube": {
-   "ok": true,
-   "observations": 151
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 344
-  },
   "hikka": {
    "ok": true,
    "observations": 615
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 348
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 151
+  },
   "bangumi": {
    "ok": true,
-   "observations": 32
+   "observations": 33
   },
   "tvmaze": {
    "ok": true,
@@ -7891,13 +7891,16 @@
     "animeschedule",
     "bangumi",
     "hikka",
-    "shikimori"
+    "shikimori",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, hikka, shikimori)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, shikimori, platform:Bilibili)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-11T03:28:13Z"
   },
   {
    "title": "Pan Dorobou",
@@ -11672,7 +11675,40 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Zhen Hun Jie 5",
+   "title_en": "RAKSHASA STREET 5",
+   "title_ar": "شارع راكشاسا - الموسم الخامس",
+   "anilist_id": 202846,
+   "anidb_id": null,
+   "mal_id": 62958,
+   "episode": 2,
+   "episode_total": 30,
+   "air_time_utc": "2026-12-18T03:00:00Z",
+   "platform": [
+    "YouTube",
+    "Bilibili",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T02:59:28Z"
+ "last_checked_utc": "2026-12-11T03:28:13Z"
 }

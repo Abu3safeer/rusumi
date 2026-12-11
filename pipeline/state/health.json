@@ -1,8 +1,8 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 169,
-  "episodes": 305,
+  "secs": 164,
+  "episodes": 306,
   "held": 9,
   "watchlist": 299,
   "sources": {
@@ -24,27 +24,27 @@
    },
    "livechart": {
     "ok": true,
-    "observations": 119
+    "observations": 118
    },
    "shikimori": {
     "ok": true,
     "observations": 159
    },
-   "youtube": {
-    "ok": true,
-    "observations": 151
-   },
-   "syoboi": {
-    "ok": true,
-    "observations": 344
-   },
    "hikka": {
     "ok": true,
     "observations": 615
    },
+   "syoboi": {
+    "ok": true,
+    "observations": 348
+   },
+   "youtube": {
+    "ok": true,
+    "observations": 151
+   },
    "bangumi": {
     "ok": true,
-    "observations": 32
+    "observations": 33
    },
    "tvmaze": {
     "ok": true,
@@ -63,23 +63,23 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-11T02:59:28Z",
- "run_at_utc": "2026-12-11T03:02:48Z",
+ "tracker_run_utc": "2026-12-11T03:28:13Z",
+ "run_at_utc": "2026-12-11T03:31:23Z",
  "mode": "live",
- "run_secs": 201,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48702362550",
+ "run_secs": 190,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48705985437",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 169
+   "secs": 164
   },
   "match": {
    "rc": 0,
-   "secs": 16
+   "secs": 19
   },
   "links": {
    "rc": 0,
-   "secs": 3
+   "secs": 0
   },
   "enrich": {
    "rc": 0,
@@ -87,7 +87,7 @@
   },
   "publish": {
    "rc": 0,
-   "secs": 7
+   "secs": 5
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -95,7 +95,7 @@
   },
   "telegram": {
    "rc": 0,
-   "secs": 5
+   "secs": 0
   }
  },
  "ok": true,
@@ -105,7 +105,7 @@
    "anidb_eid": 76,
    "tvdb": 21,
    "tmdb": 18,
-   "episode_link": 32,
+   "episode_link": 31,
    "cover": 1
   },
   "due": {
@@ -115,8 +115,8 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-11T03:02:43Z",
-  "sent": 1,
+  "run_utc": "2026-12-11T03:31:23Z",
+  "sent": 0,
   "queue_left": 0,
   "ok": true,
   "error": null,
@@ -130,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-11T03:02:43Z",
-  "site_hash": "1f64978ed597df26",
+  "checked_utc": "2026-12-11T03:31:23Z",
+  "site_hash": "80623cd2311d4fd3",
   "result": "throttled",
   "next_allowed_utc": "2026-12-11T05:33:54Z",
   "last_push_utc": "2026-12-11T02:33:54Z"
