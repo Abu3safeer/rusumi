@@ -1,14 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 211,
+  "secs": 180,
   "episodes": 309,
   "held": 9,
   "watchlist": 299,
   "sources": {
    "anilist": {
     "ok": true,
-    "observations": 40
+    "observations": 43
    },
    "simkl": {
     "ok": true,
@@ -30,25 +30,25 @@
     "ok": true,
     "observations": 159
    },
-   "syoboi": {
+   "youtube": {
     "ok": true,
-    "observations": 388
+    "observations": 152
    },
    "hikka": {
     "ok": true,
-    "observations": 614
+    "observations": 613
    },
-   "youtube": {
+   "syoboi": {
     "ok": true,
-    "observations": 151
-   },
-   "bangumi": {
-    "ok": true,
-    "observations": 34
+    "observations": 389
    },
    "tvmaze": {
     "ok": true,
-    "observations": 636
+    "observations": 656
+   },
+   "bangumi": {
+    "ok": true,
+    "observations": 35
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,39 +63,39 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-11T08:45:26Z",
- "run_at_utc": "2026-12-11T08:50:05Z",
+ "tracker_run_utc": "2026-12-11T09:15:36Z",
+ "run_at_utc": "2026-12-11T09:18:46Z",
  "mode": "live",
- "run_secs": 280,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48747633683",
+ "run_secs": 190,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48752357270",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 211
+   "secs": 180
   },
   "match": {
    "rc": 0,
-   "secs": 33
+   "secs": 1
   },
   "links": {
    "rc": 0,
-   "secs": 6
+   "secs": 0
   },
   "enrich": {
    "rc": 0,
-   "secs": 16
+   "secs": 0
   },
   "publish": {
    "rc": 0,
-   "secs": 6
+   "secs": 5
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 0
+   "secs": 2
   },
   "telegram": {
    "rc": 0,
-   "secs": 5
+   "secs": 0
   }
  },
  "ok": true,
@@ -109,14 +109,14 @@
    "cover": 1
   },
   "due": {
-   "match": 1,
+   "match": 0,
    "links": 0,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-11T08:50:00Z",
-  "sent": 1,
+  "run_utc": "2026-12-11T09:18:46Z",
+  "sent": 0,
   "queue_left": 0,
   "ok": true,
   "error": null,
@@ -130,10 +130,9 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-11T08:50:00Z",
-  "site_hash": "decf82203523c4dc",
-  "result": "throttled",
-  "next_allowed_utc": "2026-12-11T08:53:35Z",
-  "last_push_utc": "2026-12-11T05:53:35Z"
+  "checked_utc": "2026-12-11T09:18:44Z",
+  "site_hash": "33c31e5b90701531",
+  "result": "pushed",
+  "last_push_utc": "2026-12-11T09:18:44Z"
  }
 }

@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T11:45+03:00",
+ "generated_at_riyadh": "2026-12-11T12:15+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 40
+   "observations": 43
   },
   "simkl": {
    "ok": true,
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 388
+   "observations": 152
   },
   "hikka": {
    "ok": true,
-   "observations": 614
+   "observations": 613
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 151
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 34
+   "observations": 389
   },
   "tvmaze": {
    "ok": true,
-   "observations": 636
+   "observations": 656
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 35
   },
   "donghua_platforms": {
    "ok": true,
@@ -6083,8 +6083,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -6646,8 +6646,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
@@ -7890,7 +7890,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "shikimori",
     "platform:Bilibili"
    ],
@@ -7898,7 +7897,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, shikimori, platform:Bilibili)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, shikimori, platform:Bilibili)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T03:28:13Z"
   },
@@ -8109,13 +8108,23 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Girigiri Warukunai Watame",
@@ -8141,13 +8150,17 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 2 sources agree (anilist, hikka)"
   },
   {
    "title": "BEYBLADE X",
@@ -8178,13 +8191,23 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E10 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
+    ]
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Demons' Crest",
@@ -11826,5 +11849,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T08:45:26Z"
+ "last_checked_utc": "2026-12-11T09:15:36Z"
 }
