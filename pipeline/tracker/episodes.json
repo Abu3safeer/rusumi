@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T20:00+03:00",
+ "generated_at_riyadh": "2026-12-11T20:29+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
@@ -27,6 +27,10 @@
    "ok": true,
    "observations": 159
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 415
+  },
   "youtube": {
    "ok": true,
    "observations": 122
@@ -35,17 +39,13 @@
    "ok": true,
    "observations": 610
   },
-  "syoboi": {
+  "bangumi": {
    "ok": true,
-   "observations": 410
+   "observations": 35
   },
   "tvmaze": {
    "ok": true,
    "observations": 655
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 35
   },
   "donghua_platforms": {
    "ok": true,
@@ -6548,7 +6548,6 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "syoboi: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم"
     ]
    },
@@ -7352,17 +7351,18 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "bangumi"
+    "bangumi",
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, bangumi)",
+   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T11:40:53Z"
   },
@@ -8591,6 +8591,8 @@
    ],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
@@ -8860,7 +8862,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -8871,7 +8872,7 @@
      "syoboi: ترقيم تراكمي: 61 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T16:32:01Z"
   },
@@ -12715,5 +12716,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T17:00:02Z"
+ "last_checked_utc": "2026-12-11T17:29:33Z"
 }
