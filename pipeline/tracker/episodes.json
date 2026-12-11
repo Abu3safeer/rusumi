@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T16:07+03:00",
+ "generated_at_riyadh": "2026-12-11T16:36+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 44
+   "observations": 46
   },
   "simkl": {
    "ok": true,
@@ -15,13 +15,13 @@
    "ok": true,
    "observations": 50
   },
-  "livechart": {
-   "ok": true,
-   "observations": 119
-  },
   "animeschedule": {
    "ok": true,
    "observations": 249
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 119
   },
   "shikimori": {
    "ok": true,
@@ -37,11 +37,11 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 405
+   "observations": 406
   },
   "bangumi": {
    "ok": true,
-   "observations": 37
+   "observations": 39
   },
   "tvmaze": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 195,
+   "shows": 196,
    "with_ar": 149
   }
  },
@@ -8384,8 +8384,7 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
-     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 13) — لا يُحتسب"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, simkl, syoboi)",
@@ -8538,13 +8537,23 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Hotaru no Yomeiri",
@@ -8573,13 +8582,29 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: AT-X؛ الحلقة 10: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 9 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 10"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Uchi no Otouto-domo ga Sumimasen",
@@ -12241,7 +12266,40 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Toaru Anbu no ITEM",
+   "title_en": "A Certain Dark Item",
+   "title_ar": null,
+   "anilist_id": 186742,
+   "anidb_id": null,
+   "mal_id": 61014,
+   "episode": 10,
+   "episode_total": 11,
+   "air_time_utc": "2026-12-18T13:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T13:07:29Z"
+ "last_checked_utc": "2026-12-11T13:36:10Z"
 }

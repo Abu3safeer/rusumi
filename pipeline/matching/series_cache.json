@@ -2098,6 +2098,27 @@
   "134107": {
    "series_romaji": "Wu Shang Shen Di 2",
    "anidb_aid": 16397
+  },
+  "186742": {
+   "series_romaji": "Toaru Anbu no ITEM",
+   "anidb_aid": 19159,
+   "tvdb_series_id": 460309,
+   "tvdb_slug": "toaru-anbu-no-item",
+   "tmdb_tv_id": 284580,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 10,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 10,
+     "mapping": "default season; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -9744,6 +9765,53 @@
      }
     ]
    }
+  },
+  "186742": {
+   "id": 186742,
+   "title": {
+    "romaji": "Toaru Anbu no ITEM",
+    "english": "A Certain Dark Item",
+    "native": "とある暗部の少女共棲"
+   },
+   "synonyms": [
+    "A Certain Dark Side's Item",
+    "ไอเทม ปฏิบัติการลับด้านมืด"
+   ],
+   "format": "TV",
+   "episodes": 11,
+   "status": "RELEASING",
+   "siteUrl": "https://anilist.co/anime/186742",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 162615,
+       "title": {
+        "romaji": "Toaru Anbu no ITEM"
+       }
+      }
+     },
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 159459,
+       "title": {
+        "romaji": "Toaru Anbu no ITEM"
+       }
+      }
+     },
+     {
+      "relationType": "PARENT",
+      "node": {
+       "id": 4654,
+       "title": {
+        "romaji": "Toaru Majutsu no Index"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -11288,6 +11356,18 @@
    "airingAt": 1797596700,
    "episode": 12,
    "mediaId": 216895
+  },
+  "186742:9": {
+   "id": 424972,
+   "airingAt": 1796391000,
+   "episode": 9,
+   "mediaId": 186742
+  },
+  "186742:10": {
+   "id": 424973,
+   "airingAt": 1797600600,
+   "episode": 10,
+   "mediaId": 186742
   }
  },
  "episode_lists": {
@@ -259671,7 +259751,217 @@
      }
     ]
    }
+  },
+  "tvdb:460309": {
+   "official": {
+    "fetched_at": 1796996377.1343448,
+    "episodes": [
+     {
+      "season": 0,
+      "episode": 1,
+      "id": 12130849,
+      "title": "第9話 オーディオコメンタリー付き特別編 ",
+      "date": "2026-12-11",
+      "official_season": 0,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11638818,
+      "title": "アイテム",
+      "date": "2026-10-09",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 12025895,
+      "title": "絹旗最愛（しんいり）",
+      "date": "2026-10-16",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 12026049,
+      "title": "華野超美（ごにんめ）",
+      "date": "2026-10-23",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 12026050,
+      "title": "警策看取（リキッドシャドウ）",
+      "date": "2026-10-30",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 12026051,
+      "title": "潜入",
+      "date": "2026-11-06",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 12026052,
+      "title": "Colosseum.",
+      "date": "2026-11-13",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 12049109,
+      "title": "アイテムVSアイテム",
+      "date": "2026-11-20",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 12049110,
+      "title": "作戦",
+      "date": "2026-11-27",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 12049111,
+      "title": "救出",
+      "date": "2026-12-04",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 12049112,
+      "title": "女貞木小路楓",
+      "date": "2026-12-18",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 12049113,
+      "title": "TBA",
+      "date": "2026-12-25",
+      "official_season": 1,
+      "official_number": 11
+     }
+    ]
+   }
+  },
+  "tmdb:284580": {
+   "1": {
+    "fetched_at": 1796996377.6880906,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 5986802,
+      "url": "https://www.themoviedb.org/tv/284580/season/1/episode/1",
+      "title": "ITEM",
+      "date": "2026-10-09"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 7928107,
+      "url": "https://www.themoviedb.org/tv/284580/season/1/episode/2",
+      "title": "Saiai Kinuhata - Newcomer",
+      "date": "2026-10-16"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 7928505,
+      "url": "https://www.themoviedb.org/tv/284580/season/1/episode/3",
+      "title": "Choubi Hanano - The Fifth",
+      "date": "2026-10-23"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 7928506,
+      "url": "https://www.themoviedb.org/tv/284580/season/1/episode/4",
+      "title": "Mitori Kouzaku - Liquid Shadow",
+      "date": "2026-10-30"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 7928507,
+      "url": "https://www.themoviedb.org/tv/284580/season/1/episode/5",
+      "title": "Infiltration",
+      "date": "2026-11-06"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 7928508,
+      "url": "https://www.themoviedb.org/tv/284580/season/1/episode/6",
+      "title": "Colosseum",
+      "date": "2026-11-13"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 7928510,
+      "url": "https://www.themoviedb.org/tv/284580/season/1/episode/7",
+      "title": "ITEM vs. ITEM",
+      "date": "2026-11-20"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 7928512,
+      "url": "https://www.themoviedb.org/tv/284580/season/1/episode/8",
+      "title": "Plan",
+      "date": "2026-11-27"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 7928513,
+      "url": "https://www.themoviedb.org/tv/284580/season/1/episode/9",
+      "title": "Rescue",
+      "date": "2026-12-04"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 7928514,
+      "url": "https://www.themoviedb.org/tv/284580/season/1/episode/10",
+      "title": "Kaede Ibotanokikouji",
+      "date": "2026-12-18"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 7928515,
+      "url": "https://www.themoviedb.org/tv/284580/season/1/episode/11",
+      "title": "Episode 11",
+      "date": "2026-12-25"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-11T16:10:35+03:00"
+ "updated_at_riyadh": "2026-12-11T16:39:37+03:00"
 }
