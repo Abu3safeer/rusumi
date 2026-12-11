@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T22:58+03:00",
+ "generated_at_riyadh": "2026-12-11T23:27+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
@@ -29,15 +29,15 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 122
+   "observations": 123
   },
   "hikka": {
    "ok": true,
-   "observations": 606
+   "observations": 605
   },
   "syoboi": {
    "ok": true,
-   "observations": 416
+   "observations": 412
   },
   "bangumi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 655
+   "observations": 656
   },
   "donghua_platforms": {
    "ok": true,
@@ -7922,7 +7922,7 @@
     "Twitter",
     "Official Site"
    ],
-   "jp_tv_stations": "テレビ東京",
+   "jp_tv_stations": "テレビ愛知",
    "type": "TV",
    "country": "JP",
    "genres": [
@@ -8285,13 +8285,14 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl"
+    "simkl",
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T12:09:39Z"
   },
@@ -8471,7 +8472,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8488,7 +8488,7 @@
      "syoboi: ترقيم تراكمي: 59 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T14:05:15Z"
   },
@@ -8588,8 +8588,8 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
@@ -12713,5 +12713,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T19:58:46Z"
+ "last_checked_utc": "2026-12-11T20:27:34Z"
 }
