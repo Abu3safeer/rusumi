@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T01:52+03:00",
+ "generated_at_riyadh": "2026-12-12T02:21+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 44
+   "observations": 43
   },
   "simkl": {
    "ok": true,
@@ -13,39 +13,39 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
-  },
-  "livechart": {
-   "ok": true,
-   "observations": 120
+   "observations": 50
   },
   "animeschedule": {
    "ok": true,
    "observations": 249
   },
+  "livechart": {
+   "ok": true,
+   "observations": 120
+  },
   "shikimori": {
    "ok": true,
    "observations": 159
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 376
   },
   "hikka": {
    "ok": true,
    "observations": 601
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 369
+  },
   "youtube": {
    "ok": true,
-   "observations": 130
+   "observations": 115
   },
   "bangumi": {
    "ok": true,
-   "observations": 35
+   "observations": 34
   },
   "tvmaze": {
    "ok": true,
-   "observations": 660
+   "observations": 709
   },
   "donghua_platforms": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 200,
+   "shows": 201,
    "with_ar": 151
   }
  },
@@ -6547,7 +6547,6 @@
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "syoboi: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم"
     ]
    },
@@ -8590,8 +8589,8 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
@@ -8951,7 +8950,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, shikimori, simkl, youtube)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, shikimori, simkl, youtube)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-11T23:21:22Z"
   },
   {
    "title": "Cardfight!! Vanguard",
@@ -9031,6 +9032,38 @@
     "notes": []
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)"
+  },
+  {
+   "title": "Oshiri Tantei 9",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 185645,
+   "anidb_id": null,
+   "mal_id": 58631,
+   "episode": 123,
+   "episode_total": 8,
+   "air_time_utc": "2026-12-12T00:00:00Z",
+   "platform": [
+    "Official Site"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Mystery"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Rilakkuma",
@@ -12764,7 +12797,41 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Ghost Meets Gal!",
+   "title_en": "Ghost Meets Gal!",
+   "title_ar": "شبح يلتقي بفتاة!",
+   "anilist_id": 214703,
+   "anidb_id": null,
+   "mal_id": 64718,
+   "episode": 13,
+   "episode_total": null,
+   "air_time_utc": "2026-12-18T23:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "YouTube",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T22:52:33Z"
+ "last_checked_utc": "2026-12-11T23:21:22Z"
 }
