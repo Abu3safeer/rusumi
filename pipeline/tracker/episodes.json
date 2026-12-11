@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T13:13+03:00",
+ "generated_at_riyadh": "2026-12-11T13:42+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
@@ -15,21 +15,17 @@
    "ok": true,
    "observations": 50
   },
-  "livechart": {
-   "ok": true,
-   "observations": 119
-  },
   "animeschedule": {
    "ok": true,
    "observations": 249
   },
+  "livechart": {
+   "ok": true,
+   "observations": 119
+  },
   "shikimori": {
    "ok": true,
    "observations": 159
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 399
   },
   "youtube": {
    "ok": true,
@@ -38,6 +34,10 @@
   "hikka": {
    "ok": true,
    "observations": 613
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 402
   },
   "bangumi": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 192,
-   "with_ar": 148
+   "shows": 194,
+   "with_ar": 149
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -8025,7 +8025,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -8033,7 +8032,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T09:44:11Z"
   },
@@ -8156,7 +8155,6 @@
     "anilist",
     "animeschedule",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -8166,7 +8164,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E10 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T10:13:07Z"
   },
@@ -8192,6 +8190,74 @@
    "genres": [
     "Action",
     "Mecha"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Azur Lane: Bisoku Zenshin! Ni!!",
+   "title_en": "Anime AzurLane: Slow Ahead! Season 2",
+   "title_ar": null,
+   "anilist_id": 169080,
+   "anidb_id": null,
+   "mal_id": 56613,
+   "episode": 7,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-11T11:14:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Ecchi",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Yami Shibai 16",
+   "title_en": "Theatre of Darkness: Yamishibai 16",
+   "title_ar": "ياميشيباي: قصص الأشباح اليابانية",
+   "anilist_id": 203939,
+   "anidb_id": null,
+   "mal_id": 63087,
+   "episode": 7,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-11T11:24:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube",
+    "Twitter",
+    "TikTok",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Horror",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -11973,5 +12039,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T10:13:07Z"
+ "last_checked_utc": "2026-12-11T10:42:38Z"
 }
