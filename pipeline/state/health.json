@@ -1,8 +1,8 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 175,
-  "episodes": 306,
+  "secs": 178,
+  "episodes": 307,
   "held": 9,
   "watchlist": 299,
   "sources": {
@@ -24,23 +24,23 @@
    },
    "livechart": {
     "ok": true,
-    "observations": 118
+    "observations": 119
    },
    "shikimori": {
     "ok": true,
     "observations": 159
    },
-   "syoboi": {
+   "youtube": {
     "ok": true,
-    "observations": 363
+    "observations": 151
    },
    "hikka": {
     "ok": true,
     "observations": 614
    },
-   "youtube": {
+   "syoboi": {
     "ok": true,
-    "observations": 151
+    "observations": 369
    },
    "tvmaze": {
     "ok": true,
@@ -58,24 +58,24 @@
    },
    "arabic_titles": {
     "ok": true,
-    "shows": 190,
-    "with_ar": 147
+    "shows": 191,
+    "with_ar": 148
    }
   }
  },
- "tracker_run_utc": "2026-12-11T06:47:43Z",
- "run_at_utc": "2026-12-11T06:50:44Z",
+ "tracker_run_utc": "2026-12-11T07:16:11Z",
+ "run_at_utc": "2026-12-11T07:19:20Z",
  "mode": "live",
- "run_secs": 181,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48731074847",
+ "run_secs": 189,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48734907369",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 175
+   "secs": 177
   },
   "match": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "links": {
    "rc": 0,
@@ -83,15 +83,15 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 0
+   "secs": 4
   },
   "publish": {
    "rc": 0,
-   "secs": 4
+   "secs": 5
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-11T06:50:44Z",
+  "run_utc": "2026-12-11T07:19:20Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,7 +130,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-11T06:50:43Z",
+  "checked_utc": "2026-12-11T07:19:20Z",
   "site_hash": "60582e07d48d2344",
   "result": "unchanged",
   "last_push_utc": "2026-12-11T05:53:35Z"

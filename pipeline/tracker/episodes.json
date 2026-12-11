@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T09:47+03:00",
+ "generated_at_riyadh": "2026-12-11T10:16+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
@@ -21,23 +21,23 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 118
+   "observations": 119
   },
   "shikimori": {
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 363
+   "observations": 151
   },
   "hikka": {
    "ok": true,
    "observations": 614
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 151
+   "observations": 369
   },
   "tvmaze": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 190,
-   "with_ar": 147
+   "shows": 191,
+   "with_ar": 148
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -7903,6 +7903,38 @@
    "released_at_utc": "2026-12-11T03:28:13Z"
   },
   {
+   "title": "Hana no Ko Lunlun",
+   "title_en": "Angel",
+   "title_ar": "سوسن الزهرة الجميلة",
+   "anilist_id": 2230,
+   "anidb_id": null,
+   "mal_id": 2230,
+   "episode": 15,
+   "episode_total": 50,
+   "air_time_utc": "2026-12-11T08:00:00Z",
+   "platform": [
+    "Official Site"
+   ],
+   "jp_tv_stations": "東映チャンネル",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Mahou Shoujo"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Pan Dorobou",
    "title_en": null,
    "title_ar": "لصّ الخبز",
@@ -11710,5 +11742,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T06:47:43Z"
+ "last_checked_utc": "2026-12-11T07:16:11Z"
 }
