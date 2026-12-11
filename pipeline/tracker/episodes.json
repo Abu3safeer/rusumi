@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T11:14+03:00",
+ "generated_at_riyadh": "2026-12-11T11:45+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 39
+   "observations": 40
   },
   "simkl": {
    "ok": true,
@@ -15,33 +15,33 @@
    "ok": true,
    "observations": 50
   },
-  "livechart": {
-   "ok": true,
-   "observations": 119
-  },
   "animeschedule": {
    "ok": true,
    "observations": 249
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 119
   },
   "shikimori": {
    "ok": true,
    "observations": 159
   },
-  "youtube": {
-   "ok": true,
-   "observations": 151
-  },
   "syoboi": {
    "ok": true,
-   "observations": 384
+   "observations": 388
   },
   "hikka": {
    "ok": true,
    "observations": 614
   },
+  "youtube": {
+   "ok": true,
+   "observations": 151
+  },
   "bangumi": {
    "ok": true,
-   "observations": 33
+   "observations": 34
   },
   "tvmaze": {
    "ok": true,
@@ -50,12 +50,12 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 14,
+   "new_records": 15,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 191,
+   "shows": 192,
    "with_ar": 148
   }
  },
@@ -6646,8 +6646,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
@@ -7967,6 +7967,81 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 716,
+   "episode_total": 448,
+   "air_time_utc": "2026-12-11T08:45:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/b41030kd77d.html",
+     "episode": 716
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 716,
+   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/b41030kd77d.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 716",
+   "released_at_utc": "2026-12-11T08:45:26Z"
+  },
+  {
+   "title": "Aikatsu!",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 15061,
+   "anidb_id": null,
+   "mal_id": 15061,
+   "episode": 10,
+   "episode_total": 50,
+   "air_time_utc": "2026-12-11T09:25:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Official Site"
+   ],
+   "jp_tv_stations": "テレビ東京",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Music"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Pan Dorobou",
    "title_en": null,
    "title_ar": "لصّ الخبز",
@@ -7990,13 +8065,23 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Pocket Monsters (2023)",
@@ -9490,39 +9575,6 @@
    "country": "JP",
    "genres": [
     "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 435,
-   "episode_total": 448,
-   "air_time_utc": "2026-12-13T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
    ],
    "is_ecchi": false,
    "new_or_rerun": "new",
@@ -11774,5 +11826,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T08:14:39Z"
+ "last_checked_utc": "2026-12-11T08:45:26Z"
 }
