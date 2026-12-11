@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T17:05+03:00",
+ "generated_at_riyadh": "2026-12-11T17:35+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 46
+   "observations": 45
   },
   "simkl": {
    "ok": true,
@@ -29,11 +29,11 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 405
+   "observations": 403
   },
   "youtube": {
    "ok": true,
-   "observations": 152
+   "observations": 132
   },
   "hikka": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 198,
-   "with_ar": 149
+   "shows": 199,
+   "with_ar": 150
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -8155,6 +8155,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
     "syoboi"
@@ -8165,7 +8166,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E10 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T10:13:07Z"
   },
@@ -8595,7 +8596,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-11T14:35:03Z"
   },
   {
    "title": "Hotaru no Yomeiri",
@@ -8646,7 +8649,9 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: AT-X؛ الحلقة 10: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 9 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 10"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-11T14:35:03Z"
   },
   {
    "title": "Love Hina",
@@ -8725,6 +8730,73 @@
     "notes": []
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Yu☆Gi☆Oh! GO RUSH!!",
+   "title_en": "Yu-Gi-Oh! GO RUSH!!",
+   "title_ar": "يوغي يو! : غو راش !!",
+   "anilist_id": 142842,
+   "anidb_id": null,
+   "mal_id": 50607,
+   "episode": 66,
+   "episode_total": 151,
+   "air_time_utc": "2026-12-11T15:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Disney Plus"
+   ],
+   "jp_tv_stations": "BSテレ東",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Toaru Anbu no ITEM",
+   "title_en": "A Certain Dark Item",
+   "title_ar": null,
+   "anilist_id": 186742,
+   "anidb_id": null,
+   "mal_id": 61014,
+   "episode": 9,
+   "episode_total": 11,
+   "air_time_utc": "2026-12-11T15:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Tokyo Revengers: Santen Sensou-hen",
@@ -12420,7 +12492,79 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Tougen Anki: Nikko・Kegon no Taki-hen",
+   "title_en": "TOUGEN ANKI: Nikko Kegon Falls Arc",
+   "title_ar": "توغين أنكي: آرك شلالات كيغون في نيكّو",
+   "anilist_id": 204650,
+   "anidb_id": null,
+   "mal_id": 63181,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-18T14:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube",
+    "TikTok",
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Hotaru no Yomeiri",
+   "title_en": "Firefly Wedding",
+   "title_ar": "زفاف اليراعة",
+   "anilist_id": 205909,
+   "anidb_id": null,
+   "mal_id": 63293,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-18T14:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "TikTok",
+    "Instagram"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T14:05:15Z"
+ "last_checked_utc": "2026-12-11T14:35:03Z"
 }
