@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-11T14:11+03:00",
+ "generated_at_riyadh": "2026-12-11T14:40+03:00",
  "window_riyadh": "2026-12-04..2026-12-18",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 44
+   "observations": 45
   },
   "simkl": {
    "ok": true,
-   "observations": 642
+   "observations": 647
   },
   "crunchyroll": {
    "ok": true,
@@ -23,25 +23,25 @@
    "ok": true,
    "observations": 119
   },
+  "shikimori": {
+   "ok": true,
+   "observations": 159
+  },
   "hikka": {
    "ok": true,
    "observations": 613
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 402
   },
   "youtube": {
    "ok": true,
    "observations": 152
   },
-  "shikimori": {
+  "syoboi": {
    "ok": true,
-   "observations": 159
+   "observations": 403
   },
   "bangumi": {
    "ok": true,
-   "observations": 36
+   "observations": 38
   },
   "tvmaze": {
    "ok": true,
@@ -6036,8 +6036,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
@@ -6599,8 +6599,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
@@ -7407,17 +7407,19 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 1 sources agree (anilist)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, bangumi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-11T11:40:53Z"
   },
   {
    "title": "Abenobashi Mahou☆Shoutengai",
@@ -8367,13 +8369,55 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "simkl",
+    "syoboi"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 13) — لا يُحتسب"
+    ]
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, simkl, syoboi)"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 12,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-11T12:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Kusuriya no Hitorigoto 3rd Season",
@@ -12077,5 +12121,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T11:11:06Z"
+ "last_checked_utc": "2026-12-11T11:40:53Z"
 }
