@@ -3109,16 +3109,6 @@
   "platforms": [
    {
     "name": "YouTube",
-    "url": "https://youtube.com/playlist?list=PLwLSw1_eDZl39KDdjidupfewWK2xookSn&si=KFtJ1_LN_fRNx4QX",
-    "level": "series",
-    "region": "unknown",
-    "checked_at_utc": "2026-12-12T00:50:18Z",
-    "verified": true,
-    "note": "series page from AniList; loads (HTTP 200)",
-    "source_url": "https://youtube.com/playlist?list=PLwLSw1_eDZl39KDdjidupfewWK2xookSn&si=KFtJ1_LN_fRNx4QX"
-   },
-   {
-    "name": "YouTube",
     "url": "https://www.youtube.com/playlist?list=PLrNN1YufWexxShPaboLMvvD7uZdqFGFDm",
     "level": "series",
     "region": "unknown",
@@ -3136,9 +3126,19 @@
     "verified": true,
     "note": "watch page HTTP 200; episode identity from Crunchyroll RSS: RILAKKUMA Season 1 ep 36 audio ja-JP; matched by number; Arabic subs",
     "source_url": "https://www.crunchyroll.com/series/GT00374493/rilakkuma"
+   },
+   {
+    "name": "YouTube",
+    "url": "https://www.youtube.com/watch?v=q2X2J9_nqmE",
+    "level": "episode",
+    "region": "South/Southeast Asia (Muse Asia, geo-restricted)",
+    "checked_at_utc": "2026-12-12T12:27:03Z",
+    "verified": true,
+    "note": "Muse Asia: Rilakkuma - Episode 36 [English Sub] — matched by number",
+    "source_url": "https://youtube.com/playlist?list=PLwLSw1_eDZl39KDdjidupfewWK2xookSn&si=KFtJ1_LN_fRNx4QX"
    }
   ],
-  "updated_at_utc": "2026-12-12T06:49:49Z"
+  "updated_at_utc": "2026-12-12T12:27:03Z"
  },
  {
   "anilist_id": 214968,
@@ -3457,5 +3457,35 @@
    }
   ],
   "updated_at_utc": "2026-12-12T10:26:09Z"
+ },
+ {
+  "anilist_id": 180894,
+  "episode": 11,
+  "title": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+  "title_en": "Romelia War Chronicle",
+  "air_time_utc": "2026-12-12T12:00:00Z",
+  "platforms": [
+   {
+    "name": "YouTube",
+    "url": "https://www.youtube.com/@anime.romeliasenki",
+    "level": "series",
+    "region": "unknown",
+    "checked_at_utc": "2026-12-12T12:27:03Z",
+    "verified": true,
+    "note": "official channel from AniList; loads (HTTP 200)",
+    "source_url": "https://www.youtube.com/@anime.romeliasenki"
+   },
+   {
+    "name": "Crunchyroll",
+    "url": "https://www.crunchyroll.com/series/GT00384007/romelia-war-chronicle",
+    "level": "series",
+    "region": "unknown",
+    "checked_at_utc": "2026-12-12T12:27:04Z",
+    "verified": true,
+    "note": "series page from AniList; loads (HTTP 200)",
+    "source_url": "https://www.crunchyroll.com/series/GT00384007/romelia-war-chronicle"
+   }
+  ],
+  "updated_at_utc": "2026-12-12T12:27:04Z"
  }
 ]
