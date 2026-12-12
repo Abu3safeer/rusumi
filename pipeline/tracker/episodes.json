@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T11:19+03:00",
+ "generated_at_riyadh": "2026-12-12T11:49+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 52
+   "observations": 53
   },
   "simkl": {
    "ok": true,
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 159
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 161
+   "observations": 419
   },
   "hikka": {
    "ok": true,
    "observations": 594
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 416
+   "observations": 161
   },
   "bangumi": {
    "ok": true,
@@ -66,52 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Shuiro no Kamen",
-   "title_en": "The Vermilion Mask",
-   "title_ar": "القناع القرمزي",
-   "anilist_id": 195571,
-   "anidb_id": null,
-   "mal_id": 61999,
-   "episode": 9,
-   "episode_total": null,
-   "air_time_utc": "2026-12-05T08:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Drama",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Meitantei Conan",
    "title_en": "Detective Conan",
@@ -7382,6 +7336,7 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 21)"
     ]
    },
@@ -9429,7 +9384,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9438,7 +9392,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T07:46:44Z"
   },
@@ -9611,7 +9565,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-12T08:49:30Z"
   },
   {
    "title": "Meitantei Conan",
@@ -9661,6 +9617,37 @@
    "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 89,
+   "episode_total": 104,
+   "air_time_utc": "2026-12-12T09:20:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Marronnier Oukoku no Shichinin no Kishi",
    "title_en": "The Seven Knights of the Marronnier Kingdom",
    "title_ar": "فرسان مملكة مارونييه السبعة",
@@ -9686,13 +9673,21 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "shikimori",
+    "simkl",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, shikimori, simkl, tvmaze)"
   },
   {
    "title": "Huo Wang",
@@ -13305,7 +13300,42 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Shuiro no Kamen",
+   "title_en": "The Vermilion Mask",
+   "title_ar": "القناع القرمزي",
+   "anilist_id": 195571,
+   "anidb_id": null,
+   "mal_id": 61999,
+   "episode": 11,
+   "episode_total": null,
+   "air_time_utc": "2026-12-19T08:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "Twitter"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T08:19:53Z"
+ "last_checked_utc": "2026-12-12T08:49:30Z"
 }
