@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T05:50+03:00",
+ "generated_at_riyadh": "2026-12-12T06:18+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 159
   },
-  "youtube": {
-   "ok": true,
-   "observations": 161
-  },
   "hikka": {
    "ok": true,
    "observations": 601
   },
+  "youtube": {
+   "ok": true,
+   "observations": 161
+  },
   "syoboi": {
    "ok": true,
-   "observations": 369
+   "observations": 373
   },
   "bangumi": {
    "ok": true,
@@ -8532,8 +8532,8 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
@@ -9400,7 +9400,8 @@
      "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 204"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, simkl)"
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, simkl)",
+   "release_status": "held_no_platform_listing"
   },
   {
    "title": "Sirotan",
@@ -13087,7 +13088,40 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
+   "title_en": null,
+   "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
+   "anilist_id": 202851,
+   "anidb_id": null,
+   "mal_id": 63240,
+   "episode": 29,
+   "episode_total": 52,
+   "air_time_utc": "2026-12-19T03:00:00Z",
+   "platform": [
+    "Bilibili",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T02:50:12Z"
+ "last_checked_utc": "2026-12-12T03:18:57Z"
 }
