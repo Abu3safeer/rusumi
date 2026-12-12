@@ -1,31 +1,31 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T17:54+03:00",
+ "generated_at_riyadh": "2026-12-12T18:24+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 57
   },
-  "simkl": {
-   "ok": true,
-   "observations": 653
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50
   },
-  "livechart": {
+  "simkl": {
    "ok": true,
-   "observations": 120
+   "observations": 653
   },
   "animeschedule": {
    "ok": true,
    "observations": 249
   },
-  "shikimori": {
+  "livechart": {
    "ok": true,
-   "observations": 158
+   "observations": 120
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 590
   },
   "youtube": {
    "ok": true,
@@ -33,15 +33,15 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 441
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 591
+   "observations": 442
   },
   "bangumi": {
    "ok": true,
    "observations": 44
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 158
   },
   "tvmaze": {
    "ok": true,
@@ -66,56 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
-   "title_en": "Magical Explorer",
-   "title_ar": "المستكشف السحري",
-   "anilist_id": 169581,
-   "anidb_id": null,
-   "mal_id": 56733,
-   "episode": 11,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-05T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Ecchi",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": true,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BS11イレブン / TOKYO MX / テレビ愛知؛ الحلقة 11: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / テレビ愛知) تبث الحلقة 10 بينما القنوات (Abemaアニメ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 11"
-    ]
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Seitokai ni mo Ana wa Aru!",
    "title_en": "Even the Student Council Has Its Holes!",
@@ -4097,8 +4047,8 @@
    "sources_agreed": [
     "platform:Tencent Video",
     "simkl",
-    "livechart",
-    "animeschedule"
+    "animeschedule",
+    "livechart"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -7692,8 +7642,6 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 59",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 57)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 56)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)",
      "syoboi: ترقيم تراكمي: 59 = الحلقة 11 داخل الموسم"
     ]
@@ -7796,8 +7744,8 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
@@ -8915,7 +8863,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8926,7 +8873,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S2026E37 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T09:18:38Z"
   },
@@ -9391,7 +9338,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9404,7 +9350,7 @@
      "syoboi: ترقيم تراكمي: 181 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T14:22:29Z"
   },
@@ -9442,6 +9388,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -9453,7 +9400,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T14:54:45Z"
   },
@@ -9629,7 +9576,9 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / テレビ愛知؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / テレビ愛知) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-12T15:24:48Z"
   },
   {
    "title": "Seitokai ni mo Ana wa Aru!",
@@ -9739,13 +9688,60 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 35",
+     "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Kimi ga Shinu made Koi wo Shitai",
+   "title_en": "I Want to Love You Till Your Dying Day",
+   "title_ar": null,
+   "anilist_id": 187260,
+   "anidb_id": null,
+   "mal_id": 61126,
+   "episode": 13,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-12T16:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
@@ -13322,7 +13318,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
+   "title_en": "Magical Explorer",
+   "title_ar": "المستكشف السحري",
+   "anilist_id": 169581,
+   "anidb_id": null,
+   "mal_id": 56733,
+   "episode": 13,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-19T15:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Ecchi",
+    "Fantasy",
+    "Romance"
+   ],
+   "is_ecchi": true,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T14:54:45Z"
+ "last_checked_utc": "2026-12-12T15:24:48Z"
 }
