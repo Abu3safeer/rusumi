@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T12:53+03:00",
+ "generated_at_riyadh": "2026-12-12T13:22+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
@@ -15,13 +15,13 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 249
-  },
   "livechart": {
    "ok": true,
    "observations": 120
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 249
   },
   "shikimori": {
    "ok": true,
@@ -31,13 +31,13 @@
    "ok": true,
    "observations": 594
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 436
+  },
   "youtube": {
    "ok": true,
    "observations": 161
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 429
   },
   "bangumi": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 202,
+   "shows": 203,
    "with_ar": 151
   }
  },
@@ -66,84 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Wu Dong Qiankun 7",
-   "title_en": null,
-   "title_ar": "وو دونغ تشيان كون - الموسم السابع",
-   "anilist_id": 206215,
-   "anidb_id": null,
-   "mal_id": 62717,
-   "episode": 4,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-05T10:00:00Z",
-   "platform": [
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc002006ukshj8/g4103j6kfy1.html",
-     "episode": 4
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 4,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006ukshj8/g4103j6kfy1.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 4",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
-   "title": "Kidou Senshi Gundam Unicorn RE: 0096",
-   "title_en": "MOBILE SUIT GUNDAM UNICORN RE:0096",
-   "title_ar": "كاندام يونيكورن آر إي 0096",
-   "anilist_id": 21658,
-   "anidb_id": null,
-   "mal_id": 32792,
-   "episode": 13,
-   "episode_total": 22,
-   "air_time_utc": "2026-12-05T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Drama",
-    "Mecha",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Kidou Senshi Gundam SEED DESTINY",
    "title_en": "Mobile Suit Gundam Seed Destiny",
@@ -4652,8 +4574,8 @@
    "sources_agreed": [
     "platform:Tencent Video",
     "simkl",
-    "animeschedule",
-    "livechart"
+    "livechart",
+    "animeschedule"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -7206,7 +7128,6 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 21)"
     ]
    },
@@ -9479,7 +9400,6 @@
     "animeschedule",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -9487,7 +9407,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T09:18:38Z"
   },
@@ -9604,7 +9524,9 @@
     "simkl",
     "tvmaze"
    ],
-   "sources_conflicting": [],
+   "sources_conflicting": [
+    "crunchyroll"
+   ],
    "cross_check": {
     "notes": [],
     "official_platform": {
@@ -9677,6 +9599,38 @@
     "Mecha",
     "Romance",
     "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Akuma-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 8194,
+   "anidb_id": null,
+   "mal_id": 8194,
+   "episode": 42,
+   "episode_total": 42,
+   "air_time_utc": "2026-12-12T11:00:00Z",
+   "platform": [
+    "Official Site"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Horror",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -13371,7 +13325,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Huo Wang",
+   "title_en": "Huo Wang",
+   "title_ar": "هوو وانغ",
+   "anilist_id": 205907,
+   "anidb_id": null,
+   "mal_id": 59637,
+   "episode": 5,
+   "episode_total": 18,
+   "air_time_utc": "2026-12-19T10:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Horror",
+    "Psychological",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T09:53:33Z"
+ "last_checked_utc": "2026-12-12T10:22:21Z"
 }
