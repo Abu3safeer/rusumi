@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T02:50+03:00",
+ "generated_at_riyadh": "2026-12-12T03:18+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 46
+   "observations": 47
   },
   "simkl": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "animeschedule": {
    "ok": true,
@@ -27,6 +27,10 @@
    "ok": true,
    "observations": 159
   },
+  "youtube": {
+   "ok": true,
+   "observations": 136
+  },
   "hikka": {
    "ok": true,
    "observations": 601
@@ -35,17 +39,13 @@
    "ok": true,
    "observations": 364
   },
-  "youtube": {
-   "ok": true,
-   "observations": 136
-  },
   "bangumi": {
    "ok": true,
-   "observations": 36
+   "observations": 37
   },
   "tvmaze": {
    "ok": true,
-   "observations": 709
+   "observations": 549
   },
   "donghua_platforms": {
    "ok": true,
@@ -6547,7 +6547,6 @@
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "syoboi: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم"
     ]
    },
@@ -8943,7 +8942,6 @@
     "anilist",
     "animeschedule",
     "livechart",
-    "shikimori",
     "simkl",
     "youtube"
    ],
@@ -8951,7 +8949,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, shikimori, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T23:21:22Z"
   },
@@ -9224,13 +9222,19 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, hikka)"
   },
   {
    "title": "Douluo Dalu 2: Jueshi Tangmen",
@@ -12868,5 +12872,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-11T23:50:43Z"
+ "last_checked_utc": "2026-12-12T00:18:41Z"
 }
