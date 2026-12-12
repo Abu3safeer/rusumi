@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T04:47+03:00",
+ "generated_at_riyadh": "2026-12-12T05:20+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 48
+   "observations": 47
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 159
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 367
+  },
   "hikka": {
    "ok": true,
    "observations": 601
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 365
-  },
   "youtube": {
    "ok": true,
-   "observations": 151
+   "observations": 161
   },
   "bangumi": {
    "ok": true,
-   "observations": 38
+   "observations": 36
   },
   "tvmaze": {
    "ok": true,
@@ -50,7 +50,7 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 13,
+   "new_records": 14,
    "errors": 0
   },
   "arabic_titles": {
@@ -66,53 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Huo Wang",
-   "title_en": "Huo Wang",
-   "title_ar": "هوو وانغ",
-   "anilist_id": 205907,
-   "anidb_id": null,
-   "mal_id": 59637,
-   "episode": 3,
-   "episode_total": 18,
-   "air_time_utc": "2026-12-05T02:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Horror",
-    "Psychological",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/t4103om55ab.html",
-     "episode": 3
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 3,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/t4103om55ab.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 3",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Shuiro no Kamen",
    "title_en": "The Vermilion Mask",
@@ -4841,6 +4794,52 @@
    "released_at_utc": "2026-12-08T09:49:53Z"
   },
   {
+   "title": "Yi Nian Yongheng 4",
+   "title_en": null,
+   "title_ar": "أبدية في لحظة - الموسم الرابع",
+   "anilist_id": 199409,
+   "anidb_id": 20207,
+   "mal_id": 62248,
+   "episode": 23,
+   "episode_total": 46,
+   "air_time_utc": "2026-12-08T10:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/i41032l9p5v.html",
+     "episode": 23
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule",
+    "livechart"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 23,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/i41032l9p5v.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 23",
+   "released_at_utc": "2026-12-08T09:49:53Z"
+  },
+  {
    "title": "Dokonjou Gaeru",
    "title_en": "The Gutsy Frog",
    "title_ar": null,
@@ -5581,59 +5580,6 @@
    "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-08T23:06:00Z"
-  },
-  {
-   "title": "Yi Nian Yongheng 4",
-   "title_en": null,
-   "title_ar": "أبدية في لحظة - الموسم الرابع",
-   "anilist_id": 199409,
-   "anidb_id": 20207,
-   "mal_id": 62248,
-   "episode": 23,
-   "episode_total": 46,
-   "air_time_utc": "2026-12-09T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "platform:Tencent Video",
-    "simkl",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 23 = الترقيم التراكمي 188"
-    ],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/i41032l9p5v.html",
-     "episode": 23
-    }
-   },
-   "notes": "auto: official platform list (Tencent Video) latest = 23",
-   "release_status": "released",
-   "platform_episode": 23,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/i41032l9p5v.html",
-   "released_at_utc": "2026-12-08T09:49:53Z"
   },
   {
    "title": "Da Xia Shou Mu Ren",
@@ -6545,7 +6491,6 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
      "syoboi: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم"
     ]
    },
@@ -6920,7 +6865,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6931,7 +6875,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T12:55:11Z"
   },
@@ -7438,7 +7382,6 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 21)"
     ]
    },
@@ -8588,8 +8531,8 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
@@ -9096,6 +9039,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl"
@@ -9106,7 +9050,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E12 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T00:47:03Z"
   },
@@ -9199,6 +9143,51 @@
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T00:47:03Z"
+  },
+  {
+   "title": "Lian Qi Shiwan Nian",
+   "title_en": null,
+   "title_ar": "مئة ألف عام من تكرير التشي",
+   "anilist_id": 165524,
+   "anidb_id": null,
+   "mal_id": 54437,
+   "episode": 402,
+   "episode_total": 420,
+   "air_time_utc": "2026-12-12T01:00:00Z",
+   "platform": [
+    "WeTV",
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002006n62s11/y4103oziaay.html",
+     "episode": 402
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 402,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006n62s11/y4103oziaay.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 402",
+   "released_at_utc": "2026-12-12T02:20:31Z"
   },
   {
    "title": "Zeri Feisheng",
@@ -9328,6 +9317,50 @@
    "released_at_utc": "2026-12-11T10:13:07Z"
   },
   {
+   "title": "Wan Jie Du Zun 3",
+   "title_en": null,
+   "title_ar": "سيّد العوالم العشرة آلاف - الموسم الثالث",
+   "anilist_id": 185720,
+   "anidb_id": null,
+   "mal_id": 60418,
+   "episode": 234,
+   "episode_total": 280,
+   "air_time_utc": "2026-12-12T02:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/v41037r9lrr.html",
+     "episode": 508
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 508,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/v41037r9lrr.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 508 (offset 274)",
+   "released_at_utc": "2026-12-12T02:20:31Z"
+  },
+  {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
    "title_en": null,
    "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
@@ -9352,13 +9385,21 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 204"
+    ]
+   },
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, simkl)"
   },
   {
    "title": "Sirotan",
@@ -13009,7 +13050,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Douluo Dalu 2: Jueshi Tangmen",
+   "title_en": "Soul Land 2: The Peerless Tang Clan",
+   "title_ar": "أرض الأرواح 2: عشيرة تانغ الفريدة",
+   "anilist_id": 137683,
+   "anidb_id": null,
+   "mal_id": 51836,
+   "episode": 184,
+   "episode_total": 202,
+   "air_time_utc": "2026-12-19T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T01:47:26Z"
+ "last_checked_utc": "2026-12-12T02:20:31Z"
 }
