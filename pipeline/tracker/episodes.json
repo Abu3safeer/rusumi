@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T19:22+03:00",
+ "generated_at_riyadh": "2026-12-12T19:52+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 55
+   "observations": 54
   },
   "simkl": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 441
+   "observations": 449
   },
   "bangumi": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 203,
-   "with_ar": 151
+   "shows": 202,
+   "with_ar": 150
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -66,89 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
-   "title_en": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
-   "title_ar": "جابي السحر: طردني فريقي فأصبحت الأقوى مع جنيّة دعم لطيفة!",
-   "anilist_id": 202250,
-   "anidb_id": null,
-   "mal_id": 62922,
-   "episode": 10,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-05T16:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "Bilibili TV",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "simkl",
-    "syoboi",
-    "tvmaze",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
-   "title": "Lupin III: PART 5",
-   "title_en": "Lupin the 3rd Part V",
-   "title_ar": "لوبين الثالث",
-   "anilist_id": 100957,
-   "anidb_id": null,
-   "mal_id": 35857,
-   "episode": 24,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-05T16:40:00Z",
-   "platform": [
-    "Official Site",
-    "Crunchyroll",
-    "Amazon Prime Video",
-    "HIDIVE",
-    "Adult Swim"
-   ],
-   "jp_tv_stations": "日本テレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Medalist",
    "title_en": "Medalist",
@@ -8744,48 +8661,6 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
-   "title": "Marronnier Oukoku no Shichinin no Kishi",
-   "title_en": "The Seven Knights of the Marronnier Kingdom",
-   "title_ar": "فرسان مملكة مارونييه السبعة",
-   "anilist_id": 212799,
-   "anidb_id": 20074,
-   "mal_id": 64326,
-   "episode": 11,
-   "episode_total": 20,
-   "air_time_utc": "2026-12-12T09:25:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Amazon Prime Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "simkl",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, simkl, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T09:53:33Z"
-  },
-  {
    "title": "Huo Wang",
    "title_en": "Huo Wang",
    "title_ar": "هوو وانغ",
@@ -9394,6 +9269,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -9404,10 +9280,10 @@
    ],
    "cross_check": {
     "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / テレビ愛知؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / テレビ愛知) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / テレビ愛知؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / テレビ愛知) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T15:24:48Z"
   },
@@ -9447,7 +9323,6 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9458,7 +9333,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T15:53:46Z"
   },
@@ -9622,7 +9497,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-12T16:52:37Z"
   },
   {
    "title": "Odekake Kozame Season 2",
@@ -12888,9 +12765,9 @@
    "title_en": "The Seven Knights of the Marronnier Kingdom",
    "title_ar": "فرسان مملكة مارونييه السبعة",
    "anilist_id": 212799,
-   "anidb_id": null,
+   "anidb_id": 20074,
    "mal_id": 64326,
-   "episode": 12,
+   "episode": 11,
    "episode_total": 20,
    "air_time_utc": "2026-12-19T09:25:00Z",
    "platform": [
@@ -13271,7 +13148,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
+   "title_en": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+   "title_ar": "جابي السحر: طردني فريقي فأصبحت الأقوى مع جنيّة دعم لطيفة!",
+   "anilist_id": 202250,
+   "anidb_id": null,
+   "mal_id": 62922,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-19T16:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "Bilibili TV",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T16:22:54Z"
+ "last_checked_utc": "2026-12-12T16:52:37Z"
 }

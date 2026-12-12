@@ -1,14 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 217,
-  "episodes": 344,
+  "secs": 197,
+  "episodes": 342,
   "held": 11,
   "watchlist": 300,
   "sources": {
    "anilist": {
     "ok": true,
-    "observations": 55
+    "observations": 54
    },
    "simkl": {
     "ok": true,
@@ -40,7 +40,7 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 441
+    "observations": 449
    },
    "bangumi": {
     "ok": true,
@@ -58,28 +58,28 @@
    },
    "arabic_titles": {
     "ok": true,
-    "shows": 203,
-    "with_ar": 151
+    "shows": 202,
+    "with_ar": 150
    }
   }
  },
- "tracker_run_utc": "2026-12-12T16:22:54Z",
- "run_at_utc": "2026-12-12T16:27:08Z",
+ "tracker_run_utc": "2026-12-12T16:52:37Z",
+ "run_at_utc": "2026-12-12T16:56:34Z",
  "mode": "live",
- "run_secs": 254,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/48997141864",
+ "run_secs": 237,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49000209935",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 217
+   "secs": 197
   },
   "match": {
    "rc": 0,
-   "secs": 26
+   "secs": 24
   },
   "links": {
    "rc": 0,
-   "secs": 0
+   "secs": 2
   },
   "enrich": {
    "rc": 0,
@@ -95,14 +95,14 @@
   },
   "telegram": {
    "rc": 0,
-   "secs": 0
+   "secs": 4
   }
  },
  "ok": true,
  "gaps": {
-  "episodes_with_gaps": 102,
+  "episodes_with_gaps": 101,
   "missing": {
-   "anidb_eid": 94,
+   "anidb_eid": 93,
    "tvdb": 27,
    "tmdb": 23,
    "episode_link": 44,
@@ -115,12 +115,12 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-12T16:27:08Z",
-  "sent": 0,
+  "run_utc": "2026-12-12T16:56:30Z",
+  "sent": 1,
   "queue_left": 0,
   "ok": true,
   "error": null,
-  "posted_total": 141,
+  "posted_total": 142,
   "reformatted": 0,
   "buttons_fixed": 0,
   "format_version": 2,
@@ -130,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-12T16:27:08Z",
-  "site_hash": "c892e6faf7bafd5d",
+  "checked_utc": "2026-12-12T16:56:30Z",
+  "site_hash": "75df3d4e790804d9",
   "result": "throttled",
   "next_allowed_utc": "2026-12-12T17:59:06Z",
   "last_push_utc": "2026-12-12T14:59:06Z"
