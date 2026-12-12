@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T13:22+03:00",
+ "generated_at_riyadh": "2026-12-12T13:51+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
@@ -15,17 +15,21 @@
    "ok": true,
    "observations": 50
   },
-  "livechart": {
-   "ok": true,
-   "observations": 120
-  },
   "animeschedule": {
    "ok": true,
    "observations": 249
   },
+  "livechart": {
+   "ok": true,
+   "observations": 120
+  },
   "shikimori": {
    "ok": true,
    "observations": 159
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 161
   },
   "hikka": {
    "ok": true,
@@ -33,11 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 436
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 161
+   "observations": 443
   },
   "bangumi": {
    "ok": true,
@@ -66,41 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Kidou Senshi Gundam SEED DESTINY",
-   "title_en": "Mobile Suit Gundam Seed Destiny",
-   "title_ar": "البدلة المتنقلة جاندام سيد ديستني",
-   "anilist_id": 94,
-   "anidb_id": null,
-   "mal_id": 94,
-   "episode": 26,
-   "episode_total": 50,
-   "air_time_utc": "2026-12-05T10:30:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Netflix"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Drama",
-    "Mecha",
-    "Romance",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
    "title_en": "Romelia War Chronicle",
@@ -4574,8 +4539,8 @@
    "sources_agreed": [
     "platform:Tencent Video",
     "simkl",
-    "livechart",
-    "animeschedule"
+    "animeschedule",
+    "livechart"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -9474,7 +9439,6 @@
     "anilist",
     "animeschedule",
     "hikka",
-    "shikimori",
     "simkl",
     "tvmaze"
    ],
@@ -9482,7 +9446,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, shikimori, simkl, tvmaze)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T09:53:33Z"
   },
@@ -13363,5 +13327,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T10:22:21Z"
+ "last_checked_utc": "2026-12-12T10:51:57Z"
 }
