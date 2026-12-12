@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T09:44+03:00",
+ "generated_at_riyadh": "2026-12-12T10:15+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 49
+   "observations": 50
   },
   "simkl": {
    "ok": true,
@@ -29,11 +29,11 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 596
+   "observations": 595
   },
   "syoboi": {
    "ok": true,
-   "observations": 394
+   "observations": 401
   },
   "bangumi": {
    "ok": true,
@@ -9213,14 +9213,13 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
-    "hikka"
+    "bangumi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, hikka)",
+   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -9478,6 +9477,44 @@
    "notes": "auto: 3 sources agree (anilist, animeschedule, livechart)"
   },
   {
+   "title": "Meitantei Conan",
+   "title_en": "Detective Conan",
+   "title_ar": "المحقق كونان",
+   "anilist_id": 235,
+   "anidb_id": null,
+   "mal_id": 235,
+   "episode": 602,
+   "episode_total": null,
+   "air_time_utc": "2026-12-12T08:00:00Z",
+   "platform": [
+    "Crunchyroll",
+    "Netflix",
+    "Official Site",
+    "Twitter",
+    "Official Site",
+    "Crackle"
+   ],
+   "jp_tv_stations": "ABEMA特設その他",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Mystery",
+    "Psychological"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Doraemon (2005)",
    "title_en": null,
    "title_ar": "دورايمون (2005)",
@@ -9506,13 +9543,20 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "livechart"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
   },
   {
    "title": "Shuiro no Kamen",
@@ -13133,5 +13177,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T06:44:36Z"
+ "last_checked_utc": "2026-12-12T07:15:25Z"
 }
