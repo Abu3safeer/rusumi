@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T07:45+03:00",
+ "generated_at_riyadh": "2026-12-12T08:15+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
@@ -15,13 +15,13 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 249
-  },
   "livechart": {
    "ok": true,
    "observations": 120
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 249
   },
   "shikimori": {
    "ok": true,
@@ -29,23 +29,23 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 379
+   "observations": 382
   },
   "hikka": {
    "ok": true,
    "observations": 600
   },
+  "youtube": {
+   "ok": true,
+   "observations": 161
+  },
   "bangumi": {
    "ok": true,
-   "observations": 36
+   "observations": 37
   },
   "tvmaze": {
    "ok": true,
    "observations": 549
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 19
   },
   "donghua_platforms": {
    "ok": true,
@@ -4826,8 +4826,8 @@
    "sources_agreed": [
     "platform:Tencent Video",
     "simkl",
-    "animeschedule",
-    "livechart"
+    "livechart",
+    "animeschedule"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -6107,7 +6107,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -6115,7 +6116,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T13:06:37Z"
   },
@@ -6867,13 +6868,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T12:55:11Z"
   },
@@ -7173,13 +7175,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T15:19:12Z"
   },
@@ -8528,8 +8531,8 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
@@ -8881,13 +8884,14 @@
     "anilist",
     "animeschedule",
     "livechart",
-    "simkl"
+    "simkl",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, simkl)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T23:21:22Z"
   },
@@ -9035,6 +9039,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "crunchyroll",
     "hikka",
     "livechart",
@@ -9046,7 +9051,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E12 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T00:47:03Z"
   },
@@ -13118,5 +13123,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T04:45:02Z"
+ "last_checked_utc": "2026-12-12T05:15:24Z"
 }
