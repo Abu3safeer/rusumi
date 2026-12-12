@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T11:49+03:00",
+ "generated_at_riyadh": "2026-12-12T12:18+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 53
+   "observations": 54
   },
   "simkl": {
    "ok": true,
@@ -15,21 +15,17 @@
    "ok": true,
    "observations": 50
   },
-  "livechart": {
-   "ok": true,
-   "observations": 120
-  },
   "animeschedule": {
    "ok": true,
    "observations": 249
   },
+  "livechart": {
+   "ok": true,
+   "observations": 120
+  },
   "shikimori": {
    "ok": true,
    "observations": 159
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 419
   },
   "hikka": {
    "ok": true,
@@ -39,9 +35,13 @@
    "ok": true,
    "observations": 161
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 421
+  },
   "bangumi": {
    "ok": true,
-   "observations": 39
+   "observations": 40
   },
   "tvmaze": {
    "ok": true,
@@ -66,58 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Meitantei Conan",
-   "title_en": "Detective Conan",
-   "title_ar": "المحقق كونان",
-   "anilist_id": 235,
-   "anidb_id": null,
-   "mal_id": 235,
-   "episode": 1222,
-   "episode_total": null,
-   "air_time_utc": "2026-12-05T09:00:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Netflix",
-    "Official Site",
-    "Twitter",
-    "Official Site",
-    "Crackle"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Mystery",
-    "Psychological"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": [
-     "tvmaze: TVmaze يستخدم ترقيم المواسم: S2026E36 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 30: YouTube؛ الحلقة 1221: ABEMA特設その他؛ الحلقة 1222: 中京テレビ / 日本テレビ). التفسير المرجّح: القنوات (ABEMA特設その他 / YouTube) تبث الحلقة 1221 بينما القنوات (中京テレビ / 日本テレビ) تبث الحلقة 1222 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl) تعرض الحلقة 1222"
-    ]
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Norimono Man: Mobile Land no Car-kun",
    "title_en": null,
@@ -4780,8 +4728,8 @@
    "sources_agreed": [
     "platform:Tencent Video",
     "simkl",
-    "livechart",
-    "animeschedule"
+    "animeschedule",
+    "livechart"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -9614,7 +9562,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-12T09:18:38Z"
   },
   {
    "title": "Norimono Man: Mobile Land no Car-kun",
@@ -9722,10 +9672,14 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "platform:Tencent Video",
-    "simkl"
+    "simkl",
+    "tvmaze"
    ],
+   "sources_conflicting": [],
    "cross_check": {
+    "notes": [],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/h41031tyym9.html",
@@ -9737,6 +9691,41 @@
    "platform_episode": 4,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/h41031tyym9.html",
    "released_at_utc": "2026-12-11T10:13:07Z"
+  },
+  {
+   "title": "Kidou Senshi Gundam Unicorn RE: 0096",
+   "title_en": "MOBILE SUIT GUNDAM UNICORN RE:0096",
+   "title_ar": "كاندام يونيكورن آر إي 0096",
+   "anilist_id": 21658,
+   "anidb_id": null,
+   "mal_id": 32792,
+   "episode": 14,
+   "episode_total": 22,
+   "air_time_utc": "2026-12-12T10:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
@@ -13335,7 +13324,45 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Meitantei Conan",
+   "title_en": "Detective Conan",
+   "title_ar": "المحقق كونان",
+   "anilist_id": 235,
+   "anidb_id": null,
+   "mal_id": 235,
+   "episode": 1224,
+   "episode_total": null,
+   "air_time_utc": "2026-12-19T09:00:00Z",
+   "platform": [
+    "Crunchyroll",
+    "Netflix",
+    "Official Site",
+    "Twitter",
+    "Official Site",
+    "Crackle"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Mystery",
+    "Psychological"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T08:49:30Z"
+ "last_checked_utc": "2026-12-12T09:18:38Z"
 }
