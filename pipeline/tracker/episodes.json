@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T18:53+03:00",
+ "generated_at_riyadh": "2026-12-12T19:22+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
@@ -29,7 +29,7 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 589
+   "observations": 588
   },
   "youtube": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 440
+   "observations": 441
   },
   "bangumi": {
    "ok": true,
@@ -66,89 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Ranma 1/2 (2024) 3rd Season",
-   "title_en": "Ranma1/2 (2024) Season 3",
-   "title_ar": "رانما 1/2 (الموسم 3)",
-   "anilist_id": 209872,
-   "anidb_id": null,
-   "mal_id": 63801,
-   "episode": 10,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-05T15:55:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "TikTok"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 34",
-     "syoboi: ترقيم تراكمي: 34 = الحلقة 10 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
-   "title": "Kimi ga Shinu made Koi wo Shitai",
-   "title_en": "I Want to Love You Till Your Dying Day",
-   "title_ar": null,
-   "anilist_id": 187260,
-   "anidb_id": null,
-   "mal_id": 61126,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-05T16:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
    "title_en": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
@@ -9351,6 +9268,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -9361,7 +9279,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T14:54:45Z"
   },
@@ -9477,7 +9395,6 @@
     "anilist",
     "animeschedule",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9490,7 +9407,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / テレビ愛知؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / テレビ愛知) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T15:24:48Z"
   },
@@ -9623,7 +9540,9 @@
      "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-12T16:22:54Z"
   },
   {
    "title": "Kimi ga Shinu made Koi wo Shitai",
@@ -13317,7 +13236,42 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Ranma 1/2 (2024) 3rd Season",
+   "title_en": "Ranma1/2 (2024) Season 3",
+   "title_ar": "رانما ½ (2024) - الموسم الثالث",
+   "anilist_id": 209872,
+   "anidb_id": null,
+   "mal_id": 63801,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-19T15:55:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Netflix",
+    "TikTok"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T15:53:46Z"
+ "last_checked_utc": "2026-12-12T16:22:54Z"
 }
