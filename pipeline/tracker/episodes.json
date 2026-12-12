@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T13:51+03:00",
+ "generated_at_riyadh": "2026-12-12T14:20+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 54
+   "observations": 55
   },
   "simkl": {
    "ok": true,
-   "observations": 647
+   "observations": 653
   },
   "crunchyroll": {
    "ok": true,
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 159
   },
-  "youtube": {
-   "ok": true,
-   "observations": 161
-  },
   "hikka": {
    "ok": true,
    "observations": 594
   },
+  "youtube": {
+   "ok": true,
+   "observations": 161
+  },
   "syoboi": {
    "ok": true,
-   "observations": 443
+   "observations": 444
   },
   "bangumi": {
    "ok": true,
@@ -7006,18 +7006,17 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "bangumi",
-    "simkl"
+    "bangumi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)",
+   "notes": "auto: 2 sources agree (anilist, bangumi)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T11:40:53Z"
   },
@@ -7442,15 +7441,17 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "simkl",
     "platform:Bilibili"
    ],
    "sources_conflicting": [
-    "bangumi"
+    "bangumi",
+    "simkl"
    ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, platform:Bilibili)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, simkl, platform:Bilibili)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T03:28:13Z"
   },
@@ -9634,13 +9635,23 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "simkl",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, tvmaze)"
   },
   {
    "title": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
@@ -13327,5 +13338,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T10:51:57Z"
+ "last_checked_utc": "2026-12-12T11:20:43Z"
 }
