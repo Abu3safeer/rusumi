@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T15:23+03:00",
+ "generated_at_riyadh": "2026-12-12T15:52+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 448
-  },
   "hikka": {
    "ok": true,
    "observations": 594
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 448
+  },
   "youtube": {
    "ok": true,
-   "observations": 173
+   "observations": 187
   },
   "bangumi": {
    "ok": true,
@@ -8197,8 +8197,8 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
@@ -9665,6 +9665,40 @@
    "notes": "auto: 9 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
   },
   {
+   "title": "Grow Up Show: Himawari no Circus-dan",
+   "title_en": "Grow Up Show",
+   "title_ar": null,
+   "anilist_id": 196017,
+   "anidb_id": null,
+   "mal_id": 62051,
+   "episode": 11,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-12T13:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Slice of Life",
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Yasei no Last Boss ga Arawareta! 2nd Season",
    "title_en": "A Wild Last Boss Appeared! Season 2",
    "title_ar": "ظهر زعيم أخير بري! - الموسم الثاني",
@@ -9691,13 +9725,28 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi"
+   ],
+   "cross_check": {
+    "notes": [
+     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
+    ]
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Black Clover 2nd Season",
@@ -13347,5 +13396,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T12:23:46Z"
+ "last_checked_utc": "2026-12-12T12:52:52Z"
 }
