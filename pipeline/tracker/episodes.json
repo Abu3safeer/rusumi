@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T03:18+03:00",
+ "generated_at_riyadh": "2026-12-12T03:47+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 159
   },
-  "youtube": {
-   "ok": true,
-   "observations": 136
-  },
   "hikka": {
    "ok": true,
    "observations": 601
   },
   "syoboi": {
    "ok": true,
-   "observations": 364
+   "observations": 363
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 136
   },
   "bangumi": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 201,
+   "shows": 202,
    "with_ar": 151
   }
  },
@@ -7923,7 +7923,7 @@
     "Twitter",
     "Official Site"
    ],
-   "jp_tv_stations": "テレビ東京",
+   "jp_tv_stations": "テレビ愛知",
    "type": "TV",
    "country": "JP",
    "genres": [
@@ -9023,14 +9023,13 @@
     "animeschedule",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T23:50:43Z"
   },
@@ -9109,7 +9108,9 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E12 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-12T00:47:03Z"
   },
   {
    "title": "Nezumi-kun no Chokki (TV) 2nd Season",
@@ -9151,7 +9152,9 @@
      "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 3) — لا يُحتسب"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-12T00:47:03Z"
   },
   {
    "title": "Keroro Gunsou☆",
@@ -9196,7 +9199,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-12T00:47:03Z"
   },
   {
    "title": "Zeri Feisheng",
@@ -9235,6 +9240,42 @@
     "notes": []
    },
    "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, hikka)"
+  },
+  {
+   "title": "Himitsu no AiPri",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 171080,
+   "anidb_id": null,
+   "mal_id": 57946,
+   "episode": 40,
+   "episode_total": 51,
+   "air_time_utc": "2026-12-12T01:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube",
+    "Twitter",
+    "Instagram",
+    "TikTok",
+    "Twitter"
+   ],
+   "jp_tv_stations": "三重テレビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Music",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Douluo Dalu 2: Jueshi Tangmen",
@@ -12870,7 +12911,72 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Nezumi-kun no Chokki (TV) 2nd Season",
+   "title_en": null,
+   "title_ar": "سترة الفأر الصغير - الموسم الثاني",
+   "anilist_id": 214968,
+   "anidb_id": null,
+   "mal_id": 64789,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-19T00:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Keroro Gunsou☆",
+   "title_en": "KERORO☆",
+   "title_ar": "الرقيب كيرورو☆",
+   "anilist_id": 216557,
+   "anidb_id": null,
+   "mal_id": 63157,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-19T00:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "YouTube",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T00:18:41Z"
+ "last_checked_utc": "2026-12-12T00:47:03Z"
 }
