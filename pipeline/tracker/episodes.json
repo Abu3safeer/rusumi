@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T19:52+03:00",
+ "generated_at_riyadh": "2026-12-12T20:21+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 158
   },
-  "hikka": {
-   "ok": true,
-   "observations": 588
-  },
   "youtube": {
    "ok": true,
    "observations": 167
   },
+  "hikka": {
+   "ok": true,
+   "observations": 588
+  },
   "syoboi": {
    "ok": true,
-   "observations": 449
+   "observations": 456
   },
   "bangumi": {
    "ok": true,
@@ -7499,7 +7499,6 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: AT-X؛ الحلقة 10: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 9 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 10"
     ]
@@ -9220,6 +9219,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -9229,10 +9229,11 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T14:54:45Z"
   },
@@ -9403,7 +9404,6 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9415,7 +9415,7 @@
      "syoboi: ترقيم تراكمي: 35 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T16:22:54Z"
   },
@@ -13186,5 +13186,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T16:52:37Z"
+ "last_checked_utc": "2026-12-12T17:21:58Z"
 }
