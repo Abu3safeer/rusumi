@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T01:15+03:00",
+ "generated_at_riyadh": "2026-12-13T01:44+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 58
+   "observations": 59
   },
   "simkl": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 579
+   "observations": 578
   },
   "youtube": {
    "ok": true,
@@ -37,11 +37,11 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 431
+   "observations": 426
   },
   "bangumi": {
    "ok": true,
-   "observations": 46
+   "observations": 47
   },
   "tvmaze": {
    "ok": true,
@@ -9285,7 +9285,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "simkl",
     "syoboi",
     "tvmaze",
@@ -9295,7 +9294,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T16:52:37Z"
   },
@@ -9541,6 +9540,40 @@
    "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
+   "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
+   "title_en": null,
+   "title_ar": "شينكانسن هينكي روبو شينكاليون",
+   "anilist_id": 100620,
+   "anidb_id": null,
+   "mal_id": 36531,
+   "episode": 47,
+   "episode_total": 76,
+   "air_time_utc": "2026-12-12T23:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Facebook",
+    "Instagram"
+   ],
+   "jp_tv_stations": "テレビ東京",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Mecha"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Meitantei Precure!",
    "title_en": "Star Detective Precure!",
    "title_ar": "ميتانتي بريكيور",
@@ -9566,13 +9599,53 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Glass no Kamen",
+   "title_en": "Glass Mask",
+   "title_ar": null,
+   "anilist_id": 506,
+   "anidb_id": null,
+   "mal_id": 506,
+   "episode": 10,
+   "episode_total": 23,
+   "air_time_utc": "2026-12-12T23:30:00Z",
+   "platform": [],
+   "jp_tv_stations": "TOKYO MX2",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Punirunes Puni 4",
@@ -13229,5 +13302,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T22:15:29Z"
+ "last_checked_utc": "2026-12-12T22:44:46Z"
 }
