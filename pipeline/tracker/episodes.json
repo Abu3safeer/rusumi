@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T09:14+03:00",
+ "generated_at_riyadh": "2026-12-12T09:44+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 47
+   "observations": 49
   },
   "simkl": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
+   "observations": 51
   },
   "animeschedule": {
    "ok": true,
@@ -29,15 +29,15 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 599
+   "observations": 596
   },
   "syoboi": {
    "ok": true,
-   "observations": 389
+   "observations": 394
   },
   "bangumi": {
    "ok": true,
-   "observations": 37
+   "observations": 38
   },
   "tvmaze": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 5
+   "observations": 0
   },
   "donghua_platforms": {
    "ok": true,
@@ -7379,6 +7379,7 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 21)"
     ]
    },
@@ -8528,8 +8529,8 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
@@ -9017,7 +9018,8 @@
     "Official Site",
     "Crunchyroll",
     "YouTube",
-    "YouTube"
+    "YouTube",
+    "Official Site"
    ],
    "jp_tv_stations": null,
    "type": "TV_SHORT",
@@ -9036,7 +9038,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl"
    ],
@@ -9046,7 +9047,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E12 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T00:47:03Z"
   },
@@ -9079,7 +9080,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "syoboi"
    ],
@@ -9089,7 +9089,7 @@
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T00:47:03Z"
   },
@@ -9126,7 +9126,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -9136,7 +9135,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T00:47:03Z"
   },
@@ -9420,13 +9419,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Crayon Shin-chan",
@@ -9454,13 +9464,18 @@
    "is_ecchi": true,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "livechart"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, livechart)"
   },
   {
    "title": "Doraemon (2005)",
@@ -13118,5 +13133,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T06:14:31Z"
+ "last_checked_utc": "2026-12-12T06:44:36Z"
 }
