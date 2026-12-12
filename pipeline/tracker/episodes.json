@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T03:47+03:00",
+ "generated_at_riyadh": "2026-12-12T04:16+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 47
+   "observations": 48
   },
   "simkl": {
    "ok": true,
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 159
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 360
+  },
   "hikka": {
    "ok": true,
    "observations": 601
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 363
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 136
-  },
   "bangumi": {
    "ok": true,
-   "observations": 37
+   "observations": 38
   },
   "tvmaze": {
    "ok": true,
    "observations": 549
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 0
   },
   "donghua_platforms": {
    "ok": true,
@@ -6161,8 +6161,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -6170,7 +6169,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-09T13:06:37Z"
   },
@@ -6546,7 +6545,6 @@
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 22",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "syoboi: ترقيم تراكمي: 22 = الحلقة 10 داخل الموسم"
     ]
    },
@@ -6925,14 +6923,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T12:55:11Z"
   },
@@ -7232,14 +7229,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T15:19:12Z"
   },
@@ -7923,7 +7919,7 @@
     "Twitter",
     "Official Site"
    ],
-   "jp_tv_stations": "テレビ愛知",
+   "jp_tv_stations": "テレビ東京",
    "type": "TV",
    "country": "JP",
    "genres": [
@@ -8942,14 +8938,13 @@
     "anilist",
     "animeschedule",
     "livechart",
-    "simkl",
-    "youtube"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T23:21:22Z"
   },
@@ -9188,6 +9183,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -9199,7 +9195,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T00:47:03Z"
   },
@@ -9239,7 +9235,8 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, hikka)"
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, hikka)",
+   "release_status": "held_no_platform_listing"
   },
   {
    "title": "Himitsu no AiPri",
@@ -9310,10 +9307,13 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "platform:Tencent Video",
     "simkl"
    ],
+   "sources_conflicting": [],
    "cross_check": {
+    "notes": [],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc00200xf3rir6/t4103gnu62t.html",
@@ -12976,7 +12976,39 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Zeri Feisheng",
+   "title_en": "A Good Day to Ascend",
+   "title_ar": "يوم مناسب للصعود",
+   "anilist_id": 214260,
+   "anidb_id": null,
+   "mal_id": 61619,
+   "episode": 25,
+   "episode_total": 30,
+   "air_time_utc": "2026-12-19T01:00:00Z",
+   "platform": [
+    "iQ"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T00:47:03Z"
+ "last_checked_utc": "2026-12-12T01:16:33Z"
 }
