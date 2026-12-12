@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T20:21+03:00",
+ "generated_at_riyadh": "2026-12-12T20:50+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 158
   },
-  "youtube": {
-   "ok": true,
-   "observations": 167
-  },
   "hikka": {
    "ok": true,
    "observations": 588
   },
+  "youtube": {
+   "ok": true,
+   "observations": 167
+  },
   "syoboi": {
    "ok": true,
-   "observations": 456
+   "observations": 459
   },
   "bangumi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 550
+   "observations": 551
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,42 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Medalist",
-   "title_en": "Medalist",
-   "title_ar": null,
-   "anilist_id": 165171,
-   "anidb_id": null,
-   "mal_id": 55318,
-   "episode": 10,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-05T17:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Hulu",
-    "Disney Plus",
-    "Hulu"
-   ],
-   "jp_tv_stations": "BS朝日",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Psychological",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Seihantai na Kimi to Boku 2nd Season",
    "title_en": "You and I Are Polar Opposites Season 2",
@@ -9488,7 +9452,6 @@
     "animeschedule",
     "bangumi",
     "hikka",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9497,9 +9460,45 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T16:52:37Z"
+  },
+  {
+   "title": "Seihantai na Kimi to Boku 2nd Season",
+   "title_en": "You and I Are Polar Opposites Season 2",
+   "title_ar": null,
+   "anilist_id": 210031,
+   "anidb_id": null,
+   "mal_id": 63832,
+   "episode": 23,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-12T18:38:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": "MBS毎日放送",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Odekake Kozame Season 2",
@@ -13186,5 +13185,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T17:21:58Z"
+ "last_checked_utc": "2026-12-12T17:50:48Z"
 }
