@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T02:13+03:00",
+ "generated_at_riyadh": "2026-12-13T02:42+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 59
+   "observations": 61
   },
   "simkl": {
    "ok": true,
@@ -31,17 +31,17 @@
    "ok": true,
    "observations": 578
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 419
+  },
   "youtube": {
    "ok": true,
    "observations": 197
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 421
-  },
   "bangumi": {
    "ok": true,
-   "observations": 47
+   "observations": 49
   },
   "tvmaze": {
    "ok": true,
@@ -66,114 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
-   "title_en": null,
-   "title_ar": "شينكانسن هينكي روبو شينكاليون",
-   "anilist_id": 100620,
-   "anidb_id": null,
-   "mal_id": 36531,
-   "episode": 46,
-   "episode_total": 76,
-   "air_time_utc": "2026-12-05T23:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Facebook",
-    "Instagram"
-   ],
-   "jp_tv_stations": "テレビ東京",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Mecha"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Meitantei Precure!",
-   "title_en": "Star Detective Precure!",
-   "title_ar": "ميتانتي بريكيور",
-   "anilist_id": 202957,
-   "anidb_id": null,
-   "mal_id": 63042,
-   "episode": 44,
-   "episode_total": 51,
-   "air_time_utc": "2026-12-05T23:30:00Z",
-   "platform": [
-    "Official Site",
-    "Crunchyroll",
-    "YouTube",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mahou Shoujo",
-    "Mystery"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
-   "title": "Glass no Kamen",
-   "title_en": "Glass Mask",
-   "title_ar": null,
-   "anilist_id": 506,
-   "anidb_id": null,
-   "mal_id": 506,
-   "episode": 9,
-   "episode_total": 23,
-   "air_time_utc": "2026-12-05T23:30:00Z",
-   "platform": [],
-   "jp_tv_stations": "TOKYO MX2",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Punirunes Puni 4",
    "title_en": null,
@@ -7622,43 +7514,6 @@
    "released_at_utc": "2026-12-11T23:21:22Z"
   },
   {
-   "title": "Cardfight!! Vanguard",
-   "title_en": "Cardfight Vanguard",
-   "title_ar": null,
-   "anilist_id": 9539,
-   "anidb_id": null,
-   "mal_id": 9539,
-   "episode": 27,
-   "episode_total": 65,
-   "air_time_utc": "2026-12-11T23:00:00Z",
-   "platform": [
-    "Official Site",
-    "Crackle",
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Official Site"
-   ],
-   "jp_tv_stations": "テレビ愛知",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
    "title": "Pan no Akachan (TV)",
    "title_en": null,
    "title_ar": "أطفال الخبز",
@@ -8759,8 +8614,8 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -8930,6 +8785,43 @@
     "Drama",
     "Mecha",
     "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Cardfight!! Vanguard",
+   "title_en": "Cardfight Vanguard",
+   "title_ar": null,
+   "anilist_id": 9539,
+   "anidb_id": null,
+   "mal_id": 9539,
+   "episode": 27,
+   "episode_total": 65,
+   "air_time_utc": "2026-12-12T14:30:00Z",
+   "platform": [
+    "Official Site",
+    "Crackle",
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Official Site"
+   ],
+   "jp_tv_stations": "BS日テレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -9573,7 +9465,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-12T23:42:09Z"
   },
   {
    "title": "Glass no Kamen",
@@ -9627,13 +9521,61 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "simkl",
+    "syoboi"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 7) — لا يُحتسب"
+    ]
+   },
+   "notes": "auto: 6 sources agree (anilist, bangumi, hikka, livechart, simkl, syoboi)"
+  },
+  {
+   "title": "Kimetsu no Yaiba: Yuukaku-hen",
+   "title_en": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
+   "title_ar": "قاتل الشياطين",
+   "anilist_id": 142329,
+   "anidb_id": null,
+   "mal_id": 47778,
+   "episode": 2,
+   "episode_total": 11,
+   "air_time_utc": "2026-12-13T00:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "Bilibili TV",
+    "iQ"
+   ],
+   "jp_tv_stations": "東海テレビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Onegai AiPri",
@@ -9658,13 +9600,23 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Pop Pap Polters",
@@ -13289,7 +13241,41 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Meitantei Precure!",
+   "title_en": "Star Detective Precure!",
+   "title_ar": "بريكيور المحققة النجمة!",
+   "anilist_id": 202957,
+   "anidb_id": null,
+   "mal_id": 63042,
+   "episode": 46,
+   "episode_total": 51,
+   "air_time_utc": "2026-12-19T23:30:00Z",
+   "platform": [
+    "Official Site",
+    "Crunchyroll",
+    "YouTube",
+    "Twitter"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mahou Shoujo",
+    "Mystery"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T23:13:13Z"
+ "last_checked_utc": "2026-12-12T23:42:09Z"
 }
