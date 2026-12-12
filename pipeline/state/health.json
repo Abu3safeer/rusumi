@@ -40,7 +40,7 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 426
+    "observations": 421
    },
    "bangumi": {
     "ok": true,
@@ -48,7 +48,7 @@
    },
    "tvmaze": {
     "ok": true,
-    "observations": 622
+    "observations": 644
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-12T22:44:46Z",
- "run_at_utc": "2026-12-12T22:47:53Z",
+ "tracker_run_utc": "2026-12-12T23:13:13Z",
+ "run_at_utc": "2026-12-12T23:16:44Z",
  "mode": "live",
- "run_secs": 187,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49036049704",
+ "run_secs": 211,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49038821875",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 175
+   "secs": 174
   },
   "match": {
    "rc": 0,
-   "secs": 0
+   "secs": 23
   },
   "links": {
    "rc": 0,
@@ -83,19 +83,19 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 2
+   "secs": 0
   },
   "publish": {
    "rc": 0,
-   "secs": 5
+   "secs": 7
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
-   "secs": 0
+   "secs": 4
   }
  },
  "ok": true,
@@ -105,22 +105,22 @@
    "anidb_eid": 93,
    "tvdb": 27,
    "tmdb": 23,
-   "episode_link": 36,
+   "episode_link": 37,
    "cover": 1
   },
   "due": {
-   "match": 0,
-   "links": 0,
+   "match": 1,
+   "links": 1,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-12T22:47:53Z",
-  "sent": 0,
+  "run_utc": "2026-12-12T23:16:40Z",
+  "sent": 1,
   "queue_left": 0,
   "ok": true,
   "error": null,
-  "posted_total": 145,
+  "posted_total": 146,
   "reformatted": 0,
   "buttons_fixed": 0,
   "format_version": 2,
@@ -130,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-12T22:47:52Z",
-  "site_hash": "32732e20c8ab9bec",
+  "checked_utc": "2026-12-12T23:16:40Z",
+  "site_hash": "f5b18a704b23d7de",
   "result": "throttled",
   "next_allowed_utc": "2026-12-13T00:50:04Z",
   "last_push_utc": "2026-12-12T21:50:04Z"
