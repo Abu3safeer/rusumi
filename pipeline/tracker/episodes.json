@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T10:15+03:00",
+ "generated_at_riyadh": "2026-12-12T10:46+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 50
+   "observations": 51
   },
   "simkl": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "animeschedule": {
    "ok": true,
@@ -33,11 +33,11 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 401
+   "observations": 412
   },
   "bangumi": {
    "ok": true,
-   "observations": 38
+   "observations": 39
   },
   "tvmaze": {
    "ok": true,
@@ -7379,7 +7379,6 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 21)"
     ]
    },
@@ -9435,7 +9434,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-12T07:46:44Z"
   },
   {
    "title": "Crayon Shin-chan",
@@ -9474,7 +9475,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, livechart)"
+   "notes": "auto: 3 sources agree (anilist, animeschedule, livechart)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-12T07:46:44Z"
   },
   {
    "title": "Meitantei Conan",
@@ -9585,13 +9588,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Meitantei Conan",
@@ -13175,7 +13189,71 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Sirotan",
+   "title_en": null,
+   "title_ar": "شيروتان",
+   "anilist_id": 209709,
+   "anidb_id": null,
+   "mal_id": 63901,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-19T07:29:00Z",
+   "platform": [
+    "YouTube",
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Crayon Shin-chan",
+   "title_en": "Shin Chan",
+   "title_ar": "شين تشان",
+   "anilist_id": 966,
+   "anidb_id": null,
+   "mal_id": 966,
+   "episode": 1366,
+   "episode_total": null,
+   "air_time_utc": "2026-12-19T07:30:00Z",
+   "platform": [
+    "Official Site",
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T07:15:25Z"
+ "last_checked_utc": "2026-12-12T07:46:44Z"
 }
