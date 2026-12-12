@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-12T12:24+03:00",
+ "generated_at_riyadh": "2026-12-12T12:53+03:00",
  "window_riyadh": "2026-12-05..2026-12-19",
  "sources": {
   "anilist": {
@@ -31,13 +31,13 @@
    "ok": true,
    "observations": 594
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 421
-  },
   "youtube": {
    "ok": true,
    "observations": 161
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 429
   },
   "bangumi": {
    "ok": true,
@@ -50,7 +50,7 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 14,
+   "new_records": 13,
    "errors": 0
   },
   "arabic_titles": {
@@ -66,51 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Marronnier Oukoku no Shichinin no Kishi",
-   "title_en": "The Seven Knights of the Marronnier Kingdom",
-   "title_ar": "فرسان مملكة مارونييه السبعة",
-   "anilist_id": 212799,
-   "anidb_id": null,
-   "mal_id": 64326,
-   "episode": 10,
-   "episode_total": 20,
-   "air_time_utc": "2026-12-05T09:25:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Amazon Prime Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
@@ -7243,7 +7198,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -7253,11 +7207,10 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 21)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-10T15:50:08Z"
   },
@@ -8403,8 +8356,8 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 3)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
@@ -9471,18 +9424,21 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)"
+    ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T08:49:30Z"
   },
@@ -9606,7 +9562,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, shikimori, simkl, tvmaze)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, shikimori, simkl, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-12T09:53:33Z"
   },
   {
    "title": "Huo Wang",
@@ -9683,6 +9641,41 @@
     "Action",
     "Drama",
     "Mecha",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Kidou Senshi Gundam SEED DESTINY",
+   "title_en": "Mobile Suit Gundam Seed Destiny",
+   "title_ar": "البدلة المتنقلة جاندام سيد ديستني",
+   "anilist_id": 94,
+   "anidb_id": null,
+   "mal_id": 94,
+   "episode": 27,
+   "episode_total": 50,
+   "air_time_utc": "2026-12-12T10:30:00Z",
+   "platform": [
+    "Crunchyroll",
+    "Netflix"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Romance",
     "Sci-Fi"
    ],
    "is_ecchi": false,
@@ -10363,13 +10356,26 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "platform:Tencent Video",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002006ukshj8/m4103vnsoit.html",
+     "episode": 5
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 5",
+   "release_status": "released",
+   "platform_episode": 5,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006ukshj8/m4103vnsoit.html",
+   "released_at_utc": "2026-12-12T09:53:33Z"
   },
   {
    "title": "Guangyin Zhi Wai 2",
@@ -13331,7 +13337,41 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Marronnier Oukoku no Shichinin no Kishi",
+   "title_en": "The Seven Knights of the Marronnier Kingdom",
+   "title_ar": "فرسان مملكة مارونييه السبعة",
+   "anilist_id": 212799,
+   "anidb_id": null,
+   "mal_id": 64326,
+   "episode": 12,
+   "episode_total": 20,
+   "air_time_utc": "2026-12-19T09:25:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Amazon Prime Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T09:24:09Z"
+ "last_checked_utc": "2026-12-12T09:53:33Z"
 }

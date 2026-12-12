@@ -1280,14 +1280,14 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 10,
-     "mapping": "default season; resolved by mapped"
+     "from_anilist_episode": 12,
+     "mapping": "default season; resolved by mapped-date-conflict"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 10,
-     "mapping": "default season; resolved by mapped"
+     "from_anilist_episode": 12,
+     "mapping": "default season; resolved by mapped-date-conflict"
     }
    }
   },
@@ -11489,6 +11489,12 @@
    "airingAt": 1797670800,
    "episode": 1224,
    "mediaId": 235
+  },
+  "212799:12": {
+   "id": 421848,
+   "airingAt": 1797672300,
+   "episode": 12,
+   "mediaId": 212799
   }
  },
  "episode_lists": {
@@ -203669,7 +203675,7 @@
   },
   "tvdb:478668": {
    "official": {
-    "fetched_at": 1796680948.519849,
+    "fetched_at": 1797069404.929264,
     "episodes": [
      {
       "season": 0,
@@ -203865,7 +203871,7 @@
   },
   "tmdb:324326": {
    "1": {
-    "fetched_at": 1796680948.520392,
+    "fetched_at": 1797069405.3435256,
     "episodes": [
      {
       "season": 1,
@@ -260218,5 +260224,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-12T12:27:52+03:00"
+ "updated_at_riyadh": "2026-12-12T12:56:45+03:00"
 }
