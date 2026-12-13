@@ -3864,16 +3864,6 @@
   "air_time_utc": "2026-12-12T23:30:00Z",
   "platforms": [
    {
-    "name": "Crunchyroll",
-    "url": "https://www.crunchyroll.com/series/GT00369409",
-    "level": "series",
-    "region": "unknown",
-    "checked_at_utc": "2026-12-12T23:46:10Z",
-    "verified": true,
-    "note": "series page from AniList; loads (HTTP 200)",
-    "source_url": "https://www.crunchyroll.com/series/GT00369409"
-   },
-   {
     "name": "YouTube",
     "url": "https://www.youtube.com/@precure/videos",
     "level": "series",
@@ -3882,9 +3872,19 @@
     "verified": true,
     "note": "official channel from AniList; loads (HTTP 200)",
     "source_url": "https://www.youtube.com/@precure/videos"
+   },
+   {
+    "name": "Crunchyroll",
+    "url": "https://www.crunchyroll.com/watch/GE00369499JAJP/so-fly-yet-so-wack",
+    "level": "episode",
+    "region": "SA (ar-SA feed)",
+    "checked_at_utc": "2026-12-13T05:37:23Z",
+    "verified": true,
+    "note": "watch page HTTP 200; episode identity from Crunchyroll RSS: Star Detective Precure! Season 1 ep 45 audio ja-JP; matched by number",
+    "source_url": "https://www.crunchyroll.com/series/GT00369409"
    }
   ],
-  "updated_at_utc": "2026-12-12T23:46:10Z"
+  "updated_at_utc": "2026-12-13T05:37:23Z"
  },
  {
   "anilist_id": 216860,
