@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T19:34+03:00",
+ "generated_at_riyadh": "2026-12-13T20:05+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 71
+   "observations": 72
   },
   "simkl": {
    "ok": true,
@@ -37,11 +37,11 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 486
+   "observations": 485
   },
   "bangumi": {
    "ok": true,
-   "observations": 59
+   "observations": 60
   },
   "tvmaze": {
    "ok": true,
@@ -66,44 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "SLAM DUNK",
-   "title_en": "Slam Dunk",
-   "title_ar": "سلام دانك",
-   "anilist_id": 170,
-   "anidb_id": null,
-   "mal_id": 170,
-   "episode": 35,
-   "episode_total": 101,
-   "air_time_utc": "2026-12-06T16:50:00Z",
-   "platform": [
-    "Crunchyroll",
-    "iQ",
-    "Bilibili TV",
-    "WeTV",
-    "YouTube",
-    "Netflix"
-   ],
-   "jp_tv_stations": "TVhテレビ北海道",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Slice of Life",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "MARRIAGETOXIN",
    "title_en": "MARRIAGETOXIN",
@@ -4671,41 +4633,6 @@
    "released_at_utc": "2026-12-10T16:50:17Z"
   },
   {
-   "title": "Apocalypse Hotel",
-   "title_en": "Apocalypse Hotel",
-   "title_ar": null,
-   "anilist_id": 180675,
-   "anidb_id": null,
-   "mal_id": 59675,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-10T17:00:00Z",
-   "platform": [
-    "YouTube",
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "BS12トゥエルビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Sci-Fi",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
    "title": "Yasei no Last Boss ga Arawareta!",
    "title_en": "A Wild Last Boss Appeared!",
    "title_ar": null,
@@ -5999,6 +5926,41 @@
    "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T16:32:01Z"
+  },
+  {
+   "title": "Apocalypse Hotel",
+   "title_en": "Apocalypse Hotel",
+   "title_ar": null,
+   "anilist_id": 180675,
+   "anidb_id": null,
+   "mal_id": 59675,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-11T16:53:00Z",
+   "platform": [
+    "YouTube",
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "MBS毎日放送",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Sci-Fi",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Shin Samurai-den YAIBA",
@@ -7428,7 +7390,6 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
@@ -9078,6 +9039,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -9088,7 +9050,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T14:25:20Z"
   },
@@ -9207,8 +9169,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
      "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
@@ -9674,6 +9636,44 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "MARRIAGETOXIN",
+   "title_en": "MARRIAGETOXIN",
+   "title_ar": null,
+   "anilist_id": 199547,
+   "anidb_id": null,
+   "mal_id": 62601,
+   "episode": 10,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-13T17:52:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Instagram",
+    "Crunchyroll",
+    "YouTube",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": "関西テレビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "JK Dark Summoner to Deki......Dei Nai!?",
    "title_en": "I’m Dating a Dark Summoner Omake Shorts",
    "title_ar": "أواعد مستحضر أرواح مظلمًا: حلقات قصيرة إضافية",
@@ -9699,13 +9699,19 @@
    "is_ecchi": true,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "hikka",
+    "livechart"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 4 sources agree (anilist, bangumi, hikka, livechart)"
   },
   {
    "title": "Xian Ni",
@@ -13387,5 +13393,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T16:34:43Z"
+ "last_checked_utc": "2026-12-13T17:05:18Z"
 }
