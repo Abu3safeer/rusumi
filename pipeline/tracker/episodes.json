@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T22:15+03:00",
+ "generated_at_riyadh": "2026-12-13T22:45+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
@@ -25,15 +25,15 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 156
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 477
+   "observations": 157
   },
   "hikka": {
    "ok": true,
-   "observations": 561
+   "observations": 560
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 474
   },
   "youtube": {
    "ok": true,
@@ -66,41 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Yami Shibai 15",
-   "title_en": "Theatre of Darkness: Yamishibai 15",
-   "title_ar": "ياميشيباي: قصص الأشباح اليابانية",
-   "anilist_id": 194088,
-   "anidb_id": null,
-   "mal_id": 61793,
-   "episode": 10,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-06T19:25:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube",
-    "TikTok",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "テレビ東京",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Horror",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "NG Kishi Ramune & 40",
    "title_en": "NG Knight Lamune & 40",
@@ -5230,17 +5195,18 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "livechart"
+    "livechart",
+    "shikimori"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, livechart)",
+   "notes": "auto: 3 sources agree (anilist, livechart, shikimori)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T21:25:44Z"
   },
@@ -8860,7 +8826,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8872,7 +8837,7 @@
      "syoboi: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T13:55:33Z"
   },
@@ -13383,5 +13348,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T19:15:09Z"
+ "last_checked_utc": "2026-12-13T19:45:23Z"
 }
