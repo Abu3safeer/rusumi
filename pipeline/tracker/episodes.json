@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T06:33+03:00",
+ "generated_at_riyadh": "2026-12-13T07:04+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
@@ -27,13 +27,13 @@
    "ok": true,
    "observations": 159
   },
-  "hikka": {
-   "ok": true,
-   "observations": 578
-  },
   "youtube": {
    "ok": true,
-   "observations": 211
+   "observations": 212
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 574
   },
   "syoboi": {
    "ok": true,
@@ -7196,6 +7196,43 @@
    "released_at_utc": "2026-12-11T23:21:22Z"
   },
   {
+   "title": "Cardfight!! Vanguard",
+   "title_en": "Cardfight Vanguard",
+   "title_ar": null,
+   "anilist_id": 9539,
+   "anidb_id": null,
+   "mal_id": 9539,
+   "episode": 27,
+   "episode_total": 65,
+   "air_time_utc": "2026-12-11T23:00:00Z",
+   "platform": [
+    "Official Site",
+    "Crackle",
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Official Site"
+   ],
+   "jp_tv_stations": "テレビ愛知",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Pan no Akachan (TV)",
    "title_en": null,
    "title_ar": "أطفال الخبز",
@@ -8480,43 +8517,6 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
-   "title": "Cardfight!! Vanguard",
-   "title_en": "Cardfight Vanguard",
-   "title_ar": null,
-   "anilist_id": 9539,
-   "anidb_id": null,
-   "mal_id": 9539,
-   "episode": 27,
-   "episode_total": 65,
-   "air_time_utc": "2026-12-12T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "Crackle",
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Official Site"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
    "title": "Kyoufu Collector",
    "title_en": "HORROR COLLECTOR",
    "title_ar": "جامع الرعب",
@@ -8933,7 +8933,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8945,7 +8944,7 @@
      "syoboi: ترقيم تراكمي: 96 = الحلقة 36 داخل الموسم"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T22:15:29Z"
   },
@@ -8975,14 +8974,13 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "hikka",
     "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, bangumi, hikka, livechart)",
+   "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T22:15:29Z"
   },
@@ -9016,14 +9014,13 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, hikka, livechart)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T22:15:29Z"
   },
@@ -9628,15 +9625,17 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi"
+    "bangumi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 26 = الترقيم التراكمي 52"
+     "Bangumi: الموسم الحلقة 26 = الترقيم التراكمي 52",
+     "youtube: ترقيم تراكمي: 52 = الحلقة 26 داخل الموسم"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, youtube)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -13380,5 +13379,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T03:33:57Z"
+ "last_checked_utc": "2026-12-13T04:04:24Z"
 }
