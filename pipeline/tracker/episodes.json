@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T12:26+03:00",
+ "generated_at_riyadh": "2026-12-13T12:56+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 70
+   "observations": 69
   },
   "simkl": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 472
+   "observations": 480
   },
   "youtube": {
    "ok": true,
@@ -50,7 +50,7 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 13,
+   "new_records": 12,
    "errors": 0
   },
   "arabic_titles": {
@@ -66,46 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Sazae-san",
-   "title_en": null,
-   "title_ar": "سازاي سان",
-   "anilist_id": 2406,
-   "anidb_id": null,
-   "mal_id": 2406,
-   "episode": 2861,
-   "episode_total": null,
-   "air_time_utc": "2026-12-06T09:30:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "sources_conflicting": [
-    "animeschedule",
-    "livechart"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 1 sources agree (anilist)",
-   "release_status": "held_low_confidence"
-  },
   {
    "title": "Time Bokan Series: Yatterman",
    "title_en": null,
@@ -9585,7 +9545,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -9596,7 +9555,7 @@
      "syoboi: ترقيم تراكمي: 23 − 13 = الحلقة 10 داخل الجزء/الموسم (حسب Fribb episode_offset)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T08:54:53Z"
   },
@@ -9679,7 +9638,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, hikka)"
+   "notes": "auto: 2 sources agree (anilist, hikka)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-13T09:56:19Z"
   },
   {
    "title": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
@@ -10233,13 +10194,28 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "platform:Tencent Video",
+    "simkl",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200aaogpgh/y4103jat1hu.html",
+     "episode": 171
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 171",
+   "release_status": "released",
+   "platform_episode": 171,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200aaogpgh/y4103jat1hu.html",
+   "released_at_utc": "2026-12-13T09:56:19Z"
   },
   {
    "title": "Yuusanchi! from Yuuhachi",
@@ -13387,7 +13363,40 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Sazae-san",
+   "title_en": null,
+   "title_ar": "سازاي-سان",
+   "anilist_id": 2406,
+   "anidb_id": null,
+   "mal_id": 2406,
+   "episode": 2863,
+   "episode_total": null,
+   "air_time_utc": "2026-12-20T09:30:00Z",
+   "platform": [
+    "Official Site",
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T09:26:20Z"
+ "last_checked_utc": "2026-12-13T09:56:19Z"
 }
