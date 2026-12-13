@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T14:57+03:00",
+ "generated_at_riyadh": "2026-12-13T15:26+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 69
+   "observations": 70
   },
   "simkl": {
    "ok": true,
@@ -33,15 +33,15 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 222
+   "observations": 233
   },
   "syoboi": {
    "ok": true,
-   "observations": 482
+   "observations": 486
   },
   "bangumi": {
    "ok": true,
-   "observations": 54
+   "observations": 55
   },
   "tvmaze": {
    "ok": true,
@@ -66,48 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Umayuru: Full Gate!",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 215835,
-   "anidb_id": null,
-   "mal_id": 64867,
-   "episode": 11,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-06T12:00:00Z",
-   "platform": [
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
    "title_en": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
@@ -9716,13 +9674,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Mahou no Shimai LuluttoLilly Part 2",
@@ -13407,7 +13376,38 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Umayuru: Full Gate!",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 215835,
+   "anidb_id": null,
+   "mal_id": 64867,
+   "episode": 12,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-20T12:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T11:57:15Z"
+ "last_checked_utc": "2026-12-13T12:26:40Z"
 }
