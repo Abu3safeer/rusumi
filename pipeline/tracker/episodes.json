@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T14:27+03:00",
+ "generated_at_riyadh": "2026-12-13T14:57+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 68
+   "observations": 69
   },
   "simkl": {
    "ok": true,
@@ -15,13 +15,13 @@
    "ok": true,
    "observations": 50
   },
-  "livechart": {
-   "ok": true,
-   "observations": 121
-  },
   "animeschedule": {
    "ok": true,
    "observations": 249
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 121
   },
   "shikimori": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 53
+   "observations": 54
   },
   "tvmaze": {
    "ok": true,
@@ -66,35 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Time Bokan Series: Yatterman",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 3008,
-   "anidb_id": null,
-   "mal_id": 3008,
-   "episode": 106,
-   "episode_total": 108,
-   "air_time_utc": "2026-12-06T11:50:00Z",
-   "platform": [],
-   "jp_tv_stations": "BS12トゥエルビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Umayuru: Full Gate!",
    "title_en": null,
@@ -9700,13 +9671,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Oji-san wa Kawaii Mono ga Osuki.",
@@ -13427,5 +13409,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T11:27:40Z"
+ "last_checked_utc": "2026-12-13T11:57:15Z"
 }
