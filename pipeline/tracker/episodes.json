@@ -1,31 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T13:25+03:00",
+ "generated_at_riyadh": "2026-12-13T13:57+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
-  "discovery_anilist": {
-   "ok": true,
-   "shows": 296
-  },
-  "discovery_jikan": {
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  "discovery_kitsu": {
-   "ok": true,
-   "confirmed": 62
-  },
   "anilist": {
    "ok": true,
    "observations": 68
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50
-  },
   "simkl": {
    "ok": true,
    "observations": 662
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50
   },
   "animeschedule": {
    "ok": true,
@@ -35,21 +23,21 @@
    "ok": true,
    "observations": 121
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 159
-  },
   "hikka": {
    "ok": true,
    "observations": 570
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 481
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 159
+  },
   "youtube": {
    "ok": true,
    "observations": 222
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 480
   },
   "bangumi": {
    "ok": true,
@@ -8069,8 +8057,8 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -9653,6 +9641,35 @@
    "notes": "auto: 2 sources agree (anilist, hikka)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T09:56:19Z"
+  },
+  {
+   "title": "Time Bokan Series: Yatterman",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 3008,
+   "anidb_id": null,
+   "mal_id": 3008,
+   "episode": 107,
+   "episode_total": 108,
+   "air_time_utc": "2026-12-13T11:55:00Z",
+   "platform": [],
+   "jp_tv_stations": "BS12トゥエルビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
@@ -13410,5 +13427,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T10:25:59Z"
+ "last_checked_utc": "2026-12-13T10:57:45Z"
 }
