@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T18:02+03:00",
+ "generated_at_riyadh": "2026-12-13T18:33+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 70
+   "observations": 72
   },
   "simkl": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "animeschedule": {
    "ok": true,
@@ -29,29 +29,29 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 565
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 224
+   "observations": 564
   },
   "syoboi": {
    "ok": true,
-   "observations": 482
+   "observations": 483
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 209
   },
   "bangumi": {
    "ok": true,
-   "observations": 58
+   "observations": 60
   },
   "tvmaze": {
    "ok": true,
    "observations": 516
   },
   "donghua_platforms": {
-   "ok": true,
+   "ok": false,
    "shows": 24,
    "new_records": 12,
-   "errors": 0
+   "errors": 1
   },
   "arabic_titles": {
    "ok": true,
@@ -7339,7 +7339,6 @@
    ],
    "cross_check": {
     "notes": [
-     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
@@ -7603,7 +7602,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -7614,10 +7612,10 @@
    ],
    "cross_check": {
     "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / テレビ愛知؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / テレビ愛知) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / テレビ愛知؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / テレビ愛知) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T15:24:48Z"
   },
@@ -8937,11 +8935,10 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 0,
+   "confidence": "low",
    "sources_agreed": [
-    "anilist",
-    "hikka"
+    "anilist"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8950,9 +8947,8 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, hikka)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T09:56:19Z"
+   "notes": "auto: 1 sources agree (anilist)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Time Bokan Series: Yatterman",
@@ -9217,7 +9213,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9226,7 +9221,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T14:25:20Z"
   },
@@ -9337,7 +9332,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "youtube"
@@ -9346,14 +9340,14 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, youtube)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T15:02:58Z"
   },
@@ -9392,7 +9386,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9403,7 +9396,7 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T15:02:58Z"
   },
@@ -9441,7 +9434,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9454,7 +9446,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T15:02:58Z"
   },
@@ -9538,6 +9530,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -9551,7 +9544,7 @@
      "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T15:02:58Z"
   },
@@ -9666,13 +9659,22 @@
    "is_ecchi": true,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "livechart",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Kanojo no Tomodachi Mini Anime Gekijou",
@@ -9700,13 +9702,19 @@
    "is_ecchi": true,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "hikka",
+    "livechart"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 4 sources agree (anilist, bangumi, hikka, livechart)"
   },
   {
    "title": "Dark Summoner to Dekiteiru",
@@ -9735,13 +9743,22 @@
    "is_ecchi": true,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "livechart",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)"
   },
   {
    "title": "JK Dark Summoner to Deki......Dei Nai!?",
@@ -13354,5 +13371,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T15:02:58Z"
+ "last_checked_utc": "2026-12-13T15:33:21Z"
 }
