@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T17:55+03:00",
+ "generated_at_riyadh": "2026-12-13T18:02+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 77
+   "observations": 70
   },
   "simkl": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
+   "observations": 51
   },
   "animeschedule": {
    "ok": true,
@@ -25,23 +25,23 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 159
+   "observations": 158
   },
   "hikka": {
    "ok": true,
-   "observations": 566
+   "observations": 565
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 224
   },
   "syoboi": {
    "ok": true,
    "observations": 482
   },
-  "youtube": {
-   "ok": true,
-   "observations": 259
-  },
   "bangumi": {
    "ok": true,
-   "observations": 63
+   "observations": 58
   },
   "tvmaze": {
    "ok": true,
@@ -66,90 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
-   "title_en": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
-   "title_ar": "حصلت على مهارة غش في عالم آخر، وأصبحت لا مثيل لي في العالم الحقيقي أيضًا.",
-   "anilist_id": 153845,
-   "anidb_id": null,
-   "mal_id": 52830,
-   "episode": 10,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-06T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "Bilibili TV",
-    "YouTube",
-    "Netflix"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Kanata Kara",
-   "title_en": "From Far Away",
-   "title_ar": "من بعيد",
-   "anilist_id": 209463,
-   "anidb_id": null,
-   "mal_id": 63753,
-   "episode": 10,
-   "episode_total": null,
-   "air_time_utc": "2026-12-06T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Kanojo no Tomodachi",
    "title_en": "My Girlfriend's Friend",
@@ -7423,6 +7339,7 @@
    ],
    "cross_check": {
     "notes": [
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
@@ -7561,7 +7478,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -7571,7 +7487,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T14:54:45Z"
   },
@@ -8980,12 +8896,11 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
-    "hikka"
+    "animeschedule"
    ],
    "sources_conflicting": [
     "livechart"
@@ -8993,7 +8908,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "notes": "auto: 2 sources agree (anilist, animeschedule)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T09:26:20Z"
   },
@@ -9254,7 +9169,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9263,7 +9177,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T14:25:20Z"
   },
@@ -9420,23 +9334,28 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
     "simkl",
-    "syoboi"
+    "syoboi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
      "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, youtube)",
    "release_status": "released",
-   "released_at_utc": "2026-12-13T14:55:44Z"
+   "released_at_utc": "2026-12-13T15:02:58Z"
   },
   {
    "title": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
@@ -9486,7 +9405,7 @@
    },
    "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
-   "released_at_utc": "2026-12-13T14:55:44Z"
+   "released_at_utc": "2026-12-13T15:02:58Z"
   },
   {
    "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
@@ -9537,7 +9456,7 @@
    },
    "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
-   "released_at_utc": "2026-12-13T14:55:44Z"
+   "released_at_utc": "2026-12-13T15:02:58Z"
   },
   {
    "title": "Tempal: Item no Chikara",
@@ -9585,7 +9504,7 @@
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, tvmaze)",
    "release_status": "released",
-   "released_at_utc": "2026-12-13T14:55:44Z"
+   "released_at_utc": "2026-12-13T15:02:58Z"
   },
   {
    "title": "Hotel Inhumans 2nd Season",
@@ -9634,7 +9553,7 @@
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, syoboi, tvmaze)",
    "release_status": "released",
-   "released_at_utc": "2026-12-13T14:55:44Z"
+   "released_at_utc": "2026-12-13T15:02:58Z"
   },
   {
    "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
@@ -9709,7 +9628,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9718,7 +9636,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-13T15:02:58Z"
   },
   {
    "title": "Kanojo no Tomodachi",
@@ -13397,7 +13317,42 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Kanata Kara",
+   "title_en": "From Far Away",
+   "title_ar": "من بعيد",
+   "anilist_id": 209463,
+   "anidb_id": null,
+   "mal_id": 63753,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-20T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "iQ"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T14:55:44Z"
+ "last_checked_utc": "2026-12-13T15:02:58Z"
 }
