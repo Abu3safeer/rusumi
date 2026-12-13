@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T03:11+03:00",
+ "generated_at_riyadh": "2026-12-13T03:41+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
@@ -15,21 +15,17 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 249
-  },
   "livechart": {
    "ok": true,
    "observations": 121
   },
+  "animeschedule": {
+   "ok": true,
+   "observations": 249
+  },
   "shikimori": {
    "ok": true,
    "observations": 159
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 197
   },
   "hikka": {
    "ok": true,
@@ -37,7 +33,11 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 419
+   "observations": 422
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 197
   },
   "bangumi": {
    "ok": true,
@@ -66,125 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Punirunes Puni 4",
-   "title_en": null,
-   "title_ar": "بونيرونز - بوني 4",
-   "anilist_id": 216860,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 10,
-   "episode_total": null,
-   "air_time_utc": "2026-12-06T00:16:00Z",
-   "platform": [
-    "Twitter",
-    "Instagram"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 5 sources agree (anilist, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
-   "title": "Kimetsu no Yaiba: Yuukaku-hen",
-   "title_en": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
-   "title_ar": "قاتل الشياطين",
-   "anilist_id": 142329,
-   "anidb_id": null,
-   "mal_id": 47778,
-   "episode": 1,
-   "episode_total": 11,
-   "air_time_utc": "2026-12-06T00:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": "東海テレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Onegai AiPri",
-   "title_en": null,
-   "title_ar": "أونيغاي آي بري",
-   "anilist_id": 206523,
-   "anidb_id": null,
-   "mal_id": 63352,
-   "episode": 36,
-   "episode_total": null,
-   "air_time_utc": "2026-12-06T00:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Music"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Pop Pap Polters",
    "title_en": null,
@@ -7139,6 +7020,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -7153,10 +7035,10 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: AT-X؛ الحلقة 10: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 9 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 10"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: AT-X؛ الحلقة 10: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 9 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 10"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T14:35:03Z"
   },
@@ -8614,8 +8496,8 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -9455,7 +9337,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9464,7 +9345,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T23:42:09Z"
   },
@@ -9536,7 +9417,9 @@
      "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 7) — لا يُحتسب"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, bangumi, hikka, livechart, simkl, syoboi)"
+   "notes": "auto: 6 sources agree (anilist, bangumi, hikka, livechart, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-13T00:41:46Z"
   },
   {
    "title": "Kimetsu no Yaiba: Yuukaku-hen",
@@ -9615,7 +9498,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-13T00:41:46Z"
   },
   {
    "title": "Pop Pap Polters",
@@ -9658,6 +9543,41 @@
     ]
    },
    "notes": "auto: 2 sources agree (anilist, simkl)"
+  },
+  {
+   "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
+   "title_en": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
+   "title_ar": null,
+   "anilist_id": 192808,
+   "anidb_id": null,
+   "mal_id": 61687,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-13T01:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Wu Dong Qiankun 7",
@@ -13286,7 +13206,69 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Punirunes Puni 4",
+   "title_en": null,
+   "title_ar": "بونيرونز - بوني 4",
+   "anilist_id": 216860,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-20T00:16:00Z",
+   "platform": [
+    "Twitter",
+    "Instagram"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Onegai AiPri",
+   "title_en": null,
+   "title_ar": "أونيغاي آي بري",
+   "anilist_id": 206523,
+   "anidb_id": null,
+   "mal_id": 63352,
+   "episode": 38,
+   "episode_total": null,
+   "air_time_utc": "2026-12-20T00:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Music"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T00:11:53Z"
+ "last_checked_utc": "2026-12-13T00:41:46Z"
 }
