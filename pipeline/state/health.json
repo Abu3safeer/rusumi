@@ -1,9 +1,9 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 202,
-  "episodes": 346,
-  "held": 11,
+  "secs": 206,
+  "episodes": 347,
+  "held": 10,
   "watchlist": 300,
   "sources": {
    "anilist": {
@@ -30,17 +30,17 @@
     "ok": true,
     "observations": 159
    },
+   "youtube": {
+    "ok": true,
+    "observations": 211
+   },
    "hikka": {
     "ok": true,
     "observations": 578
    },
    "syoboi": {
     "ok": true,
-    "observations": 426
-   },
-   "youtube": {
-    "ok": true,
-    "observations": 211
+    "observations": 427
    },
    "bangumi": {
     "ok": true,
@@ -53,7 +53,7 @@
    "donghua_platforms": {
     "ok": true,
     "shows": 24,
-    "new_records": 14,
+    "new_records": 13,
     "errors": 0
    },
    "arabic_titles": {
@@ -63,31 +63,31 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-13T02:00:08Z",
- "run_at_utc": "2026-12-13T02:06:28Z",
+ "tracker_run_utc": "2026-12-13T02:31:59Z",
+ "run_at_utc": "2026-12-13T02:38:33Z",
  "mode": "live",
- "run_secs": 380,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49053990638",
+ "run_secs": 394,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49056815502",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 202
+   "secs": 206
   },
   "match": {
    "rc": 0,
-   "secs": 59
+   "secs": 64
   },
   "links": {
    "rc": 0,
-   "secs": 11
+   "secs": 5
   },
   "enrich": {
    "rc": 0,
-   "secs": 86
+   "secs": 105
   },
   "publish": {
    "rc": 0,
-   "secs": 6
+   "secs": 8
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -95,14 +95,14 @@
   },
   "telegram": {
    "rc": 0,
-   "secs": 14
+   "secs": 5
   }
  },
  "ok": true,
  "gaps": {
-  "episodes_with_gaps": 104,
+  "episodes_with_gaps": 105,
   "missing": {
-   "anidb_eid": 96,
+   "anidb_eid": 97,
    "tvdb": 30,
    "tmdb": 26,
    "episode_link": 36,
@@ -115,12 +115,12 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-13T02:06:14Z",
-  "sent": 3,
+  "run_utc": "2026-12-13T02:38:28Z",
+  "sent": 1,
   "queue_left": 0,
   "ok": true,
   "error": null,
-  "posted_total": 152,
+  "posted_total": 153,
   "reformatted": 0,
   "buttons_fixed": 0,
   "format_version": 2,
@@ -130,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-13T02:06:14Z",
-  "site_hash": "cc1186dea1b23685",
+  "checked_utc": "2026-12-13T02:38:28Z",
+  "site_hash": "601a9fadbd2cba81",
   "result": "throttled",
   "next_allowed_utc": "2026-12-13T04:16:25Z",
   "last_push_utc": "2026-12-13T01:16:25Z"
