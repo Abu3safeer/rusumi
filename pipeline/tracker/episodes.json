@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T07:33+03:00",
+ "generated_at_riyadh": "2026-12-13T08:03+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
@@ -29,15 +29,15 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 574
+   "observations": 573
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 428
   },
   "youtube": {
    "ok": true,
    "observations": 212
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 427
   },
   "bangumi": {
    "ok": true,
@@ -8333,8 +8333,8 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -9053,7 +9053,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -9062,7 +9061,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T23:13:13Z"
   },
@@ -13379,5 +13378,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T04:33:47Z"
+ "last_checked_utc": "2026-12-13T05:03:17Z"
 }
