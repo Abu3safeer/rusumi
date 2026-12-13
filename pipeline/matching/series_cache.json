@@ -1608,13 +1608,13 @@
     "tvdb": {
      "season": 2,
      "offset": 0,
-     "from_anilist_episode": 9,
+     "from_anilist_episode": 11,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 25,
-     "from_anilist_episode": 9,
+     "from_anilist_episode": 11,
      "mapping": "default season; TMDB has one combined season -> +25 (TVDB seasons 1-1); resolved by mapped"
     }
    }
@@ -11627,6 +11627,12 @@
    "airingAt": 1797732000,
    "episode": 6,
    "mediaId": 206215
+  },
+  "189123:11": {
+   "id": 423034,
+   "airingAt": 1797751800,
+   "episode": 11,
+   "mediaId": 189123
   }
  },
  "episode_lists": {
@@ -215246,7 +215252,7 @@
   },
   "tvdb:429934": {
    "official": {
-    "fetched_at": 1796680950.5210748,
+    "fetched_at": 1797148703.8602176,
     "episodes": [
      {
       "season": 1,
@@ -215558,7 +215564,7 @@
       "season": 2,
       "episode": 10,
       "id": 12016793,
-      "title": "TBA",
+      "title": "ふたりきり",
       "date": "2026-12-13",
       "official_season": 2,
       "official_number": 10
@@ -215586,7 +215592,7 @@
   },
   "tmdb:207347": {
    "1": {
-    "fetched_at": 1796680950.530477,
+    "fetched_at": 1797148704.3543081,
     "episodes": [
      {
       "season": 1,
@@ -260471,5 +260477,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-13T10:26:21+03:00"
+ "updated_at_riyadh": "2026-12-13T10:58:24+03:00"
 }

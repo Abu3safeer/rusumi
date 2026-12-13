@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T10:19+03:00",
+ "generated_at_riyadh": "2026-12-13T10:51+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 67
+   "observations": 68
   },
   "simkl": {
    "ok": true,
@@ -15,13 +15,13 @@
    "ok": true,
    "observations": 50
   },
-  "livechart": {
-   "ok": true,
-   "observations": 121
-  },
   "animeschedule": {
    "ok": true,
    "observations": 249
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 121
   },
   "shikimori": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 446
+   "observations": 460
   },
   "bangumi": {
    "ok": true,
@@ -66,56 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Ao no Hako Season 2",
-   "title_en": "Blue Box Season 2",
-   "title_ar": "الصندوق الأزرق (الموسم 2)",
-   "anilist_id": 189123,
-   "anidb_id": null,
-   "mal_id": 61323,
-   "episode": 9,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-06T07:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Netflix",
-    "TikTok",
-    "Instagram"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Romance",
-    "Slice of Life",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 9 = الترقيم التراكمي 34",
-     "syoboi: ترقيم تراكمي: 34 = الحلقة 9 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Aoashi 2nd Season",
    "title_en": "Aoashi Season 2",
@@ -9674,7 +9624,9 @@
      "syoboi: ترقيم تراكمي: 35 = الحلقة 10 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-13T07:51:58Z"
   },
   {
    "title": "Aoashi 2nd Season",
@@ -9798,13 +9750,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "syoboi: ترقيم تراكمي: 23 − 13 = الحلقة 10 داخل الجزء/الموسم (حسب Fribb episode_offset)"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Holo no Graffiti",
@@ -13407,7 +13370,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Ao no Hako Season 2",
+   "title_en": "Blue Box Season 2",
+   "title_ar": "الصندوق الأزرق - الموسم الثاني",
+   "anilist_id": 189123,
+   "anidb_id": null,
+   "mal_id": 61323,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-20T07:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Netflix",
+    "TikTok",
+    "Instagram"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Romance",
+    "Slice of Life",
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T07:19:53Z"
+ "last_checked_utc": "2026-12-13T07:51:58Z"
 }
