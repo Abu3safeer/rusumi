@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T18:33+03:00",
+ "generated_at_riyadh": "2026-12-13T19:03+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
@@ -21,23 +21,23 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 121
+   "observations": 120
   },
   "shikimori": {
    "ok": true,
-   "observations": 158
+   "observations": 157
   },
   "hikka": {
    "ok": true,
    "observations": 564
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 483
-  },
   "youtube": {
    "ok": true,
    "observations": 209
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 487
   },
   "bangumi": {
    "ok": true,
@@ -48,10 +48,10 @@
    "observations": 516
   },
   "donghua_platforms": {
-   "ok": false,
+   "ok": true,
    "shows": 24,
    "new_records": 12,
-   "errors": 1
+   "errors": 0
   },
   "arabic_titles": {
    "ok": true,
@@ -7339,8 +7339,8 @@
    ],
    "cross_check": {
     "notes": [
-     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -7552,7 +7552,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -7565,7 +7564,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T14:54:45Z"
   },
@@ -9340,11 +9339,11 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, youtube)",
@@ -9533,18 +9532,19 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
      "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T15:02:58Z"
   },
@@ -9619,6 +9619,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -9629,7 +9630,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T15:02:58Z"
   },
@@ -9759,6 +9760,44 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "SLAM DUNK",
+   "title_en": "Slam Dunk",
+   "title_ar": "سلام دانك",
+   "anilist_id": 170,
+   "anidb_id": null,
+   "mal_id": 170,
+   "episode": 36,
+   "episode_total": 101,
+   "air_time_utc": "2026-12-13T16:50:00Z",
+   "platform": [
+    "Crunchyroll",
+    "iQ",
+    "Bilibili TV",
+    "WeTV",
+    "YouTube",
+    "Netflix"
+   ],
+   "jp_tv_stations": "TVhテレビ北海道",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Slice of Life",
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "JK Dark Summoner to Deki......Dei Nai!?",
@@ -13371,5 +13410,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-13T15:33:21Z"
+ "last_checked_utc": "2026-12-13T16:03:50Z"
 }
