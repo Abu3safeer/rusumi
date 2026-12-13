@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 210,
+  "secs": 276,
   "episodes": 346,
   "held": 10,
   "watchlist": 300,
@@ -30,9 +30,13 @@
     "ok": true,
     "observations": 157
    },
+   "syoboi": {
+    "ok": true,
+    "observations": 471
+   },
    "hikka": {
     "ok": true,
-    "observations": 557
+    "observations": 552
    },
    "youtube": {
     "ok": true,
@@ -41,10 +45,6 @@
    "bangumi": {
     "ok": true,
     "observations": 60
-   },
-   "syoboi": {
-    "ok": true,
-    "observations": 474
    },
    "tvmaze": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-13T20:15:55Z",
- "run_at_utc": "2026-12-13T20:20:37Z",
+ "tracker_run_utc": "2026-12-13T20:46:04Z",
+ "run_at_utc": "2026-12-13T20:51:21Z",
  "mode": "live",
- "run_secs": 283,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49158411309",
+ "run_secs": 317,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49161662765",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 211
+   "secs": 276
   },
   "match": {
    "rc": 0,
-   "secs": 55
+   "secs": 26
   },
   "links": {
    "rc": 0,
@@ -87,11 +87,11 @@
   },
   "publish": {
    "rc": 0,
-   "secs": 8
+   "secs": 6
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 0
+   "secs": 4
   },
   "telegram": {
    "rc": 0,
@@ -105,7 +105,7 @@
    "anidb_eid": 96,
    "tvdb": 29,
    "tmdb": 24,
-   "episode_link": 36,
+   "episode_link": 35,
    "cover": 0
   },
   "due": {
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-13T20:20:37Z",
+  "run_utc": "2026-12-13T20:51:21Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,10 +130,9 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-13T20:20:37Z",
-  "site_hash": "b990e5c9394c98f1",
-  "result": "throttled",
-  "next_allowed_utc": "2026-12-13T20:40:50Z",
-  "last_push_utc": "2026-12-13T17:40:50Z"
+  "checked_utc": "2026-12-13T20:51:17Z",
+  "site_hash": "d8bfa4d3b44129a4",
+  "result": "pushed",
+  "last_push_utc": "2026-12-13T20:51:17Z"
  }
 }
