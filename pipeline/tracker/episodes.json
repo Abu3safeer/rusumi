@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-13T02:42+03:00",
+ "generated_at_riyadh": "2026-12-13T03:11+03:00",
  "window_riyadh": "2026-12-06..2026-12-20",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 61
+   "observations": 62
   },
   "simkl": {
    "ok": true,
@@ -27,6 +27,10 @@
    "ok": true,
    "observations": 159
   },
+  "youtube": {
+   "ok": true,
+   "observations": 197
+  },
   "hikka": {
    "ok": true,
    "observations": 578
@@ -35,17 +39,13 @@
    "ok": true,
    "observations": 419
   },
-  "youtube": {
-   "ok": true,
-   "observations": 197
-  },
   "bangumi": {
    "ok": true,
-   "observations": 49
+   "observations": 50
   },
   "tvmaze": {
    "ok": true,
-   "observations": 644
+   "observations": 515
   },
   "donghua_platforms": {
    "ok": true,
@@ -8614,8 +8614,8 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -9376,7 +9376,6 @@
     "animeschedule",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -9384,7 +9383,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T23:13:13Z"
   },
@@ -9640,13 +9639,25 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi",
+    "livechart",
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": [
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: アニメLIVE؛ الحلقة 10: テレビ朝日)",
+     "Bangumi يعرض الحلقة [10] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (テレビ朝日) → Bangumi يتبع جدول التلفزيون وليس المنصات",
+     "تنبيه: 3 مصادر مستقلة (bangumi, livechart, syoboi) تعرض الحلقة 10 بدل 11 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ]
+   },
+   "notes": "auto: 2 sources agree (anilist, simkl)"
   },
   {
    "title": "Wu Dong Qiankun 7",
@@ -13277,5 +13288,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-12T23:42:09Z"
+ "last_checked_utc": "2026-12-13T00:11:53Z"
 }
