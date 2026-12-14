@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-14T04:20+03:00",
+ "generated_at_riyadh": "2026-12-14T04:51+03:00",
  "window_riyadh": "2026-12-07..2026-12-21",
  "sources": {
   "anilist": {
@@ -31,13 +31,13 @@
    "ok": true,
    "observations": 549
   },
-  "youtube": {
-   "ok": true,
-   "observations": 220
-  },
   "syoboi": {
    "ok": true,
    "observations": 433
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 220
   },
   "bangumi": {
    "ok": true,
@@ -6989,8 +6989,8 @@
    ],
    "cross_check": {
     "notes": [
-     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -8983,11 +8983,11 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -9180,8 +9180,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -9623,6 +9623,91 @@
    ],
    "cross_check": {},
    "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Wu Shang Shen Di 2",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 134107,
+   "anidb_id": null,
+   "mal_id": 48956,
+   "episode": 666,
+   "episode_total": 620,
+   "air_time_utc": "2026-12-14T01:51:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200ilydv1a/t4103wvqevl.html",
+     "episode": 666
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 666,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200ilydv1a/t4103wvqevl.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 666",
+   "released_at_utc": "2026-12-14T01:51:13Z"
+  },
+  {
+   "title": "Ni Tian Zhizun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 136862,
+   "anidb_id": null,
+   "mal_id": 49448,
+   "episode": 575,
+   "episode_total": 580,
+   "air_time_utc": "2026-12-14T02:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200azkttu2/f41038deymo.html",
+     "episode": 575
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 575,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200azkttu2/f41038deymo.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 575",
+   "released_at_utc": "2026-12-14T01:51:13Z"
   },
   {
    "title": "Xian Ni",
@@ -13350,5 +13435,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T01:20:59Z"
+ "last_checked_utc": "2026-12-14T01:51:13Z"
 }
