@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-14T11:54+03:00",
+ "generated_at_riyadh": "2026-12-14T12:32+03:00",
  "window_riyadh": "2026-12-07..2026-12-21",
  "sources": {
   "anilist": {
@@ -17,7 +17,7 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 119
+   "observations": 120
   },
   "animeschedule": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 548
+   "observations": 547
   },
   "youtube": {
    "ok": true,
@@ -39,13 +39,13 @@
    "ok": true,
    "observations": 471
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 62
+  },
   "tvmaze": {
    "ok": true,
    "observations": 690
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 61
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,44 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Hotaru no Yomeiri: Choitashi",
-   "title_en": null,
-   "title_ar": "زفاف اليراعة: إضافات قصيرة",
-   "anilist_id": 218938,
-   "anidb_id": null,
-   "mal_id": 65184,
-   "episode": 9,
-   "episode_total": null,
-   "air_time_utc": "2026-12-07T09:00:00Z",
-   "platform": [
-    "YouTube",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "livechart"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 2 sources agree (anilist, livechart)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "UFO Robo Grendizer",
    "title_en": "UFO Robo Grendizer",
@@ -4687,6 +4649,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
     "syoboi"
@@ -4695,7 +4658,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T09:44:11Z"
   },
@@ -9707,7 +9670,6 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "hikka",
     "livechart"
    ],
    "sources_conflicting": [],
@@ -9716,7 +9678,7 @@
      "livechart: ترقيم تراكمي: 59 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, bangumi, hikka, livechart)",
+   "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T03:24:40Z"
   },
@@ -9754,7 +9716,37 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, livechart)"
+   "notes": "auto: 2 sources agree (anilist, livechart)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-14T09:32:42Z"
+  },
+  {
+   "title": "UFO Robo Grendizer",
+   "title_en": "UFO Robo Grendizer",
+   "title_ar": "مغامرات الفضاء - جريندايزر",
+   "anilist_id": 1985,
+   "anidb_id": null,
+   "mal_id": 1985,
+   "episode": 50,
+   "episode_total": 74,
+   "air_time_utc": "2026-12-14T10:30:00Z",
+   "platform": [],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mecha"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
@@ -13421,7 +13413,39 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Hotaru no Yomeiri: Choitashi",
+   "title_en": null,
+   "title_ar": "زفاف اليراعة: إضافات قصيرة",
+   "anilist_id": 218938,
+   "anidb_id": null,
+   "mal_id": 65184,
+   "episode": 11,
+   "episode_total": null,
+   "air_time_utc": "2026-12-21T09:00:00Z",
+   "platform": [
+    "YouTube",
+    "Twitter"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T08:54:15Z"
+ "last_checked_utc": "2026-12-14T09:32:42Z"
 }
