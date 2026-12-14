@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T01:49+03:00",
+ "generated_at_riyadh": "2026-12-15T02:18+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 65
+   "observations": 64
   },
   "simkl": {
    "ok": true,
@@ -29,23 +29,23 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 542
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 434
+   "observations": 541
   },
   "youtube": {
    "ok": true,
-   "observations": 265
+   "observations": 242
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 428
   },
   "bangumi": {
    "ok": true,
-   "observations": 57
+   "observations": 56
   },
   "tvmaze": {
    "ok": true,
-   "observations": 984
+   "observations": 1038
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,52 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "真夜中ハートチューン",
-   "title_en": "",
-   "anilist_id": null,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": "1-12",
-   "episode_total": null,
-   "air_time_utc": "2026-12-07T23:00:00Z",
-   "platform": [],
-   "jp_tv_stations": "アニメLIVE2",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 1,
-   "cross_check": {
-    "syoboi_tid": 7662,
-    "syoboi_counts": [
-     "1-12"
-    ]
-   },
-   "notes": "ماراثون إعادة من Syoboi فقط؛ لم يُتحقق من مصدر ثانٍ",
-   "is_rerun": true
-  },
-  {
-   "title": "一休さん",
-   "title_en": "Ikkyū-san",
-   "anilist_id": null,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": "274-277",
-   "episode_total": null,
-   "air_time_utc": "2026-12-07T23:00:00Z",
-   "platform": [],
-   "jp_tv_stations": "なつかしアニメ80's",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 1,
-   "cross_check": {
-    "syoboi_tid": 7831,
-    "syoboi_counts": [
-     "274-277"
-    ]
-   },
-   "notes": "ماراثون إعادة من Syoboi فقط؛ لم يُتحقق من مصدر ثانٍ",
-   "is_rerun": true
-  },
   {
    "title": "捨てられ聖女の異世界ごはん旅 隠れスキルでキャンピングカーを召喚しました",
    "title_en": "The Forsaken Saintess and Her Foodie Roadtrip in Another World",
@@ -4892,43 +4846,6 @@
    "released_at_utc": "2026-12-11T23:21:22Z"
   },
   {
-   "title": "Cardfight!! Vanguard",
-   "title_en": "Cardfight Vanguard",
-   "title_ar": null,
-   "anilist_id": 9539,
-   "anidb_id": null,
-   "mal_id": 9539,
-   "episode": 27,
-   "episode_total": 65,
-   "air_time_utc": "2026-12-11T23:00:00Z",
-   "platform": [
-    "Official Site",
-    "Crackle",
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Official Site"
-   ],
-   "jp_tv_stations": "テレビ愛知",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
    "title": "Pan no Akachan (TV)",
    "title_en": null,
    "title_ar": "أطفال الخبز",
@@ -6016,8 +5933,8 @@
    ],
    "cross_check": {
     "notes": [
-     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -6185,6 +6102,43 @@
     "Drama",
     "Mecha",
     "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Cardfight!! Vanguard",
+   "title_en": "Cardfight Vanguard",
+   "title_ar": null,
+   "anilist_id": 9539,
+   "anidb_id": null,
+   "mal_id": 9539,
+   "episode": 27,
+   "episode_total": 65,
+   "air_time_utc": "2026-12-12T14:30:00Z",
+   "platform": [
+    "Official Site",
+    "Crackle",
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Official Site"
+   ],
+   "jp_tv_stations": "BS日テレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -7999,11 +7953,11 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -8196,8 +8150,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -9546,7 +9500,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -9557,7 +9510,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T17:15:49Z"
   },
@@ -13328,5 +13281,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T22:49:00Z"
+ "last_checked_utc": "2026-12-14T23:18:22Z"
 }
