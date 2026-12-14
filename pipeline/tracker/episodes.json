@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T00:18+03:00",
+ "generated_at_riyadh": "2026-12-15T00:48+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "livechart": {
    "ok": true,
@@ -29,19 +29,19 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 444
+   "observations": 440
   },
   "hikka": {
    "ok": true,
    "observations": 542
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 57
-  },
   "youtube": {
    "ok": true,
    "observations": 265
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 57
   },
   "tvmaze": {
    "ok": true,
@@ -66,52 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "日常",
-   "title_en": "Nichijou",
-   "anilist_id": null,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": "1-26",
-   "episode_total": null,
-   "air_time_utc": "2026-12-07T21:30:00Z",
-   "platform": [],
-   "jp_tv_stations": "日常青春アニメ",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 1,
-   "cross_check": {
-    "syoboi_tid": 2116,
-    "syoboi_counts": [
-     "1-26"
-    ]
-   },
-   "notes": "ماراثون إعادة من Syoboi فقط؛ لم يُتحقق من مصدر ثانٍ",
-   "is_rerun": true
-  },
-  {
-   "title": "無脳魔女 ブレインレス・ウィッチ",
-   "title_en": "",
-   "anilist_id": null,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": "1-15",
-   "episode_total": null,
-   "air_time_utc": "2026-12-07T21:30:00Z",
-   "platform": [],
-   "jp_tv_stations": "Abemaアニメ",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 1,
-   "cross_check": {
-    "syoboi_tid": 8087,
-    "syoboi_counts": [
-     "1-15"
-    ]
-   },
-   "notes": "ماراثون إعادة من Syoboi فقط؛ لم يُتحقق من مصدر ثانٍ",
-   "is_rerun": true
-  },
   {
    "title": "はなかっぱ",
    "title_en": "Hanakappa",
@@ -13397,5 +13351,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T21:18:25Z"
+ "last_checked_utc": "2026-12-14T21:48:52Z"
 }
