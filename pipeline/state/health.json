@@ -1,14 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 320,
+  "secs": 213,
   "episodes": 348,
   "held": 10,
   "watchlist": 300,
   "sources": {
    "anilist": {
     "ok": true,
-    "observations": 72
+    "observations": 73
    },
    "simkl": {
     "ok": true,
@@ -32,23 +32,23 @@
    },
    "hikka": {
     "ok": true,
-    "observations": 549
+    "observations": 548
    },
    "syoboi": {
     "ok": true,
-    "observations": 456
+    "observations": 465
+   },
+   "youtube": {
+    "ok": true,
+    "observations": 243
+   },
+   "bangumi": {
+    "ok": true,
+    "observations": 62
    },
    "tvmaze": {
     "ok": true,
     "observations": 690
-   },
-   "bangumi": {
-    "ok": true,
-    "observations": 61
-   },
-   "youtube": {
-    "ok": true,
-    "observations": 0
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,23 +63,23 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-14T07:52:17Z",
- "run_at_utc": "2026-12-14T07:58:44Z",
+ "tracker_run_utc": "2026-12-14T08:24:09Z",
+ "run_at_utc": "2026-12-14T08:28:51Z",
  "mode": "live",
- "run_secs": 387,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49238895702",
+ "run_secs": 282,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49243743144",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 320
+   "secs": 213
   },
   "match": {
    "rc": 0,
-   "secs": 57
+   "secs": 56
   },
   "links": {
    "rc": 0,
-   "secs": 0
+   "secs": 2
   },
   "enrich": {
    "rc": 0,
@@ -87,7 +87,7 @@
   },
   "publish": {
    "rc": 0,
-   "secs": 6
+   "secs": 8
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-14T07:58:44Z",
+  "run_utc": "2026-12-14T08:28:51Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,7 +130,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-14T07:58:44Z",
+  "checked_utc": "2026-12-14T08:28:51Z",
   "site_hash": "4dfeda6ef5971eee",
   "result": "unchanged",
   "last_push_utc": "2026-12-14T06:22:37Z"
