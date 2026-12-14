@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 289,
+  "secs": 240,
   "episodes": 348,
   "held": 10,
   "watchlist": 300,
@@ -36,11 +36,11 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 433
+    "observations": 434
    },
    "youtube": {
     "ok": true,
-    "observations": 236
+    "observations": 238
    },
    "bangumi": {
     "ok": true,
@@ -63,31 +63,27 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-14T03:24:40Z",
- "run_at_utc": "2026-12-14T03:32:03Z",
+ "tracker_run_utc": "2026-12-14T03:57:37Z",
+ "run_at_utc": "2026-12-14T04:02:47Z",
  "mode": "live",
- "run_secs": 443,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49205092975",
+ "run_secs": 310,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49208866675",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 289
-  },
-  "mirrors": {
-   "rc": 0,
-   "secs": 2
+   "secs": 240
   },
   "match": {
    "rc": 0,
-   "secs": 46
+   "secs": 61
   },
   "links": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "enrich": {
    "rc": 0,
-   "secs": 91
+   "secs": 1
   },
   "publish": {
    "rc": 0,
@@ -95,11 +91,11 @@
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "telegram": {
    "rc": 0,
-   "secs": 4
+   "secs": 0
   }
  },
  "ok": true,
@@ -109,7 +105,7 @@
    "anidb_eid": 98,
    "tvdb": 31,
    "tmdb": 26,
-   "episode_link": 36,
+   "episode_link": 35,
    "cover": 0
   },
   "due": {
@@ -119,8 +115,8 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-14T03:31:59Z",
-  "sent": 1,
+  "run_utc": "2026-12-14T04:02:47Z",
+  "sent": 0,
   "queue_left": 0,
   "ok": true,
   "error": null,
@@ -134,9 +130,10 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-14T03:31:59Z",
-  "site_hash": "af07174afa785cac",
-  "result": "unchanged",
+  "checked_utc": "2026-12-14T04:02:47Z",
+  "site_hash": "3482b6602a7686b0",
+  "result": "throttled",
+  "next_allowed_utc": "2026-12-14T05:59:01Z",
   "last_push_utc": "2026-12-14T02:59:01Z"
  }
 }
