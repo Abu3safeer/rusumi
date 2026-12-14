@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-14T14:41+03:00",
+ "generated_at_riyadh": "2026-12-14T15:11+03:00",
  "window_riyadh": "2026-12-07..2026-12-21",
  "sources": {
   "anilist": {
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 159
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 482
+  },
   "hikka": {
    "ok": true,
    "observations": 547
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 481
-  },
   "youtube": {
    "ok": true,
-   "observations": 243
+   "observations": 254
   },
   "bangumi": {
    "ok": true,
@@ -66,69 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Mahou no Princess Minky Momo",
-   "title_en": "Fairy Princess Minky Momo",
-   "title_ar": "مغامرات حنين",
-   "anilist_id": 518,
-   "anidb_id": null,
-   "mal_id": 518,
-   "episode": 10,
-   "episode_total": 63,
-   "air_time_utc": "2026-12-07T11:57:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Instagram",
-    "Twitter"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mahou Shoujo"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Dokonjou Gaeru",
-   "title_en": "The Gutsy Frog",
-   "title_ar": null,
-   "anilist_id": 5618,
-   "anidb_id": null,
-   "mal_id": 5618,
-   "episode": 3,
-   "episode_total": 103,
-   "air_time_utc": "2026-12-07T12:00:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "J:COM BS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Basilisk: Kouga Ninpouchou",
    "title_en": "Basilisk",
@@ -9970,13 +9907,30 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze",
+    "youtube"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi",
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": [
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 11: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 10 بينما القنوات (Abemaアニメ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 11",
+     "Bangumi يعرض الحلقة [10] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
   },
   {
    "title": "PSYЯEN",
@@ -13604,5 +13558,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T11:41:47Z"
+ "last_checked_utc": "2026-12-14T12:11:46Z"
 }
