@@ -1,11 +1,23 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 868,
+  "secs": 370,
   "episodes": 348,
   "held": 10,
   "watchlist": 300,
   "sources": {
+   "discovery_anilist": {
+    "ok": true,
+    "shows": 293
+   },
+   "discovery_jikan": {
+    "ok": false,
+    "error": "<urlopen error [Errno 101] Network is unreachable>"
+   },
+   "discovery_kitsu": {
+    "ok": true,
+    "confirmed": 61
+   },
    "anilist": {
     "ok": true,
     "observations": 72
@@ -36,19 +48,19 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 444
-   },
-   "tvmaze": {
-    "ok": true,
-    "observations": 690
+    "observations": 448
    },
    "youtube": {
     "ok": true,
-    "observations": 42
+    "observations": 238
    },
    "bangumi": {
     "ok": true,
     "observations": 61
+   },
+   "tvmaze": {
+    "ok": true,
+    "observations": 690
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,19 +75,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-14T06:07:00Z",
- "run_at_utc": "2026-12-14T06:22:40Z",
+ "tracker_run_utc": "2026-12-14T06:48:23Z",
+ "run_at_utc": "2026-12-14T06:55:34Z",
  "mode": "live",
- "run_secs": 940,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49224468682",
+ "run_secs": 432,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49229893912",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 868
+   "secs": 371
   },
   "match": {
    "rc": 0,
-   "secs": 60
+   "secs": 53
   },
   "links": {
    "rc": 0,
@@ -87,11 +99,11 @@
   },
   "publish": {
    "rc": 0,
-   "secs": 6
+   "secs": 4
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 3
+   "secs": 1
   },
   "telegram": {
    "rc": 0,
@@ -115,7 +127,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-14T06:22:40Z",
+  "run_utc": "2026-12-14T06:55:34Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,9 +142,9 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-14T06:22:37Z",
+  "checked_utc": "2026-12-14T06:55:34Z",
   "site_hash": "4dfeda6ef5971eee",
-  "result": "pushed",
+  "result": "unchanged",
   "last_push_utc": "2026-12-14T06:22:37Z"
  }
 }
