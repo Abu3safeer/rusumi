@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-14T18:12+03:00",
+ "generated_at_riyadh": "2026-12-14T18:41+03:00",
  "window_riyadh": "2026-12-07..2026-12-21",
  "sources": {
   "anilist": {
@@ -31,21 +31,21 @@
    "ok": true,
    "observations": 547
   },
-  "youtube": {
-   "ok": true,
-   "observations": 254
-  },
   "syoboi": {
    "ok": true,
    "observations": 488
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 56
+   "observations": 254
   },
   "tvmaze": {
    "ok": true,
    "observations": 690
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 57
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,75 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Nige Jouzu no Wakagimi 2nd Season",
-   "title_en": "The Elusive Samurai Season 2",
-   "title_ar": null,
-   "anilist_id": 182616,
-   "anidb_id": null,
-   "mal_id": 60059,
-   "episode": 22,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-07T15:30:00Z",
-   "platform": [
-    "Twitter",
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "iQ"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku",
-   "title_en": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
-   "title_ar": null,
-   "anilist_id": 208044,
-   "anidb_id": null,
-   "mal_id": 63508,
-   "episode": 10,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-07T15:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "BSフジ",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "One Punch Man 3",
    "title_en": "One-Punch Man Season 3",
@@ -6409,8 +6340,8 @@
    ],
    "cross_check": {
     "notes": [
-     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -8400,8 +8331,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -8594,8 +8525,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -9251,6 +9182,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
     "youtube"
@@ -9259,7 +9191,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T02:22:38Z"
   },
@@ -9828,6 +9760,44 @@
     "Action",
     "Adventure",
     "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "One Punch Man 3",
+   "title_en": "One-Punch Man Season 3",
+   "title_ar": "ون بنش مان 3",
+   "anilist_id": 153800,
+   "anidb_id": null,
+   "mal_id": 52807,
+   "episode": 34,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-14T16:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Instagram",
+    "Hulu",
+    "Netflix",
+    "Disney Plus"
+   ],
+   "jp_tv_stations": "テレビ東京",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sci-Fi",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -13539,5 +13509,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T15:12:11Z"
+ "last_checked_utc": "2026-12-14T15:41:09Z"
 }
