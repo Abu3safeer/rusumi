@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-14T17:10+03:00",
+ "generated_at_riyadh": "2026-12-14T17:41+03:00",
  "window_riyadh": "2026-12-07..2026-12-21",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 68
+   "observations": 66
   },
   "simkl": {
    "ok": true,
@@ -27,13 +27,13 @@
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 488
-  },
   "hikka": {
    "ok": true,
    "observations": 547
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 489
   },
   "youtube": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 59
+   "observations": 57
   },
   "tvmaze": {
    "ok": true,
@@ -8463,8 +8463,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
      "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
@@ -9751,6 +9751,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -9764,7 +9765,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T14:10:26Z"
   },
@@ -9827,6 +9828,75 @@
     "Slice of Life"
    ],
    "is_ecchi": true,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Nige Jouzu no Wakagimi 2nd Season",
+   "title_en": "The Elusive Samurai Season 2",
+   "title_ar": null,
+   "anilist_id": 182616,
+   "anidb_id": null,
+   "mal_id": 60059,
+   "episode": 23,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-14T15:30:00Z",
+   "platform": [
+    "Twitter",
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "iQ"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku",
+   "title_en": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
+   "title_ar": null,
+   "anilist_id": 208044,
+   "anidb_id": null,
+   "mal_id": 63508,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-14T15:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "BSフジ",
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -13536,5 +13606,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T14:10:26Z"
+ "last_checked_utc": "2026-12-14T14:41:43Z"
 }
