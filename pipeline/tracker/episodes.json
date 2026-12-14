@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T01:18+03:00",
+ "generated_at_riyadh": "2026-12-15T01:49+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 65
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50
-  },
   "simkl": {
    "ok": true,
    "observations": 668
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50
   },
   "livechart": {
    "ok": true,
@@ -25,19 +25,19 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 160
+   "observations": 159
   },
   "hikka": {
    "ok": true,
    "observations": 542
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 434
+  },
   "youtube": {
    "ok": true,
    "observations": 265
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 436
   },
   "bangumi": {
    "ok": true,
@@ -66,29 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "はなかっぱ",
-   "title_en": "Hanakappa",
-   "anilist_id": null,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": "غير معروف",
-   "episode_total": null,
-   "air_time_utc": "2026-12-07T22:20:00Z",
-   "platform": [],
-   "jp_tv_stations": "NHK Eテレ",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 1,
-   "cross_check": {
-    "syoboi_tid": 1903,
-    "syoboi_counts": [
-     "غير معروف"
-    ]
-   },
-   "notes": "ماراثون إعادة من Syoboi فقط؛ لم يُتحقق من مصدر ثانٍ",
-   "is_rerun": true
-  },
   {
    "title": "真夜中ハートチューン",
    "title_en": "",
@@ -6039,8 +6016,8 @@
    ],
    "cross_check": {
     "notes": [
-     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -8025,8 +8002,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -8219,8 +8196,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -13351,5 +13328,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T22:18:00Z"
+ "last_checked_utc": "2026-12-14T22:49:00Z"
 }
