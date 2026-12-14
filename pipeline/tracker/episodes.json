@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-14T14:10+03:00",
+ "generated_at_riyadh": "2026-12-14T14:41+03:00",
  "window_riyadh": "2026-12-07..2026-12-21",
  "sources": {
   "anilist": {
@@ -9,7 +9,7 @@
   },
   "simkl": {
    "ok": true,
-   "observations": 667
+   "observations": 668
   },
   "crunchyroll": {
    "ok": true,
@@ -27,13 +27,13 @@
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 480
-  },
   "hikka": {
    "ok": true,
    "observations": 547
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 481
   },
   "youtube": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 59
+   "observations": 60
   },
   "tvmaze": {
    "ok": true,
@@ -8749,8 +8749,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
      "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
@@ -9828,6 +9828,42 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Basilisk: Kouga Ninpouchou",
+   "title_en": "Basilisk",
+   "title_ar": "باسيليسك",
+   "anilist_id": 67,
+   "anidb_id": null,
+   "mal_id": 67,
+   "episode": 10,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-14T12:25:00Z",
+   "platform": [
+    "Hulu",
+    "Crunchyroll",
+    "Twitter",
+    "Official Site"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
    "title_en": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
    "title_ar": "مرحبًا، أنا ساحرة… وحبيبي يطلب مني جرعة حب!",
@@ -9852,13 +9888,55 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 14,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-14T12:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Tensei Goblin Dakedo Shitsumon Aru?",
@@ -13526,5 +13604,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T11:10:20Z"
+ "last_checked_utc": "2026-12-14T11:41:47Z"
 }
