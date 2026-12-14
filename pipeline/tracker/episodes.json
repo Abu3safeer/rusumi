@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-14T04:51+03:00",
+ "generated_at_riyadh": "2026-12-14T05:22+03:00",
  "window_riyadh": "2026-12-07..2026-12-21",
  "sources": {
   "anilist": {
@@ -31,17 +31,17 @@
    "ok": true,
    "observations": 549
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 433
-  },
   "youtube": {
    "ok": true,
-   "observations": 220
+   "observations": 235
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 434
   },
   "bangumi": {
    "ok": true,
-   "observations": 62
+   "observations": 63
   },
   "tvmaze": {
    "ok": true,
@@ -66,133 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Ni Tian Zhizun",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 136862,
-   "anidb_id": null,
-   "mal_id": 49448,
-   "episode": 573,
-   "episode_total": 580,
-   "air_time_utc": "2026-12-07T02:00:00Z",
-   "platform": [
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200azkttu2/k41031xyztx.html",
-     "episode": 573
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 573,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200azkttu2/k41031xyztx.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 573",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
-   "title": "Yi Zhan Cangqiong",
-   "title_en": "GuAn",
-   "title_ar": "ضربة تشقّ السماء",
-   "anilist_id": 206273,
-   "anidb_id": null,
-   "mal_id": 62789,
-   "episode": 21,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-07T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjU0MDk4OTE1Mg==.html",
-     "episode": 21
-    }
-   },
-   "sources_agreed": [
-    "platform:Youku",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 21,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjU0MDk4OTE1Mg==.html",
-   "notes": "auto: official platform list (Youku) latest = 21",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
-   "title": "Yuusanchi! from Yuuhachi",
-   "title_en": "YU-SANCHi! from YU-HACHi",
-   "title_ar": "يوسانتشي! من يوهاتشي",
-   "anilist_id": 214593,
-   "anidb_id": 20463,
-   "mal_id": 64717,
-   "episode": 19,
-   "episode_total": null,
-   "air_time_utc": "2026-12-07T02:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 5 sources agree (anilist, bangumi, livechart, simkl, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
   {
    "title": "Maomao no Hitorigoto 3rd Season",
    "title_en": null,
@@ -5364,8 +5237,7 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
-    "tvmaze"
+    "syoboi"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -5375,7 +5247,7 @@
      "syoboi: ترقيم تراكمي: 59 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T14:05:15Z"
   },
@@ -6989,8 +6861,8 @@
    ],
    "cross_check": {
     "notes": [
-     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -8986,8 +8858,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -9180,8 +9052,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -9765,6 +9637,50 @@
    "released_at_utc": "2026-12-13T09:56:19Z"
   },
   {
+   "title": "Yi Zhan Cangqiong",
+   "title_en": "GuAn",
+   "title_ar": "ضربة تشقّ السماء",
+   "anilist_id": 206273,
+   "anidb_id": null,
+   "mal_id": 62789,
+   "episode": 22,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-14T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Youku",
+     "url": "https://v.youku.com/v_show/id_XNjU5MDQ5ODI0OA==.html",
+     "episode": 22
+    }
+   },
+   "sources_agreed": [
+    "platform:Youku",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 22,
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjU5MDQ5ODI0OA==.html",
+   "notes": "auto: official platform list (Youku) latest = 22",
+   "released_at_utc": "2026-12-14T02:22:38Z"
+  },
+  {
    "title": "Yuusanchi! from Yuuhachi",
    "title_en": "YU-SANCHi! from YU-HACHi",
    "title_ar": "يوسانتشي! من يوهاتشي",
@@ -9802,7 +9718,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, shikimori, simkl)"
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, shikimori, simkl)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-14T02:22:38Z"
   },
   {
    "title": "Maomao no Hitorigoto 3rd Season",
@@ -9827,13 +9745,21 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "hikka",
+    "livechart"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "livechart: ترقيم تراكمي: 59 = الحلقة 11 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 4 sources agree (anilist, bangumi, hikka, livechart)"
   },
   {
    "title": "Hotaru no Yomeiri: Choitashi",
@@ -13433,7 +13359,75 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xian Ni",
+   "title_en": "Renegade Immortal",
+   "title_ar": "الخالد المتمرّد",
+   "anilist_id": 137653,
+   "anidb_id": null,
+   "mal_id": 55809,
+   "episode": 172,
+   "episode_total": 180,
+   "air_time_utc": "2026-12-21T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuusanchi! from Yuuhachi",
+   "title_en": "YU-SANCHi! from YU-HACHi",
+   "title_ar": "يوسانتشي! من يوهاتشي",
+   "anilist_id": 214593,
+   "anidb_id": null,
+   "mal_id": 64717,
+   "episode": 23,
+   "episode_total": null,
+   "air_time_utc": "2026-12-21T02:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T01:51:13Z"
+ "last_checked_utc": "2026-12-14T02:22:38Z"
 }
