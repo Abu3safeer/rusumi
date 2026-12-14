@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-14T08:35+03:00",
+ "generated_at_riyadh": "2026-12-14T09:07+03:00",
  "window_riyadh": "2026-12-07..2026-12-21",
  "sources": {
   "anilist": {
@@ -33,11 +33,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 440
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 61
+   "observations": 444
   },
   "tvmaze": {
    "ok": true,
@@ -45,7 +41,11 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 23
+   "observations": 42
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 61
   },
   "donghua_platforms": {
    "ok": true,
@@ -5685,14 +5685,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl",
-    "youtube"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T23:21:22Z"
   },
@@ -6812,7 +6811,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [
     "bangumi"
@@ -6820,10 +6820,11 @@
    "cross_check": {
     "notes": [
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T13:51:07Z"
   },
@@ -8137,15 +8138,17 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi"
+    "bangumi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 26 = الترقيم التراكمي 52"
+     "Bangumi: الموسم الحلقة 26 = الترقيم التراكمي 52",
+     "youtube: ترقيم تراكمي: 52 = الحلقة 26 داخل الموسم"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, youtube)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -13412,5 +13415,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T05:35:15Z"
+ "last_checked_utc": "2026-12-14T06:07:00Z"
 }
