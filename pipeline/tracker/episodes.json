@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-14T12:32+03:00",
+ "generated_at_riyadh": "2026-12-14T13:04+03:00",
  "window_riyadh": "2026-12-07..2026-12-21",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 73
+   "observations": 69
   },
   "simkl": {
    "ok": true,
@@ -17,7 +17,7 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 120
+   "observations": 121
   },
   "animeschedule": {
    "ok": true,
@@ -27,6 +27,10 @@
    "ok": true,
    "observations": 159
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 475
+  },
   "hikka": {
    "ok": true,
    "observations": 547
@@ -35,27 +39,23 @@
    "ok": true,
    "observations": 243
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 471
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 62
-  },
   "tvmaze": {
    "ok": true,
    "observations": 690
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 59
+  },
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 12,
+   "new_records": 13,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 202,
+   "shows": 203,
    "with_ar": 150
   }
  },
@@ -6783,8 +6783,8 @@
    ],
    "cross_check": {
     "notes": [
-     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -8780,8 +8780,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -8974,8 +8974,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -9631,6 +9631,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "livechart",
     "simkl",
     "youtube"
    ],
@@ -9638,7 +9639,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T02:22:38Z"
   },
@@ -9719,6 +9720,49 @@
    "notes": "auto: 2 sources agree (anilist, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T09:32:42Z"
+  },
+  {
+   "title": "Tunshi Xingkong 4",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 166219,
+   "anidb_id": null,
+   "mal_id": 56524,
+   "episode": 254,
+   "episode_total": 175,
+   "air_time_utc": "2026-12-14T10:04:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/324olz7ilvo2j5f/o4103dq86kl.html",
+     "episode": 254
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 254,
+   "platform_episode_url": "https://v.qq.com/x/cover/324olz7ilvo2j5f/o4103dq86kl.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 254",
+   "released_at_utc": "2026-12-14T10:04:05Z"
   },
   {
    "title": "UFO Robo Grendizer",
@@ -13447,5 +13491,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T09:32:42Z"
+ "last_checked_utc": "2026-12-14T10:04:05Z"
 }
