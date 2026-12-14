@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-14T11:24+03:00",
+ "generated_at_riyadh": "2026-12-14T11:54+03:00",
  "window_riyadh": "2026-12-07..2026-12-21",
  "sources": {
   "anilist": {
@@ -31,21 +31,21 @@
    "ok": true,
    "observations": 548
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 465
-  },
   "youtube": {
    "ok": true,
    "observations": 243
   },
-  "bangumi": {
+  "syoboi": {
    "ok": true,
-   "observations": 62
+   "observations": 471
   },
   "tvmaze": {
    "ok": true,
    "observations": 690
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 61
   },
   "donghua_platforms": {
    "ok": true,
@@ -4687,7 +4687,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "simkl",
     "syoboi"
@@ -4696,7 +4695,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-11T09:44:11Z"
   },
@@ -6821,8 +6820,8 @@
    ],
    "cross_check": {
     "notes": [
-     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -8815,11 +8814,11 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -9012,8 +9011,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -13424,5 +13423,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T08:24:09Z"
+ "last_checked_utc": "2026-12-14T08:54:15Z"
 }
