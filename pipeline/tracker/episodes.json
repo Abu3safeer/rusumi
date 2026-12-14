@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-14T13:04+03:00",
+ "generated_at_riyadh": "2026-12-14T13:40+03:00",
  "window_riyadh": "2026-12-07..2026-12-21",
  "sources": {
   "anilist": {
@@ -27,10 +27,6 @@
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 475
-  },
   "hikka": {
    "ok": true,
    "observations": 547
@@ -39,13 +35,17 @@
    "ok": true,
    "observations": 243
   },
-  "tvmaze": {
+  "syoboi": {
    "ok": true,
-   "observations": 690
+   "observations": 480
   },
   "bangumi": {
    "ok": true,
    "observations": 59
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 690
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,34 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "UFO Robo Grendizer",
-   "title_en": "UFO Robo Grendizer",
-   "title_ar": "مغامرات الفضاء - جريندايزر",
-   "anilist_id": 1985,
-   "anidb_id": null,
-   "mal_id": 1985,
-   "episode": 49,
-   "episode_total": 74,
-   "air_time_utc": "2026-12-07T10:30:00Z",
-   "platform": [],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mecha"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Mahou no Princess Minky Momo",
    "title_en": "Fairy Princess Minky Momo",
@@ -6783,8 +6755,8 @@
    ],
    "cross_check": {
     "notes": [
-     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -8777,11 +8749,11 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -8974,8 +8946,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -13491,5 +13463,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-14T10:04:05Z"
+ "last_checked_utc": "2026-12-14T10:40:30Z"
 }
