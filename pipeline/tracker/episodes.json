@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T07:27+03:00",
+ "generated_at_riyadh": "2026-12-15T07:59+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
@@ -27,17 +27,13 @@
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 417
-  },
   "hikka": {
    "ok": true,
    "observations": 541
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 195
+   "observations": 419
   },
   "bangumi": {
    "ok": true,
@@ -46,6 +42,10 @@
   "tvmaze": {
    "ok": true,
    "observations": 900
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 0
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,39 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "ホテル・インヒューマンズ 第2期",
-   "title_en": "HOTEL INHUMANS Season 2",
-   "title_ar": "فندق اللاإنسانيين",
-   "anilist_id": 199426,
-   "anidb_id": 19621,
-   "mal_id": 62590,
-   "episode": "1-10",
-   "episode_total": 13,
-   "air_time_utc": "2026-12-08T04:30:00Z",
-   "platform": [
-    "ABEMA"
-   ],
-   "jp_tv_stations": "Abemaアニメ3",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 1,
-   "cross_check": {
-    "syoboi_tid": 8016,
-    "syoboi_pid": 727138,
-    "syoboi_subtitle": "#14～#23",
-    "syoboi_counts": [
-     "14-23"
-    ],
-    "syoboi_flag": 9,
-    "syoboi_block": "13:30-18:30 JST",
-    "crosscheck_py_reported_ep": 14,
-    "season2_episode_range": "1-10",
-    "numbering_note": "Syoboi numbers Hotel Inhumans cumulatively across both seasons (season 1 = Syoboi 1-13; season 2 starts at Syoboi #14). Syoboi *23* = バースデー・ソング1 = Crunchyroll Arabic RSS 'HOTEL INHUMANS Season 2 - Episode 10' (أغنية عيد الميلاد 1), so Syoboi #14-#23 = season 2 episodes 1-10. crosscheck.py misparsed the range #14～#23 as episode 14."
-   },
-   "notes": "ماراثون إعادة لحلقات الموسم الثاني 1–10 على ABEMA (قناة Abemaアニメ3)، من Syoboi فقط (العلم 9 = إعادة، والعنوان الفرعي نطاق #14～#23). البداية 13:30 JST = 04:30 UTC = 07:30 الرياض، والنهاية 18:30 JST. ترقيم Syoboi تراكمي عبر الموسمين: ‎#14‎ في Syoboi = الحلقة 1 من الموسم الثاني، و‎#23‎ = الحلقة 10 (تطابق عنوان バースデー・ソング1 مع حلقة 10 من الموسم الثاني في موجز Crunchyroll العربي)، فالنطاق داخل الموسم الثاني هو 1–10. الموسم الثاني مستمر: الحلقة 11 منه مجدولة 13 ديسمبر (Syoboi 24). crosscheck.py قرأ النطاق على أنه الحلقة 14. العنوان العربي غير معروف.",
-   "is_rerun": true
-  },
   {
    "title": "名探偵コナン",
    "title_en": "Detective Conan",
@@ -5358,8 +5325,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [
     "bangumi",
@@ -5367,11 +5333,11 @@
    ],
    "cross_check": {
     "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12",
      "Bangumi يعرض الحلقة [11] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T13:22:11Z"
   },
@@ -5444,8 +5410,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [
     "bangumi"
@@ -5453,11 +5418,10 @@
    "cross_check": {
     "notes": [
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
-     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T13:51:07Z"
   },
@@ -5968,14 +5932,13 @@
     "bangumi",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T16:52:37Z"
   },
@@ -6800,17 +6763,15 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
-    "youtube"
+    "bangumi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 26 = الترقيم التراكمي 52",
-     "youtube: ترقيم تراكمي: 52 = الحلقة 26 داخل الموسم"
+     "Bangumi: الموسم الحلقة 26 = الترقيم التراكمي 52"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, youtube)",
+   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -7196,14 +7157,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T13:25:49Z"
   },
@@ -7458,8 +7418,7 @@
     "crunchyroll",
     "livechart",
     "simkl",
-    "syoboi",
-    "youtube"
+    "syoboi"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -7468,11 +7427,10 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T15:02:58Z"
   },
@@ -7655,18 +7613,16 @@
     "crunchyroll",
     "livechart",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T15:02:58Z"
   },
@@ -8321,14 +8277,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl",
-    "youtube"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T02:22:38Z"
   },
@@ -8396,18 +8351,17 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "livechart",
-    "youtube"
+    "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, livechart, youtube)",
+   "notes": "auto: 2 sources agree (anilist, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T09:32:42Z"
   },
@@ -8700,8 +8654,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [
     "bangumi",
@@ -8710,11 +8663,11 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 11: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 10 بينما القنوات (Abemaアニメ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze, youtube) تعرض الحلقة 11",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 11: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 10 بينما القنوات (Abemaアニメ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 11",
      "Bangumi يعرض الحلقة [10] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T13:11:11Z"
   },
@@ -9015,14 +8968,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T17:15:49Z"
   },
@@ -12976,5 +12928,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T04:27:28Z"
+ "last_checked_utc": "2026-12-15T04:59:33Z"
 }
