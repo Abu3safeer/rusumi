@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T04:21+03:00",
+ "generated_at_riyadh": "2026-12-15T04:51+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "livechart": {
    "ok": true,
@@ -27,13 +27,13 @@
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 418
-  },
   "hikka": {
    "ok": true,
    "observations": 541
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 418
   },
   "youtube": {
    "ok": true,
@@ -66,33 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "転生ゴブリンだけど質問ある？",
-   "title_en": "So What's Wrong with Getting Reborn as a Goblin?",
-   "title_ar": null,
-   "anilist_id": null,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": "1-10",
-   "episode_total": null,
-   "air_time_utc": "2026-12-08T01:30:00Z",
-   "platform": [
-    "ABEMA"
-   ],
-   "jp_tv_stations": "Abemaアニメ",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 1,
-   "cross_check": {
-    "syoboi_tid": 8015,
-    "syoboi_counts": [
-     "1-10"
-    ],
-    "note": "direct Syoboi SubTitle #1～#10, flag 9 marathon/repeat block 10:30-15:30 JST; ProgComment says リピート放送"
-   },
-   "notes": "ماراثون إعادة للحلقات 1–10 على Abemaアニメ (10:30 JST = 04:30 الرياض)، من Syoboi فقط؛ تعليق Syoboi يذكر أنه بث مكرر",
-   "is_rerun": true
-  },
   {
    "title": "Xian Ni",
    "title_en": "Renegade Immortal",
@@ -6946,8 +6919,8 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 0,
+   "confidence": "low",
    "sources_agreed": [
     "anilist",
     "platform:Tencent Video"
@@ -6956,17 +6929,10 @@
     "animeschedule"
    ],
    "cross_check": {
-    "notes": [],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/i41034oq13h.html",
-     "episode": 717
-    }
+    "notes": []
    },
-   "notes": "auto: official platform list (Tencent Video) latest = 717 (offset 282)",
+   "notes": "auto: 2 sources agree (anilist, platform:Tencent Video)",
    "release_status": "released",
-   "platform_episode": 717,
-   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/i41034oq13h.html",
    "released_at_utc": "2026-12-13T02:31:59Z"
   },
   {
@@ -9385,6 +9351,139 @@
    ],
    "cross_check": {},
    "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Wushen Zhuzai",
+   "title_en": "The God of War Dominates",
+   "title_ar": "إله الحرب المسيطر",
+   "anilist_id": 117168,
+   "anidb_id": null,
+   "mal_id": 41409,
+   "episode": 718,
+   "episode_total": 272,
+   "air_time_utc": "2026-12-15T01:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m4103emw2xx.html",
+     "episode": 718
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 718,
+   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m4103emw2xx.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 718",
+   "released_at_utc": "2026-12-15T01:51:51Z"
+  },
+  {
+   "title": "Lian Qi Shiwan Nian",
+   "title_en": null,
+   "title_ar": "مئة ألف عام من تكرير التشي",
+   "anilist_id": 165524,
+   "anidb_id": null,
+   "mal_id": 54437,
+   "episode": 403,
+   "episode_total": 420,
+   "air_time_utc": "2026-12-15T01:00:00Z",
+   "platform": [
+    "WeTV",
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002006n62s11/w4103rccumq.html",
+     "episode": 403
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 403,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006n62s11/w4103rccumq.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 403",
+   "released_at_utc": "2026-12-15T01:51:51Z"
+  },
+  {
+   "title": "Wan Jie Du Zun 3",
+   "title_en": null,
+   "title_ar": "سيّد العوالم العشرة آلاف - الموسم الثالث",
+   "anilist_id": 185720,
+   "anidb_id": null,
+   "mal_id": 60418,
+   "episode": 235,
+   "episode_total": 280,
+   "air_time_utc": "2026-12-15T02:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/i4103tjpmp1.html",
+     "episode": 509
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 509,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/i4103tjpmp1.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 509 (offset 274)",
+   "released_at_utc": "2026-12-15T01:51:51Z"
   },
   {
    "title": "Kyouran Reijou Nia Liston",
@@ -12046,13 +12145,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "platform:Tencent Video"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m4103emw2xx.html",
+     "episode": 718
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 718 (offset 282)",
+   "release_status": "released",
+   "platform_episode": 718,
+   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m4103emw2xx.html",
+   "released_at_utc": "2026-12-15T01:51:51Z"
   },
   {
    "title": "Wu Dong Qiankun 7",
@@ -13085,5 +13195,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T01:21:20Z"
+ "last_checked_utc": "2026-12-15T01:51:51Z"
 }
