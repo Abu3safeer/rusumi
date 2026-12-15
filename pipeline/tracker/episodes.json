@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T13:33+03:00",
+ "generated_at_riyadh": "2026-12-15T14:05+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
@@ -25,7 +25,7 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 159
+   "observations": 160
   },
   "hikka": {
    "ok": true,
@@ -48,10 +48,10 @@
    "observations": 900
   },
   "donghua_platforms": {
-   "ok": false,
+   "ok": true,
    "shows": 24,
    "new_records": 14,
-   "errors": 1
+   "errors": 0
   },
   "arabic_titles": {
    "ok": true,
@@ -6305,7 +6305,7 @@
    "anidb_id": null,
    "mal_id": null,
    "episode": 435,
-   "episode_total": 448,
+   "episode_total": 506,
    "air_time_utc": "2026-12-13T02:00:00Z",
    "platform": [
     "Weibo",
@@ -7126,8 +7126,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
      "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
@@ -9008,6 +9008,37 @@
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200n53vkqc/i4103wmvqx6.html",
    "notes": "auto: official platform list (Tencent Video) latest = 194",
    "released_at_utc": "2026-12-15T10:03:19Z"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 15,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-15T12:00:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Kyouran Reijou Nia Liston",
@@ -11667,7 +11698,7 @@
    "anidb_id": null,
    "mal_id": null,
    "episode": 436,
-   "episode_total": 448,
+   "episode_total": 506,
    "air_time_utc": "2026-12-20T02:00:00Z",
    "platform": [
     "Weibo",
@@ -12734,5 +12765,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T10:33:12Z"
+ "last_checked_utc": "2026-12-15T11:05:04Z"
 }
