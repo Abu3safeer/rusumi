@@ -1,14 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 234,
+  "secs": 269,
   "episodes": 330,
   "held": 10,
   "watchlist": 300,
   "sources": {
    "anilist": {
     "ok": true,
-    "observations": 58
+    "observations": 56
    },
    "simkl": {
     "ok": true,
@@ -30,25 +30,25 @@
     "ok": true,
     "observations": 159
    },
-   "syoboi": {
-    "ok": true,
-    "observations": 426
-   },
    "hikka": {
     "ok": true,
     "observations": 541
    },
+   "syoboi": {
+    "ok": true,
+    "observations": 429
+   },
    "bangumi": {
     "ok": true,
-    "observations": 50
-   },
-   "youtube": {
-    "ok": true,
-    "observations": 127
+    "observations": 49
    },
    "tvmaze": {
     "ok": true,
     "observations": 900
+   },
+   "youtube": {
+    "ok": true,
+    "observations": 11
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-15T07:02:22Z",
- "run_at_utc": "2026-12-15T07:07:27Z",
+ "tracker_run_utc": "2026-12-15T07:32:57Z",
+ "run_at_utc": "2026-12-15T07:38:39Z",
  "mode": "live",
- "run_secs": 306,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49484363911",
+ "run_secs": 342,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49488924102",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 235
+   "secs": 269
   },
   "match": {
    "rc": 0,
-   "secs": 59
+   "secs": 62
   },
   "links": {
    "rc": 0,
@@ -83,15 +83,15 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 2
+   "secs": 0
   },
   "publish": {
    "rc": 0,
-   "secs": 5
+   "secs": 9
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 3
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
@@ -110,12 +110,12 @@
   },
   "due": {
    "match": 1,
-   "links": 1,
+   "links": 0,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-15T07:07:27Z",
+  "run_utc": "2026-12-15T07:38:39Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,9 +130,9 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-15T07:07:24Z",
+  "checked_utc": "2026-12-15T07:38:39Z",
   "site_hash": "ec55369b6cd0ce78",
-  "result": "pushed",
+  "result": "unchanged",
   "last_push_utc": "2026-12-15T07:07:24Z"
  }
 }
