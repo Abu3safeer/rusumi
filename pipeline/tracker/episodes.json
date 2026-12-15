@@ -1,8 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T01:26+03:00",
+ "generated_at_riyadh": "2026-12-16T01:55+03:00",
  "window_riyadh": "2026-12-09..2026-12-23",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 292
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 61
+  },
   "anilist": {
    "ok": true,
    "observations": 48
@@ -23,21 +35,21 @@
    "ok": true,
    "observations": 492
   },
+  "hikka": {
+   "ok": true,
+   "observations": 532
+  },
   "shikimori": {
    "ok": true,
    "observations": 159
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 397
+  },
   "youtube": {
    "ok": true,
    "observations": 200
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 534
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 402
   },
   "bangumi": {
    "ok": true,
@@ -6428,8 +6440,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -6614,8 +6626,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
@@ -7806,7 +7818,7 @@
     "Crunchyroll",
     "iQ"
    ],
-   "jp_tv_stations": "TOKYO MX",
+   "jp_tv_stations": "BS11イレブン",
    "type": "TV",
    "country": "JP",
    "genres": [
@@ -8915,7 +8927,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8925,7 +8936,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-15T16:59:15Z"
   },
@@ -8962,7 +8973,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8976,7 +8986,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: BSフジ؛ الحلقة 10: フジテレビ). التفسير المرجّح: القنوات (BSフジ) تبث الحلقة 9 بينما القنوات (フジテレビ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 10"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-15T16:59:15Z"
   },
@@ -12747,5 +12757,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T22:26:07Z"
+ "last_checked_utc": "2026-12-15T22:55:33Z"
 }
