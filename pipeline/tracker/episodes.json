@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T17:03+03:00",
+ "generated_at_riyadh": "2026-12-15T17:34+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 55
+   "observations": 53
   },
   "simkl": {
    "ok": true,
@@ -31,17 +31,17 @@
    "ok": true,
    "observations": 540
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 468
-  },
   "youtube": {
    "ok": true,
    "observations": 211
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 467
+  },
   "bangumi": {
    "ok": true,
-   "observations": 50
+   "observations": 48
   },
   "tvmaze": {
    "ok": true,
@@ -66,55 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Gensou Suikoden",
-   "title_en": "Suikoden",
-   "title_ar": "سويكودن",
-   "anilist_id": 187316,
-   "anidb_id": 19194,
-   "mal_id": 61140,
-   "episode": 10,
-   "episode_total": 23,
-   "air_time_utc": "2026-12-08T14:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Official Site",
-    "YouTube",
-    "YouTube",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "Abemaアニメ / HTB北海道テレビ / TOKYO MX / メ～テレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T14:46:01Z"
-  },
   {
    "title": "Future Card Buddyfight",
    "title_en": "Future Card Buddyfight",
@@ -6840,11 +6791,11 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -7037,8 +6988,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -8952,6 +8903,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -8964,7 +8916,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 11 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-15T14:03:20Z"
   },
@@ -9050,6 +9002,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -9061,7 +9014,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-15T14:03:20Z"
   },
@@ -9111,7 +9064,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-15T14:34:30Z"
   },
   {
    "title": "Love Hina",
@@ -12913,7 +12868,44 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Gensou Suikoden",
+   "title_en": "Suikoden",
+   "title_ar": "سويكودن",
+   "anilist_id": 187316,
+   "anidb_id": null,
+   "mal_id": 61140,
+   "episode": 12,
+   "episode_total": 23,
+   "air_time_utc": "2026-12-22T14:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Official Site",
+    "YouTube",
+    "YouTube",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T14:03:20Z"
+ "last_checked_utc": "2026-12-15T14:34:30Z"
 }
