@@ -1,8 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T05:22+03:00",
+ "generated_at_riyadh": "2026-12-15T05:53+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 293
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 61
+  },
   "anilist": {
    "ok": true,
    "observations": 59
@@ -13,7 +25,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
+   "observations": 51
   },
   "livechart": {
    "ok": true,
@@ -27,13 +39,13 @@
    "ok": true,
    "observations": 159
   },
-  "youtube": {
-   "ok": true,
-   "observations": 207
-  },
   "hikka": {
    "ok": true,
    "observations": 541
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 207
   },
   "syoboi": {
    "ok": true,
@@ -13015,5 +13027,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T02:22:45Z"
+ "last_checked_utc": "2026-12-15T02:53:32Z"
 }
