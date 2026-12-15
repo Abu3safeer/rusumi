@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T09:00+03:00",
+ "generated_at_riyadh": "2026-12-15T09:31+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
@@ -33,7 +33,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 424
+   "observations": 425
   },
   "bangumi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 29
+   "observations": 27
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,52 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "転生した大聖女は、聖女であることをひた隠す",
-   "title_en": "A Tale of the Secret Saint",
-   "title_ar": "حكاية القدّيسة المتخفّية",
-   "anilist_id": 187402,
-   "anidb_id": 19201,
-   "mal_id": 61153,
-   "episode": "1-11",
-   "episode_total": null,
-   "air_time_utc": "2026-12-08T06:30:00Z",
-   "platform": [
-    "ABEMA"
-   ],
-   "jp_tv_stations": "Abemaアニメ",
-   "type": "ONA",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 1,
-   "cross_check": {
-    "syoboi_tid": 8014,
-    "syoboi_pid": 727131,
-    "syoboi_subtitle": "#1～#11",
-    "syoboi_counts": [
-     "1-11"
-    ],
-    "syoboi_flag": 9,
-    "syoboi_flag_meaning": "9 = 0x8 再 (rerun) + 0x1 注 (note); RSS title prefixed 【注】",
-    "syoboi_block": "15:30-21:00 JST",
-    "syoboi_episode_titles": {
-     "1": "大聖女の目覚め",
-     "2": "フィーアと騎士団",
-     "3": "聖女の形",
-     "4": "第四魔物騎士団",
-     "5": "災害級のモンスター",
-     "6": "黒き王の捕獲作戦",
-     "7": "ザビリア",
-     "8": "私の可愛いお友達",
-     "9": "フィーア、サザランドへ",
-     "10": "サザランドの嘆き",
-     "11": "カノープス"
-    },
-    "crosscheck_py_reported_ep": 1,
-    "note": "crosscheck.py misparsed the Syoboi range #1～#11 as episode 1; direct Syoboi SubTitle and RSS list #1～#11. Syoboi shows Abemaアニメ already aired episode 11 on 2026-12-05 22:30 JST, and the next new episode 12 is on 2026-12-12, so this block is a rerun marathon."
-   },
-   "notes": "ماراثون إعادة لحلقات 1–11 من «転生した大聖女は、聖女であることをひた隠す» (A Tale of the Secret Saint) على ABEMA (قناة Abemaアニメ)، من Syoboi فقط (العلم 9 = إعادة 0x8 + ملاحظة 0x1، والعنوان الفرعي نطاق #1～#11). البداية 15:30 JST = 06:30 UTC = 09:30 الرياض، والنهاية 21:00 JST = 12:00 UTC. الحلقة 11 سبق عرضها على Abemaアニメ يوم 5 ديسمبر 22:30 JST، والحلقة الجديدة التالية 12 يوم 12 ديسمبر، فهي إعادة. crosscheck.py قرأ النطاق على أنه الحلقة 1. العنوان العربي غير معروف.",
-   "is_rerun": true
-  },
   {
    "title": "憂国のモリアーティ",
    "title_en": "Moriarty the Patriot",
@@ -6726,17 +6680,15 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
-    "youtube"
+    "bangumi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 26 = الترقيم التراكمي 52",
-     "youtube: ترقيم تراكمي: 52 = الحلقة 26 داخل الموسم"
+     "Bangumi: الموسم الحلقة 26 = الترقيم التراكمي 52"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, youtube)",
+   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -8316,17 +8268,18 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "livechart"
+    "livechart",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, livechart)",
+   "notes": "auto: 3 sources agree (anilist, livechart, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T09:32:42Z"
   },
@@ -8619,7 +8572,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [
     "bangumi",
@@ -8628,11 +8582,11 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 11: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 10 بينما القنوات (Abemaアニメ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 11",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 11: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 10 بينما القنوات (Abemaアニメ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze, youtube) تعرض الحلقة 11",
      "Bangumi يعرض الحلقة [10] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T13:11:11Z"
   },
@@ -8933,13 +8887,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T17:15:49Z"
   },
@@ -12893,5 +12848,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T06:00:04Z"
+ "last_checked_utc": "2026-12-15T06:31:02Z"
 }
