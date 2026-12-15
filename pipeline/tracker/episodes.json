@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T00:56+03:00",
+ "generated_at_riyadh": "2026-12-16T01:26+03:00",
  "window_riyadh": "2026-12-09..2026-12-23",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 50
+   "observations": 48
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 159
   },
-  "hikka": {
-   "ok": true,
-   "observations": 534
-  },
   "youtube": {
    "ok": true,
    "observations": 200
   },
+  "hikka": {
+   "ok": true,
+   "observations": 534
+  },
   "syoboi": {
    "ok": true,
-   "observations": 405
+   "observations": 402
   },
   "bangumi": {
    "ok": true,
-   "observations": 43
+   "observations": 40
   },
   "tvmaze": {
    "ok": true,
@@ -66,49 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Chibi Godzilla no Gyakushuu Season 4",
-   "title_en": "Chibi Godzilla Raids Again Season 4",
-   "title_ar": "عودة تشيبي غودزيلا - الموسم الرابع",
-   "anilist_id": 218008,
-   "anidb_id": 20149,
-   "mal_id": null,
-   "episode": 19,
-   "episode_total": null,
-   "air_time_utc": "2026-12-08T22:06:00Z",
-   "platform": [
-    "Twitter",
-    "TikTok",
-    "Official Site",
-    "YouTube",
-    "YouTube",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "livechart",
-    "simkl"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 3 sources agree (anilist, livechart, simkl)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T22:26:11Z"
-  },
   {
    "title": "mofusand",
    "title_en": null,
@@ -9085,13 +9042,20 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)"
   },
   {
    "title": "Yi Nian Yongheng 4",
@@ -12745,7 +12709,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Chibi Godzilla no Gyakushuu Season 4",
+   "title_en": "Chibi Godzilla Raids Again Season 4",
+   "title_ar": "عودة تشيبي غودزيلا - الموسم الرابع",
+   "anilist_id": 218008,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 20,
+   "episode_total": null,
+   "air_time_utc": "2026-12-22T22:06:00Z",
+   "platform": [
+    "Twitter",
+    "TikTok",
+    "Official Site",
+    "YouTube",
+    "YouTube",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T21:56:44Z"
+ "last_checked_utc": "2026-12-15T22:26:07Z"
 }
