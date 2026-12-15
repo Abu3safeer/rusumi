@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T09:31+03:00",
+ "generated_at_riyadh": "2026-12-15T10:02+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 159
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 426
+  },
   "hikka": {
    "ok": true,
    "observations": 541
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 425
   },
   "bangumi": {
    "ok": true,
    "observations": 50
   },
+  "youtube": {
+   "ok": true,
+   "observations": 127
+  },
   "tvmaze": {
    "ok": true,
    "observations": 900
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 27
   },
   "donghua_platforms": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 199,
-   "with_ar": 146
+   "shows": 197,
+   "with_ar": 144
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -66,96 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "憂国のモリアーティ",
-   "title_en": "Moriarty the Patriot",
-   "title_ar": "موريارتي الوطني",
-   "anilist_id": 114124,
-   "anidb_id": 15324,
-   "mal_id": 40911,
-   "episode": "1-24+OVA",
-   "episode_total": 24,
-   "air_time_utc": "2026-12-08T07:00:00Z",
-   "platform": [
-    "ABEMA"
-   ],
-   "jp_tv_stations": "ABEMA特設その他 / アニメSPECIAL2",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 2,
-   "cross_check": {
-    "syoboi_tid": 5775,
-    "syoboi_pid": 727118,
-    "syoboi_subtitle": "#1～#24",
-    "syoboi_counts": [
-     "1-24"
-    ],
-    "syoboi_flag": 9,
-    "syoboi_flag_meaning": "9 = 0x8 再 (rerun) + 0x1 注 (note)",
-    "syoboi_block": "16:00 JST 8 Dec - 05:00 JST 9 Dec",
-    "syoboi_progcomment": "＋OVA2話 ... リピート放送は 12/9(水) 5:00～",
-    "abema_official": {
-     "url": "https://abema.tv/channels/anime-special-2/slots/Ah7reaj6TnN2dV",
-     "page_title": "憂国のモリアーティ #1〜24+OVA【無料ビデオ1週間】",
-     "slot_text": "12月8日(火) 16:00 〜 12月9日(水) 05:00",
-     "label": "一挙放送"
-    },
-    "anilist_cour1_id": 114124,
-    "anilist_cour1_episodes": 11,
-    "anilist_cour2_id": 124858,
-    "anilist_cour2_episodes": 13,
-    "anidb_cour2_id": 15774,
-    "mal_cour2_id": 43325,
-    "crosscheck_py_reported_ep": 1,
-    "note": "crosscheck.py misparsed the Syoboi range #1～#24 as episode 1; direct Syoboi SubTitle is #1～#24 and the ABEMA slot title is '#1〜24+OVA'. Syoboi TID 5775 is the first cour (11 episode subtitles); the block covers both cours as continuous 1-24 plus 2 OVA episodes (Syoboi comment ＋OVA2話)."
-   },
-   "season_cour": "الموسم الأول كاملاً: الكور الأول (1–11) والكور الثاني (12–24) + حلقتا OVA",
-   "story_placement": "إعادة للمسلسل المنتهي (2020–2021) من البداية؛ ليست حلقة جديدة",
-   "notes": "ماراثون إعادة (一挙放送) لحلقات 1–24 من «憂国のモリアーティ» (Moriarty the Patriot) مع حلقتي OVA على ABEMA (ABEMA特設その他 / قناة アニメSPECIAL2). البداية 16:00 JST = 07:00 UTC = 10:00 الرياض، والنهاية 05:00 JST يوم 9 ديسمبر. مصدران متفقان: Syoboi (العنوان الفرعي ‎#1～#24، العلم 9 = إعادة، والتعليق ＋OVA2話) وصفحة ABEMA الرسمية للبث (العنوان «#1〜24+OVA»، والوقت «12月8日(火) 16:00 〜 12月9日(水) 05:00»، ومكتوب 一挙放送). الترقيم 1–24 متسلسل عبر الكورين: الكور الأول خريف 2020 (11 حلقة، AniList 114124) والكور الثاني 2021 (13 حلقة، AniList 124858). crosscheck.py قرأ النطاق على أنه الحلقة 1. مسلسل منتهٍ، فهي إعادة. العنوان العربي غير معروف. لم يظهر في AniList airing ولا LiveChart ولا Crunchyroll RSS في هذه النافذة.",
-   "is_rerun": true
-  },
-  {
-   "title": "逆境無頼カイジ",
-   "title_en": "Kaiji - Ultimate Survivor",
-   "title_ar": "كايجي",
-   "anilist_id": 3002,
-   "anidb_id": 5427,
-   "mal_id": 3002,
-   "episode": "1-26",
-   "episode_total": 26,
-   "air_time_utc": "2026-12-08T07:00:00Z",
-   "platform": [
-    "ABEMA"
-   ],
-   "jp_tv_stations": "ABEMA特設その他 / アニメSPECIAL",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 2,
-   "cross_check": {
-    "syoboi_tid": 1254,
-    "syoboi_pid": 727153,
-    "syoboi_subtitle": "#1～#26",
-    "syoboi_counts": [
-     "1-26"
-    ],
-    "syoboi_flag": 9,
-    "syoboi_flag_meaning": "9 = 0x8 再 (rerun) + 0x1 注 (note)",
-    "syoboi_block": "16:00 JST 8 Dec - 05:00 JST 9 Dec",
-    "syoboi_progcomment": "リピート放送は 12/9(水) 5:00～",
-    "abema_official": {
-     "url": "https://abema.tv/channels/special-plus-7/slots/DjHTLjXtskVw6w",
-     "page_title": "逆境無頼 カイジ #1〜26【無料ビデオ1週間】",
-     "slot_text": "12月8日(火) 16:00 〜 12月9日(水) 05:00",
-     "label": "一挙放送"
-    },
-    "crosscheck_py_reported_ep": 1,
-    "note": "crosscheck.py misparsed the Syoboi range #1～#26 as episode 1; direct Syoboi SubTitle is #1～#26 and the ABEMA slot title is '#1〜26'. Syoboi lists 26 episode subtitles for TID 1254 (001 出航 ... 026 残光), matching AniList 3002 (26 episodes, 2007-2008)."
-   },
-   "season_cour": "الموسم الأول كاملاً (26 حلقة، 2007–2008)",
-   "story_placement": "إعادة للمسلسل المنتهي من البداية؛ ليست حلقة جديدة",
-   "notes": "ماراثون إعادة (一挙放送) لحلقات 1–26 من «逆境無頼カイジ» (Kaiji - Ultimate Survivor) على ABEMA (ABEMA特設その他 / قناة アニメSPECIAL). البداية 16:00 JST = 07:00 UTC = 10:00 الرياض، والنهاية 05:00 JST يوم 9 ديسمبر. مصدران متفقان: Syoboi (العنوان الفرعي ‎#1～#26، العلم 9 = إعادة) وصفحة ABEMA الرسمية للبث (العنوان «#1〜26»، والوقت «12月8日(火) 16:00 〜 12月9日(水) 05:00»، ومكتوب 一挙放送). نفس الماراثون عُرض سابقاً في Syoboi يوم 1 نوفمبر 2026. crosscheck.py قرأ النطاق على أنه الحلقة 1. مسلسل منتهٍ (2007–2008)، فهي إعادة. العنوان العربي غير معروف. لم يظهر في AniList airing ولا LiveChart ولا Crunchyroll RSS في هذه النافذة.",
-   "is_rerun": true
-  },
   {
    "title": "Digimon Adventure",
    "title_en": "Digimon: Digital Monsters",
@@ -5327,7 +5237,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [
     "bangumi"
@@ -5335,10 +5246,11 @@
    "cross_check": {
     "notes": [
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-12T13:51:07Z"
   },
@@ -7074,13 +6986,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T13:25:49Z"
   },
@@ -7335,7 +7248,8 @@
     "crunchyroll",
     "livechart",
     "simkl",
-    "syoboi"
+    "syoboi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -7344,10 +7258,11 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T15:02:58Z"
   },
@@ -7530,16 +7445,18 @@
     "crunchyroll",
     "livechart",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T15:02:58Z"
   },
@@ -8194,13 +8111,14 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl"
+    "simkl",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T02:22:38Z"
   },
@@ -9137,6 +9055,43 @@
    },
    "notes": "auto: 2 sources agree (anilist, hikka)",
    "release_status": "held_no_platform_listing"
+  },
+  {
+   "title": "Digimon Adventure",
+   "title_en": "Digimon: Digital Monsters",
+   "title_ar": "أبطال الديجيتال",
+   "anilist_id": 552,
+   "anidb_id": null,
+   "mal_id": 552,
+   "episode": 48,
+   "episode_total": 54,
+   "air_time_utc": "2026-12-15T08:00:00Z",
+   "platform": [
+    "Hulu",
+    "iQ",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "チバテレビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Kyouran Reijou Nia Liston",
@@ -12848,5 +12803,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T06:31:02Z"
+ "last_checked_utc": "2026-12-15T07:02:22Z"
 }
