@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T19:04+03:00",
+ "generated_at_riyadh": "2026-12-15T19:34+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "simkl": {
    "ok": true,
@@ -31,21 +31,21 @@
    "ok": true,
    "observations": 540
   },
-  "youtube": {
-   "ok": true,
-   "observations": 211
-  },
   "syoboi": {
    "ok": true,
-   "observations": 459
+   "observations": 457
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 200
   },
   "bangumi": {
    "ok": true,
-   "observations": 44
+   "observations": 43
   },
   "tvmaze": {
    "ok": true,
-   "observations": 900
+   "observations": 901
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,44 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Shin Samurai-den YAIBA",
-   "title_en": "YAIBA: Samurai Legend",
-   "title_ar": "يايبا: أسطورة الساموراي",
-   "anilist_id": 177476,
-   "anidb_id": null,
-   "mal_id": 58812,
-   "episode": 18,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-08T16:05:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "TikTok",
-    "Netflix",
-    "Hulu",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Sora wa Akai Kawa no Hotori",
    "title_en": "Red River",
@@ -6632,7 +6594,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6643,13 +6604,12 @@
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T15:02:58Z"
   },
@@ -6832,8 +6792,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -8794,6 +8754,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -8804,11 +8765,13 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
+     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
      "tvmaze: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-15T14:03:20Z"
   },
@@ -9196,6 +9159,42 @@
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "BanG Dream! Ave Mujica",
+   "title_en": "Ave Mujica - The Die is Cast -",
+   "title_ar": "بانج دريم",
+   "anilist_id": 169295,
+   "anidb_id": null,
+   "mal_id": 56653,
+   "episode": 11,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-15T17:05:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube",
+    "Twitter",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "日本テレビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Music",
+    "Psychological"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "mofusand",
@@ -12851,5 +12850,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T16:04:19Z"
+ "last_checked_utc": "2026-12-15T16:34:29Z"
 }
