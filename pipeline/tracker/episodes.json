@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T14:05+03:00",
+ "generated_at_riyadh": "2026-12-15T14:34+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 52
+   "observations": 53
   },
   "simkl": {
    "ok": true,
-   "observations": 669
+   "observations": 670
   },
   "crunchyroll": {
    "ok": true,
@@ -37,11 +37,11 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 465
+   "observations": 468
   },
   "bangumi": {
    "ok": true,
-   "observations": 47
+   "observations": 48
   },
   "tvmaze": {
    "ok": true,
@@ -6689,11 +6689,12 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "animeschedule"
+    "animeschedule",
+    "simkl"
    ],
    "sources_conflicting": [
     "livechart"
@@ -6701,7 +6702,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, animeschedule)",
+   "notes": "auto: 3 sources agree (anilist, animeschedule, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-13T09:26:20Z"
   },
@@ -9067,13 +9068,55 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 16,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-15T12:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
@@ -12765,5 +12808,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T11:05:04Z"
+ "last_checked_utc": "2026-12-15T11:34:39Z"
 }
