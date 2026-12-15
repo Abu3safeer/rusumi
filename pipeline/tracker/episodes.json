@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T03:51+03:00",
+ "generated_at_riyadh": "2026-12-15T04:21+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
+   "observations": 51
   },
   "livechart": {
    "ok": true,
@@ -27,6 +27,10 @@
    "ok": true,
    "observations": 159
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 418
+  },
   "hikka": {
    "ok": true,
    "observations": 541
@@ -35,13 +39,9 @@
    "ok": true,
    "observations": 222
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 419
-  },
   "bangumi": {
    "ok": true,
-   "observations": 53
+   "observations": 52
   },
   "tvmaze": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 202,
-   "with_ar": 149
+   "shows": 199,
+   "with_ar": 146
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -66,173 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Wushen Zhuzai",
-   "title_en": "The God of War Dominates",
-   "title_ar": "إله الحرب المسيطر",
-   "anilist_id": 117168,
-   "anidb_id": null,
-   "mal_id": 41409,
-   "episode": 716,
-   "episode_total": 272,
-   "air_time_utc": "2026-12-08T01:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/b41030kd77d.html",
-     "episode": 716
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 716,
-   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/b41030kd77d.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 716",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
-   "title": "夜桜さんちの大作戦",
-   "title_en": "Mission: Yozakura Family",
-   "title_ar": "مهمة: عائلة يوزاكورا",
-   "anilist_id": 158898,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": "14-27",
-   "episode_total": null,
-   "air_time_utc": "2026-12-08T01:00:00Z",
-   "platform": [],
-   "jp_tv_stations": "Abemaアニメ2",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 1,
-   "cross_check": {
-    "syoboi_tid": 7004,
-    "syoboi_counts": [
-     "14-27"
-    ],
-    "crosscheck_py_reported_ep": 14,
-    "note": "crosscheck.py misparsed the Syoboi range #14～#27 as episode 14; direct Syoboi SubTitle is #14～#27 (27 = AniList total episodes); marathon block 10:00-17:00 JST"
-   },
-   "notes": "ماراثون إعادة للحلقات 14–27 على Abemaアニメ2 (10:00 JST = 04:00 الرياض)، من Syoboi فقط",
-   "is_rerun": true
-  },
-  {
-   "title": "Lian Qi Shiwan Nian",
-   "title_en": null,
-   "title_ar": "مئة ألف عام من تكرير التشي",
-   "anilist_id": 165524,
-   "anidb_id": null,
-   "mal_id": 54437,
-   "episode": 401,
-   "episode_total": 420,
-   "air_time_utc": "2026-12-08T01:00:00Z",
-   "platform": [
-    "WeTV",
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc002006n62s11/i4103xzz0i5.html",
-     "episode": 401
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 401,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006n62s11/i4103xzz0i5.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 401",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
-   "title": "デュラララ!!×2 承",
-   "title_en": "Durarara!!x2 Shou",
-   "title_ar": "دورارارا !!",
-   "anilist_id": 20652,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": "1-12",
-   "episode_total": null,
-   "air_time_utc": "2026-12-08T01:00:00Z",
-   "platform": [],
-   "jp_tv_stations": "アニメLIVE3",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 1,
-   "cross_check": {
-    "syoboi_tid": 3625,
-    "syoboi_counts": [
-     "1-12"
-    ],
-    "crosscheck_py_reported_ep": 1,
-    "note": "crosscheck.py misparsed range #1～#12 as episode 1; direct Syoboi is #1～#12"
-   },
-   "notes": "ماراثون إعادة للحلقات 1–12 (04:00 الرياض)، من Syoboi فقط",
-   "is_rerun": true
-  },
-  {
-   "title": "金田一少年の事件簿",
-   "title_en": "The File of Young Kindaichi",
-   "title_ar": "قضايا الفتى كيندائيشي",
-   "anilist_id": 2076,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": "111-114",
-   "episode_total": null,
-   "air_time_utc": "2026-12-08T01:00:00Z",
-   "platform": [],
-   "jp_tv_stations": "なつかしアニメ90's",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 1,
-   "cross_check": {
-    "syoboi_tid": 7873,
-    "syoboi_counts": [
-     "111-114"
-    ],
-    "crosscheck_py_reported_ep": 111,
-    "note": "crosscheck.py misparsed range #111～#114 as episode 111; direct Syoboi is #111～#114"
-   },
-   "notes": "ماراثون إعادة للحلقات 111–114 (04:00 الرياض)، من Syoboi فقط",
-   "is_rerun": true
-  },
   {
    "title": "転生ゴブリンだけど質問ある？",
    "title_en": "So What's Wrong with Getting Reborn as a Goblin?",
@@ -5904,8 +5737,8 @@
    ],
    "cross_check": {
     "notes": [
-     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -7924,11 +7757,11 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -8121,8 +7954,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -13252,5 +13085,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T00:51:26Z"
+ "last_checked_utc": "2026-12-15T01:21:20Z"
 }
