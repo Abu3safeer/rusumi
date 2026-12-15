@@ -1,23 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T01:55+03:00",
+ "generated_at_riyadh": "2026-12-16T02:29+03:00",
  "window_riyadh": "2026-12-09..2026-12-23",
  "sources": {
-  "discovery_anilist": {
-   "ok": true,
-   "shows": 292
-  },
-  "discovery_jikan": {
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  "discovery_kitsu": {
-   "ok": true,
-   "confirmed": 61
-  },
   "anilist": {
    "ok": true,
-   "observations": 48
+   "observations": 47
   },
   "simkl": {
    "ok": true,
@@ -35,29 +23,29 @@
    "ok": true,
    "observations": 492
   },
-  "hikka": {
-   "ok": true,
-   "observations": 532
-  },
   "shikimori": {
    "ok": true,
    "observations": 159
   },
   "syoboi": {
    "ok": true,
-   "observations": 397
+   "observations": 388
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 532
   },
   "youtube": {
    "ok": true,
-   "observations": 200
+   "observations": 185
   },
   "bangumi": {
    "ok": true,
-   "observations": 40
+   "observations": 39
   },
   "tvmaze": {
    "ok": true,
-   "observations": 1188
+   "observations": 1243
   },
   "donghua_platforms": {
    "ok": true,
@@ -78,49 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "mofusand",
-   "title_en": null,
-   "title_ar": "موفوساند",
-   "anilist_id": 204656,
-   "anidb_id": 19783,
-   "mal_id": 63151,
-   "episode": 49,
-   "episode_total": null,
-   "air_time_utc": "2026-12-08T23:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "TikTok",
-    "Instagram",
-    "YouTube"
-   ],
-   "jp_tv_stations": "Abemaアニメ",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-08T23:06:00Z"
-  },
   {
    "title": "Da Xia Shou Mu Ren",
    "title_en": "The Guardian of Daxia",
@@ -9065,7 +9010,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)"
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-15T23:29:07Z"
   },
   {
    "title": "Yi Nian Yongheng 4",
@@ -12757,5 +12704,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T22:55:33Z"
+ "last_checked_utc": "2026-12-15T23:29:07Z"
 }
