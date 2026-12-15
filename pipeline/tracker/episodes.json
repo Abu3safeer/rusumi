@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T04:51+03:00",
+ "generated_at_riyadh": "2026-12-15T05:22+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 60
+   "observations": 59
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 159
   },
+  "youtube": {
+   "ok": true,
+   "observations": 207
+  },
   "hikka": {
    "ok": true,
    "observations": 541
   },
   "syoboi": {
    "ok": true,
-   "observations": 418
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 222
+   "observations": 416
   },
   "bangumi": {
    "ok": true,
-   "observations": 52
+   "observations": 51
   },
   "tvmaze": {
    "ok": true,
@@ -50,7 +50,7 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 13,
+   "new_records": 14,
    "errors": 0
   },
   "arabic_titles": {
@@ -66,221 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Xian Ni",
-   "title_en": "Renegade Immortal",
-   "title_ar": "شيان ني",
-   "anilist_id": 137653,
-   "anidb_id": 18237,
-   "mal_id": 55809,
-   "episode": 170,
-   "episode_total": 180,
-   "air_time_utc": "2026-12-08T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200aaogpgh/q41039xk3gs.html",
-     "episode": 170
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 170,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200aaogpgh/q41039xk3gs.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 170",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
-   "title": "Wan Jie Du Zun 3",
-   "title_en": null,
-   "title_ar": "سيّد العوالم العشرة آلاف - الموسم الثالث",
-   "anilist_id": 185720,
-   "anidb_id": null,
-   "mal_id": 60418,
-   "episode": 233,
-   "episode_total": 280,
-   "air_time_utc": "2026-12-08T02:00:00Z",
-   "platform": [
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/p4103crmq65.html",
-     "episode": 507
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 507,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/p4103crmq65.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 507 (offset 274)",
-   "released_at_utc": "2026-12-08T09:21:33Z"
-  },
-  {
-   "title": "Jueshi Zhan Hun 2",
-   "title_en": null,
-   "title_ar": "روح المحارب الفريدة - الموسم الثاني",
-   "anilist_id": 213188,
-   "anidb_id": null,
-   "mal_id": 64388,
-   "episode": 27,
-   "episode_total": 100,
-   "air_time_utc": "2026-12-08T02:00:00Z",
-   "platform": [
-    "iQIYI"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "sources_conflicting": [
-    "animeschedule"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 1 sources agree (anilist)",
-   "release_status": "held_no_platform_listing"
-  },
-  {
-   "title": "Jueshi Zhan Hun 2",
-   "title_en": null,
-   "anilist_id": 213188,
-   "anidb_id": 20212,
-   "mal_id": 64388,
-   "episode": 41,
-   "episode_total": 100,
-   "air_time_utc": "2026-12-08T02:00:00Z",
-   "platform": [
-    "iQIYI"
-   ],
-   "jp_tv_stations": "",
-   "type": "ONA",
-   "new_or_rerun": "new",
-   "verification_level": 0,
-   "cross_check": {
-    "anilist_anichart": 27,
-    "livechart": null,
-    "syoboi_counts": [],
-    "mal": null,
-    "official_platform": {
-     "source": "iQIYI (رسمي)",
-     "album_id": "8234733780411101",
-     "avlistinfo": "https://pcw-api.iqiyi.com/albums/album/avlistinfo?aid=8234733780411101&page=1&size=100 → total=40, latestOrder=40, hasMore=false; قوائم المعاينات (updateprevuelist/vipprevuelist) فارغة",
-     "baseinfo": "https://pcw-api.iqiyi.com/album/album/baseinfo/8234733780411101 → latestOrder=40, latestVideo='绝世战魂 第2季 第40集' (遗迹洞府), updateStrategy='每周二、六10：00各更新一集'",
-     "mobile_page": "https://m.iqiyi.com/v_t59o3wgac8.html → updateInfo{isEnd:true, latestOrder:40}",
-     "iq_com": "https://www.iq.com/album/绝世战魂-第2季-2026-28xqcrco4oh → total=40, originalTotal=40, subPageRange 1-24 / 25-40",
-     "last_episode": {
-      "order": 40,
-      "title": "绝世战魂 第2季 第40集",
-      "subtitle": "遗迹洞府",
-      "publish": "Tue 2026-11-10 10:00 +08"
-     },
-     "ep27": {
-      "title": "绝世战魂 第2季 第27集",
-      "subtitle": "富贵险中求",
-      "publish": "Sat 2026-09-26 10:00 +08"
-     }
-    },
-    "animeschedule": "On Break, Episode 41 Return Date TBA — \"Episodes 41 and further have been delayed.\" (صفحة العمل على AnimeSchedule، 2026-12-08)",
-    "tvdb": {
-     "url": "https://www.thetvdb.com/series/jue-shi-zhan-hun/allseasons/official",
-     "projected": "S02E41 (第221集) 14 Nov … S02E47 (第227集) 5 Dec … S02E48 (第228集) 8 Dec … حتى S02E60 (19 Jan 2027)",
-     "note": "كل سجلات حلقات الموسم الثاني هذه في TVDB أُنشئت 13 أغسطس 2026 وعُدّلت 14 أغسطس 2026 (قبل النشر بأشهر) — جدول مسبق وليس دليلاً على نشر. عناوين TVDB تراكمية (الموسم الأول 180 حلقة)."
-    }
-   },
-   "notes": "2026-12-08 09:30 الرياض: تحققت مباشرة من iQIYI (واجهة قائمة الحلقات الرسمية pcw-api، وbaseinfo، وصفحة الجوال، وiq.com). قائمة iQIYI الرسمية للموسم الثاني فيها 40 حلقة فقط، وآخرها الحلقة 40 «遗迹洞府» نُشرت الثلاثاء 10 نوفمبر 2026 الساعة 10:00 بتوقيت الصين (02:00 UTC)، ولا توجد حلقات 41 فما فوق ولا معاينات. الحلقة 27 الرسمية «富贵险中求» نُشرت 26 سبتمبر. AnimeSchedule يكتب: On Break, Episode 41 Return Date TBA و«Episodes 41 and further have been delayed». TVDB يعرض S02E41–S02E48 (الـ48 = 第228集 تراكمي) كجدول مسبق أُنشئ 13 أغسطس 2026، فلا يثبت أن شيئاً نُشر. الخلاصة: لم تنشر iQIYI أي حلقة جديدة من 绝世战魂 第2季 يوم 8 ديسمبر 05:00 الرياض؛ آخر حلقة رسمية هي 40 (= التراكمي 220). لا يوجد رقم رسمي لحلقة في هذا الموعد؛ 41 هو رقم الحلقة المتوقعة التالية (مؤجلة)، و48 رقم جدول TVDB المسبق فقط. أبقيت قيمة episode=41 كما هي (رقم الحلقة التالية) مع release_status=not_released_delayed وlast_official_episode=40 — لم أغيّرها إلى 48. لم تُضف حلقات 41–47 لأنها لم تُنشر.",
-   "multi_source_check": {
-    "checked_at_riyadh": "2026-12-07T23:45+03:00",
-    "agreement_count": 2,
-    "agreeing_sources": [
-     "anilist",
-     "hikka"
-    ],
-    "explained_numbering_sources": [],
-    "conflicting_sources": [
-     "animeschedule"
-    ],
-    "per_source": {
-     "animeschedule": {
-      "verdict": "conflict",
-      "episodes": [
-       "41"
-      ]
-     },
-     "hikka": {
-      "verdict": "agree",
-      "episodes": [
-       "27"
-      ]
-     }
-    },
-    "notes": [
-     "2026-12-08: iQIYI الرسمية تتوقف عند الحلقة 40 (10 نوفمبر) وAnimeSchedule يقول On Break من الحلقة 41 — لا حلقة جديدة يوم 8 ديسمبر؛ TVDB 41–48 جدول مسبق من 13 أغسطس. قيمة episode=41 هنا تعني الحلقة التالية المؤجلة وليست حلقة نُشرت."
-    ],
-    "status": "not_released_delayed",
-    "rechecked_at_riyadh": "2026-12-08T09:30+03:00"
-   },
-   "is_rerun": false,
-   "episode_cumulative": null,
-   "release_status": "not_released_delayed",
-   "last_official_episode": 40,
-   "last_official_episode_cumulative": 220,
-   "last_official_publish": "2026-11-10 10:00 China (02:00 UTC)",
-   "title_ar": "روح المحارب الفريدة - الموسم الثاني"
-  },
   {
    "title": "SPY×FAMILY",
    "title_en": "SPY x FAMILY",
@@ -3673,6 +3458,54 @@
    "released_at_utc": "2026-12-11T10:13:07Z"
   },
   {
+   "title": "Douluo Dalu 2: Jueshi Tangmen",
+   "title_en": "Soul Land 2: The Peerless Tang Clan",
+   "title_ar": "دولو داليو 2",
+   "anilist_id": 137683,
+   "anidb_id": 18071,
+   "mal_id": 51836,
+   "episode": 183,
+   "episode_total": 202,
+   "air_time_utc": "2026-12-11T10:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200xf3rir6/t4103gnu62t.html",
+     "episode": 183
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 183,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200xf3rir6/t4103gnu62t.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 183",
+   "released_at_utc": "2026-12-11T10:13:07Z"
+  },
+  {
    "title": "Girigiri Warukunai Watame",
    "title_en": "Watame Did Borderline Nothing Wrong",
    "title_ar": "واتامي لم تفعل شيئًا خاطئًا… تقريبًا",
@@ -4950,58 +4783,6 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
-   "title": "Douluo Dalu 2: Jueshi Tangmen",
-   "title_en": "Soul Land 2: The Peerless Tang Clan",
-   "title_ar": "دولو داليو 2",
-   "anilist_id": 137683,
-   "anidb_id": 18071,
-   "mal_id": 51836,
-   "episode": 183,
-   "episode_total": 202,
-   "air_time_utc": "2026-12-12T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200xf3rir6/t4103gnu62t.html",
-     "episode": 183
-    }
-   },
-   "notes": "auto: official platform list (Tencent Video) latest = 183",
-   "release_status": "released",
-   "platform_episode": 183,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200xf3rir6/t4103gnu62t.html",
-   "released_at_utc": "2026-12-11T10:13:07Z"
-  },
-  {
    "title": "Wan Jie Du Zun 3",
    "title_en": null,
    "title_ar": "سيّد العوالم العشرة آلاف - الموسم الثالث",
@@ -5710,8 +5491,8 @@
    ],
    "cross_check": {
     "notes": [
-     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -7726,8 +7507,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -7920,8 +7701,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -8528,7 +8309,7 @@
    "cross_check": {
     "official_platform": {
      "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjU5MDQ5ODI0OA==.html",
+     "url": "https://v.youku.com/v_show/id_XNjU0MDk4OTE1Ng==.html",
      "episode": 22
     }
    },
@@ -8543,7 +8324,7 @@
    "confidence": "high",
    "verification_level": 2,
    "platform_episode": 22,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjU5MDQ5ODI0OA==.html",
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjU0MDk4OTE1Ng==.html",
    "notes": "auto: official platform list (Youku) latest = 22",
    "released_at_utc": "2026-12-14T02:22:38Z"
   },
@@ -9484,6 +9265,45 @@
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/i4103tjpmp1.html",
    "notes": "auto: official platform list (Tencent Video) latest = 509 (offset 274)",
    "released_at_utc": "2026-12-15T01:51:51Z"
+  },
+  {
+   "title": "Jueshi Zhan Hun 2",
+   "title_en": null,
+   "title_ar": "روح المحارب الفريدة - الموسم الثاني",
+   "anilist_id": 213188,
+   "anidb_id": null,
+   "mal_id": 64388,
+   "episode": 28,
+   "episode_total": 100,
+   "air_time_utc": "2026-12-15T02:00:00Z",
+   "platform": [
+    "iQIYI"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "anilist",
+    "hikka"
+   ],
+   "sources_conflicting": [
+    "animeschedule"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 2 sources agree (anilist, hikka)",
+   "release_status": "held_no_platform_listing"
   },
   {
    "title": "Kyouran Reijou Nia Liston",
@@ -13195,5 +13015,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T01:51:51Z"
+ "last_checked_utc": "2026-12-15T02:22:45Z"
 }
