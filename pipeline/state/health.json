@@ -1,26 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 357,
-  "episodes": 335,
+  "secs": 247,
+  "episodes": 334,
   "held": 10,
   "watchlist": 300,
   "sources": {
-   "discovery_anilist": {
-    "ok": true,
-    "shows": 293
-   },
-   "discovery_jikan": {
-    "ok": false,
-    "error": "<urlopen error [Errno 101] Network is unreachable>"
-   },
-   "discovery_kitsu": {
-    "ok": true,
-    "confirmed": 61
-   },
    "anilist": {
     "ok": true,
-    "observations": 59
+    "observations": 58
    },
    "simkl": {
     "ok": true,
@@ -46,17 +34,17 @@
     "ok": true,
     "observations": 541
    },
-   "youtube": {
-    "ok": true,
-    "observations": 207
-   },
    "syoboi": {
     "ok": true,
     "observations": 416
    },
+   "youtube": {
+    "ok": true,
+    "observations": 195
+   },
    "bangumi": {
     "ok": true,
-    "observations": 51
+    "observations": 50
    },
    "tvmaze": {
     "ok": true,
@@ -75,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-15T02:53:32Z",
- "run_at_utc": "2026-12-15T03:00:02Z",
+ "tracker_run_utc": "2026-12-15T03:25:42Z",
+ "run_at_utc": "2026-12-15T03:31:09Z",
  "mode": "live",
- "run_secs": 391,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49450478927",
+ "run_secs": 327,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49454839444",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 357
+   "secs": 247
   },
   "match": {
    "rc": 0,
-   "secs": 24
+   "secs": 58
   },
   "links": {
    "rc": 0,
@@ -95,11 +83,11 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 1
+   "secs": 13
   },
   "publish": {
    "rc": 0,
-   "secs": 4
+   "secs": 5
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -127,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-15T03:00:02Z",
+  "run_utc": "2026-12-15T03:31:09Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -142,7 +130,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-15T03:00:02Z",
+  "checked_utc": "2026-12-15T03:31:09Z",
   "site_hash": "aa4aaeb0e03aba84",
   "result": "throttled",
   "next_allowed_utc": "2026-12-15T03:55:48Z",

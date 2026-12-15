@@ -1,23 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-15T05:53+03:00",
+ "generated_at_riyadh": "2026-12-15T06:25+03:00",
  "window_riyadh": "2026-12-08..2026-12-22",
  "sources": {
-  "discovery_anilist": {
-   "ok": true,
-   "shows": 293
-  },
-  "discovery_jikan": {
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  "discovery_kitsu": {
-   "ok": true,
-   "confirmed": 61
-  },
   "anilist": {
    "ok": true,
-   "observations": 59
+   "observations": 58
   },
   "simkl": {
    "ok": true,
@@ -43,17 +31,17 @@
    "ok": true,
    "observations": 541
   },
-  "youtube": {
-   "ok": true,
-   "observations": 207
-  },
   "syoboi": {
    "ok": true,
    "observations": 416
   },
+  "youtube": {
+   "ok": true,
+   "observations": 195
+  },
   "bangumi": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "tvmaze": {
    "ok": true,
@@ -78,45 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "SPY×FAMILY",
-   "title_en": "SPY x FAMILY",
-   "title_ar": "عائلة × جاسوس",
-   "anilist_id": 140960,
-   "anidb_id": 16947,
-   "mal_id": 50265,
-   "episode": "1-25",
-   "episode_total": 25,
-   "air_time_utc": "2026-12-08T03:00:00Z",
-   "platform": [
-    "ABEMA"
-   ],
-   "jp_tv_stations": "ABEMA特設その他",
-   "type": "TV",
-   "new_or_rerun": "rerun_marathon",
-   "verification_level": 1,
-   "cross_check": {
-    "syoboi_tid": 6309,
-    "syoboi_pid": 727361,
-    "syoboi_counts": [
-     "1-25"
-    ],
-    "syoboi_flag": 9,
-    "syoboi_subtitle": "#1～#25",
-    "anilist_cour1_id": 140960,
-    "anilist_cour1_episodes": 12,
-    "anilist_cour2_id": 142838,
-    "anilist_cour2_episodes": 13,
-    "mal_cour1_id": 50265,
-    "mal_cour2_id": 50602,
-    "anidb_cour1_id": 16947,
-    "anidb_cour2_id": 17061,
-    "crosscheck_py_reported_ep": 1,
-    "note": "crosscheck.py misparsed Syoboi range #1～#25 as episode 1 (and used episode 1's subtitle オペレーション〈梟(ストリクス)〉); direct Syoboi SubTitle is #1～#25 (12:00–24:00 JST on ジャンプフェスタチャンネル / ABEMA特設その他). AniList/MAL/AniDB split season 1 into cour 1 (eps 1–12) and cour 2 (eps 13–25)."
-   },
-   "notes": "ماراثون إعادة للحلقات 1–25 (الموسم الأول كاملاً: الكور الأول 1–12 والكور الثاني 13–25) على قناة ABEMA (ABEMA特設その他 / ジャンプフェスタチャンネル)، من Syoboi فقط (العلم 9 = كتلة ماراثون/إعادة). البداية 12:00 JST = 03:00 UTC = 06:00 الرياض، ونهاية الكتلة 24:00 JST. المسلسل انتهى سابقاً (الكور الأول ربيع 2022، 12 حلقة، AniList 140960 / MAL 50265 / AniDB 16947؛ الكور الثاني خريف 2022، 13 حلقة، AniList 142838 / MAL 50602 / AniDB 17061). Syoboi TID 6309 يقابل الكور الأول، والنطاق #1～#25 يغطي الموسم الأول بترقيم متسلسل. crosscheck.py قرأ النطاق على أنه الحلقة 1، والقراءة المباشرة من Syoboi تؤكد النطاق 1–25. العنوان العربي غير معروف. لم يظهر في AniList airing ولا LiveChart ولا Crunchyroll RSS في هذه النافذة. موقع AniDB أعاد 403.",
-   "is_rerun": true
-  },
   {
    "title": "ホテル・インヒューマンズ 第2期",
    "title_en": "HOTEL INHUMANS Season 2",
@@ -5503,8 +5452,8 @@
    ],
    "cross_check": {
     "notes": [
-     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "syoboi: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
+     "youtube: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الموسم (حسب Bangumi)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 23: TOKYO MX؛ الحلقة 24: Abemaアニメ)"
     ]
    },
@@ -7519,8 +7468,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, youtube)",
@@ -7713,8 +7662,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -13027,5 +12976,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-15T02:53:32Z"
+ "last_checked_utc": "2026-12-15T03:25:42Z"
 }
