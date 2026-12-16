@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T18:53+03:00",
+ "generated_at_riyadh": "2026-12-16T19:23+03:00",
  "window_riyadh": "2026-12-09..2026-12-23",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 33
+   "observations": 30
   },
   "simkl": {
    "ok": true,
@@ -27,10 +27,6 @@
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 400
-  },
   "hikka": {
    "ok": true,
    "observations": 528
@@ -39,13 +35,17 @@
    "ok": true,
    "observations": 136
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 400
+  },
   "bangumi": {
    "ok": true,
-   "observations": 32
+   "observations": 29
   },
   "tvmaze": {
    "ok": true,
-   "observations": 965
+   "observations": 966
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,41 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Mahou Shoujo ni Akogarete",
-   "title_en": "Gushing Over Magical Girls",
-   "title_ar": null,
-   "anilist_id": 162780,
-   "anidb_id": null,
-   "mal_id": 54722,
-   "episode": 10,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-09T16:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "HIDIVE"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Mahou Shoujo",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Mahou no Angel Sweet Mint",
    "title_en": null,
@@ -8868,7 +8833,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8879,7 +8843,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T15:24:12Z"
   },
@@ -8919,7 +8883,6 @@
     "animeschedule",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8933,7 +8896,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 6: YouTube؛ الحلقة 11: ABCテレビ / TOKYO MX؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (ABCテレビ / TOKYO MX / YouTube) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T15:53:34Z"
   },
@@ -12672,5 +12635,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-16T15:53:34Z"
+ "last_checked_utc": "2026-12-16T16:23:19Z"
 }
