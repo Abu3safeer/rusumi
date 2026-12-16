@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T16:26+03:00",
+ "generated_at_riyadh": "2026-12-16T16:55+03:00",
  "window_riyadh": "2026-12-09..2026-12-23",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 38
+   "observations": 37
   },
   "simkl": {
    "ok": true,
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 159
   },
+  "youtube": {
+   "ok": true,
+   "observations": 145
+  },
   "hikka": {
    "ok": true,
    "observations": 528
   },
   "syoboi": {
    "ok": true,
-   "observations": 412
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 159
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 36
+   "observations": 411
   },
   "tvmaze": {
    "ok": true,
    "observations": 963
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 35
   },
   "donghua_platforms": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 196,
+   "shows": 195,
    "with_ar": 144
   }
  },
@@ -66,39 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Ponkotsu Quest: Maou to Haken no Mamono-tachi",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 121961,
-   "anidb_id": null,
-   "mal_id": 31667,
-   "episode": 96,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-09T13:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": "アニメLIVE",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Magic Knight Rayearth (2026)",
    "title_en": "Magic Knight Rayearth (2026)",
@@ -5841,8 +5808,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -6027,8 +5994,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
@@ -7057,7 +7024,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -7070,12 +7036,11 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 11: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 10 بينما القنوات (Abemaアニメ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze, youtube) تعرض الحلقة 11",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 11: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 10 بينما القنوات (Abemaアニメ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 11",
      "Bangumi يعرض الحلقة [10] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T13:11:11Z"
   },
@@ -8842,9 +8807,9 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8852,10 +8817,12 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T12:55:34Z"
   },
@@ -9036,6 +9003,78 @@
    "notes": "auto: 11 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T13:26:21Z"
+  },
+  {
+   "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai 2",
+   "title_en": "Love Live! Nijigasaki High School Idol Club Season 2",
+   "title_ar": null,
+   "anilist_id": 133891,
+   "anidb_id": null,
+   "mal_id": 48916,
+   "episode": 12,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-16T14:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": "BS日テレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Music",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "SPY×FAMILY",
+   "title_en": "SPY x FAMILY",
+   "title_ar": "عائلة الجاسوس × الجاسوسة",
+   "anilist_id": 140960,
+   "anidb_id": null,
+   "mal_id": 50265,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-16T14:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Netflix",
+    "Instagram",
+    "Crunchyroll",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": "tvk",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
@@ -12712,5 +12751,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-16T13:26:21Z"
+ "last_checked_utc": "2026-12-16T13:55:54Z"
 }
