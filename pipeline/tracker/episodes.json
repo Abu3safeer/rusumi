@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T04:28+03:00",
+ "generated_at_riyadh": "2026-12-16T04:57+03:00",
  "window_riyadh": "2026-12-09..2026-12-23",
  "sources": {
   "anilist": {
@@ -50,7 +50,7 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 24,
-   "new_records": 14,
+   "new_records": 13,
    "errors": 0
   },
   "arabic_titles": {
@@ -9097,15 +9097,26 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
+    "hikka",
+    "platform:Tencent Video",
     "simkl"
    ],
    "sources_conflicting": [
     "hikka"
    ],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/e41039dna9k.html",
+     "episode": 25
+    }
    },
-   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)"
+   "notes": "auto: official platform list (Tencent Video) latest = 25",
+   "release_status": "released",
+   "platform_episode": 25,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/e41039dna9k.html",
+   "released_at_utc": "2026-12-16T01:57:36Z"
   },
   {
    "title": "Tantei wa Mou, Shindeiru. Season 2",
@@ -12717,5 +12728,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-16T01:28:00Z"
+ "last_checked_utc": "2026-12-16T01:57:36Z"
 }
