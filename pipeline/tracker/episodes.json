@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-17T00:45+03:00",
+ "generated_at_riyadh": "2026-12-17T01:14+03:00",
  "window_riyadh": "2026-12-10..2026-12-24",
  "sources": {
   "anilist": {
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 358
+   "observations": 136
   },
   "hikka": {
    "ok": true,
    "observations": 518
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 352
+  },
   "bangumi": {
    "ok": true,
    "observations": 28
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 136
   },
   "tvmaze": {
    "ok": true,
@@ -8977,8 +8977,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "syoboi: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم"
     ]
@@ -9012,6 +9012,34 @@
     "Slice of Life"
    ],
    "is_ecchi": true,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Mahou no Angel Sweet Mint",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 2040,
+   "anidb_id": null,
+   "mal_id": 2040,
+   "episode": 17,
+   "episode_total": 47,
+   "air_time_utc": "2026-12-16T23:00:00Z",
+   "platform": [],
+   "jp_tv_stations": "TOKYO MX2",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mahou Shoujo"
+   ],
+   "is_ecchi": false,
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -12625,5 +12653,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-16T21:45:18Z"
+ "last_checked_utc": "2026-12-16T22:14:15Z"
 }
