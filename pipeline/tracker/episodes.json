@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T21:20+03:00",
+ "generated_at_riyadh": "2026-12-16T21:49+03:00",
  "window_riyadh": "2026-12-09..2026-12-23",
  "sources": {
   "anilist": {
@@ -23,21 +23,21 @@
    "ok": true,
    "observations": 493
   },
-  "hikka": {
-   "ok": true,
-   "observations": 527
-  },
   "shikimori": {
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 397
-  },
   "youtube": {
    "ok": true,
    "observations": 136
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 526
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 392
   },
   "bangumi": {
    "ok": true,
@@ -8498,7 +8498,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8512,7 +8511,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T12:55:34Z"
   },
@@ -8805,7 +8804,7 @@
    "anidb_id": null,
    "mal_id": 62534,
    "episode": 12,
-   "episode_total": null,
+   "episode_total": 13,
    "air_time_utc": "2026-12-16T15:00:00Z",
    "platform": [
     "Twitter",
@@ -8989,11 +8988,11 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "syoboi: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم"
     ]
@@ -12640,5 +12639,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-16T18:20:52Z"
+ "last_checked_utc": "2026-12-16T18:49:01Z"
 }
