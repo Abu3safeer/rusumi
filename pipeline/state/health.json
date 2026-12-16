@@ -1,14 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 199,
-  "episodes": 328,
+  "secs": 216,
+  "episodes": 330,
   "held": 10,
   "watchlist": 300,
   "sources": {
    "anilist": {
     "ok": true,
-    "observations": 38
+    "observations": 37
    },
    "simkl": {
     "ok": true,
@@ -30,13 +30,13 @@
     "ok": true,
     "observations": 159
    },
-   "hikka": {
-    "ok": true,
-    "observations": 528
-   },
    "youtube": {
     "ok": true,
     "observations": 159
+   },
+   "hikka": {
+    "ok": true,
+    "observations": 528
    },
    "bangumi": {
     "ok": true,
@@ -44,7 +44,7 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 394
+    "observations": 400
    },
    "tvmaze": {
     "ok": true,
@@ -58,24 +58,24 @@
    },
    "arabic_titles": {
     "ok": true,
-    "shows": 196,
+    "shows": 197,
     "with_ar": 144
    }
   }
  },
- "tracker_run_utc": "2026-12-16T08:57:43Z",
- "run_at_utc": "2026-12-16T09:01:45Z",
+ "tracker_run_utc": "2026-12-16T09:27:11Z",
+ "run_at_utc": "2026-12-16T09:31:52Z",
  "mode": "live",
- "run_secs": 242,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49758555732",
+ "run_secs": 282,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49763934044",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 199
+   "secs": 217
   },
   "match": {
    "rc": 0,
-   "secs": 27
+   "secs": 30
   },
   "links": {
    "rc": 0,
@@ -83,11 +83,11 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 6
+   "secs": 23
   },
   "publish": {
    "rc": 0,
-   "secs": 8
+   "secs": 10
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-16T09:01:45Z",
+  "run_utc": "2026-12-16T09:31:52Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,7 +130,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-16T09:01:45Z",
+  "checked_utc": "2026-12-16T09:31:52Z",
   "site_hash": "8b7b4f0df217b1c4",
   "result": "unchanged",
   "last_push_utc": "2026-12-16T06:02:06Z"
