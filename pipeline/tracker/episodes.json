@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T13:56+03:00",
+ "generated_at_riyadh": "2026-12-16T14:26+03:00",
  "window_riyadh": "2026-12-09..2026-12-23",
  "sources": {
   "anilist": {
@@ -9,7 +9,7 @@
   },
   "simkl": {
    "ok": true,
-   "observations": 671
+   "observations": 681
   },
   "crunchyroll": {
    "ok": true,
@@ -27,10 +27,6 @@
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 411
-  },
   "hikka": {
    "ok": true,
    "observations": 528
@@ -38,6 +34,10 @@
   "youtube": {
    "ok": true,
    "observations": 159
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 412
   },
   "bangumi": {
    "ok": true,
@@ -6124,8 +6124,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -6310,8 +6310,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
@@ -9051,6 +9051,37 @@
     "Fantasy",
     "Mahou Shoujo",
     "Music"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 17,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-16T12:00:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -12738,5 +12769,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-16T10:56:47Z"
+ "last_checked_utc": "2026-12-16T11:26:44Z"
 }
