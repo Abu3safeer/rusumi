@@ -1,14 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 243,
+  "secs": 205,
   "episodes": 327,
   "held": 10,
   "watchlist": 300,
   "sources": {
    "anilist": {
     "ok": true,
-    "observations": 45
+    "observations": 44
    },
    "simkl": {
     "ok": true,
@@ -30,21 +30,21 @@
     "ok": true,
     "observations": 159
    },
-   "syoboi": {
-    "ok": true,
-    "observations": 377
-   },
    "hikka": {
     "ok": true,
     "observations": 532
    },
-   "bangumi": {
-    "ok": true,
-    "observations": 37
-   },
    "youtube": {
     "ok": true,
     "observations": 185
+   },
+   "syoboi": {
+    "ok": true,
+    "observations": 376
+   },
+   "bangumi": {
+    "ok": true,
+    "observations": 36
    },
    "tvmaze": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-16T00:28:24Z",
- "run_at_utc": "2026-12-16T00:33:04Z",
+ "tracker_run_utc": "2026-12-16T00:58:31Z",
+ "run_at_utc": "2026-12-16T01:02:34Z",
  "mode": "live",
- "run_secs": 280,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49683616905",
+ "run_secs": 244,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49688412125",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 243
+   "secs": 206
   },
   "match": {
    "rc": 0,
-   "secs": 26
+   "secs": 29
   },
   "links": {
    "rc": 0,
@@ -83,11 +83,11 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "publish": {
    "rc": 0,
-   "secs": 6
+   "secs": 7
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -95,7 +95,7 @@
   },
   "telegram": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   }
  },
  "ok": true,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-16T00:33:04Z",
+  "run_utc": "2026-12-16T01:02:34Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,7 +130,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-16T00:33:04Z",
+  "checked_utc": "2026-12-16T01:02:33Z",
   "site_hash": "5572a0fda3ea8bb1",
   "result": "throttled",
   "next_allowed_utc": "2026-12-16T02:03:17Z",
