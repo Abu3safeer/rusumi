@@ -1,8 +1,8 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 181,
-  "episodes": 329,
+  "secs": 223,
+  "episodes": 328,
   "held": 10,
   "watchlist": 300,
   "sources": {
@@ -30,31 +30,31 @@
     "ok": true,
     "observations": 159
    },
+   "syoboi": {
+    "ok": true,
+    "observations": 411
+   },
    "hikka": {
     "ok": true,
     "observations": 528
    },
-   "syoboi": {
+   "youtube": {
     "ok": true,
-    "observations": 408
+    "observations": 159
    },
    "bangumi": {
     "ok": true,
     "observations": 33
-   },
-   "youtube": {
-    "ok": true,
-    "observations": 159
    },
    "tvmaze": {
     "ok": true,
     "observations": 962
    },
    "donghua_platforms": {
-    "ok": false,
+    "ok": true,
     "shows": 24,
     "new_records": 13,
-    "errors": 1
+    "errors": 0
    },
    "arabic_titles": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-16T10:27:26Z",
- "run_at_utc": "2026-12-16T10:31:13Z",
+ "tracker_run_utc": "2026-12-16T10:56:47Z",
+ "run_at_utc": "2026-12-16T11:01:16Z",
  "mode": "live",
- "run_secs": 227,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49774988889",
+ "run_secs": 269,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49780273293",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 181
+   "secs": 223
   },
   "match": {
    "rc": 0,
-   "secs": 30
+   "secs": 25
   },
   "links": {
    "rc": 0,
@@ -83,11 +83,11 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 2
+   "secs": 9
   },
   "publish": {
    "rc": 0,
-   "secs": 11
+   "secs": 9
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-16T10:31:13Z",
+  "run_utc": "2026-12-16T11:01:16Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-16T10:31:13Z",
-  "site_hash": "5ade95881564472f",
+  "checked_utc": "2026-12-16T11:01:16Z",
+  "site_hash": "dbc4a0f01ef8711f",
   "result": "throttled",
   "next_allowed_utc": "2026-12-16T13:01:43Z",
   "last_push_utc": "2026-12-16T10:01:43Z"
