@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T09:58+03:00",
+ "generated_at_riyadh": "2026-12-16T10:29+03:00",
  "window_riyadh": "2026-12-09..2026-12-23",
  "sources": {
   "anilist": {
@@ -27,13 +27,13 @@
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 379
-  },
   "hikka": {
    "ok": true,
    "observations": 530
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 374
   },
   "bangumi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 21
+   "observations": 0
   },
   "donghua_platforms": {
    "ok": true,
@@ -8393,14 +8393,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-15T14:03:20Z"
   },
@@ -8539,14 +8538,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-15T14:34:30Z"
   },
@@ -9020,6 +9018,34 @@
    "platform_episode": 25,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/e41039dna9k.html",
    "released_at_utc": "2026-12-16T01:57:36Z"
+  },
+  {
+   "title": "Nyani ga Nyandaa Nyandaa Kamen",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 9810,
+   "anidb_id": null,
+   "mal_id": 9810,
+   "episode": 37,
+   "episode_total": 83,
+   "air_time_utc": "2026-12-16T08:00:00Z",
+   "platform": [],
+   "jp_tv_stations": "チバテレビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Tantei wa Mou, Shindeiru. Season 2",
@@ -12696,5 +12722,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-16T06:58:32Z"
+ "last_checked_utc": "2026-12-16T07:29:41Z"
 }
