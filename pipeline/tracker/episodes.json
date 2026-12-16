@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T12:27+03:00",
+ "generated_at_riyadh": "2026-12-16T12:57+03:00",
  "window_riyadh": "2026-12-09..2026-12-23",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 37
+   "observations": 36
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 159
   },
-  "youtube": {
-   "ok": true,
-   "observations": 159
-  },
   "hikka": {
    "ok": true,
    "observations": 528
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 401
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 159
+  },
   "bangumi": {
    "ok": true,
    "observations": 33
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 400
   },
   "tvmaze": {
    "ok": true,
@@ -66,40 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Ojamajo Doremi Sharp",
-   "title_en": null,
-   "title_ar": "دروبي مع دوريمي",
-   "anilist_id": 351,
-   "anidb_id": null,
-   "mal_id": 351,
-   "episode": 2,
-   "episode_total": 49,
-   "air_time_utc": "2026-12-09T09:30:00Z",
-   "platform": [
-    "Twitter"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Mahou Shoujo",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "ClassicaLoid",
    "title_en": "ClassicaLoid",
@@ -6271,8 +6237,8 @@
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
@@ -6457,8 +6423,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
+     "youtube: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze, youtube)",
@@ -9063,6 +9029,51 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Lingjing Xingzhe",
+   "title_en": "Spiritual Realm Walker",
+   "title_ar": null,
+   "anilist_id": 216620,
+   "anidb_id": null,
+   "mal_id": 62734,
+   "episode": 17,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-16T09:57:00Z",
+   "platform": [
+    "Tencent Video",
+    "WeTV",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc0020082u0tna/a4103it6mzr.html",
+     "episode": 17
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 17,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc0020082u0tna/a4103it6mzr.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 17",
+   "released_at_utc": "2026-12-16T09:57:18Z"
+  },
+  {
    "title": "Waccha PriMagi!",
    "title_en": "Waccha PriMagi!",
    "title_ar": null,
@@ -9116,6 +9127,42 @@
    "country": "JP",
    "genres": [
     "Comedy",
+    "Music"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Kimi to Idol Precure♪",
+   "title_en": "You and Idol Precure ♪",
+   "title_ar": null,
+   "anilist_id": 185073,
+   "anidb_id": null,
+   "mal_id": 60407,
+   "episode": 9,
+   "episode_total": 49,
+   "air_time_utc": "2026-12-16T10:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Mahou Shoujo",
     "Music"
    ],
    "is_ecchi": false,
@@ -12804,5 +12851,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-16T09:27:11Z"
+ "last_checked_utc": "2026-12-16T09:57:18Z"
 }
