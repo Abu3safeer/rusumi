@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-17T00:17+03:00",
+ "generated_at_riyadh": "2026-12-17T00:45+03:00",
  "window_riyadh": "2026-12-10..2026-12-24",
  "sources": {
   "anilist": {
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 159
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 136
+   "observations": 358
   },
   "hikka": {
    "ok": true,
-   "observations": 521
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 360
+   "observations": 518
   },
   "bangumi": {
    "ok": true,
    "observations": 28
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 136
   },
   "tvmaze": {
    "ok": true,
@@ -8868,7 +8868,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8883,7 +8882,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 6: YouTube؛ الحلقة 11: ABCテレビ / TOKYO MX؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (ABCテレビ / TOKYO MX / YouTube) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T15:53:34Z"
   },
@@ -8919,7 +8918,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8929,7 +8927,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T15:53:34Z"
   },
@@ -8967,7 +8965,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8986,7 +8983,7 @@
      "syoboi: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T15:53:34Z"
   },
@@ -12628,5 +12625,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-16T21:17:09Z"
+ "last_checked_utc": "2026-12-16T21:45:18Z"
 }
