@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T23:48+03:00",
- "window_riyadh": "2026-12-09..2026-12-23",
+ "generated_at_riyadh": "2026-12-17T00:17+03:00",
+ "window_riyadh": "2026-12-10..2026-12-24",
  "sources": {
   "anilist": {
    "ok": true,
@@ -15,17 +15,17 @@
    "ok": true,
    "observations": 50
   },
+  "animeschedule": {
+   "ok": true,
+   "observations": 244
+  },
   "livechart": {
    "ok": true,
    "observations": 119
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 493
-  },
   "shikimori": {
    "ok": true,
-   "observations": 158
+   "observations": 159
   },
   "youtube": {
    "ok": true,
@@ -33,11 +33,11 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 523
+   "observations": 521
   },
   "syoboi": {
    "ok": true,
-   "observations": 377
+   "observations": 360
   },
   "bangumi": {
    "ok": true,
@@ -278,14 +278,13 @@
     }
    },
    "sources_agreed": [
-    "platform:Tencent Video",
-    "animeschedule"
+    "platform:Tencent Video"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
    "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
+   "confidence": "medium",
+   "verification_level": 1,
    "platform_episode": 19,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200w9z1axf/u4103tqxda5.html",
    "notes": "auto: official platform list (Tencent Video) latest = 19",
@@ -1497,8 +1496,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -1630,8 +1628,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -3243,8 +3240,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -6168,8 +6164,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -6212,7 +6207,6 @@
    "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
     "bangumi",
     "platform:Tencent Video",
     "simkl",
@@ -6266,8 +6260,7 @@
    },
    "sources_agreed": [
     "platform:Youku",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -6308,7 +6301,6 @@
    "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
     "bangumi",
     "livechart",
     "simkl",
@@ -6318,7 +6310,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T02:22:38Z"
   },
@@ -8827,7 +8819,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8839,7 +8830,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T15:24:12Z"
   },
@@ -12637,5 +12628,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-16T20:48:06Z"
+ "last_checked_utc": "2026-12-16T21:17:09Z"
 }
