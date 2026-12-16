@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T17:54+03:00",
+ "generated_at_riyadh": "2026-12-16T18:24+03:00",
  "window_riyadh": "2026-12-09..2026-12-23",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 34
+   "observations": 33
   },
   "simkl": {
    "ok": true,
@@ -21,31 +21,31 @@
   },
   "animeschedule": {
    "ok": true,
-   "observations": 492
+   "observations": 493
   },
   "shikimori": {
    "ok": true,
    "observations": 159
   },
-  "hikka": {
-   "ok": true,
-   "observations": 528
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 401
-  },
   "youtube": {
    "ok": true,
    "observations": 136
   },
+  "hikka": {
+   "ok": true,
+   "observations": 528
+  },
   "bangumi": {
    "ok": true,
-   "observations": 33
+   "observations": 32
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 400
   },
   "tvmaze": {
    "ok": true,
-   "observations": 963
+   "observations": 965
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,84 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
-   "title_en": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
-   "title_ar": "أمير التنس الجديد",
-   "anilist_id": 199068,
-   "anidb_id": 20348,
-   "mal_id": 62534,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-09T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "YouTube",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "テレビ愛知 / テレビ東京",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-09T15:02:39Z"
-  },
-  {
-   "title": "Abenobashi Mahou☆Shoutengai",
-   "title_en": "Magical Shopping Arcade Abenobashi",
-   "title_ar": null,
-   "anilist_id": 306,
-   "anidb_id": null,
-   "mal_id": 306,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-09T15:00:00Z",
-   "platform": [],
-   "jp_tv_stations": "AT-X",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Fantasy"
-   ],
-   "is_ecchi": true,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Tensei Shitara Ken Deshita 2nd Season",
    "title_en": "Reincarnated as a Sword Season 2",
@@ -6995,7 +6917,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -7007,7 +6928,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-14T14:10:26Z"
   },
@@ -9103,7 +9024,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-16T15:24:12Z"
   },
   {
    "title": "Tensei Shitara Ken Deshita 2nd Season",
@@ -9249,6 +9172,41 @@
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Mahou Shoujo ni Akogarete",
+   "title_en": "Gushing Over Magical Girls",
+   "title_ar": null,
+   "anilist_id": 162780,
+   "anidb_id": null,
+   "mal_id": 54722,
+   "episode": 11,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-16T16:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "HIDIVE"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Mahou Shoujo",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Da Xia Shou Mu Ren",
@@ -12785,5 +12743,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-16T14:54:23Z"
+ "last_checked_utc": "2026-12-16T15:24:12Z"
 }
