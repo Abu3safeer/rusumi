@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-16T09:27+03:00",
+ "generated_at_riyadh": "2026-12-16T09:58+03:00",
  "window_riyadh": "2026-12-09..2026-12-23",
  "sources": {
   "anilist": {
@@ -27,13 +27,13 @@
    "ok": true,
    "observations": 159
   },
-  "hikka": {
-   "ok": true,
-   "observations": 531
-  },
   "syoboi": {
    "ok": true,
-   "observations": 383
+   "observations": 379
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 530
   },
   "bangumi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 11
+   "observations": 21
   },
   "donghua_platforms": {
    "ok": true,
@@ -8393,13 +8393,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-15T14:03:20Z"
   },
@@ -8538,13 +8539,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-15T14:34:30Z"
   },
@@ -12694,5 +12696,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-16T06:27:38Z"
+ "last_checked_utc": "2026-12-16T06:58:32Z"
 }
