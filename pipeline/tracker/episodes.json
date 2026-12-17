@@ -1,11 +1,23 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-17T18:14+03:00",
+ "generated_at_riyadh": "2026-12-17T18:44+03:00",
  "window_riyadh": "2026-12-10..2026-12-24",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 293
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 60
+  },
   "anilist": {
    "ok": true,
-   "observations": 34
+   "observations": 38
   },
   "simkl": {
    "ok": true,
@@ -27,21 +39,21 @@
    "ok": true,
    "observations": 159
   },
+  "hikka": {
+   "ok": true,
+   "observations": 516
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 386
+  },
   "youtube": {
    "ok": true,
    "observations": 157
   },
-  "hikka": {
-   "ok": true,
-   "observations": 517
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 385
-  },
   "bangumi": {
    "ok": true,
-   "observations": 32
+   "observations": 45
   },
   "tvmaze": {
    "ok": true,
@@ -49,13 +61,13 @@
   },
   "donghua_platforms": {
    "ok": true,
-   "shows": 25,
+   "shows": 26,
    "new_records": 15,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 192,
+   "shows": 193,
    "with_ar": 142
   }
  },
@@ -66,90 +78,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-   "title_en": "The Exiled Heavy Knight Knows How to Game the System",
-   "title_ar": "الفارس الثقيل المنفي يتقن خبايا اللعبة",
-   "anilist_id": 180136,
-   "anidb_id": 18854,
-   "mal_id": 59741,
-   "episode": 24,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-10T15:26:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "YouTube",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": "AT-X / Abemaアニメ / BS日テレ / CBCテレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 21)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-10T15:50:08Z"
-  },
-  {
-   "title": "Isekai no Sata wa Shachiku Shidai",
-   "title_en": "Isekai Office Worker: The Other World's Books Depend on the Bean Counter",
-   "title_ar": null,
-   "anilist_id": 183661,
-   "anidb_id": null,
-   "mal_id": 60226,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-10T15:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
    "title_en": "The Iceblade Sorcerer Shall Rule the World II",
@@ -8157,8 +8085,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
@@ -8232,6 +8160,125 @@
    ],
    "cross_check": {},
    "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Xue Zhong Han Dao Xíng",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 122510,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 1,
+   "episode_total": 30,
+   "air_time_utc": "2026-12-17T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 2,
+   "confidence": "high",
+   "sources_agreed": [
+    "anilist",
+    "bangumi",
+    "shikimori"
+   ],
+   "sources_conflicting": [
+    "bangumi"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, bangumi, shikimori)",
+   "release_status": "held_no_platform_listing"
+  },
+  {
+   "title": "Xue Zhong Han Dao Xíng",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 122510,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 2,
+   "episode_total": 30,
+   "air_time_utc": "2026-12-17T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "anilist",
+    "bangumi"
+   ],
+   "sources_conflicting": [
+    "bangumi"
+   ],
+   "cross_check": {
+    "notes": [
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 1) — لا يُحتسب"
+    ]
+   },
+   "notes": "auto: 2 sources agree (anilist, bangumi)",
+   "release_status": "held_no_platform_listing"
+  },
+  {
+   "title": "Xue Zhong Han Dao Xíng",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 122510,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 3,
+   "episode_total": 30,
+   "air_time_utc": "2026-12-17T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "anilist",
+    "bangumi"
+   ],
+   "sources_conflicting": [
+    "bangumi"
+   ],
+   "cross_check": {
+    "notes": [
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 1) — لا يُحتسب"
+    ]
+   },
+   "notes": "auto: 2 sources agree (anilist, bangumi)",
+   "release_status": "held_no_platform_listing"
   },
   {
    "title": "Da Xia Shou Mu Ren",
@@ -8389,12 +8436,11 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
-    "hikka"
+    "animeschedule"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -8402,7 +8448,7 @@
      "livechart: LiveChart يدرج السلسلة كاملة في صفحة واحدة (PetitCure ~Precure Fairies~) ويرقّم تراكمياً: 89 مقابل 12 داخل الموسم — لا يوجد مصدر يعطي فرق الترقيم، فلا يُحتسب كتعارض ولا كتأييد"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "notes": "auto: 2 sources agree (anilist, animeschedule)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T09:32:05Z"
   },
@@ -9112,7 +9158,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 23)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-17T15:44:25Z"
   },
   {
    "title": "Isekai no Sata wa Shachiku Shidai",
@@ -9176,13 +9224,26 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Mazenchu",
@@ -9204,6 +9265,37 @@
    "country": "JP",
    "genres": [
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xue Zhong Han Dao Xíng",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 122510,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 4,
+   "episode_total": 30,
+   "air_time_utc": "2026-12-18T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Fantasy"
    ],
    "is_ecchi": false,
    "new_or_rerun": "new",
@@ -12418,6 +12510,37 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Xue Zhong Han Dao Xíng",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 122510,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 5,
+   "episode_total": 30,
+   "air_time_utc": "2026-12-24T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Da Xia Shou Mu Ren",
    "title_en": "The Guardian of Daxia",
    "title_ar": "حارس مقابر داشيا",
@@ -12646,7 +12769,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+   "title_en": "The Exiled Heavy Knight Knows How to Game the System",
+   "title_ar": "الفارس الثقيل المنفي يتقن خبايا اللعبة",
+   "anilist_id": 180136,
+   "anidb_id": null,
+   "mal_id": 59741,
+   "episode": 26,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-24T15:26:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "YouTube",
+    "Bilibili TV",
+    "iQ"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-17T15:14:22Z"
+ "last_checked_utc": "2026-12-17T15:44:25Z"
 }

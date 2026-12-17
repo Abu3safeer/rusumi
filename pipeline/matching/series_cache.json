@@ -260,7 +260,7 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 12,
+     "from_anilist_episode": 13,
      "mapping": "none; resolved by mapped"
     }
    },
@@ -992,13 +992,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 25,
+     "from_anilist_episode": 26,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 25,
+     "from_anilist_episode": 26,
      "mapping": "default season; resolved by mapped"
     }
    }
@@ -2164,6 +2164,18 @@
      "offset": 0,
      "from_anilist_episode": 254,
      "mapping": "default season + offset 85; resolved by air-date"
+    }
+   }
+  },
+  "122510": {
+   "series_romaji": "Xue Zhong Han Dao Xíng",
+   "tmdb_tv_id": 297921,
+   "numbering": {
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 5,
+     "mapping": "none; resolved by mapped"
     }
    }
   }
@@ -9922,6 +9934,22 @@
      }
     ]
    }
+  },
+  "122510": {
+   "id": 122510,
+   "title": {
+    "romaji": "Xue Zhong Han Dao Xíng",
+    "english": null,
+    "native": "雪中悍刀行"
+   },
+   "synonyms": [],
+   "format": "ONA",
+   "episodes": 30,
+   "status": "RELEASING",
+   "siteUrl": "https://anilist.co/anime/122510",
+   "relations": {
+    "edges": []
+   }
   }
  },
  "anilist_schedule": {
@@ -12042,6 +12070,42 @@
    "airingAt": 1798124160,
    "episode": 13,
    "mediaId": 213805
+  },
+  "180136:26": {
+   "id": 417011,
+   "airingAt": 1798125960,
+   "episode": 26,
+   "mediaId": 180136
+  },
+  "122510:1": {
+   "id": 425504,
+   "airingAt": 1797472800,
+   "episode": 1,
+   "mediaId": 122510
+  },
+  "122510:2": {
+   "id": 425505,
+   "airingAt": 1797472800,
+   "episode": 2,
+   "mediaId": 122510
+  },
+  "122510:3": {
+   "id": 425506,
+   "airingAt": 1797472800,
+   "episode": 3,
+   "mediaId": 122510
+  },
+  "122510:4": {
+   "id": 425507,
+   "airingAt": 1797559200,
+   "episode": 4,
+   "mediaId": 122510
+  },
+  "122510:5": {
+   "id": 425508,
+   "airingAt": 1798077600,
+   "episode": 5,
+   "mediaId": 122510
   }
  },
  "episode_lists": {
@@ -69462,7 +69526,7 @@
   },
   "tvdb:482144": {
    "official": {
-    "fetched_at": 1797477660.0586028,
+    "fetched_at": 1797522628.120133,
     "episodes": [
      {
       "season": 1,
@@ -69567,17 +69631,26 @@
       "season": 1,
       "episode": 12,
       "id": 12127420,
-      "title": "TBA",
+      "title": "「君と会えたから」",
       "date": "2026-12-12",
       "official_season": 1,
       "official_number": 12
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 12139902,
+      "title": "「ライブ当日！」",
+      "date": "2026-12-19",
+      "official_season": 1,
+      "official_number": 13
      }
     ]
    }
   },
   "tmdb:334103": {
    "1": {
-    "fetched_at": 1797477660.2057283,
+    "fetched_at": 1797522628.460077,
     "episodes": [
      {
       "season": 1,
@@ -132840,7 +132913,7 @@
   },
   "tvdb:474655": {
    "official": {
-    "fetched_at": 1797479406.0043533,
+    "fetched_at": 1797522629.185876,
     "episodes": [
      {
       "season": 1,
@@ -133189,7 +133262,7 @@
   },
   "tmdb:312123": {
    "1": {
-    "fetched_at": 1797479406.1599236,
+    "fetched_at": 1797522629.383535,
     "episodes": [
      {
       "season": 1,
@@ -181509,7 +181582,7 @@
   },
   "tvdb:453028": {
    "official": {
-    "fetched_at": 1796917992.5287313,
+    "fetched_at": 1797522632.2532787,
     "episodes": [
      {
       "season": 1,
@@ -181731,7 +181804,7 @@
       "season": 1,
       "episode": 25,
       "id": 11869546,
-      "title": "TBA",
+      "title": "悪夢の怪馬",
       "date": "2026-12-18",
       "official_season": 1,
       "official_number": 25
@@ -181750,7 +181823,7 @@
   },
   "tmdb:270603": {
    "1": {
-    "fetched_at": 1796917992.7362378,
+    "fetched_at": 1797522632.5309985,
     "episodes": [
      {
       "season": 1,
@@ -181949,7 +182022,7 @@
       "episode": 25,
       "id": 7445359,
       "url": "https://www.themoviedb.org/tv/270603/season/1/episode/25",
-      "title": "Episode 25",
+      "title": "Nightmare",
       "date": "2026-12-18"
      },
      {
@@ -262364,7 +262437,722 @@
      }
     ]
    }
+  },
+  "tvdb:406888": {
+   "official": {
+    "fetched_at": 1797522627.379489,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 8876070,
+      "title": "第1集",
+      "date": "2021-12-15",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8888985,
+      "title": "第2集",
+      "date": "2021-12-15",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 8888986,
+      "title": "第3集",
+      "date": "2021-12-15",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 8888987,
+      "title": "第4集",
+      "date": "2021-12-15",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 8888988,
+      "title": "第5集",
+      "date": "2021-12-15",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 8888989,
+      "title": "第6集",
+      "date": "2021-12-15",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 8888990,
+      "title": "第7集",
+      "date": "2021-12-16",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 8888991,
+      "title": "第8集",
+      "date": "2021-12-16",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 8888992,
+      "title": "第9集",
+      "date": "2021-12-17",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 8888993,
+      "title": "第10集",
+      "date": "2021-12-17",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 8888994,
+      "title": "第11集",
+      "date": "2021-12-18",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 8888995,
+      "title": "第12集",
+      "date": "2021-12-18",
+      "official_season": 1,
+      "official_number": 12
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 8888996,
+      "title": "第13集",
+      "date": "2021-12-19",
+      "official_season": 1,
+      "official_number": 13
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 8888997,
+      "title": "第14集",
+      "date": "2021-12-19",
+      "official_season": 1,
+      "official_number": 14
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 8888998,
+      "title": "第15集",
+      "date": "2021-12-20",
+      "official_season": 1,
+      "official_number": 15
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 8888999,
+      "title": "第16集",
+      "date": "2021-12-20",
+      "official_season": 1,
+      "official_number": 16
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 8889000,
+      "title": "第17集",
+      "date": "2021-12-21",
+      "official_season": 1,
+      "official_number": 17
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 8889001,
+      "title": "第18集",
+      "date": "2021-12-22",
+      "official_season": 1,
+      "official_number": 18
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 8889002,
+      "title": "第19集",
+      "date": "2021-12-23",
+      "official_season": 1,
+      "official_number": 19
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 8889003,
+      "title": "第20集",
+      "date": "2021-12-24",
+      "official_season": 1,
+      "official_number": 20
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 8889004,
+      "title": "第21集",
+      "date": "2021-12-25",
+      "official_season": 1,
+      "official_number": 21
+     },
+     {
+      "season": 1,
+      "episode": 22,
+      "id": 8889005,
+      "title": "第22集",
+      "date": "2021-12-26",
+      "official_season": 1,
+      "official_number": 22
+     },
+     {
+      "season": 1,
+      "episode": 23,
+      "id": 8889006,
+      "title": "第23集",
+      "date": "2021-12-27",
+      "official_season": 1,
+      "official_number": 23
+     },
+     {
+      "season": 1,
+      "episode": 24,
+      "id": 8889007,
+      "title": "第24集",
+      "date": "2021-12-28",
+      "official_season": 1,
+      "official_number": 24
+     },
+     {
+      "season": 1,
+      "episode": 25,
+      "id": 8889008,
+      "title": "第25集",
+      "date": "2021-12-29",
+      "official_season": 1,
+      "official_number": 25
+     },
+     {
+      "season": 1,
+      "episode": 26,
+      "id": 8889009,
+      "title": "第26集",
+      "date": "2021-12-30",
+      "official_season": 1,
+      "official_number": 26
+     },
+     {
+      "season": 1,
+      "episode": 27,
+      "id": 8889010,
+      "title": "第27集",
+      "date": "2021-12-31",
+      "official_season": 1,
+      "official_number": 27
+     },
+     {
+      "season": 1,
+      "episode": 28,
+      "id": 8889011,
+      "title": "第28集",
+      "date": "2022-01-01",
+      "official_season": 1,
+      "official_number": 28
+     },
+     {
+      "season": 1,
+      "episode": 29,
+      "id": 8889012,
+      "title": "第29集",
+      "date": "2022-01-02",
+      "official_season": 1,
+      "official_number": 29
+     },
+     {
+      "season": 1,
+      "episode": 30,
+      "id": 8889013,
+      "title": "第30集",
+      "date": "2022-01-03",
+      "official_season": 1,
+      "official_number": 30
+     },
+     {
+      "season": 1,
+      "episode": 31,
+      "id": 8889014,
+      "title": "第31集",
+      "date": "2022-01-04",
+      "official_season": 1,
+      "official_number": 31
+     },
+     {
+      "season": 1,
+      "episode": 32,
+      "id": 8889015,
+      "title": "第32集",
+      "date": "2022-01-05",
+      "official_season": 1,
+      "official_number": 32
+     },
+     {
+      "season": 1,
+      "episode": 33,
+      "id": 8889016,
+      "title": "第33集",
+      "date": "2022-01-06",
+      "official_season": 1,
+      "official_number": 33
+     },
+     {
+      "season": 1,
+      "episode": 34,
+      "id": 8889017,
+      "title": "第34集",
+      "date": "2022-01-07",
+      "official_season": 1,
+      "official_number": 34
+     },
+     {
+      "season": 1,
+      "episode": 35,
+      "id": 8889018,
+      "title": "第35集",
+      "date": "2022-01-08",
+      "official_season": 1,
+      "official_number": 35
+     },
+     {
+      "season": 1,
+      "episode": 36,
+      "id": 8889019,
+      "title": "第36集",
+      "date": "2022-01-09",
+      "official_season": 1,
+      "official_number": 36
+     },
+     {
+      "season": 1,
+      "episode": 37,
+      "id": 8889020,
+      "title": "第37集",
+      "date": "2022-01-10",
+      "official_season": 1,
+      "official_number": 37
+     },
+     {
+      "season": 1,
+      "episode": 38,
+      "id": 8889021,
+      "title": "第38集（第一季终）",
+      "date": "2022-01-11",
+      "official_season": 1,
+      "official_number": 38
+     }
+    ]
+   }
+  },
+  "tmdb:89614": {
+   "1": {
+    "fetched_at": 1797522627.7104056,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 1795491,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2021-12-15"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 3393880,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2021-12-15"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 3393881,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2021-12-15"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 3393882,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2021-12-15"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 3394761,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2021-12-15"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 3394762,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2021-12-15"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 3394763,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/7",
+      "title": "Episode 7",
+      "date": "2021-12-16"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 3394764,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/8",
+      "title": "Episode 8",
+      "date": "2021-12-16"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 3394765,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/9",
+      "title": "Episode 9",
+      "date": "2021-12-17"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 3394766,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/10",
+      "title": "Episode 10",
+      "date": "2021-12-17"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 3394767,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/11",
+      "title": "Episode 11",
+      "date": "2021-12-18"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 3394768,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/12",
+      "title": "Episode 12",
+      "date": "2021-12-18"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 3394769,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/13",
+      "title": "Episode 13",
+      "date": "2021-12-19"
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 3394770,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/14",
+      "title": "Episode 14",
+      "date": "2021-12-19"
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 3394771,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/15",
+      "title": "Episode 15",
+      "date": "2021-12-20"
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 3394772,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/16",
+      "title": "Episode 16",
+      "date": "2021-12-20"
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 3394773,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/17",
+      "title": "Episode 17",
+      "date": "2021-12-21"
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 3394774,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/18",
+      "title": "Episode 18",
+      "date": "2021-12-22"
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 3394775,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/19",
+      "title": "Episode 19",
+      "date": "2021-12-23"
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 3394776,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/20",
+      "title": "Episode 20",
+      "date": "2021-12-24"
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 3394777,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/21",
+      "title": "Episode 21",
+      "date": "2021-12-25"
+     },
+     {
+      "season": 1,
+      "episode": 22,
+      "id": 3394778,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/22",
+      "title": "Episode 22",
+      "date": "2021-12-26"
+     },
+     {
+      "season": 1,
+      "episode": 23,
+      "id": 3394779,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/23",
+      "title": "Episode 23",
+      "date": "2021-12-27"
+     },
+     {
+      "season": 1,
+      "episode": 24,
+      "id": 3394780,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/24",
+      "title": "Episode 24",
+      "date": "2021-12-28"
+     },
+     {
+      "season": 1,
+      "episode": 25,
+      "id": 3394781,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/25",
+      "title": "Episode 25",
+      "date": "2021-12-29"
+     },
+     {
+      "season": 1,
+      "episode": 26,
+      "id": 3394782,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/26",
+      "title": "Episode 26",
+      "date": "2021-12-30"
+     },
+     {
+      "season": 1,
+      "episode": 27,
+      "id": 3394783,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/27",
+      "title": "Episode 27",
+      "date": "2021-12-31"
+     },
+     {
+      "season": 1,
+      "episode": 28,
+      "id": 3394784,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/28",
+      "title": "Episode 28",
+      "date": "2022-01-01"
+     },
+     {
+      "season": 1,
+      "episode": 29,
+      "id": 3394785,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/29",
+      "title": "Episode 29",
+      "date": "2022-01-02"
+     },
+     {
+      "season": 1,
+      "episode": 30,
+      "id": 3394786,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/30",
+      "title": "Episode 30",
+      "date": "2022-01-03"
+     },
+     {
+      "season": 1,
+      "episode": 31,
+      "id": 3394787,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/31",
+      "title": "Episode 31",
+      "date": "2022-01-04"
+     },
+     {
+      "season": 1,
+      "episode": 32,
+      "id": 3394788,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/32",
+      "title": "Episode 32",
+      "date": "2022-01-05"
+     },
+     {
+      "season": 1,
+      "episode": 33,
+      "id": 3394789,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/33",
+      "title": "Episode 33",
+      "date": "2022-01-06"
+     },
+     {
+      "season": 1,
+      "episode": 34,
+      "id": 3394790,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/34",
+      "title": "Episode 34",
+      "date": "2022-01-07"
+     },
+     {
+      "season": 1,
+      "episode": 35,
+      "id": 3394791,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/35",
+      "title": "Episode 35",
+      "date": "2022-01-08"
+     },
+     {
+      "season": 1,
+      "episode": 36,
+      "id": 3394792,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/36",
+      "title": "Episode 36",
+      "date": "2022-01-09"
+     },
+     {
+      "season": 1,
+      "episode": 37,
+      "id": 3394793,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/37",
+      "title": "Episode 37",
+      "date": "2022-01-10"
+     },
+     {
+      "season": 1,
+      "episode": 38,
+      "id": 3394794,
+      "url": "https://www.themoviedb.org/tv/89614/season/1/episode/38",
+      "title": "Episode 38",
+      "date": "2022-01-11"
+     }
+    ]
+   }
+  },
+  "tmdb:297921": {
+   "1": {
+    "fetched_at": 1797522627.9169083,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 6441082,
+      "url": "https://www.themoviedb.org/tv/297921/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2026-12-17"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8226849,
+      "url": "https://www.themoviedb.org/tv/297921/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2026-12-17"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 8258220,
+      "url": "https://www.themoviedb.org/tv/297921/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2026-12-17"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 8258221,
+      "url": "https://www.themoviedb.org/tv/297921/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2026-12-17"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 8284674,
+      "url": "https://www.themoviedb.org/tv/297921/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2026-12-23"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 8284675,
+      "url": "https://www.themoviedb.org/tv/297921/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2026-12-30"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-17T18:17:56+03:00"
+ "updated_at_riyadh": "2026-12-17T18:50:32+03:00"
 }
