@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-17T19:50+03:00",
+ "generated_at_riyadh": "2026-12-17T20:19+03:00",
  "window_riyadh": "2026-12-10..2026-12-24",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 38
+   "observations": 37
   },
   "simkl": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 157
+   "observations": 146
   },
   "hikka": {
    "ok": true,
@@ -37,15 +37,15 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 384
+   "observations": 382
   },
   "bangumi": {
    "ok": true,
-   "observations": 45
+   "observations": 44
   },
   "tvmaze": {
    "ok": true,
-   "observations": 1279
+   "observations": 1293
   },
   "donghua_platforms": {
    "ok": true,
@@ -6700,7 +6700,6 @@
     "notes": [
      "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 23",
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "syoboi: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم",
      "tvmaze: ترقيم تراكمي: 23 = الحلقة 10 داخل الموسم"
     ]
@@ -8024,11 +8023,11 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "syoboi: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم"
     ]
@@ -9092,6 +9091,9 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 15)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 16)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 23)"
@@ -9169,6 +9171,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -9179,10 +9182,12 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T16:50:39Z"
   },
@@ -12818,5 +12823,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-17T16:50:39Z"
+ "last_checked_utc": "2026-12-17T17:19:54Z"
 }
