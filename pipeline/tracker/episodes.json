@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-17T23:44+03:00",
- "window_riyadh": "2026-12-10..2026-12-24",
+ "generated_at_riyadh": "2026-12-18T00:12+03:00",
+ "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 37
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50
-  },
   "simkl": {
    "ok": true,
    "observations": 728
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50
   },
   "animeschedule": {
    "ok": true,
@@ -21,11 +21,11 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 119
+   "observations": 118
   },
   "shikimori": {
    "ok": true,
-   "observations": 158
+   "observations": 156
   },
   "youtube": {
    "ok": true,
@@ -33,11 +33,11 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 515
+   "observations": 512
   },
   "syoboi": {
    "ok": true,
-   "observations": 370
+   "observations": 365
   },
   "bangumi": {
    "ok": true,
@@ -7673,7 +7673,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -7683,10 +7682,11 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T13:26:21Z"
   },
@@ -7986,8 +7986,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "syoboi: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم"
     ]
@@ -8082,12 +8082,11 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "bangumi",
-    "shikimori"
+    "bangumi"
    ],
    "sources_conflicting": [
     "bangumi"
@@ -8095,7 +8094,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, bangumi, shikimori)",
+   "notes": "auto: 2 sources agree (anilist, bangumi)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -8131,9 +8130,7 @@
     "bangumi"
    ],
    "cross_check": {
-    "notes": [
-     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 1) — لا يُحتسب"
-    ]
+    "notes": []
    },
    "notes": "auto: 2 sources agree (anilist, bangumi)",
    "release_status": "held_no_platform_listing"
@@ -8171,9 +8168,7 @@
     "bangumi"
    ],
    "cross_check": {
-    "notes": [
-     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 1) — لا يُحتسب"
-    ]
+    "notes": []
    },
    "notes": "auto: 2 sources agree (anilist, bangumi)",
    "release_status": "held_no_platform_listing"
@@ -8258,14 +8253,13 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "shikimori",
     "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, shikimori, tvmaze)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, tvmaze)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -8828,7 +8822,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8841,7 +8834,7 @@
      "syoboi: ترقيم تراكمي: 26 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T15:14:22Z"
   },
@@ -8909,7 +8902,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8922,7 +8914,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 1)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T15:14:22Z"
   },
@@ -8957,7 +8949,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8966,7 +8957,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T15:14:22Z"
   },
@@ -12819,5 +12810,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-17T20:44:59Z"
+ "last_checked_utc": "2026-12-17T21:12:42Z"
 }
