@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-17T05:48+03:00",
+ "generated_at_riyadh": "2026-12-17T06:17+03:00",
  "window_riyadh": "2026-12-10..2026-12-24",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 29
+   "observations": 28
   },
   "simkl": {
    "ok": true,
@@ -29,19 +29,19 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 125
+   "observations": 110
   },
   "hikka": {
    "ok": true,
    "observations": 518
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 30
-  },
   "syoboi": {
    "ok": true,
-   "observations": 341
+   "observations": 342
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 29
   },
   "tvmaze": {
    "ok": true,
@@ -9050,7 +9050,8 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, shikimori)"
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, shikimori)",
+   "release_status": "held_no_platform_listing"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -12654,7 +12655,41 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Diyi Xulie 2",
+   "title_en": "The First Order 2",
+   "title_ar": null,
+   "anilist_id": 206283,
+   "anidb_id": null,
+   "mal_id": 62945,
+   "episode": 2,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-24T03:00:00Z",
+   "platform": [
+    "Bilibili",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-17T02:48:42Z"
+ "last_checked_utc": "2026-12-17T03:17:47Z"
 }
