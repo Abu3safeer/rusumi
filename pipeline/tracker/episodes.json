@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-17T15:59+03:00",
+ "generated_at_riyadh": "2026-12-17T16:27+03:00",
  "window_riyadh": "2026-12-10..2026-12-24",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 29
+   "observations": 28
   },
   "simkl": {
    "ok": true,
@@ -27,13 +27,13 @@
    "ok": true,
    "observations": 159
   },
-  "hikka": {
-   "ok": true,
-   "observations": 518
-  },
   "youtube": {
    "ok": true,
-   "observations": 117
+   "observations": 106
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 517
   },
   "syoboi": {
    "ok": true,
@@ -41,17 +41,17 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 29
+   "observations": 28
   },
   "tvmaze": {
    "ok": true,
-   "observations": 1177
+   "observations": 1193
   },
   "donghua_platforms": {
-   "ok": true,
+   "ok": false,
    "shows": 25,
-   "new_records": 15,
-   "errors": 0
+   "new_records": 14,
+   "errors": 2
   },
   "arabic_titles": {
    "ok": true,
@@ -8548,8 +8548,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
@@ -9085,6 +9085,43 @@
     "Drama",
     "Psychological",
     "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "BanG Dream! Yume∞Mita",
+   "title_en": "BanG Dream! YUME∞MITA",
+   "title_ar": null,
+   "anilist_id": 198376,
+   "anidb_id": null,
+   "mal_id": 62430,
+   "episode": 12,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-17T14:00:00Z",
+   "platform": [
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music",
+    "Slice of Life"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -12665,5 +12702,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-17T12:59:16Z"
+ "last_checked_utc": "2026-12-17T13:27:53Z"
 }
