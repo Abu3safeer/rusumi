@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 177,
+  "secs": 169,
   "episodes": 328,
   "held": 10,
   "watchlist": 302,
@@ -40,7 +40,7 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 387
+    "observations": 389
    },
    "bangumi": {
     "ok": true,
@@ -48,7 +48,7 @@
    },
    "tvmaze": {
     "ok": true,
-    "observations": 1172
+    "observations": 1177
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-17T11:59:29Z",
- "run_at_utc": "2026-12-17T12:03:08Z",
+ "tracker_run_utc": "2026-12-17T12:28:41Z",
+ "run_at_utc": "2026-12-17T12:33:43Z",
  "mode": "live",
- "run_secs": 219,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50047599771",
+ "run_secs": 302,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50052877475",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 177
+   "secs": 169
   },
   "match": {
    "rc": 0,
-   "secs": 29
+   "secs": 31
   },
   "links": {
    "rc": 0,
@@ -83,29 +83,29 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 0
+   "secs": 84
   },
   "publish": {
    "rc": 0,
-   "secs": 10
+   "secs": 11
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "telegram": {
    "rc": 0,
-   "secs": 1
+   "secs": 4
   }
  },
  "ok": true,
  "gaps": {
-  "episodes_with_gaps": 107,
+  "episodes_with_gaps": 108,
   "missing": {
-   "anidb_eid": 98,
+   "anidb_eid": 99,
    "tvdb": 30,
    "tmdb": 24,
-   "episode_link": 33,
+   "episode_link": 34,
    "cover": 0
   },
   "due": {
@@ -115,12 +115,12 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-17T12:03:08Z",
-  "sent": 0,
+  "run_utc": "2026-12-17T12:33:39Z",
+  "sent": 1,
   "queue_left": 0,
   "ok": true,
   "error": null,
-  "posted_total": 217,
+  "posted_total": 218,
   "reformatted": 0,
   "buttons_fixed": 0,
   "format_version": 2,
@@ -130,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-17T12:03:07Z",
-  "site_hash": "80a1e4eb7a0d5bd2",
+  "checked_utc": "2026-12-17T12:33:38Z",
+  "site_hash": "fc2dd38f953b0022",
   "result": "throttled",
   "next_allowed_utc": "2026-12-17T12:35:38Z",
   "last_push_utc": "2026-12-17T09:35:38Z"
