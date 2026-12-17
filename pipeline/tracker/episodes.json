@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-17T03:52+03:00",
+ "generated_at_riyadh": "2026-12-17T04:21+03:00",
  "window_riyadh": "2026-12-10..2026-12-24",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 29
+   "observations": 30
   },
   "simkl": {
    "ok": true,
@@ -31,17 +31,17 @@
    "ok": true,
    "observations": 136
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 340
+  },
   "hikka": {
    "ok": true,
    "observations": 518
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 339
-  },
   "bangumi": {
    "ok": true,
-   "observations": 28
+   "observations": 30
   },
   "tvmaze": {
    "ok": true,
@@ -8946,8 +8946,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
@@ -9046,13 +9046,18 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)"
   },
   {
    "title": "Diyi Xulie 2",
@@ -12660,5 +12665,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-17T00:52:24Z"
+ "last_checked_utc": "2026-12-17T01:21:03Z"
 }
