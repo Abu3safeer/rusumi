@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 170,
+  "secs": 165,
   "episodes": 327,
   "held": 10,
   "watchlist": 302,
@@ -18,13 +18,13 @@
     "ok": true,
     "observations": 50
    },
-   "animeschedule": {
-    "ok": true,
-    "observations": 244
-   },
    "livechart": {
     "ok": true,
     "observations": 119
+   },
+   "animeschedule": {
+    "ok": true,
+    "observations": 244
    },
    "shikimori": {
     "ok": true,
@@ -34,13 +34,13 @@
     "ok": true,
     "observations": 110
    },
+   "syoboi": {
+    "ok": true,
+    "observations": 343
+   },
    "hikka": {
     "ok": true,
     "observations": 518
-   },
-   "syoboi": {
-    "ok": true,
-    "observations": 342
    },
    "bangumi": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-17T03:17:47Z",
- "run_at_utc": "2026-12-17T03:21:28Z",
+ "tracker_run_utc": "2026-12-17T03:46:55Z",
+ "run_at_utc": "2026-12-17T03:50:21Z",
  "mode": "live",
- "run_secs": 222,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49966382057",
+ "run_secs": 206,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49970390048",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 171
+   "secs": 166
   },
   "match": {
    "rc": 0,
-   "secs": 27
+   "secs": 28
   },
   "links": {
    "rc": 0,
@@ -83,11 +83,11 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 9
+   "secs": 2
   },
   "publish": {
    "rc": 0,
-   "secs": 12
+   "secs": 8
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-17T03:21:28Z",
+  "run_utc": "2026-12-17T03:50:21Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,9 +130,10 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-17T03:21:28Z",
-  "site_hash": "66cf174dc91cd359",
-  "result": "unchanged",
+  "checked_utc": "2026-12-17T03:50:21Z",
+  "site_hash": "afcdb3b09c058f76",
+  "result": "throttled",
+  "next_allowed_utc": "2026-12-17T05:52:17Z",
   "last_push_utc": "2026-12-17T02:52:17Z"
  }
 }
