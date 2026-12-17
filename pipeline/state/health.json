@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 208,
+  "secs": 179,
   "episodes": 327,
   "held": 10,
   "watchlist": 302,
@@ -18,13 +18,13 @@
     "ok": true,
     "observations": 50
    },
-   "livechart": {
-    "ok": true,
-    "observations": 119
-   },
    "animeschedule": {
     "ok": true,
     "observations": 244
+   },
+   "livechart": {
+    "ok": true,
+    "observations": 119
    },
    "shikimori": {
     "ok": true,
@@ -36,7 +36,11 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 359
+    "observations": 364
+   },
+   "youtube": {
+    "ok": true,
+    "observations": 110
    },
    "bangumi": {
     "ok": true,
@@ -45,10 +49,6 @@
    "tvmaze": {
     "ok": true,
     "observations": 1172
-   },
-   "youtube": {
-    "ok": true,
-    "observations": 36
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-17T07:06:05Z",
- "run_at_utc": "2026-12-17T07:10:07Z",
+ "tracker_run_utc": "2026-12-17T07:35:41Z",
+ "run_at_utc": "2026-12-17T07:39:15Z",
  "mode": "live",
- "run_secs": 242,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49997627042",
+ "run_secs": 215,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50002055219",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 208
+   "secs": 180
   },
   "match": {
    "rc": 0,
-   "secs": 25
+   "secs": 23
   },
   "links": {
    "rc": 0,
@@ -87,15 +87,15 @@
   },
   "publish": {
    "rc": 0,
-   "secs": 6
+   "secs": 7
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   }
  },
  "ok": true,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-17T07:10:07Z",
+  "run_utc": "2026-12-17T07:39:15Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,7 +130,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-17T07:10:06Z",
+  "checked_utc": "2026-12-17T07:39:14Z",
   "site_hash": "818bd1cb4a0523be",
   "result": "throttled",
   "next_allowed_utc": "2026-12-17T09:16:49Z",
