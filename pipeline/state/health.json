@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 164,
+  "secs": 198,
   "episodes": 327,
   "held": 10,
   "watchlist": 302,
@@ -18,21 +18,17 @@
     "ok": true,
     "observations": 50
    },
-   "livechart": {
-    "ok": true,
-    "observations": 119
-   },
    "animeschedule": {
     "ok": true,
     "observations": 244
    },
+   "livechart": {
+    "ok": true,
+    "observations": 119
+   },
    "shikimori": {
     "ok": true,
     "observations": 159
-   },
-   "youtube": {
-    "ok": true,
-    "observations": 110
    },
    "hikka": {
     "ok": true,
@@ -40,7 +36,7 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 347
+    "observations": 348
    },
    "bangumi": {
     "ok": true,
@@ -49,6 +45,10 @@
    "tvmaze": {
     "ok": true,
     "observations": 1172
+   },
+   "youtube": {
+    "ok": true,
+    "observations": 10
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,35 +63,35 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-17T04:15:51Z",
- "run_at_utc": "2026-12-17T04:18:47Z",
+ "tracker_run_utc": "2026-12-17T04:44:16Z",
+ "run_at_utc": "2026-12-17T04:48:17Z",
  "mode": "live",
- "run_secs": 177,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49974240154",
+ "run_secs": 241,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49978001839",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 164
+   "secs": 198
   },
   "match": {
    "rc": 0,
-   "secs": 0
+   "secs": 27
   },
   "links": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "enrich": {
    "rc": 0,
-   "secs": 4
+   "secs": 3
   },
   "publish": {
    "rc": 0,
-   "secs": 6
+   "secs": 9
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "telegram": {
    "rc": 0,
@@ -109,13 +109,13 @@
    "cover": 0
   },
   "due": {
-   "match": 0,
-   "links": 0,
+   "match": 1,
+   "links": 1,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-17T04:18:47Z",
+  "run_utc": "2026-12-17T04:48:17Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,7 +130,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-17T04:18:47Z",
+  "checked_utc": "2026-12-17T04:48:16Z",
   "site_hash": "afcdb3b09c058f76",
   "result": "throttled",
   "next_allowed_utc": "2026-12-17T05:52:17Z",
