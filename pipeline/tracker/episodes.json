@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-18T01:11+03:00",
+ "generated_at_riyadh": "2026-12-18T01:40+03:00",
  "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
   "anilist": {
@@ -13,15 +13,15 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
-  },
-  "animeschedule": {
-   "ok": true,
-   "observations": 243
+   "observations": 51
   },
   "livechart": {
    "ok": true,
    "observations": 117
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 243
   },
   "shikimori": {
    "ok": true,
@@ -29,15 +29,15 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 511
+   "observations": 510
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 351
   },
   "youtube": {
    "ok": true,
    "observations": 146
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 350
   },
   "bangumi": {
    "ok": true,
@@ -7673,6 +7673,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -7686,7 +7687,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T13:26:21Z"
   },
@@ -7983,8 +7984,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
@@ -9124,7 +9125,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -9138,7 +9138,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T16:50:39Z"
   },
@@ -12809,5 +12809,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-17T22:11:48Z"
+ "last_checked_utc": "2026-12-17T22:40:56Z"
 }
