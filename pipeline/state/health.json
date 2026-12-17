@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 199,
+  "secs": 206,
   "episodes": 326,
   "held": 9,
   "watchlist": 302,
@@ -30,17 +30,17 @@
     "ok": true,
     "observations": 159
    },
-   "youtube": {
-    "ok": true,
-    "observations": 136
-   },
    "syoboi": {
     "ok": true,
-    "observations": 338
+    "observations": 341
    },
    "hikka": {
     "ok": true,
     "observations": 518
+   },
+   "youtube": {
+    "ok": true,
+    "observations": 136
    },
    "bangumi": {
     "ok": true,
@@ -48,7 +48,7 @@
    },
    "tvmaze": {
     "ok": true,
-    "observations": 1317
+    "observations": 1172
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-16T23:40:05Z",
- "run_at_utc": "2026-12-16T23:43:41Z",
+ "tracker_run_utc": "2026-12-17T00:09:22Z",
+ "run_at_utc": "2026-12-17T00:14:20Z",
  "mode": "live",
- "run_secs": 216,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49933757467",
+ "run_secs": 298,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49938487167",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 198
+   "secs": 207
   },
   "match": {
    "rc": 0,
-   "secs": 3
+   "secs": 0
   },
   "links": {
    "rc": 0,
@@ -83,15 +83,15 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 0
+   "secs": 81
   },
   "publish": {
    "rc": 0,
-   "secs": 10
+   "secs": 6
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 3
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-16T23:43:41Z",
+  "run_utc": "2026-12-17T00:14:20Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,9 +130,10 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-16T23:43:38Z",
-  "site_hash": "dd7016cdefba2d1e",
-  "result": "pushed",
+  "checked_utc": "2026-12-17T00:14:20Z",
+  "site_hash": "d40f75a258d04bf6",
+  "result": "throttled",
+  "next_allowed_utc": "2026-12-17T02:43:38Z",
   "last_push_utc": "2026-12-16T23:43:38Z"
  }
 }
