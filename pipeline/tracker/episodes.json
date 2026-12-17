@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-17T11:04+03:00",
+ "generated_at_riyadh": "2026-12-17T11:33+03:00",
  "window_riyadh": "2026-12-10..2026-12-24",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 28
+   "observations": 29
   },
   "simkl": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 375
+   "observations": 381
   },
   "bangumi": {
    "ok": true,
@@ -8850,8 +8850,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
@@ -9039,13 +9039,20 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "livechart: LiveChart يدرج السلسلة كاملة في صفحة واحدة (PetitCure ~Precure Fairies~) ويرقّم تراكمياً: 89 مقابل 12 داخل الموسم — لا يوجد مصدر يعطي فرق الترقيم، فلا يُحتسب كتعارض ولا كتأييد"
+    ]
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
   },
   {
    "title": "Sylvanian Families: Freya no Colorful Everyday",
@@ -12653,5 +12660,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-17T08:04:43Z"
+ "last_checked_utc": "2026-12-17T08:33:36Z"
 }
