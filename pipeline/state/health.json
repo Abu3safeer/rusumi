@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 171,
+  "secs": 179,
   "episodes": 326,
   "held": 9,
   "watchlist": 302,
@@ -18,29 +18,29 @@
     "ok": true,
     "observations": 50
    },
-   "livechart": {
-    "ok": true,
-    "observations": 119
-   },
    "animeschedule": {
     "ok": true,
     "observations": 244
+   },
+   "livechart": {
+    "ok": true,
+    "observations": 119
    },
    "shikimori": {
     "ok": true,
     "observations": 159
    },
-   "syoboi": {
+   "youtube": {
     "ok": true,
-    "observations": 339
+    "observations": 136
    },
    "hikka": {
     "ok": true,
     "observations": 518
    },
-   "youtube": {
+   "syoboi": {
     "ok": true,
-    "observations": 136
+    "observations": 339
    },
    "bangumi": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-17T00:40:03Z",
- "run_at_utc": "2026-12-17T00:43:35Z",
+ "tracker_run_utc": "2026-12-17T00:52:24Z",
+ "run_at_utc": "2026-12-17T00:55:33Z",
  "mode": "live",
- "run_secs": 213,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49943399321",
+ "run_secs": 189,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/49945383434",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 172
+   "secs": 179
   },
   "match": {
    "rc": 0,
-   "secs": 29
+   "secs": 1
   },
   "links": {
    "rc": 0,
@@ -91,7 +91,7 @@
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
@@ -109,13 +109,13 @@
    "cover": 0
   },
   "due": {
-   "match": 1,
-   "links": 1,
+   "match": 0,
+   "links": 0,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-17T00:43:35Z",
+  "run_utc": "2026-12-17T00:55:33Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,7 +130,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-17T00:43:34Z",
+  "checked_utc": "2026-12-17T00:55:33Z",
   "site_hash": "d40f75a258d04bf6",
   "result": "throttled",
   "next_allowed_utc": "2026-12-17T02:43:38Z",
