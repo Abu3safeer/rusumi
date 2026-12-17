@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-17T04:21+03:00",
+ "generated_at_riyadh": "2026-12-17T04:50+03:00",
  "window_riyadh": "2026-12-10..2026-12-24",
  "sources": {
   "anilist": {
@@ -31,13 +31,13 @@
    "ok": true,
    "observations": 136
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 340
-  },
   "hikka": {
    "ok": true,
    "observations": 518
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 340
   },
   "bangumi": {
    "ok": true,
@@ -8167,23 +8167,15 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "hikka",
-    "platform:Tencent Video",
-    "simkl"
+    "simkl",
+    "platform:Tencent Video"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": [],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/e41039dna9k.html",
-     "episode": 25
-    }
+    "notes": []
    },
-   "notes": "auto: official platform list (Tencent Video) latest = 25",
+   "notes": "auto: 4 sources agree (anilist, bangumi, simkl, platform:Tencent Video)",
    "release_status": "released",
-   "platform_episode": 25,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/e41039dna9k.html",
    "released_at_utc": "2026-12-16T01:57:36Z"
   },
   {
@@ -8946,8 +8938,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
@@ -9051,13 +9043,24 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
+    "hikka",
+    "platform:Tencent Video",
     "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/a410349hcup.html",
+     "episode": 26
+    }
    },
-   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)"
+   "notes": "auto: official platform list (Tencent Video) latest = 26",
+   "release_status": "released",
+   "platform_episode": 26,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/a410349hcup.html",
+   "released_at_utc": "2026-12-17T01:50:24Z"
   },
   {
    "title": "Diyi Xulie 2",
@@ -12665,5 +12668,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-17T01:21:03Z"
+ "last_checked_utc": "2026-12-17T01:50:24Z"
 }
