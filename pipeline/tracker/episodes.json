@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-17T19:16+03:00",
+ "generated_at_riyadh": "2026-12-17T19:50+03:00",
  "window_riyadh": "2026-12-10..2026-12-24",
  "sources": {
   "anilist": {
@@ -37,15 +37,15 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 385
-  },
-  "tvmaze": {
-   "ok": true,
-   "observations": 1276
+   "observations": 384
   },
   "bangumi": {
    "ok": true,
    "observations": 45
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 1279
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,54 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
-   "title_en": "The Iceblade Sorcerer Shall Rule the World II",
-   "title_ar": "ساحر سيف الجليد سيحكم العالم - الجزء الثاني",
-   "anilist_id": 212503,
-   "anidb_id": 20065,
-   "mal_id": 64254,
-   "episode": 10,
-   "episode_total": null,
-   "air_time_utc": "2026-12-10T16:28:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": "Abemaアニメ / BS11イレブン / TBS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-10T16:50:17Z"
-  },
   {
    "title": "Yasei no Last Boss ga Arawareta!",
    "title_en": "A Wild Last Boss Appeared!",
@@ -8072,8 +8024,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
@@ -9023,7 +8975,7 @@
    "anidb_id": null,
    "mal_id": 64180,
    "episode": 12,
-   "episode_total": null,
+   "episode_total": 12,
    "air_time_utc": "2026-12-17T15:00:00Z",
    "platform": [
     "Twitter",
@@ -9133,7 +9085,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9146,7 +9097,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 23)"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T15:44:25Z"
   },
@@ -9193,7 +9144,7 @@
    "anidb_id": null,
    "mal_id": 64254,
    "episode": 11,
-   "episode_total": null,
+   "episode_total": 12,
    "air_time_utc": "2026-12-17T16:28:00Z",
    "platform": [
     "Twitter",
@@ -9231,7 +9182,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-17T16:50:39Z"
   },
   {
    "title": "Apocalypse Hotel",
@@ -9256,6 +9209,41 @@
     "Comedy",
     "Sci-Fi",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Yasei no Last Boss ga Arawareta!",
+   "title_en": "A Wild Last Boss Appeared!",
+   "title_ar": null,
+   "anilist_id": 180523,
+   "anidb_id": null,
+   "mal_id": 59644,
+   "episode": 11,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-17T17:20:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "ファミリー劇場",
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -12830,5 +12818,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-17T16:16:45Z"
+ "last_checked_utc": "2026-12-17T16:50:39Z"
 }
