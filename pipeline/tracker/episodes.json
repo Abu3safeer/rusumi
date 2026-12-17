@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-17T17:44+03:00",
+ "generated_at_riyadh": "2026-12-17T18:14+03:00",
  "window_riyadh": "2026-12-10..2026-12-24",
  "sources": {
   "anilist": {
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 389
+   "observations": 385
   },
   "bangumi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 1253
+   "observations": 1267
   },
   "donghua_platforms": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 194,
-   "with_ar": 143
+   "shows": 192,
+   "with_ar": 142
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -66,288 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Koori no Jouheki 2nd Season",
-   "title_en": "The Ramparts of Ice Season 2",
-   "title_ar": "أسوار الجليد - الموسم الثاني",
-   "anilist_id": 213805,
-   "anidb_id": 20168,
-   "mal_id": 64534,
-   "episode": 11,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-10T14:56:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Netflix"
-   ],
-   "jp_tv_stations": "AT-X / CBCテレビ / HBC北海道放送 / MBS毎日放送",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 25",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 11 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-10T15:19:12Z"
-  },
-  {
-   "title": "BanG Dream! Yume∞Mita",
-   "title_en": "BanG Dream! YUME∞MITA",
-   "title_ar": null,
-   "anilist_id": 198376,
-   "anidb_id": null,
-   "mal_id": 62430,
-   "episode": 11,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-10T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Tetsuryou! meet with Tetsudou Musume",
-   "title_en": "TETSURYO! Meet With Tetsudou Musume",
-   "title_ar": "تيتسوريو! لقاء مع فتيات السكك الحديدية",
-   "anilist_id": 199594,
-   "anidb_id": 19632,
-   "mal_id": 62615,
-   "episode": 10,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-10T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "HIDIVE",
-    "YouTube"
-   ],
-   "jp_tv_stations": "AT-X / BSフジ / TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-10T15:19:12Z"
-  },
-  {
-   "title": "Kusuriya no Hitorigoto: Bouhi no Hihou",
-   "title_en": "The Apothecary Diaries: The Late Lady’s Treasure",
-   "title_ar": "يوميات الصيدلانية: كنز المحظية الراحلة",
-   "anilist_id": 200929,
-   "anidb_id": 19670,
-   "mal_id": 62844,
-   "episode": 1,
-   "episode_total": 1,
-   "air_time_utc": "2026-12-10T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "TikTok"
-   ],
-   "jp_tv_stations": null,
-   "type": "MOVIE",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "simkl"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 2 sources agree (anilist, simkl)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-10T15:19:12Z"
-  },
-  {
-   "title": "Kizu darake Seijo yori Houfuku wo Komete Season2",
-   "title_en": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
-   "title_ar": "بكل انتقام وإخلاص، القدّيسة المحطّمة - الموسم الثاني",
-   "anilist_id": 212144,
-   "anidb_id": 20433,
-   "mal_id": 64180,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-10T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "Abemaアニメ / CBCテレビ / tvk",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-10T15:19:12Z"
-  },
-  {
-   "title": "Yuusanchi! from Yuuhachi",
-   "title_en": "YU-SANCHi! from YU-HACHi",
-   "title_ar": "يوسانتشي! من يوهاتشي",
-   "anilist_id": 214593,
-   "anidb_id": 20463,
-   "mal_id": 64717,
-   "episode": 20,
-   "episode_total": null,
-   "air_time_utc": "2026-12-10T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "bangumi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 2 sources agree (anilist, bangumi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-11T11:40:53Z"
-  },
-  {
-   "title": "Abenobashi Mahou☆Shoutengai",
-   "title_en": "Magical Shopping Arcade Abenobashi",
-   "title_ar": null,
-   "anilist_id": 306,
-   "anidb_id": null,
-   "mal_id": 306,
-   "episode": 13,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-10T15:00:00Z",
-   "platform": [],
-   "jp_tv_stations": "AT-X",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Fantasy"
-   ],
-   "is_ecchi": true,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
    "title_en": "The Exiled Heavy Knight Knows How to Game the System",
@@ -8439,8 +8157,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
@@ -9180,7 +8898,9 @@
      "syoboi: ترقيم تراكمي: 26 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-17T15:14:22Z"
   },
   {
    "title": "Love Hina",
@@ -9259,7 +8979,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 1)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-17T15:14:22Z"
   },
   {
    "title": "Kizu darake Seijo yori Houfuku wo Komete Season2",
@@ -9302,7 +9024,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-17T15:14:22Z"
   },
   {
    "title": "Yuusanchi! from Yuuhachi",
@@ -9338,7 +9062,8 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 1 sources agree (anilist)"
+   "notes": "auto: 1 sources agree (anilist)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
@@ -12820,7 +12545,108 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Koori no Jouheki 2nd Season",
+   "title_en": "The Ramparts of Ice Season 2",
+   "title_ar": "أسوار الجليد - الموسم الثاني",
+   "anilist_id": 213805,
+   "anidb_id": null,
+   "mal_id": 64534,
+   "episode": 13,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-24T14:56:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Netflix"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Tetsuryou! meet with Tetsudou Musume",
+   "title_en": "TETSURYO! Meet With Tetsudou Musume",
+   "title_ar": "تيتسوريو! لقاء مع فتيات السكك الحديدية",
+   "anilist_id": 199594,
+   "anidb_id": null,
+   "mal_id": 62615,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-24T15:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "HIDIVE",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuusanchi! from Yuuhachi",
+   "title_en": "YU-SANCHi! from YU-HACHi",
+   "title_ar": "يوسانتشي! من يوهاتشي",
+   "anilist_id": 214593,
+   "anidb_id": null,
+   "mal_id": 64717,
+   "episode": 24,
+   "episode_total": null,
+   "air_time_utc": "2026-12-24T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-17T14:44:19Z"
+ "last_checked_utc": "2026-12-17T15:14:22Z"
 }

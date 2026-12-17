@@ -593,13 +593,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 23,
+     "from_anilist_episode": 24,
      "mapping": "none; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 23,
+     "from_anilist_episode": 24,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -950,13 +950,13 @@
     "tvdb": {
      "season": 2,
      "offset": 0,
-     "from_anilist_episode": 12,
+     "from_anilist_episode": 13,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 14,
-     "from_anilist_episode": 12,
+     "from_anilist_episode": 13,
      "mapping": "default season; TMDB has one combined season -> +14 (TVDB seasons 1-1); resolved by mapped"
     }
    }
@@ -971,13 +971,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 11,
+     "from_anilist_episode": 12,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 11,
+     "from_anilist_episode": 12,
      "mapping": "default season; resolved by mapped"
     }
    }
@@ -12024,6 +12024,24 @@
    "airingAt": 1798122600,
    "episode": 12,
    "mediaId": 188034
+  },
+  "199594:12": {
+   "id": 418971,
+   "airingAt": 1798124400,
+   "episode": 12,
+   "mediaId": 199594
+  },
+  "214593:24": {
+   "id": 419750,
+   "airingAt": 1798124400,
+   "episode": 24,
+   "mediaId": 214593
+  },
+  "213805:13": {
+   "id": 424272,
+   "airingAt": 1798124160,
+   "episode": 13,
+   "mediaId": 213805
   }
  },
  "episode_lists": {
@@ -173793,7 +173811,7 @@
   },
   "tvdb:484244": {
    "official": {
-    "fetched_at": 1797215253.7992377,
+    "fetched_at": 1797520675.3506837,
     "episodes": [
      {
       "season": 1,
@@ -174016,7 +174034,7 @@
   },
   "tmdb:337456": {
    "1": {
-    "fetched_at": 1797215254.2355552,
+    "fetched_at": 1797520675.9551716,
     "episodes": [
      {
       "season": 1,
@@ -180783,7 +180801,7 @@
   },
   "tvdb:459627": {
    "official": {
-    "fetched_at": 1796916165.4013615,
+    "fetched_at": 1797520673.9042919,
     "episodes": [
      {
       "season": 1,
@@ -181014,7 +181032,7 @@
       "season": 2,
       "episode": 12,
       "id": 12083164,
-      "title": "TBA",
+      "title": "存在",
       "date": "2026-12-17",
       "official_season": 2,
       "official_number": 12
@@ -181033,7 +181051,7 @@
   },
   "tmdb:283428": {
    "1": {
-    "fetched_at": 1796916165.9910574,
+    "fetched_at": 1797520674.2530131,
     "episodes": [
      {
       "season": 1,
@@ -181232,7 +181250,7 @@
       "episode": 25,
       "id": 7899776,
       "url": "https://www.themoviedb.org/tv/283428/season/1/episode/25",
-      "title": "Episode 25",
+      "title": "Weekend",
       "date": "2026-12-10"
      },
      {
@@ -181264,7 +181282,7 @@
   },
   "tvdb:468785": {
    "official": {
-    "fetched_at": 1796916166.3026311,
+    "fetched_at": 1797520674.500352,
     "episodes": [
      {
       "season": 0,
@@ -181369,7 +181387,7 @@
       "season": 1,
       "episode": 11,
       "id": 12024595,
-      "title": "TBA",
+      "title": "やっぱり、カッコいいですね。",
       "date": "2026-12-18",
       "official_season": 1,
       "official_number": 11
@@ -181388,7 +181406,7 @@
   },
   "tmdb:302020": {
    "1": {
-    "fetched_at": 1796916166.8420517,
+    "fetched_at": 1797520674.9658954,
     "episodes": [
      {
       "season": 1,
@@ -181475,7 +181493,7 @@
       "episode": 11,
       "id": 7900511,
       "url": "https://www.themoviedb.org/tv/302020/season/1/episode/11",
-      "title": "Episode 11",
+      "title": "It Really Is Cool!",
       "date": "2026-12-18"
      },
      {
@@ -262348,5 +262366,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-17T17:48:06+03:00"
+ "updated_at_riyadh": "2026-12-17T18:17:56+03:00"
 }
