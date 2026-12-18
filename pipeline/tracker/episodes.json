@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-18T02:30+03:00",
+ "generated_at_riyadh": "2026-12-18T02:59+03:00",
  "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 37
+   "observations": 38
   },
   "simkl": {
    "ok": true,
@@ -13,35 +13,35 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 50
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 117
   },
   "animeschedule": {
    "ok": true,
    "observations": 243
   },
-  "livechart": {
-   "ok": true,
-   "observations": 118
-  },
   "shikimori": {
    "ok": true,
    "observations": 156
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 146
   },
   "hikka": {
    "ok": true,
    "observations": 510
   },
+  "youtube": {
+   "ok": true,
+   "observations": 146
+  },
   "syoboi": {
    "ok": true,
-   "observations": 347
+   "observations": 343
   },
   "bangumi": {
    "ok": true,
-   "observations": 44
+   "observations": 45
   },
   "tvmaze": {
    "ok": true,
@@ -7673,7 +7673,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -7687,7 +7686,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T13:26:21Z"
   },
@@ -7984,11 +7983,11 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "syoboi: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم"
     ]
@@ -9237,12 +9236,15 @@
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
-   "confidence": "scheduled",
+   "confidence": "low",
    "sources_agreed": [
     "anilist"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 1 sources agree (anilist)"
   },
   {
    "title": "Xue Zhong Han Dao Xíng",
@@ -12809,5 +12811,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-17T23:30:20Z"
+ "last_checked_utc": "2026-12-17T23:59:07Z"
 }
