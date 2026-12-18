@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-18T17:04+03:00",
+ "generated_at_riyadh": "2026-12-18T17:34+03:00",
  "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 44
+   "observations": 43
   },
   "simkl": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
+   "observations": 51
   },
   "animeschedule": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 136
+   "observations": 114
   },
   "hikka": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 409
+   "observations": 408
   },
   "bangumi": {
    "ok": true,
@@ -66,104 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Tougen Anki: Nikko・Kegon no Taki-hen",
-   "title_en": "TOUGEN ANKI: Nikko Kegon Falls Arc",
-   "title_ar": "تُوغن أنكي",
-   "anilist_id": 204650,
-   "anidb_id": 19795,
-   "mal_id": 63181,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-11T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube",
-    "TikTok",
-    "Twitter",
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "Abemaアニメ / STV札幌テレビ / 中京テレビ / 日本テレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Mystery",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-11T14:35:03Z"
-  },
-  {
-   "title": "Hotaru no Yomeiri",
-   "title_en": "Firefly Wedding",
-   "title_ar": "زفاف اليراعة",
-   "anilist_id": 205909,
-   "anidb_id": 19823,
-   "mal_id": 63293,
-   "episode": 10,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-11T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "TikTok",
-    "Instagram"
-   ],
-   "jp_tv_stations": "AT-X / Abemaアニメ / UHB北海道文化放送 / フジテレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: AT-X؛ الحلقة 10: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 9 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 10"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-11T14:35:03Z"
-  },
   {
    "title": "Love Hina",
    "title_en": "Love Hina",
@@ -6696,6 +6598,7 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
@@ -8009,17 +7912,19 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 1 sources agree (anilist)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, bangumi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-18T14:34:04Z"
   },
   {
    "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
@@ -9063,7 +8968,6 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "shikimori",
     "syoboi",
     "tvmaze"
    ],
@@ -9077,7 +8981,7 @@
      "تنبيه: 2 مصادر مستقلة (hikka, simkl) تعرض الحلقة 11 بدل 10 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -9177,7 +9081,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-18T14:34:04Z"
   },
   {
    "title": "Hotaru no Yomeiri",
@@ -9228,7 +9134,9 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: AT-X؛ الحلقة 11: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 10 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 11"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-18T14:34:04Z"
   },
   {
    "title": "Love Hina",
@@ -9307,6 +9215,40 @@
     "notes": []
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Yu☆Gi☆Oh! GO RUSH!!",
+   "title_en": "Yu-Gi-Oh! GO RUSH!!",
+   "title_ar": "يوغي يو! : غو راش !!",
+   "anilist_id": 142842,
+   "anidb_id": null,
+   "mal_id": 50607,
+   "episode": 67,
+   "episode_total": 151,
+   "air_time_utc": "2026-12-18T15:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Disney Plus"
+   ],
+   "jp_tv_stations": "BSテレ東",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Tokyo Revengers: Santen Sensou-hen",
@@ -12692,7 +12634,42 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Hotaru no Yomeiri",
+   "title_en": "Firefly Wedding",
+   "title_ar": "زفاف اليراعة",
+   "anilist_id": 205909,
+   "anidb_id": null,
+   "mal_id": 63293,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-25T14:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "TikTok",
+    "Instagram"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-18T14:04:00Z"
+ "last_checked_utc": "2026-12-18T14:34:04Z"
 }
