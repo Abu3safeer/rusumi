@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-18T18:25+03:00",
+ "generated_at_riyadh": "2026-12-18T18:55+03:00",
  "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
   "anilist": {
@@ -33,11 +33,11 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 508
+   "observations": 506
   },
   "syoboi": {
    "ok": true,
-   "observations": 407
+   "observations": 409
   },
   "bangumi": {
    "ok": true,
@@ -66,73 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Yu☆Gi☆Oh! GO RUSH!!",
-   "title_en": "Yu-Gi-Oh! GO RUSH!!",
-   "title_ar": "يوغي يو! : غو راش !!",
-   "anilist_id": 142842,
-   "anidb_id": null,
-   "mal_id": 50607,
-   "episode": 66,
-   "episode_total": 151,
-   "air_time_utc": "2026-12-11T15:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Disney Plus"
-   ],
-   "jp_tv_stations": "BSテレ東",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Toaru Anbu no ITEM",
-   "title_en": "A Certain Dark Item",
-   "title_ar": null,
-   "anilist_id": 186742,
-   "anidb_id": null,
-   "mal_id": 61014,
-   "episode": 9,
-   "episode_total": 11,
-   "air_time_utc": "2026-12-11T15:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "ONE PIECE",
    "title_en": "ONE PIECE",
@@ -8388,7 +8321,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8397,7 +8329,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T10:03:55Z"
   },
@@ -8433,7 +8365,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8442,7 +8373,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T10:03:55Z"
   },
@@ -8846,6 +8777,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "livechart",
     "syoboi",
     "tvmaze"
@@ -8860,7 +8792,7 @@
      "تنبيه: 2 مصادر مستقلة (hikka, simkl) تعرض الحلقة 11 بدل 10 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -8907,6 +8839,7 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 60",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 54)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 57)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 56)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 55)",
@@ -8957,7 +8890,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -8965,7 +8897,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T14:34:04Z"
   },
@@ -9004,7 +8936,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9018,7 +8949,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: AT-X؛ الحلقة 11: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 10 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 11"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T14:34:04Z"
   },
@@ -12645,5 +12576,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-18T15:25:32Z"
+ "last_checked_utc": "2026-12-18T15:55:07Z"
 }
