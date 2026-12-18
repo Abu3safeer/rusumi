@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T02:28+03:00",
+ "generated_at_riyadh": "2026-12-19T02:33+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 42
+   "observations": 44
   },
   "simkl": {
    "ok": true,
@@ -15,13 +15,13 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 243
-  },
   "livechart": {
    "ok": true,
    "observations": 116
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 243
   },
   "shikimori": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 131
+   "observations": 132
   },
   "hikka": {
    "ok": true,
@@ -37,11 +37,11 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 373
+   "observations": 372
   },
   "bangumi": {
    "ok": true,
-   "observations": 50
+   "observations": 52
   },
   "tvmaze": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 191,
-   "with_ar": 142
+   "shows": 190,
+   "with_ar": 141
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -66,48 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Pan no Akachan (TV)",
-   "title_en": null,
-   "title_ar": "أطفال الخبز",
-   "anilist_id": 212308,
-   "anidb_id": 20054,
-   "mal_id": 64210,
-   "episode": 24,
-   "episode_total": null,
-   "air_time_utc": "2026-12-11T23:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "YouTube",
-    "Instagram",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, simkl)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-11T23:50:43Z"
-  },
   {
    "title": "Oshiri Tantei 9",
    "title_en": null,
@@ -8589,8 +8547,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 53)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 54)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
@@ -9007,13 +8965,14 @@
     "animeschedule",
     "livechart",
     "shikimori",
-    "simkl"
+    "simkl",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, shikimori, simkl)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, shikimori, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T23:28:25Z"
   },
@@ -9120,13 +9079,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 3) — لا يُحتسب"
+    ]
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)"
   },
   {
    "title": "Keroro Gunsou☆",
@@ -9154,13 +9124,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Zeri Feisheng",
@@ -12486,5 +12467,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-18T23:28:25Z"
+ "last_checked_utc": "2026-12-18T23:33:51Z"
 }
