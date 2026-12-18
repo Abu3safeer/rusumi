@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-18T19:54+03:00",
+ "generated_at_riyadh": "2026-12-18T20:24+03:00",
  "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
   "anilist": {
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 408
+   "observations": 411
   },
   "bangumi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 1309
+   "observations": 1324
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,44 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Shin Samurai-den YAIBA",
-   "title_en": "YAIBA: Samurai Legend",
-   "title_ar": "يايبا: أسطورة الساموراي",
-   "anilist_id": 177476,
-   "anidb_id": null,
-   "mal_id": 58812,
-   "episode": 24,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-11T17:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "TikTok",
-    "Netflix",
-    "Hulu",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": "BS12トゥエルビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Ghost Meets Gal!",
    "title_en": "Ghost Meets Gal!",
@@ -8599,20 +8561,19 @@
     "bangumi",
     "crunchyroll",
     "livechart",
+    "simkl",
     "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [
-    "hikka",
-    "simkl"
+    "hikka"
    ],
    "cross_check": {
-    "notes": [
-     "تنبيه: 2 مصادر مستقلة (hikka, simkl) تعرض الحلقة 11 بدل 10 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
-    ]
+    "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-18T17:24:22Z"
   },
   {
    "title": "Kusuriya no Hitorigoto 3rd Season",
@@ -8658,12 +8619,11 @@
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 60",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 53)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 54)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 57)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
     ]
@@ -8769,6 +8729,7 @@
    ],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
@@ -9006,7 +8967,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -9017,7 +8977,7 @@
      "syoboi: ترقيم تراكمي: 62 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T16:24:21Z"
   },
@@ -12471,5 +12431,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-18T16:54:56Z"
+ "last_checked_utc": "2026-12-18T17:24:22Z"
 }
