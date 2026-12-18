@@ -1,47 +1,47 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-18T11:34+03:00",
+ "generated_at_riyadh": "2026-12-18T12:04+03:00",
  "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 39
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 51
+   "observations": 42
   },
   "simkl": {
    "ok": true,
    "observations": 736
   },
-  "animeschedule": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 243
+   "observations": 50
   },
   "livechart": {
    "ok": true,
    "observations": 118
   },
+  "animeschedule": {
+   "ok": true,
+   "observations": 243
+  },
   "shikimori": {
    "ok": true,
    "observations": 155
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 508
   },
   "youtube": {
    "ok": true,
    "observations": 146
   },
-  "hikka": {
-   "ok": true,
-   "observations": 509
-  },
   "syoboi": {
    "ok": true,
-   "observations": 388
+   "observations": 387
   },
   "bangumi": {
    "ok": true,
-   "observations": 50
+   "observations": 52
   },
   "tvmaze": {
    "ok": true,
@@ -66,49 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 716,
-   "episode_total": 448,
-   "air_time_utc": "2026-12-11T08:45:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/b41030kd77d.html",
-     "episode": 716
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 716,
-   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/b41030kd77d.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 716",
-   "released_at_utc": "2026-12-11T08:45:26Z"
-  },
   {
    "title": "Aikatsu!",
    "title_en": null,
@@ -7418,7 +7375,6 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
@@ -7719,8 +7675,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
@@ -9173,11 +9129,10 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 0,
+   "confidence": "low",
    "sources_agreed": [
-    "anilist",
-    "hikka"
+    "anilist"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -9189,7 +9144,7 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, hikka)",
+   "notes": "auto: 1 sources agree (anilist)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -9312,13 +9267,23 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Pocket Monsters (2023)",
@@ -9346,13 +9311,23 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "BEYBLADE X",
@@ -9383,13 +9358,23 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E11 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
+    ]
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Demons' Crest",
@@ -12856,5 +12841,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-18T08:34:44Z"
+ "last_checked_utc": "2026-12-18T09:04:06Z"
 }
