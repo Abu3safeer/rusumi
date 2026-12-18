@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-18T12:34+03:00",
+ "generated_at_riyadh": "2026-12-18T13:03+03:00",
  "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
   "anilist": {
@@ -15,21 +15,17 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 243
-  },
   "livechart": {
    "ok": true,
    "observations": 118
   },
+  "animeschedule": {
+   "ok": true,
+   "observations": 243
+  },
   "shikimori": {
    "ok": true,
    "observations": 155
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 508
   },
   "youtube": {
    "ok": true,
@@ -37,7 +33,11 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 391
+   "observations": 399
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 508
   },
   "bangumi": {
    "ok": true,
@@ -50,13 +50,13 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 26,
-   "new_records": 15,
+   "new_records": 13,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 192,
-   "with_ar": 142
+   "shows": 191,
+   "with_ar": 141
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -66,273 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Pan Dorobou",
-   "title_en": null,
-   "title_ar": "لصّ الخبز",
-   "anilist_id": 194207,
-   "anidb_id": 19789,
-   "mal_id": 62039,
-   "episode": 11,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-11T09:40:00Z",
-   "platform": [
-    "Official Site",
-    "Instagram",
-    "Twitter"
-   ],
-   "jp_tv_stations": "NHK Eテレ",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-11T09:44:11Z"
-  },
-  {
-   "title": "Pocket Monsters (2023)",
-   "title_en": "Pokémon Horizons: The Series",
-   "title_ar": "بوكيمون (2023)",
-   "anilist_id": 158871,
-   "anidb_id": 17777,
-   "mal_id": 53876,
-   "episode": 161,
-   "episode_total": 162,
-   "air_time_utc": "2026-12-11T09:55:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Netflix"
-   ],
-   "jp_tv_stations": "BSテレ東 / テレビ愛知 / テレビ東京 / 三重テレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E25 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
-    ]
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-11T10:13:07Z"
-  },
-  {
-   "title": "Douluo Dalu 2: Jueshi Tangmen",
-   "title_en": "Soul Land 2: The Peerless Tang Clan",
-   "title_ar": "دولو داليو 2",
-   "anilist_id": 137683,
-   "anidb_id": 18071,
-   "mal_id": 51836,
-   "episode": 183,
-   "episode_total": 202,
-   "air_time_utc": "2026-12-11T10:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200xf3rir6/t4103gnu62t.html",
-     "episode": 183
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 183,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200xf3rir6/t4103gnu62t.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 183",
-   "released_at_utc": "2026-12-11T10:13:07Z"
-  },
-  {
-   "title": "Girigiri Warukunai Watame",
-   "title_en": "Watame Did Borderline Nothing Wrong",
-   "title_ar": "واتامي لم تفعل شيئًا خاطئًا… تقريبًا",
-   "anilist_id": 146004,
-   "anidb_id": null,
-   "mal_id": 51768,
-   "episode": 92,
-   "episode_total": 92,
-   "air_time_utc": "2026-12-11T10:00:00Z",
-   "platform": [
-    "YouTube",
-    "TikTok"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 1 sources agree (anilist)",
-   "release_status": "held_low_confidence"
-  },
-  {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بي بليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": 18181,
-   "mal_id": 56566,
-   "episode": 144,
-   "episode_total": null,
-   "air_time_utc": "2026-12-11T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": "テレビ東京",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E10 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
-    ]
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-11T10:13:07Z"
-  },
-  {
-   "title": "Huo Wang",
-   "title_en": "Huo Wang",
-   "title_ar": "هوو وانغ",
-   "anilist_id": 205907,
-   "anidb_id": null,
-   "mal_id": 59637,
-   "episode": 4,
-   "episode_total": 18,
-   "air_time_utc": "2026-12-11T10:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Horror",
-    "Psychological",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/h41031tyym9.html",
-     "episode": 4
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 4,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/h41031tyym9.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 4",
-   "released_at_utc": "2026-12-11T10:13:07Z"
-  },
   {
    "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
    "title_en": null,
@@ -7646,8 +7379,8 @@
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "syoboi: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم"
     ]
@@ -9251,7 +8984,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-18T10:03:55Z"
   },
   {
    "title": "Pocket Monsters (2023)",
@@ -9295,7 +9030,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-18T10:03:55Z"
   },
   {
    "title": "BEYBLADE X",
@@ -9342,7 +9079,9 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E11 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-18T10:03:55Z"
   },
   {
    "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
@@ -9851,13 +9590,26 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "platform:Tencent Video",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200xf3rir6/i4103bb1k6r.html",
+     "episode": 184
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 184",
+   "release_status": "released",
+   "platform_episode": 184,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200xf3rir6/i4103bb1k6r.html",
+   "released_at_utc": "2026-12-18T10:03:55Z"
   },
   {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
@@ -10128,13 +9880,26 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "platform:Tencent Video",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/x4103f3w1uh.html",
+     "episode": 5
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 5",
+   "release_status": "released",
+   "platform_episode": 5,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/x4103f3w1uh.html",
+   "released_at_utc": "2026-12-18T10:03:55Z"
   },
   {
    "title": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
@@ -12841,7 +12606,44 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "BEYBLADE X",
+   "title_en": "BEYBLADE X",
+   "title_ar": "بيبليد إكس",
+   "anilist_id": 165159,
+   "anidb_id": null,
+   "mal_id": 56566,
+   "episode": 146,
+   "episode_total": null,
+   "air_time_utc": "2026-12-25T10:00:00Z",
+   "platform": [
+    "Official Site",
+    "Official Site",
+    "Official Site",
+    "Twitter",
+    "Netflix",
+    "Hulu"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-18T09:34:27Z"
+ "last_checked_utc": "2026-12-18T10:03:55Z"
 }
