@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 204,
+  "secs": 184,
   "episodes": 330,
   "held": 14,
   "watchlist": 304,
@@ -18,13 +18,13 @@
     "ok": true,
     "observations": 50
    },
-   "livechart": {
-    "ok": true,
-    "observations": 118
-   },
    "animeschedule": {
     "ok": true,
     "observations": 243
+   },
+   "livechart": {
+    "ok": true,
+    "observations": 118
    },
    "shikimori": {
     "ok": true,
@@ -40,7 +40,7 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 387
+    "observations": 391
    },
    "bangumi": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-18T09:04:06Z",
- "run_at_utc": "2026-12-18T09:08:27Z",
+ "tracker_run_utc": "2026-12-18T09:34:27Z",
+ "run_at_utc": "2026-12-18T09:38:14Z",
  "mode": "live",
- "run_secs": 261,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50262481738",
+ "run_secs": 227,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50267362098",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 204
+   "secs": 184
   },
   "match": {
    "rc": 0,
-   "secs": 31
+   "secs": 26
   },
   "links": {
    "rc": 0,
@@ -83,15 +83,15 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 13
+   "secs": 5
   },
   "publish": {
    "rc": 0,
-   "secs": 11
+   "secs": 8
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
@@ -110,12 +110,12 @@
   },
   "due": {
    "match": 1,
-   "links": 0,
+   "links": 1,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-18T09:08:27Z",
+  "run_utc": "2026-12-18T09:38:14Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,9 +130,10 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-18T09:08:26Z",
-  "site_hash": "1f40af16e99767f5",
-  "result": "unchanged",
+  "checked_utc": "2026-12-18T09:38:14Z",
+  "site_hash": "d9e3eed9bf1373c0",
+  "result": "throttled",
+  "next_allowed_utc": "2026-12-18T11:38:23Z",
   "last_push_utc": "2026-12-18T08:38:23Z"
  }
 }
