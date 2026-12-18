@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-18T03:57+03:00",
+ "generated_at_riyadh": "2026-12-18T04:28+03:00",
  "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 38
+   "observations": 39
   },
   "simkl": {
    "ok": true,
@@ -13,11 +13,11 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "livechart": {
    "ok": true,
-   "observations": 117
+   "observations": 118
   },
   "animeschedule": {
    "ok": true,
@@ -27,6 +27,10 @@
    "ok": true,
    "observations": 156
   },
+  "youtube": {
+   "ok": true,
+   "observations": 146
+  },
   "hikka": {
    "ok": true,
    "observations": 510
@@ -35,13 +39,9 @@
    "ok": true,
    "observations": 342
   },
-  "youtube": {
-   "ok": true,
-   "observations": 146
-  },
   "bangumi": {
    "ok": true,
-   "observations": 45
+   "observations": 49
   },
   "tvmaze": {
    "ok": true,
@@ -7636,7 +7636,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -7650,7 +7649,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T13:26:21Z"
   },
@@ -7947,8 +7946,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
@@ -9234,13 +9233,17 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 2 sources agree (anilist, bangumi)"
   },
   {
    "title": "Zhen Hun Jie 5",
@@ -12776,5 +12779,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-18T00:57:19Z"
+ "last_checked_utc": "2026-12-18T01:28:10Z"
 }
