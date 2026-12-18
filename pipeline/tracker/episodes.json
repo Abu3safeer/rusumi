@@ -1,8 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-18T14:33+03:00",
+ "generated_at_riyadh": "2026-12-18T15:03+03:00",
  "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 291
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 59
+  },
   "anilist": {
    "ok": true,
    "observations": 44
@@ -13,7 +25,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
+   "observations": 51
   },
   "livechart": {
    "ok": true,
@@ -27,17 +39,17 @@
    "ok": true,
    "observations": 155
   },
-  "youtube": {
-   "ok": true,
-   "observations": 146
-  },
   "hikka": {
    "ok": true,
    "observations": 508
   },
   "syoboi": {
    "ok": true,
-   "observations": 402
+   "observations": 404
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 146
   },
   "bangumi": {
    "ok": true,
@@ -66,81 +78,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Demons' Crest",
-   "title_en": "Devils' Crest",
-   "title_ar": "شعار الشياطين",
-   "anilist_id": 203275,
-   "anidb_id": 19751,
-   "mal_id": 63045,
-   "episode": 7,
-   "episode_total": null,
-   "air_time_utc": "2026-12-11T12:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Prime Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-11T12:09:39Z"
-  },
-  {
-   "title": "Dokonjou Gaeru",
-   "title_en": "The Gutsy Frog",
-   "title_ar": null,
-   "anilist_id": 5618,
-   "anidb_id": null,
-   "mal_id": 5618,
-   "episode": 11,
-   "episode_total": 103,
-   "air_time_utc": "2026-12-11T12:00:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "J:COM BS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Aoki Denshou: Welsh & Shedar",
    "title_en": "Welsh & Shedar",
@@ -6931,6 +6868,7 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
@@ -7234,8 +7172,8 @@
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "syoboi: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم"
     ]
@@ -9088,7 +9026,40 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, tvmaze)"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-18T12:03:11Z"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 22,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-18T12:00:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Dokonjou Gaeru",
@@ -9172,7 +9143,7 @@
    "anilist_id": 5618,
    "anidb_id": null,
    "mal_id": 5618,
-   "episode": 22,
+   "episode": 23,
    "episode_total": 103,
    "air_time_utc": "2026-12-18T12:30:00Z",
    "platform": [
@@ -9184,6 +9155,42 @@
    "country": "JP",
    "genres": [
     "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Ibitte Konai Gibo to Gishi",
+   "title_en": "My Stepmother and Stepsisters Aren’t Wicked",
+   "title_ar": null,
+   "anilist_id": 196356,
+   "anidb_id": null,
+   "mal_id": 62102,
+   "episode": 10,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-18T13:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "iQ",
+    "Amazon Prime Video",
+    "YouTube",
+    "YouTube"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -12655,7 +12662,41 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Demons' Crest",
+   "title_en": "Devils' Crest",
+   "title_ar": "شعار الشياطين",
+   "anilist_id": 203275,
+   "anidb_id": null,
+   "mal_id": 63045,
+   "episode": 9,
+   "episode_total": null,
+   "air_time_utc": "2026-12-25T12:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Prime Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-18T11:33:09Z"
+ "last_checked_utc": "2026-12-18T12:03:11Z"
 }
