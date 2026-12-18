@@ -1,27 +1,27 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-18T14:03+03:00",
+ "generated_at_riyadh": "2026-12-18T14:33+03:00",
  "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 43
+   "observations": 44
   },
   "simkl": {
    "ok": true,
-   "observations": 736
+   "observations": 753
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 243
-  },
   "livechart": {
    "ok": true,
    "observations": 118
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 243
   },
   "shikimori": {
    "ok": true,
@@ -41,11 +41,11 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 53
+   "observations": 54
   },
   "tvmaze": {
    "ok": true,
-   "observations": 1309
+   "observations": 1310
   },
   "donghua_platforms": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 191,
+   "shows": 190,
    "with_ar": 141
   }
  },
@@ -66,117 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Azur Lane: Bisoku Zenshin! Ni!!",
-   "title_en": "Anime AzurLane: Slow Ahead! Season 2",
-   "title_ar": null,
-   "anilist_id": 169080,
-   "anidb_id": null,
-   "mal_id": 56613,
-   "episode": 7,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-11T11:14:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Ecchi",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Yami Shibai 16",
-   "title_en": "Theatre of Darkness: Yamishibai 16",
-   "title_ar": "ياميشيباي: قصص الأشباح اليابانية",
-   "anilist_id": 203939,
-   "anidb_id": null,
-   "mal_id": 63087,
-   "episode": 7,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-11T11:24:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube",
-    "Twitter",
-    "TikTok",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Horror",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "DemVAMPS",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 218039,
-   "anidb_id": null,
-   "mal_id": 65170,
-   "episode": 1,
-   "episode_total": null,
-   "air_time_utc": "2026-12-11T11:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Instagram",
-    "YouTube",
-    "TikTok",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "livechart",
-    "shikimori"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 3 sources agree (anilist, livechart, shikimori)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-11T21:25:44Z"
-  },
   {
    "title": "Demons' Crest",
    "title_en": "Devils' Crest",
@@ -7342,8 +7231,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
@@ -7441,19 +7330,21 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "bangumi"
+    "bangumi",
+    "simkl"
    ],
    "sources_conflicting": [
-    "bangumi"
+    "bangumi",
+    "simkl"
    ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, bangumi)",
+   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -7479,19 +7370,21 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "bangumi"
+    "bangumi",
+    "simkl"
    ],
    "sources_conflicting": [
-    "bangumi"
+    "bangumi",
+    "simkl"
    ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, bangumi)",
+   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -7517,19 +7410,21 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "bangumi"
+    "bangumi",
+    "simkl"
    ],
    "sources_conflicting": [
-    "bangumi"
+    "bangumi",
+    "simkl"
    ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, bangumi)",
+   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -7612,13 +7507,17 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "simkl",
     "tvmaze"
    ],
-   "sources_conflicting": [],
+   "sources_conflicting": [
+    "bangumi",
+    "simkl"
+   ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, tvmaze)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, simkl, tvmaze)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -9247,13 +9146,55 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "simkl",
+    "syoboi"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)",
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 13) — لا يُحتسب"
+    ]
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, simkl, syoboi)"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 22,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-18T12:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Toaru Anbu no ITEM",
@@ -12716,5 +12657,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-18T11:03:31Z"
+ "last_checked_utc": "2026-12-18T11:33:09Z"
 }
