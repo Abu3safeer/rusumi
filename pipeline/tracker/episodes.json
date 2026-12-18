@@ -1,20 +1,8 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-18T15:03+03:00",
+ "generated_at_riyadh": "2026-12-18T15:35+03:00",
  "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
-  "discovery_anilist": {
-   "ok": true,
-   "shows": 291
-  },
-  "discovery_jikan": {
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  "discovery_kitsu": {
-   "ok": true,
-   "confirmed": 59
-  },
   "anilist": {
    "ok": true,
    "observations": 44
@@ -25,15 +13,15 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
-  },
-  "livechart": {
-   "ok": true,
-   "observations": 118
+   "observations": 50
   },
   "animeschedule": {
    "ok": true,
    "observations": 243
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 118
   },
   "shikimori": {
    "ok": true,
@@ -43,13 +31,13 @@
    "ok": true,
    "observations": 508
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 404
-  },
   "youtube": {
    "ok": true,
    "observations": 146
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 405
   },
   "bangumi": {
    "ok": true,
@@ -78,81 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Aoki Denshou: Welsh & Shedar",
-   "title_en": "Welsh & Shedar",
-   "title_ar": "الأسطورة الزرقاء: ويلش وشيدار",
-   "anilist_id": 216895,
-   "anidb_id": 20379,
-   "mal_id": 65009,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-11T12:25:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube"
-   ],
-   "jp_tv_stations": "Abemaアニメ / TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
-    ]
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-11T12:38:37Z"
-  },
-  {
-   "title": "Dokonjou Gaeru",
-   "title_en": "The Gutsy Frog",
-   "title_ar": null,
-   "anilist_id": 5618,
-   "anidb_id": null,
-   "mal_id": 5618,
-   "episode": 12,
-   "episode_total": 103,
-   "air_time_utc": "2026-12-11T12:30:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "J:COM BS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Ibitte Konai Gibo to Gishi",
    "title_en": "My Stepmother and Stepsisters Aren’t Wicked",
@@ -6858,7 +6771,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6872,7 +6784,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T13:26:21Z"
   },
@@ -7172,8 +7084,8 @@
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "syoboi: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم"
     ]
@@ -9134,7 +9046,9 @@
      "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 13) — لا يُحتسب"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, simkl, syoboi)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-18T12:35:13Z"
   },
   {
    "title": "Dokonjou Gaeru",
@@ -9228,13 +9142,28 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "livechart",
+    "shikimori",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "hikka",
+    "simkl",
+    "tvmaze"
+   ],
+   "cross_check": {
+    "notes": [
+     "تنبيه: 2 مصادر مستقلة (hikka, simkl) تعرض الحلقة 11 بدل 10 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, syoboi, tvmaze)"
   },
   {
    "title": "Kusuriya no Hitorigoto 3rd Season",
@@ -12627,6 +12556,38 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Pan Dorobou",
+   "title_en": null,
+   "title_ar": "لصّ الخبز",
+   "anilist_id": 194207,
+   "anidb_id": null,
+   "mal_id": 62039,
+   "episode": 13,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-25T09:40:00Z",
+   "platform": [
+    "Official Site",
+    "Instagram",
+    "Twitter"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "BEYBLADE X",
    "title_en": "BEYBLADE X",
    "title_ar": "بيبليد إكس",
@@ -12698,5 +12659,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-18T12:03:11Z"
+ "last_checked_utc": "2026-12-18T12:35:13Z"
 }
