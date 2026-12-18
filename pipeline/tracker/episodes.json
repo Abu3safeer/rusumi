@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-18T11:05+03:00",
+ "generated_at_riyadh": "2026-12-18T11:34+03:00",
  "window_riyadh": "2026-12-11..2026-12-25",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 39
   },
-  "simkl": {
-   "ok": true,
-   "observations": 736
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 51
+  },
+  "simkl": {
+   "ok": true,
+   "observations": 736
   },
   "animeschedule": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 383
+   "observations": 388
   },
   "bangumi": {
    "ok": true,
@@ -66,38 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Hana no Ko Lunlun",
-   "title_en": "Angel",
-   "title_ar": "سوسن الزهرة الجميلة",
-   "anilist_id": 2230,
-   "anidb_id": null,
-   "mal_id": 2230,
-   "episode": 16,
-   "episode_total": 50,
-   "air_time_utc": "2026-12-11T08:30:00Z",
-   "platform": [
-    "Official Site"
-   ],
-   "jp_tv_stations": "東映チャンネル",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Mahou Shoujo"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Wushen Zhuzai: Da Wei Pian",
    "title_en": null,
@@ -7751,8 +7719,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 22)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 21)",
@@ -9276,6 +9244,38 @@
     "Adventure",
     "Drama",
     "Mahou Shoujo"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Aikatsu!",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 15061,
+   "anidb_id": null,
+   "mal_id": 15061,
+   "episode": 11,
+   "episode_total": 50,
+   "air_time_utc": "2026-12-18T09:25:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Official Site"
+   ],
+   "jp_tv_stations": "テレビ東京",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Music"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -12856,5 +12856,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-18T08:05:49Z"
+ "last_checked_utc": "2026-12-18T08:34:44Z"
 }
