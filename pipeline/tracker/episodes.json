@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T02:33+03:00",
+ "generated_at_riyadh": "2026-12-19T03:02+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 44
+   "observations": 45
   },
   "simkl": {
    "ok": true,
@@ -13,39 +13,39 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
-  },
-  "livechart": {
-   "ok": true,
-   "observations": 116
+   "observations": 51
   },
   "animeschedule": {
    "ok": true,
    "observations": 243
   },
+  "livechart": {
+   "ok": true,
+   "observations": 116
+  },
   "shikimori": {
    "ok": true,
    "observations": 152
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 132
   },
   "hikka": {
    "ok": true,
    "observations": 498
   },
+  "youtube": {
+   "ok": true,
+   "observations": 132
+  },
   "syoboi": {
    "ok": true,
-   "observations": 372
+   "observations": 370
   },
   "bangumi": {
    "ok": true,
-   "observations": 52
+   "observations": 53
   },
   "tvmaze": {
    "ok": true,
-   "observations": 1382
+   "observations": 1059
   },
   "donghua_platforms": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 190,
+   "shows": 189,
    "with_ar": 141
   }
  },
@@ -66,38 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Oshiri Tantei 9",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 185645,
-   "anidb_id": null,
-   "mal_id": 58631,
-   "episode": 123,
-   "episode_total": 8,
-   "air_time_utc": "2026-12-12T00:00:00Z",
-   "platform": [
-    "Official Site"
-   ],
-   "jp_tv_stations": "NHK Eテレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Mystery"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Rilakkuma",
    "title_en": "RILAKKUMA",
@@ -8547,8 +8515,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 53)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 54)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
@@ -8964,7 +8932,6 @@
     "anilist",
     "animeschedule",
     "livechart",
-    "shikimori",
     "simkl",
     "youtube"
    ],
@@ -8972,7 +8939,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, shikimori, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T23:28:25Z"
   },
@@ -9167,13 +9134,19 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, hikka)"
   },
   {
    "title": "Douluo Dalu 2: Jueshi Tangmen",
@@ -12467,5 +12440,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-18T23:33:51Z"
+ "last_checked_utc": "2026-12-19T00:02:49Z"
 }
