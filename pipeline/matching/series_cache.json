@@ -356,7 +356,7 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 11,
+     "from_anilist_episode": 12,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -1557,7 +1557,7 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 11,
+     "from_anilist_episode": 12,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -1572,13 +1572,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 89,
-     "mapping": "default season; resolved by mapped"
+     "from_anilist_episode": 90,
+     "mapping": "default season; resolved by mapped-date-conflict"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 89,
+     "from_anilist_episode": 90,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -12268,6 +12268,12 @@
    "airingAt": 1798322400,
    "episode": 13,
    "mediaId": 213298
+  },
+  "185646:90": {
+   "id": 423326,
+   "airingAt": 1798326000,
+   "episode": 90,
+   "mediaId": 185646
   }
  },
  "episode_lists": {
@@ -210500,7 +210506,7 @@
   },
   "tvdb:457929": {
    "official": {
-    "fetched_at": 1797117389.988409,
+    "fetched_at": 1797721435.494752,
     "episodes": [
      {
       "season": 0,
@@ -211298,7 +211304,7 @@
       "season": 1,
       "episode": 88,
       "id": 12114055,
-      "title": "TBA",
+      "title": "もやもやなんて、もうええわ〜",
       "date": "2026-12-13",
       "official_season": 1,
       "official_number": 88
@@ -211320,13 +211326,49 @@
       "date": "2027-01-03",
       "official_season": 1,
       "official_number": 90
+     },
+     {
+      "season": 1,
+      "episode": 91,
+      "id": 12141402,
+      "title": "TBA",
+      "date": "2027-01-10",
+      "official_season": 1,
+      "official_number": 91
+     },
+     {
+      "season": 1,
+      "episode": 92,
+      "id": 12141403,
+      "title": "TBA",
+      "date": "2027-01-17",
+      "official_season": 1,
+      "official_number": 92
+     },
+     {
+      "season": 1,
+      "episode": 93,
+      "id": 12141404,
+      "title": "TBA",
+      "date": "2027-01-24",
+      "official_season": 1,
+      "official_number": 93
+     },
+     {
+      "season": 1,
+      "episode": 94,
+      "id": 12141405,
+      "title": "TBA",
+      "date": "2027-01-31",
+      "official_season": 1,
+      "official_number": 94
      }
     ]
    }
   },
   "tmdb:285797": {
    "1": {
-    "fetched_at": 1797117390.3548636,
+    "fetched_at": 1797721435.8118606,
     "episodes": [
      {
       "season": 1,
@@ -263934,5 +263976,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-20T01:34:32+03:00"
+ "updated_at_riyadh": "2026-12-20T02:03:55+03:00"
 }
