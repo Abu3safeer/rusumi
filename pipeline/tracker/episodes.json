@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T08:01+03:00",
+ "generated_at_riyadh": "2026-12-19T08:31+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
@@ -9,19 +9,19 @@
   },
   "simkl": {
    "ok": true,
-   "observations": 753
+   "observations": 756
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 243
-  },
   "livechart": {
    "ok": true,
    "observations": 115
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 243
   },
   "shikimori": {
    "ok": true,
@@ -31,13 +31,9 @@
    "ok": true,
    "observations": 497
   },
-  "youtube": {
-   "ok": true,
-   "observations": 159
-  },
   "syoboi": {
    "ok": true,
-   "observations": 381
+   "observations": 383
   },
   "bangumi": {
    "ok": true,
@@ -46,6 +42,10 @@
   "tvmaze": {
    "ok": true,
    "observations": 1060
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 0
   },
   "donghua_platforms": {
    "ok": true,
@@ -4449,8 +4449,8 @@
    "sources_agreed": [
     "platform:Tencent Video",
     "simkl",
-    "animeschedule",
-    "livechart"
+    "livechart",
+    "animeschedule"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -5743,8 +5743,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -5752,7 +5751,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T13:26:21Z"
   },
@@ -6644,14 +6643,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T12:59:16Z"
   },
@@ -6984,8 +6982,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -6993,7 +6990,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 1)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T15:14:22Z"
   },
@@ -8583,14 +8580,13 @@
     "anilist",
     "animeschedule",
     "livechart",
-    "simkl",
-    "youtube"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T23:28:25Z"
   },
@@ -12408,5 +12404,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T05:01:55Z"
+ "last_checked_utc": "2026-12-19T05:31:03Z"
 }
