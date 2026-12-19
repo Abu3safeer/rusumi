@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T11:30+03:00",
+ "generated_at_riyadh": "2026-12-19T12:00+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 51
+   "observations": 52
   },
   "simkl": {
    "ok": true,
@@ -15,13 +15,13 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 243
-  },
   "livechart": {
    "ok": true,
    "observations": 115
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 243
   },
   "shikimori": {
    "ok": true,
@@ -31,17 +31,17 @@
    "ok": true,
    "observations": 493
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 430
+  },
   "youtube": {
    "ok": true,
    "observations": 159
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 425
-  },
   "bangumi": {
    "ok": true,
-   "observations": 57
+   "observations": 59
   },
   "tvmaze": {
    "ok": true,
@@ -66,55 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Meitantei Conan",
-   "title_en": "Detective Conan",
-   "title_ar": "المحقق كونان",
-   "anilist_id": 235,
-   "anidb_id": 266,
-   "mal_id": 235,
-   "episode": 1223,
-   "episode_total": null,
-   "air_time_utc": "2026-12-12T09:00:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Netflix",
-    "Official Site",
-    "Twitter",
-    "Official Site",
-    "Crackle"
-   ],
-   "jp_tv_stations": "ABEMA特設その他 / 中京テレビ / 日本テレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Mystery",
-    "Psychological"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "tvmaze: TVmaze يستخدم ترقيم المواسم: S2026E37 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
-    ]
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T09:18:38Z"
-  },
   {
    "title": "Norimono Man: Mobile Land no Car-kun",
    "title_en": null,
@@ -4238,8 +4189,8 @@
    "sources_agreed": [
     "platform:Tencent Video",
     "simkl",
-    "animeschedule",
-    "livechart"
+    "livechart",
+    "animeschedule"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -8372,6 +8323,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
     "youtube"
@@ -8380,7 +8332,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T23:28:25Z"
   },
@@ -9040,7 +8992,9 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 1222: ABEMA特設その他؛ الحلقة 1224: 中京テレビ / 日本テレビ). التفسير المرجّح: القنوات (ABEMA特設その他) تبث الحلقة 1222 بينما القنوات (中京テレビ / 日本テレビ) تبث الحلقة 1224 في نفس اليوم (فرق 2 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl) تعرض الحلقة 1224"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-19T09:00:18Z"
   },
   {
    "title": "Norimono Man: Mobile Land no Car-kun",
@@ -9153,10 +9107,15 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
+    "livechart",
     "platform:Tencent Video",
-    "simkl"
+    "simkl",
+    "tvmaze"
    ],
+   "sources_conflicting": [],
    "cross_check": {
+    "notes": [],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/x4103f3w1uh.html",
@@ -9168,6 +9127,41 @@
    "platform_episode": 5,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/x4103f3w1uh.html",
    "released_at_utc": "2026-12-18T10:03:55Z"
+  },
+  {
+   "title": "Kidou Senshi Gundam Unicorn RE: 0096",
+   "title_en": "MOBILE SUIT GUNDAM UNICORN RE:0096",
+   "title_ar": "كاندام يونيكورن آر إي 0096",
+   "anilist_id": 21658,
+   "anidb_id": null,
+   "mal_id": 32792,
+   "episode": 15,
+   "episode_total": 22,
+   "air_time_utc": "2026-12-19T10:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
@@ -12363,7 +12357,45 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Meitantei Conan",
+   "title_en": "Detective Conan",
+   "title_ar": "المحقق كونان",
+   "anilist_id": 235,
+   "anidb_id": null,
+   "mal_id": 235,
+   "episode": 1225,
+   "episode_total": null,
+   "air_time_utc": "2026-12-26T09:00:00Z",
+   "platform": [
+    "Crunchyroll",
+    "Netflix",
+    "Official Site",
+    "Twitter",
+    "Official Site",
+    "Crackle"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Mystery",
+    "Psychological"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T08:30:16Z"
+ "last_checked_utc": "2026-12-19T09:00:18Z"
 }

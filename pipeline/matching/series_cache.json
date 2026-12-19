@@ -75,13 +75,13 @@
     "tvdb": {
      "season": 34,
      "offset": -1186,
-     "from_anilist_episode": 1224,
+     "from_anilist_episode": 1225,
      "mapping": "mapping-list range; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 1224,
+     "from_anilist_episode": 1225,
      "mapping": "absolute -> cumulative TMDB season counts; resolved by mapped"
     }
    }
@@ -12214,6 +12214,12 @@
    "airingAt": 1798273800,
    "episode": 12,
    "mediaId": 195571
+  },
+  "235:1225": {
+   "id": 424107,
+   "airingAt": 1798275600,
+   "episode": 1225,
+   "mediaId": 235
   }
  },
  "episode_lists": {
@@ -44228,7 +44234,7 @@
   },
   "tvdb:72454": {
    "official": {
-    "fetched_at": 1797067318.5404801,
+    "fetched_at": 1797671062.3936455,
     "episodes": [
      {
       "season": 0,
@@ -56019,13 +56025,22 @@
       "date": "2026-12-26",
       "official_season": 34,
       "official_number": 39
+     },
+     {
+      "season": 35,
+      "episode": 1,
+      "id": 12132126,
+      "title": "第1226話",
+      "date": "2027-01-09",
+      "official_season": 35,
+      "official_number": 1
      }
     ]
    }
   },
   "tmdb:30983": {
    "1": {
-    "fetched_at": 1797067319.0810637,
+    "fetched_at": 1797671063.9551573,
     "episodes": [
      {
       "season": 1,
@@ -263678,5 +263693,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-19T11:34:04+03:00"
+ "updated_at_riyadh": "2026-12-19T12:04:24+03:00"
 }
