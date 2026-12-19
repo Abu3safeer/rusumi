@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T06:04+03:00",
+ "generated_at_riyadh": "2026-12-19T06:34+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 152
   },
-  "hikka": {
-   "ok": true,
-   "observations": 498
-  },
   "youtube": {
    "ok": true,
    "observations": 159
   },
+  "hikka": {
+   "ok": true,
+   "observations": 498
+  },
   "syoboi": {
    "ok": true,
-   "observations": 377
+   "observations": 379
   },
   "bangumi": {
    "ok": true,
@@ -8984,6 +8984,50 @@
    "release_status": "held_no_platform_listing"
   },
   {
+   "title": "Zhe Tian",
+   "title_en": "Shrouding the Heavens",
+   "title_ar": null,
+   "anilist_id": 137671,
+   "anidb_id": null,
+   "mal_id": 51289,
+   "episode": 183,
+   "episode_total": 208,
+   "air_time_utc": "2026-12-19T03:34:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200n53vkqc/z4102acomhz.html",
+     "episode": 183
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 183,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200n53vkqc/z4102acomhz.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 183",
+   "released_at_utc": "2026-12-19T03:34:11Z"
+  },
+  {
    "title": "Sirotan",
    "title_en": null,
    "title_ar": "شيروتان",
@@ -12364,5 +12408,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T03:04:20Z"
+ "last_checked_utc": "2026-12-19T03:34:11Z"
 }
