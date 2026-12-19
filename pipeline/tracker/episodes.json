@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T23:45+03:00",
- "window_riyadh": "2026-12-12..2026-12-26",
+ "generated_at_riyadh": "2026-12-20T00:15+03:00",
+ "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 54
+   "observations": 57
   },
   "simkl": {
    "ok": true,
@@ -25,23 +25,23 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 150
+   "observations": 148
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 453
+   "observations": 174
   },
   "animeschedule": {
    "ok": true,
    "observations": 244
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 159
+   "observations": 447
   },
   "bangumi": {
    "ok": true,
-   "observations": 61
+   "observations": 64
   },
   "tvmaze": {
    "ok": true,
@@ -3237,7 +3237,6 @@
    "sources_agreed": [
     "platform:Tencent Video",
     "simkl",
-    "livechart",
     "animeschedule"
    ],
    "new_or_rerun": "new",
@@ -6959,8 +6958,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -7376,6 +7375,43 @@
    "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T23:28:25Z"
+  },
+  {
+   "title": "Cardfight!! Vanguard",
+   "title_en": "Cardfight Vanguard",
+   "title_ar": null,
+   "anilist_id": 9539,
+   "anidb_id": null,
+   "mal_id": 9539,
+   "episode": 28,
+   "episode_total": 65,
+   "air_time_utc": "2026-12-18T23:00:00Z",
+   "platform": [
+    "Official Site",
+    "Crackle",
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Official Site"
+   ],
+   "jp_tv_stations": "テレビ愛知",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Rilakkuma",
@@ -8380,8 +8416,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8499,43 +8535,6 @@
     "Drama",
     "Mecha",
     "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Cardfight!! Vanguard",
-   "title_en": "Cardfight Vanguard",
-   "title_ar": null,
-   "anilist_id": 9539,
-   "anidb_id": null,
-   "mal_id": 9539,
-   "episode": 28,
-   "episode_total": 65,
-   "air_time_utc": "2026-12-19T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "Crackle",
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Official Site"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -8926,13 +8925,25 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 37 = الترقيم التراكمي 97",
+     "syoboi: ترقيم تراكمي: 97 = الحلقة 37 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)"
   },
   {
    "title": "Yuruyuru Zukan",
@@ -8955,13 +8966,20 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 5 sources agree (anilist, bangumi, hikka, livechart, shikimori)"
   },
   {
    "title": "Tanuki to Kitsune (TV)",
@@ -8987,13 +9005,21 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori)"
   },
   {
    "title": "Koupen-chan",
@@ -12005,5 +12031,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T20:45:22Z"
+ "last_checked_utc": "2026-12-19T21:15:31Z"
 }
