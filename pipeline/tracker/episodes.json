@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T13:00+03:00",
+ "generated_at_riyadh": "2026-12-19T13:30+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 152
   },
-  "hikka": {
-   "ok": true,
-   "observations": 493
-  },
   "youtube": {
    "ok": true,
    "observations": 159
   },
+  "hikka": {
+   "ok": true,
+   "observations": 493
+  },
   "syoboi": {
    "ok": true,
-   "observations": 444
+   "observations": 451
   },
   "bangumi": {
    "ok": true,
@@ -66,41 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Kidou Senshi Gundam SEED DESTINY",
-   "title_en": "Mobile Suit Gundam Seed Destiny",
-   "title_ar": "البدلة المتنقلة جاندام سيد ديستني",
-   "anilist_id": 94,
-   "anidb_id": null,
-   "mal_id": 94,
-   "episode": 27,
-   "episode_total": 50,
-   "air_time_utc": "2026-12-12T10:30:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Netflix"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Drama",
-    "Mecha",
-    "Romance",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Akuma-kun",
    "title_en": null,
@@ -8959,9 +8924,7 @@
     "hikka"
    ],
    "cross_check": {
-    "notes": [
-     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 12) — لا يُحتسب"
-    ]
+    "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released"
@@ -9005,7 +8968,9 @@
     "simkl",
     "tvmaze"
    ],
-   "sources_conflicting": [],
+   "sources_conflicting": [
+    "crunchyroll"
+   ],
    "cross_check": {
     "notes": [],
     "official_platform": {
@@ -12407,5 +12372,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T10:00:52Z"
+ "last_checked_utc": "2026-12-19T10:30:14Z"
 }
