@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T18:02+03:00",
+ "generated_at_riyadh": "2026-12-19T18:32+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 56
+   "observations": 55
   },
   "simkl": {
    "ok": true,
@@ -21,23 +21,23 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 489
+   "observations": 488
   },
   "shikimori": {
    "ok": true,
    "observations": 151
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 161
+   "observations": 452
   },
   "animeschedule": {
    "ok": true,
    "observations": 244
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 451
+   "observations": 159
   },
   "bangumi": {
    "ok": true,
@@ -66,88 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Seitokai ni mo Ana wa Aru!",
-   "title_en": "Even the Student Council Has Its Holes!",
-   "title_ar": "حتى مجلس الطلاب فيه ثغرات!",
-   "anilist_id": 191656,
-   "anidb_id": 19308,
-   "mal_id": 61578,
-   "episode": 10,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-12T15:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "TikTok",
-    "Official Site",
-    "OceanVeil",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": "BS11イレブン / TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T15:53:46Z"
-  },
-  {
-   "title": "Mahou no Princess Minky Momo",
-   "title_en": "Fairy Princess Minky Momo",
-   "title_ar": "مغامرات حنين",
-   "anilist_id": 518,
-   "anidb_id": null,
-   "mal_id": 518,
-   "episode": 37,
-   "episode_total": 63,
-   "air_time_utc": "2026-12-12T15:30:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Instagram",
-    "Twitter"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mahou Shoujo"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Ranma 1/2 (2024) 3rd Season",
    "title_en": "Ranma1/2 (2024) Season 3",
@@ -7239,12 +7157,12 @@
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 60",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 53)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8388,9 +8306,7 @@
     "syoboi",
     "tvmaze"
    ],
-   "sources_conflicting": [
-    "hikka"
-   ],
+   "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
@@ -8706,8 +8622,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
@@ -8750,7 +8666,6 @@
     "bangumi",
     "crunchyroll",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8761,7 +8676,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T14:33:40Z"
   },
@@ -8798,7 +8713,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8807,7 +8721,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T14:33:40Z"
   },
@@ -8988,7 +8902,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-19T15:32:45Z"
   },
   {
    "title": "Mahou no Princess Minky Momo",
@@ -9098,13 +9014,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze",
+    "youtube"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, shikimori, simkl, syoboi, tvmaze, youtube)"
   },
   {
    "title": "Odekake Kozame Season 2",
@@ -12171,7 +12098,44 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Seitokai ni mo Ana wa Aru!",
+   "title_en": "Even the Student Council Has Its Holes!",
+   "title_ar": "حتى مجلس الطلاب فيه ثغرات!",
+   "anilist_id": 191656,
+   "anidb_id": null,
+   "mal_id": 61578,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-26T15:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "TikTok",
+    "Official Site",
+    "OceanVeil",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T15:02:53Z"
+ "last_checked_utc": "2026-12-19T15:32:45Z"
 }
