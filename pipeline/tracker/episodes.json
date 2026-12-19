@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T05:05+03:00",
+ "generated_at_riyadh": "2026-12-19T05:35+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
@@ -15,13 +15,13 @@
    "ok": true,
    "observations": 50
   },
-  "livechart": {
-   "ok": true,
-   "observations": 116
-  },
   "animeschedule": {
    "ok": true,
    "observations": 243
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 116
   },
   "shikimori": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 370
+   "observations": 373
   },
   "bangumi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 1059
+   "observations": 1060
   },
   "donghua_platforms": {
    "ok": true,
@@ -4537,8 +4537,8 @@
    "sources_agreed": [
     "platform:Tencent Video",
     "simkl",
-    "livechart",
-    "animeschedule"
+    "animeschedule",
+    "livechart"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -8210,8 +8210,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 53)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
     ]
@@ -8712,7 +8712,9 @@
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [
+     "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E13 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
+    ]
    },
    "notes": "auto: 5 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart)",
    "release_status": "released",
@@ -12370,5 +12372,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T02:05:08Z"
+ "last_checked_utc": "2026-12-19T02:35:06Z"
 }
