@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 172,
+  "secs": 182,
   "episodes": 316,
   "held": 12,
   "watchlist": 304,
@@ -30,17 +30,17 @@
     "ok": true,
     "observations": 152
    },
-   "youtube": {
-    "ok": true,
-    "observations": 159
-   },
    "hikka": {
     "ok": true,
     "observations": 493
    },
+   "youtube": {
+    "ok": true,
+    "observations": 159
+   },
    "syoboi": {
     "ok": true,
-    "observations": 451
+    "observations": 454
    },
    "bangumi": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-19T10:30:14Z",
- "run_at_utc": "2026-12-19T10:33:49Z",
+ "tracker_run_utc": "2026-12-19T10:59:39Z",
+ "run_at_utc": "2026-12-19T11:03:01Z",
  "mode": "live",
- "run_secs": 215,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50476447391",
+ "run_secs": 203,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50479098190",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 172
+   "secs": 183
   },
   "match": {
    "rc": 0,
-   "secs": 28
+   "secs": 0
   },
   "links": {
    "rc": 0,
@@ -83,15 +83,15 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 2
+   "secs": 8
   },
   "publish": {
    "rc": 0,
-   "secs": 11
+   "secs": 9
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 2
   },
   "telegram": {
    "rc": 0,
@@ -109,13 +109,13 @@
    "cover": 0
   },
   "due": {
-   "match": 1,
-   "links": 1,
+   "match": 0,
+   "links": 0,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-19T10:33:49Z",
+  "run_utc": "2026-12-19T11:03:01Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,10 +130,9 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-19T10:33:48Z",
-  "site_hash": "812de5e9325b5e32",
-  "result": "throttled",
-  "next_allowed_utc": "2026-12-19T10:42:31Z",
-  "last_push_utc": "2026-12-19T07:42:31Z"
+  "checked_utc": "2026-12-19T11:02:59Z",
+  "site_hash": "abf17aaab8f0b9f3",
+  "result": "pushed",
+  "last_push_utc": "2026-12-19T11:02:59Z"
  }
 }
