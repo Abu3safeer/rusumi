@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T15:56+03:00",
+ "generated_at_riyadh": "2026-12-19T16:26+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 52
+   "observations": 51
   },
   "simkl": {
    "ok": true,
@@ -15,37 +15,37 @@
    "ok": true,
    "observations": 50
   },
-  "animeschedule": {
-   "ok": true,
-   "observations": 243
-  },
   "livechart": {
    "ok": true,
    "observations": 116
-  },
-  "shikimori": {
-   "ok": true,
-   "observations": 152
   },
   "hikka": {
    "ok": true,
    "observations": 493
   },
+  "shikimori": {
+   "ok": true,
+   "observations": 152
+  },
   "youtube": {
    "ok": true,
-   "observations": 172
+   "observations": 161
   },
-  "syoboi": {
+  "animeschedule": {
    "ok": true,
-   "observations": 456
+   "observations": 244
   },
   "bangumi": {
    "ok": true,
-   "observations": 58
+   "observations": 57
   },
   "tvmaze": {
    "ok": true,
    "observations": 1060
+  },
+  "syoboi": {
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,60 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
-   "title_en": "A Tale of the Secret Saint",
-   "title_ar": "حكاية القدّيسة المتخفّية",
-   "anilist_id": 187402,
-   "anidb_id": 19201,
-   "mal_id": 61153,
-   "episode": 12,
-   "episode_total": null,
-   "air_time_utc": "2026-12-12T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "Bilibili TV",
-    "YouTube",
-    "iQ"
-   ],
-   "jp_tv_stations": "Abemaアニメ / BS11イレブン / TOKYO MX / サンテレビジョン",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze",
-    "youtube"
-   ],
-   "sources_conflicting": [
-    "bangumi",
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12",
-     "Bangumi يعرض الحلقة [11] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T13:22:11Z"
-  },
   {
    "title": "Grow Up Show: Himawari no Circus-dan",
    "title_en": "Grow Up Show",
@@ -3967,8 +3913,8 @@
    "sources_agreed": [
     "platform:Tencent Video",
     "simkl",
-    "animeschedule",
-    "livechart"
+    "livechart",
+    "animeschedule"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -5414,7 +5360,6 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
@@ -5423,7 +5368,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T15:24:12Z"
   },
@@ -5463,19 +5408,15 @@
     "animeschedule",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
+   "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 6: YouTube؛ الحلقة 11: ABCテレビ / TOKYO MX؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (ABCテレビ / TOKYO MX / YouTube) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T15:53:34Z"
   },
@@ -5512,14 +5453,13 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T15:53:34Z"
   },
@@ -5558,17 +5498,15 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23",
-     "syoboi: ترقيم تراكمي: 23 = الحلقة 11 داخل الموسم"
+     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 23"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T15:53:34Z"
   },
@@ -6161,7 +6099,6 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze",
     "youtube"
    ],
@@ -6169,7 +6106,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T12:59:16Z"
   },
@@ -6372,19 +6309,17 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 0,
+   "confidence": "low",
    "sources_agreed": [
-    "anilist",
-    "syoboi"
+    "anilist"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-17T14:44:19Z"
+   "notes": "auto: 1 sources agree (anilist)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Koori no Jouheki 2nd Season",
@@ -6421,17 +6356,15 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 12 داخل الموسم"
+     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 26"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T15:14:22Z"
   },
@@ -6501,7 +6434,6 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze",
     "youtube"
    ],
@@ -6511,7 +6443,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 1)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T15:14:22Z"
   },
@@ -6547,14 +6479,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl",
-    "syoboi"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T15:14:22Z"
   },
@@ -6633,7 +6564,6 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
@@ -6642,7 +6572,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 23)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T15:44:25Z"
   },
@@ -6716,7 +6646,6 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
@@ -6725,7 +6654,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T16:50:39Z"
   },
@@ -7175,14 +7104,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl",
-    "syoboi"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T10:03:55Z"
   },
@@ -7219,14 +7147,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl",
-    "syoboi"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T10:03:55Z"
   },
@@ -7266,8 +7193,7 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl",
-    "syoboi"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -7275,7 +7201,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E11 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T10:03:55Z"
   },
@@ -7518,8 +7444,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "simkl",
-    "syoboi"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -7527,7 +7452,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, simkl, syoboi)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T12:35:13Z"
   },
@@ -7631,14 +7556,13 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T17:24:22Z"
   },
@@ -7677,7 +7601,6 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
@@ -7687,13 +7610,12 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 53)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T14:04:00Z"
   },
@@ -7734,8 +7656,7 @@
     "bangumi",
     "crunchyroll",
     "livechart",
-    "simkl",
-    "syoboi"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -7744,7 +7665,7 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T14:34:04Z"
   },
@@ -7783,21 +7704,17 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
+   "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: AT-X؛ الحلقة 11: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 10 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 11"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T14:34:04Z"
   },
@@ -7869,14 +7786,13 @@
     "crunchyroll",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T15:25:32Z"
   },
@@ -8025,17 +7941,15 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl",
-    "syoboi"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 62",
-     "syoboi: ترقيم تراكمي: 62 = الحلقة 12 داخل الموسم"
+     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 62"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T16:24:21Z"
   },
@@ -8225,8 +8139,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "livechart",
-    "syoboi"
+    "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -8234,7 +8147,7 @@
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -8273,14 +8186,13 @@
     "crunchyroll",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -8573,14 +8485,13 @@
     "hikka",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T07:36:10Z"
   },
@@ -8708,7 +8619,6 @@
     "hikka",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
@@ -8718,7 +8628,7 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T08:30:16Z"
   },
@@ -8759,18 +8669,13 @@
     "animeschedule",
     "hikka",
     "livechart",
-    "simkl",
-    "syoboi"
+    "simkl"
    ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
+   "sources_conflicting": [],
    "cross_check": {
-    "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 1222: ABEMA特設その他؛ الحلقة 1224: 中京テレビ / 日本テレビ). التفسير المرجّح: القنوات (ABEMA特設その他) تبث الحلقة 1222 بينما القنوات (中京テレビ / 日本テレビ) تبث الحلقة 1224 في نفس اليوم (فرق 2 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl) تعرض الحلقة 1224"
-    ]
+    "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T09:00:18Z"
   },
@@ -8839,7 +8744,6 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [
@@ -8848,7 +8752,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
    "release_status": "released"
   },
   {
@@ -9009,18 +8913,17 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
     "tvmaze"
    ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
+   "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T12:26:55Z"
   },
@@ -9058,25 +8961,23 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
     "simkl",
-    "syoboi",
     "tvmaze",
     "youtube"
    ],
    "sources_conflicting": [
-    "bangumi",
-    "syoboi"
+    "bangumi"
    ],
    "cross_check": {
-    "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 12: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 13: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 12 بينما القنوات (Abemaアニメ) تبث الحلقة 13 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 13",
-     "Bangumi يعرض الحلقة [12] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
-    ]
+    "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, shikimori, simkl, tvmaze, youtube)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-19T13:26:00Z"
   },
   {
    "title": "Grow Up Show: Himawari no Circus-dan",
@@ -9140,13 +9041,26 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "simkl",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 13) — لا يُحتسب",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, tvmaze)"
   },
   {
    "title": "#Zombie Sagashitemasu",
@@ -12392,5 +12306,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T12:56:33Z"
+ "last_checked_utc": "2026-12-19T13:26:00Z"
 }
