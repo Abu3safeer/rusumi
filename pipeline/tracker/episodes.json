@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T09:33+03:00",
+ "generated_at_riyadh": "2026-12-19T10:05+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 47
+   "observations": 48
   },
   "simkl": {
    "ok": true,
@@ -29,11 +29,11 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 494
+   "observations": 493
   },
   "syoboi": {
    "ok": true,
-   "observations": 392
+   "observations": 402
   },
   "bangumi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 0
+   "observations": 32
   },
   "donghua_platforms": {
    "ok": true,
@@ -8836,14 +8836,13 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
-    "hikka"
+    "bangumi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, hikka)",
+   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -9130,13 +9129,20 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "livechart"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
   },
   {
    "title": "Shuiro no Kamen",
@@ -12384,5 +12390,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T06:33:39Z"
+ "last_checked_utc": "2026-12-19T07:05:01Z"
 }
