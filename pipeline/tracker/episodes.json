@@ -1,11 +1,23 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T10:36+03:00",
+ "generated_at_riyadh": "2026-12-19T11:08+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 287
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 58
+  },
   "anilist": {
    "ok": true,
-   "observations": 49
+   "observations": 50
   },
   "simkl": {
    "ok": true,
@@ -31,9 +43,13 @@
    "ok": true,
    "observations": 493
   },
+  "youtube": {
+   "ok": true,
+   "observations": 159
+  },
   "syoboi": {
    "ok": true,
-   "observations": 412
+   "observations": 420
   },
   "bangumi": {
    "ok": true,
@@ -42,10 +58,6 @@
   "tvmaze": {
    "ok": true,
    "observations": 1060
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 48
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,89 +78,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Meitantei Conan",
-   "title_en": "Detective Conan",
-   "title_ar": "المحقق كونان",
-   "anilist_id": 235,
-   "anidb_id": null,
-   "mal_id": 235,
-   "episode": 602,
-   "episode_total": null,
-   "air_time_utc": "2026-12-12T08:00:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Netflix",
-    "Official Site",
-    "Twitter",
-    "Official Site",
-    "Crackle"
-   ],
-   "jp_tv_stations": "ABEMA特設その他",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Mystery",
-    "Psychological"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Doraemon (2005)",
-   "title_en": null,
-   "title_ar": "دورايمون (2005)",
-   "anilist_id": 8687,
-   "anidb_id": 4635,
-   "mal_id": 8687,
-   "episode": 945,
-   "episode_total": null,
-   "air_time_utc": "2026-12-12T08:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Instagram",
-    "YouTube",
-    "Facebook",
-    "Instagram"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule"
-   ],
-   "sources_conflicting": [
-    "livechart"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 2 sources agree (anilist, animeschedule)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T08:19:53Z"
-  },
   {
    "title": "Shuiro no Kamen",
    "title_en": "The Vermilion Mask",
@@ -5661,7 +5590,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -5669,7 +5599,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-16T13:26:21Z"
   },
@@ -8500,13 +8430,14 @@
     "anilist",
     "animeschedule",
     "livechart",
-    "simkl"
+    "simkl",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, simkl)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T23:28:25Z"
   },
@@ -9066,7 +8997,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-19T08:08:28Z"
   },
   {
    "title": "Shuiro no Kamen",
@@ -9144,13 +9077,26 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": [
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 1222: ABEMA特設その他؛ الحلقة 1224: 中京テレビ / 日本テレビ). التفسير المرجّح: القنوات (ABEMA特設その他) تبث الحلقة 1222 بينما القنوات (中京テレビ / 日本テレビ) تبث الحلقة 1224 في نفس اليوم (فرق 2 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl) تعرض الحلقة 1224"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Marronnier Oukoku no Shichinin no Kishi",
@@ -12357,7 +12303,44 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Doraemon (2005)",
+   "title_en": null,
+   "title_ar": "دورايمون (2005)",
+   "anilist_id": 8687,
+   "anidb_id": null,
+   "mal_id": 8687,
+   "episode": 947,
+   "episode_total": null,
+   "air_time_utc": "2026-12-26T08:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Instagram",
+    "YouTube",
+    "Facebook",
+    "Instagram"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T07:36:10Z"
+ "last_checked_utc": "2026-12-19T08:08:28Z"
 }
