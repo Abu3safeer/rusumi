@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T05:35+03:00",
+ "generated_at_riyadh": "2026-12-19T06:04+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 373
+   "observations": 377
   },
   "bangumi": {
    "ok": true,
@@ -66,48 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
-   "title_en": null,
-   "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
-   "anilist_id": 202851,
-   "anidb_id": 20098,
-   "mal_id": 63240,
-   "episode": 28,
-   "episode_total": 52,
-   "air_time_utc": "2026-12-12T03:00:00Z",
-   "platform": [
-    "Bilibili",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "simkl"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 204"
-    ]
-   },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, simkl)",
-   "release_status": "held_no_platform_listing"
-  },
   {
    "title": "Sirotan",
    "title_en": null,
@@ -8210,8 +8168,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 53)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
     ]
@@ -9022,7 +8980,8 @@
      "Bangumi: الموسم الحلقة 29 = الترقيم التراكمي 205"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, simkl)"
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, simkl)",
+   "release_status": "held_no_platform_listing"
   },
   {
    "title": "Sirotan",
@@ -12370,7 +12329,40 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
+   "title_en": null,
+   "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
+   "anilist_id": 202851,
+   "anidb_id": null,
+   "mal_id": 63240,
+   "episode": 30,
+   "episode_total": 52,
+   "air_time_utc": "2026-12-26T03:00:00Z",
+   "platform": [
+    "Bilibili",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T02:35:06Z"
+ "last_checked_utc": "2026-12-19T03:04:20Z"
 }
