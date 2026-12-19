@@ -1,239 +1,14 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T03:06:14+03:00",
- "source_generated_at": "2026-12-19T03:02+03:00",
+ "generated_at_riyadh": "2026-12-19T03:35:00+03:00",
+ "source_generated_at": "2026-12-19T03:32+03:00",
  "counts": {
-  "total": 217,
+  "total": 216,
   "full": 147,
-  "partial": 56,
+  "partial": 55,
   "unmatched": 14
  },
  "matches": [
-  {
-   "key": "183231:36",
-   "anilist_id": 183231,
-   "episode": 36,
-   "series": {
-    "romaji": "Rilakkuma",
-    "english": "RILAKKUMA",
-    "native": "リラックマ"
-   },
-   "anilist": {
-    "url": "https://anilist.co/anime/183231",
-    "format": "TV_SHORT",
-    "episodes_total": null,
-    "air_time_utc": "2026-12-12T00:26:00Z",
-    "air_time_riyadh": "2026-12-12T03:26:00+03:00",
-    "air_date_jst": "2026-12-12",
-    "airing_schedule_id": 421160,
-    "confirmed_by_airingSchedule": true,
-    "source_air_time_utc": "2026-12-12T00:26:00Z"
-   },
-   "mal_id": 60153,
-   "anidb": {
-    "series_id": 18936,
-    "series_url": "https://anidb.net/anime/18936",
-    "series_name": "Rilakkuma",
-    "series_name_en": "Rilakkuma",
-    "series_name_ja": "リラックマ",
-    "season_number": 1,
-    "episode_number": 36,
-    "episode_title": null,
-    "episode_id": null,
-    "episode_url": null,
-    "id_source": "episodes.json",
-    "match_confidence": "high",
-    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
-    "mirror_status": "episode_not_listed_in_anidb_yet"
-   },
-   "tvdb": {
-    "series_id": 472971,
-    "id_source": "Anime-Lists/Fribb mapping",
-    "series_url": "https://thetvdb.com/series/rilakkuma",
-    "series_name": "RILAKKUMA",
-    "series_name_original": "リラックマ",
-    "season_number": 1,
-    "episode_number": 36,
-    "episode_title": "気ままにまんぷく日和",
-    "episode_title_original": "気ままにまんぷく日和",
-    "episode_title_ar": null,
-    "episode_id": 12127419,
-    "episode_url": "https://thetvdb.com/series/rilakkuma/episodes/12127419",
-    "air_date": "2026-12-12",
-    "air_date_matches": true,
-    "mapping": "default season; resolved by mapped",
-    "match_confidence": "high"
-   },
-   "tmdb": {
-    "series_id": 299144,
-    "id_source": "Anime-Lists/Fribb mapping",
-    "series_name": "Rilakkuma",
-    "season_number": 1,
-    "episode_number": 36,
-    "episode_title": "Episode 36",
-    "episode_id": 8217484,
-    "episode_url": "https://www.themoviedb.org/tv/299144/season/1/episode/36",
-    "air_date": "2026-12-12",
-    "air_date_matches": true,
-    "mapping": "default season; resolved by mapped",
-    "match_confidence": "high"
-   },
-   "numbering": {
-    "anilist": "E36",
-    "anidb": "E36",
-    "tvdb": "S1E36",
-    "tmdb": "S1E36"
-   },
-   "notes": [
-    "TVDB has no English episode title; episode_title is TVDB's original-language title",
-    "TMDB title is a placeholder ('Episode 36')"
-   ],
-   "status": "full",
-   "matched_in": [
-    "anidb",
-    "tvdb",
-    "tmdb"
-   ],
-   "matched_at_riyadh": "2026-12-09T01:30:47+03:00"
-  },
-  {
-   "key": "214968:11",
-   "anilist_id": 214968,
-   "episode": 11,
-   "series": {
-    "romaji": "Nezumi-kun no Chokki (TV) 2nd Season",
-    "english": null,
-    "native": "ねずみくんのチョッキ (TV) 第2期"
-   },
-   "anilist": {
-    "url": "https://anilist.co/anime/214968",
-    "format": "TV_SHORT",
-    "episodes_total": null,
-    "air_time_utc": "2026-12-12T00:30:00Z",
-    "air_time_riyadh": "2026-12-12T03:30:00+03:00",
-    "air_date_jst": "2026-12-12",
-    "airing_schedule_id": 418619,
-    "confirmed_by_airingSchedule": true,
-    "source_air_time_utc": "2026-12-12T00:30:00Z"
-   },
-   "mal_id": 64789,
-   "anidb": {
-    "series_id": 20440,
-    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
-    "match_confidence": null,
-    "id_source": "anime-data-mirrors",
-    "episode_number": 11,
-    "mirror_status": "episode_not_listed_in_anidb_yet"
-   },
-   "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
-   },
-   "tmdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
-   },
-   "numbering": {
-    "anilist": "E11",
-    "anidb": "E11"
-   },
-   "notes": [],
-   "status": "partial",
-   "matched_in": [
-    "anidb"
-   ],
-   "matched_at_riyadh": "2026-12-19T03:06:09+03:00"
-  },
-  {
-   "key": "216557:11",
-   "anilist_id": 216557,
-   "episode": 11,
-   "series": {
-    "romaji": "Keroro Gunsou☆",
-    "english": "KERORO☆",
-    "native": "ケロロ軍曹☆"
-   },
-   "anilist": {
-    "url": "https://anilist.co/anime/216557",
-    "format": "TV",
-    "episodes_total": null,
-    "air_time_utc": "2026-12-12T00:30:00Z",
-    "air_time_riyadh": "2026-12-12T03:30:00+03:00",
-    "air_date_jst": "2026-12-12",
-    "airing_schedule_id": 419535,
-    "confirmed_by_airingSchedule": true,
-    "source_air_time_utc": "2026-12-12T00:30:00Z"
-   },
-   "mal_id": 63157,
-   "anidb": {
-    "series_id": 20085,
-    "series_url": "https://anidb.net/anime/20085",
-    "series_name": "Keroro Gunsou (2026)",
-    "series_name_en": "KERORO",
-    "series_name_ja": "ケロロ軍曹☆",
-    "season_number": 1,
-    "episode_number": 11,
-    "episode_title": null,
-    "episode_id": 318877,
-    "episode_url": null,
-    "id_source": "episodes.json",
-    "match_confidence": "high",
-    "reason": null,
-    "eid_source": "anime-data-mirrors/animap",
-    "mirror_status": "eid_found"
-   },
-   "tvdb": {
-    "series_id": 472037,
-    "id_source": "Anime-Lists/Fribb mapping",
-    "series_url": "https://thetvdb.com/series/kerorojun-cao",
-    "series_name": "KERORO☆",
-    "series_name_original": "ケロロ軍曹☆",
-    "season_number": 1,
-    "episode_number": 11,
-    "episode_title": null,
-    "episode_title_original": "TBA",
-    "episode_title_ar": null,
-    "episode_id": 12112965,
-    "episode_url": "https://thetvdb.com/series/kerorojun-cao/episodes/12112965",
-    "air_date": "2026-12-12",
-    "air_date_matches": true,
-    "mapping": "default season; resolved by mapped",
-    "match_confidence": "high"
-   },
-   "tmdb": {
-    "series_id": 308977,
-    "id_source": "Anime-Lists/Fribb mapping",
-    "series_name": "KERORO☆",
-    "season_number": 1,
-    "episode_number": 11,
-    "episode_title": "Episode 11",
-    "episode_id": 7782886,
-    "episode_url": "https://www.themoviedb.org/tv/308977/season/1/episode/11",
-    "air_date": "2026-12-12",
-    "air_date_matches": true,
-    "mapping": "default season; resolved by mapped",
-    "match_confidence": "high"
-   },
-   "numbering": {
-    "anilist": "E11",
-    "anidb": "E11",
-    "tvdb": "S1E11",
-    "tmdb": "S1E11"
-   },
-   "notes": [
-    "TVDB episode title is 'TBA' (not set yet)",
-    "TMDB title is a placeholder ('Episode 11')"
-   ],
-   "status": "full",
-   "matched_in": [
-    "anidb",
-    "tvdb",
-    "tmdb"
-   ],
-   "matched_at_riyadh": "2026-12-08T01:02:28+03:00"
-  },
   {
    "key": "165524:402",
    "anilist_id": 165524,
@@ -381,7 +156,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:08+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:54+03:00"
   },
   {
    "key": "209709:11",
@@ -551,7 +326,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:08+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:54+03:00"
   },
   {
    "key": "8687:945",
@@ -634,7 +409,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:08+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:54+03:00"
   },
   {
    "key": "195571:10",
@@ -1903,7 +1678,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:08+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:53+03:00"
   },
   {
    "key": "213298:11",
@@ -1974,7 +1749,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:08+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:53+03:00"
   },
   {
    "key": "218011:11",
@@ -2046,7 +1821,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:08+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:54+03:00"
   },
   {
    "key": "185646:88",
@@ -2277,7 +2052,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:07+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:53+03:00"
   },
   {
    "key": "206523:37",
@@ -2493,7 +2268,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:07+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:53+03:00"
   },
   {
    "key": "155723:717",
@@ -2540,7 +2315,7 @@
    ],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:07+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:53+03:00"
   },
   {
    "key": "206215:5",
@@ -2587,7 +2362,7 @@
    ],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:08+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:54+03:00"
   },
   {
    "key": "189123:10",
@@ -3008,7 +2783,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:07+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:53+03:00"
   },
   {
    "key": "186541:11",
@@ -3172,7 +2947,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:07+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:53+03:00"
   },
   {
    "key": "209032:11",
@@ -3231,7 +3006,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:06+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:52+03:00"
   },
   {
    "key": "209499:11",
@@ -4063,7 +3838,7 @@
    "matched_in": [
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:06+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:52+03:00"
   },
   {
    "key": "208025:11",
@@ -4220,7 +3995,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:06+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:52+03:00"
   },
   {
    "key": "134107:666",
@@ -4280,7 +4055,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:06+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:52+03:00"
   },
   {
    "key": "136862:575",
@@ -4702,7 +4477,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:06+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:52+03:00"
   },
   {
    "key": "218938:10",
@@ -4747,7 +4522,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:06+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:51+03:00"
   },
   {
    "key": "166219:254",
@@ -5421,7 +5196,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:05+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:51+03:00"
   },
   {
    "key": "137671:194",
@@ -6288,7 +6063,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:05+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:51+03:00"
   },
   {
    "key": "204656:50",
@@ -6357,7 +6132,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:05+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:51+03:00"
   },
   {
    "key": "199409:24",
@@ -6415,7 +6190,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:05+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:51+03:00"
   },
   {
    "key": "214974:25",
@@ -6721,7 +6496,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:05+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:50+03:00"
   },
   {
    "key": "176314:11",
@@ -7383,7 +7158,7 @@
    ],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:04+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:50+03:00"
   },
   {
    "key": "217624:12",
@@ -7428,7 +7203,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:04+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:50+03:00"
   },
   {
    "key": "206189:20",
@@ -7488,7 +7263,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:04+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:50+03:00"
   },
   {
    "key": "218942:12",
@@ -7546,7 +7321,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:04+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:50+03:00"
   },
   {
    "key": "206401:12",
@@ -7708,7 +7483,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:04+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:50+03:00"
   },
   {
    "key": "213805:12",
@@ -7956,7 +7731,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:04+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:50+03:00"
   },
   {
    "key": "214593:22",
@@ -8278,7 +8053,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:04+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:50+03:00"
   },
   {
    "key": "206189:26",
@@ -8338,7 +8113,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:04+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:50+03:00"
   },
   {
    "key": "122510:4",
@@ -8397,7 +8172,7 @@
    "matched_in": [
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:04+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:50+03:00"
   },
   {
    "key": "136862:576",
@@ -9517,7 +9292,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:04+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:49+03:00"
   },
   {
    "key": "183231:37",
@@ -9654,7 +9429,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:09+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:49+03:00"
   },
   {
    "key": "216557:12",
@@ -9972,7 +9747,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:09+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:54+03:00"
   },
   {
    "key": "209709:12",
@@ -10136,7 +9911,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:09+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:54+03:00"
   },
   {
    "key": "8687:946",
@@ -10219,7 +9994,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:09+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:54+03:00"
   },
   {
    "key": "195571:11",
@@ -11407,7 +11182,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:09+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:54+03:00"
   },
   {
    "key": "213298:12",
@@ -11478,7 +11253,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:09+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:55+03:00"
   },
   {
    "key": "218011:12",
@@ -11550,7 +11325,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:09+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:55+03:00"
   },
   {
    "key": "185646:89",
@@ -11782,7 +11557,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:10+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:55+03:00"
   },
   {
    "key": "206523:38",
@@ -11864,7 +11639,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:10+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:55+03:00"
   },
   {
    "key": "217787:12",
@@ -11936,7 +11711,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:10+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:55+03:00"
   },
   {
    "key": "155723:436",
@@ -11981,7 +11756,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:10+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:55+03:00"
   },
   {
    "key": "206215:6",
@@ -12026,7 +11801,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:10+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:55+03:00"
   },
   {
    "key": "213356:27",
@@ -12084,7 +11859,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:10+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:55+03:00"
   },
   {
    "key": "189123:11",
@@ -12511,7 +12286,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:10+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:55+03:00"
   },
   {
    "key": "2406:2863",
@@ -12569,7 +12344,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:10+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:55+03:00"
   },
   {
    "key": "215835:12",
@@ -12627,7 +12402,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:10+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:55+03:00"
   },
   {
    "key": "186541:12",
@@ -12796,7 +12571,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:11+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:56+03:00"
   },
   {
    "key": "209032:12",
@@ -12855,7 +12630,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:11+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:56+03:00"
   },
   {
    "key": "209499:12",
@@ -13521,7 +13296,7 @@
    "matched_in": [
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:11+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:56+03:00"
   },
   {
    "key": "208025:12",
@@ -13678,7 +13453,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:11+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:56+03:00"
   },
   {
    "key": "137653:172",
@@ -13896,7 +13671,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:11+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:56+03:00"
   },
   {
    "key": "218938:11",
@@ -13941,7 +13716,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:12+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:57+03:00"
   },
   {
    "key": "207191:12",
@@ -14524,7 +14299,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:12+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:57+03:00"
   },
   {
    "key": "187990:11",
@@ -15042,7 +14817,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:12+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:57+03:00"
   },
   {
    "key": "218008:20",
@@ -15100,7 +14875,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:12+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:57+03:00"
   },
   {
    "key": "199409:25",
@@ -15158,7 +14933,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:12+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:57+03:00"
   },
   {
    "key": "214974:27",
@@ -15377,7 +15152,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:13+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:58+03:00"
   },
   {
    "key": "176314:12",
@@ -15873,7 +15648,7 @@
    "matched_in": [
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:13+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:58+03:00"
   },
   {
    "key": "214974:28",
@@ -16017,7 +15792,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:13+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:58+03:00"
   },
   {
    "key": "217624:13",
@@ -16062,7 +15837,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:13+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:58+03:00"
   },
   {
    "key": "188034:12",
@@ -16138,7 +15913,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:13+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:58+03:00"
   },
   {
    "key": "213805:13",
@@ -16620,7 +16395,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-19T03:06:13+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:58+03:00"
   },
   {
    "key": "194207:13",
@@ -16691,7 +16466,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:13+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:58+03:00"
   },
   {
    "key": "165159:146",
@@ -16773,7 +16548,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:13+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:58+03:00"
   },
   {
    "key": "203275:9",
@@ -16820,12 +16595,15 @@
     "series_name_original": "デモンズ・クレスト",
     "season_number": 1,
     "episode_number": 9,
-    "episode_title": null,
-    "episode_id": null,
-    "episode_url": null,
-    "mapping": "default season",
-    "match_confidence": "low",
-    "reason": "episode not (yet) listed in TVDB; season/episode shown are the predicted mapping"
+    "episode_title": "Power",
+    "episode_title_original": "権能",
+    "episode_title_ar": null,
+    "episode_id": 12141449,
+    "episode_url": "https://thetvdb.com/series/demonzu-kuresuto/episodes/12141449",
+    "air_date": "2026-12-25",
+    "air_date_matches": true,
+    "mapping": "default season; resolved by mapped",
+    "match_confidence": "high"
    },
    "tmdb": {
     "series_id": 328010,
@@ -16833,7 +16611,7 @@
     "series_name": "Devils' Crest",
     "season_number": 1,
     "episode_number": 9,
-    "episode_title": "Episode 9",
+    "episode_title": "Power",
     "episode_id": 8159977,
     "episode_url": "https://www.themoviedb.org/tv/328010/season/1/episode/9",
     "air_date": "2026-12-25",
@@ -16847,15 +16625,14 @@
     "tvdb": "S1E9",
     "tmdb": "S1E9"
    },
-   "notes": [
-    "TMDB title is a placeholder ('Episode 9')"
-   ],
-   "status": "partial",
+   "notes": [],
+   "status": "full",
    "matched_in": [
     "anidb",
+    "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:14+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:59+03:00"
   },
   {
    "key": "186742:11",
@@ -17175,7 +16952,174 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-19T03:06:14+03:00"
+   "matched_at_riyadh": "2026-12-19T03:34:59+03:00"
+  },
+  {
+   "key": "183231:38",
+   "anilist_id": 183231,
+   "episode": 38,
+   "series": {
+    "romaji": "Rilakkuma",
+    "english": "RILAKKUMA",
+    "native": "リラックマ"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/183231",
+    "format": "TV_SHORT",
+    "episodes_total": null,
+    "air_time_utc": "2026-12-26T00:26:00Z",
+    "air_time_riyadh": "2026-12-26T03:26:00+03:00",
+    "air_date_jst": "2026-12-26",
+    "airing_schedule_id": 425361,
+    "confirmed_by_airingSchedule": true,
+    "source_air_time_utc": "2026-12-26T00:26:00Z"
+   },
+   "mal_id": 60153,
+   "anidb": {
+    "series_id": 18936,
+    "series_url": "https://anidb.net/anime/18936",
+    "series_name": "Rilakkuma",
+    "series_name_en": "Rilakkuma",
+    "series_name_ja": "リラックマ",
+    "season_number": 1,
+    "episode_number": 38,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": 472971,
+    "id_source": "Anime-Lists/Fribb mapping",
+    "series_url": "https://thetvdb.com/series/rilakkuma",
+    "series_name": "RILAKKUMA",
+    "series_name_original": "リラックマ",
+    "season_number": 1,
+    "episode_number": 38,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "mapping": "default season",
+    "match_confidence": "low",
+    "reason": "episode not (yet) listed in TVDB; season/episode shown are the predicted mapping"
+   },
+   "tmdb": {
+    "series_id": 299144,
+    "id_source": "Anime-Lists/Fribb mapping",
+    "series_name": "Rilakkuma",
+    "season_number": 1,
+    "episode_number": 38,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "mapping": "default season",
+    "match_confidence": "low",
+    "reason": "episode not (yet) listed on TMDB (no episode with the mapped number or the AniList air date)"
+   },
+   "numbering": {
+    "anilist": "E38",
+    "anidb": "E38",
+    "tvdb": "S1E38",
+    "tmdb": "S1E38"
+   },
+   "notes": [],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2026-12-19T03:34:59+03:00"
+  },
+  {
+   "key": "216557:13",
+   "anilist_id": 216557,
+   "episode": 13,
+   "series": {
+    "romaji": "Keroro Gunsou☆",
+    "english": "KERORO☆",
+    "native": "ケロロ軍曹☆"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/216557",
+    "format": "TV",
+    "episodes_total": null,
+    "air_time_utc": "2026-12-26T00:30:00Z",
+    "air_time_riyadh": "2026-12-26T03:30:00+03:00",
+    "air_date_jst": "2026-12-26",
+    "airing_schedule_id": 419537,
+    "confirmed_by_airingSchedule": true,
+    "source_air_time_utc": "2026-12-26T00:30:00Z"
+   },
+   "mal_id": 63157,
+   "anidb": {
+    "series_id": 20085,
+    "series_url": "https://anidb.net/anime/20085",
+    "series_name": "Keroro Gunsou (2026)",
+    "series_name_en": "KERORO",
+    "series_name_ja": "ケロロ軍曹☆",
+    "season_number": 1,
+    "episode_number": 13,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": 472037,
+    "id_source": "Anime-Lists/Fribb mapping",
+    "series_url": "https://thetvdb.com/series/kerorojun-cao",
+    "series_name": "KERORO☆",
+    "series_name_original": "ケロロ軍曹☆",
+    "season_number": 1,
+    "episode_number": 13,
+    "episode_title": null,
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12136939,
+    "episode_url": "https://thetvdb.com/series/kerorojun-cao/episodes/12136939",
+    "air_date": "2027-01-09",
+    "air_date_matches": false,
+    "mapping": "default season; resolved by mapped-date-conflict",
+    "match_confidence": "medium"
+   },
+   "tmdb": {
+    "series_id": 308977,
+    "id_source": "Anime-Lists/Fribb mapping",
+    "series_name": "KERORO☆",
+    "season_number": 1,
+    "episode_number": 13,
+    "episode_title": "Episode 13",
+    "episode_id": 8277760,
+    "episode_url": "https://www.themoviedb.org/tv/308977/season/1/episode/13",
+    "air_date": "2027-01-09",
+    "air_date_matches": false,
+    "mapping": "default season; resolved by mapped-date-conflict",
+    "match_confidence": "low"
+   },
+   "numbering": {
+    "anilist": "E13",
+    "anidb": "E13",
+    "tvdb": "S1E13",
+    "tmdb": "S1E13"
+   },
+   "notes": [
+    "TVDB: mapped episode has air date 2027-01-09, AniList JST date 2026-12-26",
+    "TVDB episode title is 'TBA' (not set yet)",
+    "TMDB title is a placeholder ('Episode 13')",
+    "TMDB: mapped episode has air date 2027-01-09, AniList JST date 2026-12-26"
+   ],
+   "status": "full",
+   "matched_in": [
+    "anidb",
+    "tvdb",
+    "tmdb"
+   ],
+   "matched_at_riyadh": "2026-12-19T03:35:00+03:00"
   }
  ]
 }

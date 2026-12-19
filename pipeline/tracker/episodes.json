@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T03:02+03:00",
+ "generated_at_riyadh": "2026-12-19T03:32+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "animeschedule": {
    "ok": true,
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 152
   },
-  "hikka": {
-   "ok": true,
-   "observations": 498
-  },
   "youtube": {
    "ok": true,
    "observations": 132
   },
+  "hikka": {
+   "ok": true,
+   "observations": 498
+  },
   "syoboi": {
    "ok": true,
-   "observations": 370
+   "observations": 369
   },
   "bangumi": {
    "ok": true,
@@ -48,10 +48,10 @@
    "observations": 1059
   },
   "donghua_platforms": {
-   "ok": true,
+   "ok": false,
    "shows": 26,
-   "new_records": 13,
-   "errors": 0
+   "new_records": 12,
+   "errors": 2
   },
   "arabic_titles": {
    "ok": true,
@@ -66,140 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Rilakkuma",
-   "title_en": "RILAKKUMA",
-   "title_ar": "ريلاكوما",
-   "anilist_id": 183231,
-   "anidb_id": 18936,
-   "mal_id": 60153,
-   "episode": 36,
-   "episode_total": null,
-   "air_time_utc": "2026-12-12T00:26:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube",
-    "YouTube",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Fantasy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E12 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
-    ]
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T00:47:03Z"
-  },
-  {
-   "title": "Nezumi-kun no Chokki (TV) 2nd Season",
-   "title_en": null,
-   "title_ar": "سترة الفأر الصغير - الموسم الثاني",
-   "anilist_id": 214968,
-   "anidb_id": null,
-   "mal_id": 64789,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-12T00:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site"
-   ],
-   "jp_tv_stations": "NHK Eテレ",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24"
-    ]
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T00:47:03Z"
-  },
-  {
-   "title": "Keroro Gunsou☆",
-   "title_en": "KERORO☆",
-   "title_ar": "الرقيب كيرورو☆",
-   "anilist_id": 216557,
-   "anidb_id": 20085,
-   "mal_id": 63157,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-12T00:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "テレビ大阪 / テレビ愛知 / テレビ東京",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T00:47:03Z"
-  },
   {
    "title": "Lian Qi Shiwan Nian",
    "title_en": null,
@@ -8456,7 +8322,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -8466,7 +8331,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T17:24:22Z"
   },
@@ -9021,7 +8886,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, shikimori)"
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, shikimori)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-19T00:32:22Z"
   },
   {
    "title": "Nezumi-kun no Chokki (TV) 2nd Season",
@@ -9063,7 +8930,9 @@
      "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 3) — لا يُحتسب"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-19T00:32:22Z"
   },
   {
    "title": "Keroro Gunsou☆",
@@ -9108,7 +8977,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-19T00:32:22Z"
   },
   {
    "title": "Zeri Feisheng",
@@ -9147,6 +9018,42 @@
     "notes": []
    },
    "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, hikka)"
+  },
+  {
+   "title": "Himitsu no AiPri",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 171080,
+   "anidb_id": null,
+   "mal_id": 57946,
+   "episode": 41,
+   "episode_total": 51,
+   "air_time_utc": "2026-12-19T01:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube",
+    "Twitter",
+    "Instagram",
+    "TikTok",
+    "Twitter"
+   ],
+   "jp_tv_stations": "三重テレビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Music",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Douluo Dalu 2: Jueshi Tangmen",
@@ -12438,7 +12345,77 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Rilakkuma",
+   "title_en": "RILAKKUMA",
+   "title_ar": "ريلاكوما",
+   "anilist_id": 183231,
+   "anidb_id": null,
+   "mal_id": 60153,
+   "episode": 38,
+   "episode_total": null,
+   "air_time_utc": "2026-12-26T00:26:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "YouTube",
+    "YouTube",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Keroro Gunsou☆",
+   "title_en": "KERORO☆",
+   "title_ar": "الرقيب كيرورو☆",
+   "anilist_id": 216557,
+   "anidb_id": null,
+   "mal_id": 63157,
+   "episode": 13,
+   "episode_total": null,
+   "air_time_utc": "2026-12-26T00:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "YouTube",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T00:02:49Z"
+ "last_checked_utc": "2026-12-19T00:32:22Z"
 }

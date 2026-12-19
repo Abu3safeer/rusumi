@@ -1055,7 +1055,7 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 8,
+     "from_anilist_episode": 9,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
@@ -1202,14 +1202,14 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 12,
-     "mapping": "default season; resolved by mapped"
+     "from_anilist_episode": 13,
+     "mapping": "default season; resolved by mapped-date-conflict"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 12,
-     "mapping": "default season; resolved by mapped"
+     "from_anilist_episode": 13,
+     "mapping": "default season; resolved by mapped-date-conflict"
     }
    }
   },
@@ -12166,6 +12166,18 @@
    "airingAt": 1798239600,
    "episode": 14,
    "mediaId": 214703
+  },
+  "216557:13": {
+   "id": 419537,
+   "airingAt": 1798245000,
+   "episode": 13,
+   "mediaId": 216557
+  },
+  "183231:38": {
+   "id": 425361,
+   "airingAt": 1798244760,
+   "episode": 38,
+   "mediaId": 183231
   }
  },
  "episode_lists": {
@@ -76605,7 +76617,7 @@
   },
   "tvdb:472971": {
    "official": {
-    "fetched_at": 1797516020.0386896,
+    "fetched_at": 1797640499.8873212,
     "episodes": [
      {
       "season": 1,
@@ -76945,7 +76957,7 @@
   },
   "tmdb:299144": {
    "1": {
-    "fetched_at": 1797516020.3361466,
+    "fetched_at": 1797640499.9735498,
     "episodes": [
      {
       "season": 1,
@@ -196910,7 +196922,7 @@
   },
   "tvdb:471128": {
    "official": {
-    "fetched_at": 1797595732.310047,
+    "fetched_at": 1797640499.0028064,
     "episodes": [
      {
       "season": 1,
@@ -196983,13 +196995,22 @@
       "date": "2026-12-18",
       "official_season": 1,
       "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 12141449,
+      "title": "権能",
+      "date": "2026-12-25",
+      "official_season": 1,
+      "official_number": 9
      }
     ]
    }
   },
   "tmdb:328010": {
    "1": {
-    "fetched_at": 1797595732.4863982,
+    "fetched_at": 1797640499.4995224,
     "episodes": [
      {
       "season": 1,
@@ -197060,7 +197081,7 @@
       "episode": 9,
       "id": 8159977,
       "url": "https://www.themoviedb.org/tv/328010/season/1/episode/9",
-      "title": "Episode 9",
+      "title": "Power",
       "date": "2026-12-25"
      },
      {
@@ -200181,8 +200202,17 @@
   },
   "tvdb:472037": {
    "official": {
-    "fetched_at": 1797036615.7073648,
+    "fetched_at": 1797640500.346678,
     "episodes": [
+     {
+      "season": 0,
+      "episode": 1,
+      "id": 12139911,
+      "title": "ケロロ軍曹☆冬休みスペシャル",
+      "date": "2026-12-26",
+      "official_season": 0,
+      "official_number": 1
+     },
      {
       "season": 1,
       "episode": 1,
@@ -200286,17 +200316,26 @@
       "season": 1,
       "episode": 12,
       "id": 12112966,
-      "title": "TBA",
+      "title": "愛、愛ってなんだ／星に棲むもの",
       "date": "2026-12-19",
       "official_season": 1,
       "official_number": 12
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 12136939,
+      "title": "TBA",
+      "date": "2027-01-09",
+      "official_season": 1,
+      "official_number": 13
      }
     ]
    }
   },
   "tmdb:308977": {
    "1": {
-    "fetched_at": 1797036615.951318,
+    "fetched_at": 1797640500.7343464,
     "episodes": [
      {
       "season": 1,
@@ -200391,8 +200430,16 @@
       "episode": 12,
       "id": 7782887,
       "url": "https://www.themoviedb.org/tv/308977/season/1/episode/12",
-      "title": "Episode 12",
+      "title": "Love! What Is Love? / Inhabit the Stars",
       "date": "2026-12-19"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 8277760,
+      "url": "https://www.themoviedb.org/tv/308977/season/1/episode/13",
+      "title": "Episode 13",
+      "date": "2027-01-09"
      }
     ]
    }
@@ -263238,5 +263285,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-19T03:06:14+03:00"
+ "updated_at_riyadh": "2026-12-19T03:35:00+03:00"
 }
