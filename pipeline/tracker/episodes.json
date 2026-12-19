@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T13:59+03:00",
+ "generated_at_riyadh": "2026-12-19T14:28+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 52
+   "observations": 53
   },
   "simkl": {
    "ok": true,
-   "observations": 756
+   "observations": 762
   },
   "crunchyroll": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 189,
+   "shows": 188,
    "with_ar": 141
   }
  },
@@ -66,38 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Akuma-kun",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 8194,
-   "anidb_id": null,
-   "mal_id": 8194,
-   "episode": 42,
-   "episode_total": 42,
-   "air_time_utc": "2026-12-12T11:00:00Z",
-   "platform": [
-    "Official Site"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
    "title_en": "Romelia War Chronicle",
@@ -6661,18 +6629,17 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "bangumi",
-    "simkl"
+    "bangumi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)",
+   "notes": "auto: 2 sources agree (anilist, bangumi)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T14:34:04Z"
   },
@@ -7025,18 +6992,19 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
     "bangumi",
+    "simkl",
     "platform:Tencent Video"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, bangumi, platform:Tencent Video)",
+   "notes": "auto: 4 sources agree (anilist, bangumi, simkl, platform:Tencent Video)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T02:06:22Z"
   },
@@ -9082,13 +9050,23 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "simkl",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, tvmaze)"
   },
   {
    "title": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
@@ -12372,5 +12350,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T10:59:39Z"
+ "last_checked_utc": "2026-12-19T11:28:38Z"
 }
