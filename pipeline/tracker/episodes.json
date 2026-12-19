@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T16:56+03:00",
+ "generated_at_riyadh": "2026-12-19T17:27+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 54
+   "observations": 55
   },
   "simkl": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "livechart": {
    "ok": true,
@@ -21,27 +21,27 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 492
+   "observations": 491
   },
   "shikimori": {
    "ok": true,
    "observations": 152
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 455
+   "observations": 161
   },
   "animeschedule": {
    "ok": true,
    "observations": 244
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 161
+   "observations": 453
   },
   "bangumi": {
    "ok": true,
-   "observations": 60
+   "observations": 61
   },
   "tvmaze": {
    "ok": true,
@@ -66,57 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Black Clover 2nd Season",
-   "title_en": "Black Clover Season 2",
-   "title_ar": "بلاك كلوفر (الموسم 2)",
-   "anilist_id": 195604,
-   "anidb_id": 19433,
-   "mal_id": 61967,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-12T14:00:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Twitter",
-    "Twitter",
-    "Official Site",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 181",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "syoboi: ترقيم تراكمي: 181 = الحلقة 11 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T14:22:29Z"
-  },
   {
    "title": "#Zombie Sagashitemasu",
    "title_en": "#I'm Looking For a Zombie",
@@ -7547,10 +7496,10 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 53)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8508,12 +8457,11 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
-    "hikka"
+    "animeschedule"
    ],
    "sources_conflicting": [
     "livechart"
@@ -8521,7 +8469,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "notes": "auto: 2 sources agree (anilist, animeschedule)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T08:08:28Z"
   },
@@ -8917,7 +8865,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze",
@@ -8929,11 +8876,12 @@
    ],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 12: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 13: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 12 بينما القنوات (Abemaアニメ) تبث الحلقة 13 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze, youtube) تعرض الحلقة 13",
      "Bangumi يعرض الحلقة [12] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T13:26:00Z"
   },
@@ -9016,11 +8964,13 @@
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
      "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 13) — لا يُحتسب",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-19T14:27:31Z"
   },
   {
    "title": "#Zombie Sagashitemasu",
@@ -9219,13 +9169,26 @@
    "is_ecchi": true,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": [
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 12: BS11イレブン / TOKYO MX / テレビ愛知؛ الحلقة 13: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / テレビ愛知) تبث الحلقة 12 بينما القنوات (Abemaアニメ) تبث الحلقة 13 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 13"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Seitokai ni mo Ana wa Aru!",
@@ -12332,5 +12295,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T13:56:15Z"
+ "last_checked_utc": "2026-12-19T14:27:31Z"
 }
