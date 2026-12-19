@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T09:02+03:00",
+ "generated_at_riyadh": "2026-12-19T09:33+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 45
+   "observations": 47
   },
   "simkl": {
    "ok": true,
@@ -29,15 +29,15 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 497
+   "observations": 494
   },
   "syoboi": {
    "ok": true,
-   "observations": 387
+   "observations": 392
   },
   "bangumi": {
    "ok": true,
-   "observations": 53
+   "observations": 54
   },
   "tvmaze": {
    "ok": true,
@@ -8662,7 +8662,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart"
    ],
    "sources_conflicting": [],
@@ -8671,7 +8670,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E13 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -8704,7 +8703,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "syoboi"
    ],
@@ -8714,7 +8712,7 @@
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -8751,7 +8749,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8761,7 +8758,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -9046,13 +9043,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Crayon Shin-chan",
@@ -9080,13 +9088,18 @@
    "is_ecchi": true,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "livechart"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, livechart)"
   },
   {
    "title": "Doraemon (2005)",
@@ -12270,40 +12283,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Keroro Gunsou☆",
-   "title_en": "KERORO☆",
-   "title_ar": "الرقيب كيرورو☆",
-   "anilist_id": 216557,
-   "anidb_id": null,
-   "mal_id": 63157,
-   "episode": 13,
-   "episode_total": null,
-   "air_time_utc": "2026-12-26T00:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Zeri Feisheng",
    "title_en": "A Good Day to Ascend",
    "title_ar": "يوم مناسب للصعود",
@@ -12405,5 +12384,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T06:02:50Z"
+ "last_checked_utc": "2026-12-19T06:33:39Z"
 }
