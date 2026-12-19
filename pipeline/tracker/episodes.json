@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T20:32+03:00",
+ "generated_at_riyadh": "2026-12-19T21:01+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 51
+   "observations": 52
   },
   "livechart": {
    "ok": true,
@@ -21,11 +21,15 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 487
+   "observations": 486
   },
   "shikimori": {
    "ok": true,
    "observations": 150
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 464
   },
   "youtube": {
    "ok": true,
@@ -34,10 +38,6 @@
   "animeschedule": {
    "ok": true,
    "observations": 244
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 464
   },
   "bangumi": {
    "ok": true,
@@ -6991,12 +6991,12 @@
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 60",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 53)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -7412,43 +7412,6 @@
    "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T23:28:25Z"
-  },
-  {
-   "title": "Cardfight!! Vanguard",
-   "title_en": "Cardfight Vanguard",
-   "title_ar": null,
-   "anilist_id": 9539,
-   "anidb_id": null,
-   "mal_id": 9539,
-   "episode": 28,
-   "episode_total": 65,
-   "air_time_utc": "2026-12-18T23:00:00Z",
-   "platform": [
-    "Official Site",
-    "Crackle",
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Official Site"
-   ],
-   "jp_tv_stations": "テレビ愛知",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Rilakkuma",
@@ -8306,7 +8269,6 @@
     "anilist",
     "animeschedule",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "tvmaze"
@@ -8317,7 +8279,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T12:26:55Z"
   },
@@ -8456,8 +8418,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
@@ -8578,6 +8540,43 @@
     "Drama",
     "Mecha",
     "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Cardfight!! Vanguard",
+   "title_en": "Cardfight Vanguard",
+   "title_ar": null,
+   "anilist_id": 9539,
+   "anidb_id": null,
+   "mal_id": 9539,
+   "episode": 28,
+   "episode_total": 65,
+   "air_time_utc": "2026-12-19T14:30:00Z",
+   "platform": [
+    "Official Site",
+    "Crackle",
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Official Site"
+   ],
+   "jp_tv_stations": "BS日テレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -8869,6 +8868,42 @@
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T16:32:52Z"
+  },
+  {
+   "title": "Seihantai na Kimi to Boku 2nd Season",
+   "title_en": "You and I Are Polar Opposites Season 2",
+   "title_ar": null,
+   "anilist_id": 210031,
+   "anidb_id": null,
+   "mal_id": 63832,
+   "episode": 24,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-19T18:38:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": "MBS毎日放送",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Odekake Kozame Season 2",
@@ -11975,5 +12010,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T17:32:22Z"
+ "last_checked_utc": "2026-12-19T18:01:28Z"
 }
