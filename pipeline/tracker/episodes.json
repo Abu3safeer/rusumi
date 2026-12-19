@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T10:05+03:00",
+ "generated_at_riyadh": "2026-12-19T10:36+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 48
+   "observations": 49
   },
   "simkl": {
    "ok": true,
@@ -33,11 +33,11 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 402
+   "observations": 412
   },
   "bangumi": {
    "ok": true,
-   "observations": 54
+   "observations": 55
   },
   "tvmaze": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 32
+   "observations": 48
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,88 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Sirotan",
-   "title_en": null,
-   "title_ar": "شيروتان",
-   "anilist_id": 209709,
-   "anidb_id": 20441,
-   "mal_id": 63901,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-12T07:29:00Z",
-   "platform": [
-    "YouTube",
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": "アニメLIVE / テレビ朝日",
-   "type": "TV",
-   "country": "JP",
-   "genres": [],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T07:46:44Z"
-  },
-  {
-   "title": "Crayon Shin-chan",
-   "title_en": "Shin Chan",
-   "title_ar": "كرايون شينشان",
-   "anilist_id": 966,
-   "anidb_id": 708,
-   "mal_id": 966,
-   "episode": 1365,
-   "episode_total": null,
-   "air_time_utc": "2026-12-12T07:30:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, livechart)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T07:46:44Z"
-  },
   {
    "title": "Meitantei Conan",
    "title_en": "Detective Conan",
@@ -6643,13 +6561,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T12:59:16Z"
   },
@@ -6982,7 +6901,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -6990,7 +6910,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 1)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T15:14:22Z"
   },
@@ -9059,7 +8979,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-19T07:36:10Z"
   },
   {
    "title": "Crayon Shin-chan",
@@ -9098,7 +9020,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, livechart)"
+   "notes": "auto: 3 sources agree (anilist, animeschedule, livechart)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-19T07:36:10Z"
   },
   {
    "title": "Doraemon (2005)",
@@ -9171,13 +9095,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Meitantei Conan",
@@ -12388,7 +12323,41 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Crayon Shin-chan",
+   "title_en": "Shin Chan",
+   "title_ar": "شين تشان",
+   "anilist_id": 966,
+   "anidb_id": null,
+   "mal_id": 966,
+   "episode": 1367,
+   "episode_total": null,
+   "air_time_utc": "2026-12-26T07:30:00Z",
+   "platform": [
+    "Official Site",
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T07:05:01Z"
+ "last_checked_utc": "2026-12-19T07:36:10Z"
 }
