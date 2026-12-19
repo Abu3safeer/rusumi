@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T04:01+03:00",
+ "generated_at_riyadh": "2026-12-19T04:35+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 152
   },
-  "hikka": {
-   "ok": true,
-   "observations": 498
-  },
   "youtube": {
    "ok": true,
    "observations": 147
   },
+  "hikka": {
+   "ok": true,
+   "observations": 498
+  },
   "syoboi": {
    "ok": true,
-   "observations": 366
+   "observations": 368
   },
   "bangumi": {
    "ok": true,
@@ -66,42 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Himitsu no AiPri",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 171080,
-   "anidb_id": null,
-   "mal_id": 57946,
-   "episode": 40,
-   "episode_total": 51,
-   "air_time_utc": "2026-12-12T01:30:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube",
-    "Twitter",
-    "Instagram",
-    "TikTok",
-    "Twitter"
-   ],
-   "jp_tv_stations": "三重テレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Wan Jie Du Zun 3",
    "title_en": null,
@@ -7738,7 +7702,7 @@
     "Twitter",
     "Official Site"
    ],
-   "jp_tv_stations": "テレビ愛知",
+   "jp_tv_stations": "テレビ東京",
    "type": "TV",
    "country": "JP",
    "genres": [
@@ -8299,7 +8263,6 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 54)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
     ]
@@ -8796,14 +8759,13 @@
     "anilist",
     "animeschedule",
     "hikka",
-    "livechart",
-    "shikimori"
+    "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, shikimori)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, hikka, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -8843,8 +8805,7 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 3) — لا يُحتسب"
+     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25"
     ]
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)",
@@ -8883,9 +8844,9 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8894,7 +8855,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -12371,5 +12332,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T01:01:03Z"
+ "last_checked_utc": "2026-12-19T01:35:14Z"
 }
