@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T20:02+03:00",
+ "generated_at_riyadh": "2026-12-19T20:32+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
@@ -9,11 +9,11 @@
   },
   "simkl": {
    "ok": true,
-   "observations": 762
+   "observations": 766
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 52
+   "observations": 51
   },
   "livechart": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 459
+   "observations": 464
   },
   "bangumi": {
    "ok": true,
@@ -66,42 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Medalist",
-   "title_en": "Medalist",
-   "title_ar": null,
-   "anilist_id": 165171,
-   "anidb_id": null,
-   "mal_id": 55318,
-   "episode": 11,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-12T17:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Hulu",
-    "Disney Plus",
-    "Hulu"
-   ],
-   "jp_tv_stations": "BS朝日",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Psychological",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Seihantai na Kimi to Boku 2nd Season",
    "title_en": "You and I Are Polar Opposites Season 2",
@@ -8658,6 +8622,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -8667,10 +8632,11 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T15:02:53Z"
   },
@@ -8891,7 +8857,6 @@
     "animeschedule",
     "bangumi",
     "hikka",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze",
@@ -8901,7 +8866,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T16:32:52Z"
   },
@@ -12010,5 +11975,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T17:02:55Z"
+ "last_checked_utc": "2026-12-19T17:32:22Z"
 }
