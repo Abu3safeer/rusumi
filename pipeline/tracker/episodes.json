@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T06:34+03:00",
+ "generated_at_riyadh": "2026-12-19T07:03+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
@@ -21,19 +21,19 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 116
+   "observations": 115
   },
   "shikimori": {
    "ok": true,
    "observations": 152
   },
-  "youtube": {
-   "ok": true,
-   "observations": 159
-  },
   "hikka": {
    "ok": true,
    "observations": 498
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 159
   },
   "syoboi": {
    "ok": true,
@@ -4417,52 +4417,6 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
-   "title": "Zhe Tian",
-   "title_en": "Shrouding the Heavens",
-   "title_ar": null,
-   "anilist_id": 137671,
-   "anidb_id": null,
-   "mal_id": 51289,
-   "episode": 194,
-   "episode_total": 208,
-   "air_time_utc": "2026-12-15T09:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200n53vkqc/i4103wmvqx6.html",
-     "episode": 194
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 194,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200n53vkqc/i4103wmvqx6.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 194",
-   "released_at_utc": "2026-12-15T10:03:19Z"
-  },
-  {
    "title": "Yi Nian Yongheng 4",
    "title_en": null,
    "title_ar": "أبدية في لحظة - الموسم الرابع",
@@ -5255,6 +5209,52 @@
    "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-15T23:29:07Z"
+  },
+  {
+   "title": "Zhe Tian",
+   "title_en": "Shrouding the Heavens",
+   "title_ar": null,
+   "anilist_id": 137671,
+   "anidb_id": null,
+   "mal_id": 51289,
+   "episode": 194,
+   "episode_total": 208,
+   "air_time_utc": "2026-12-16T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200n53vkqc/i4103wmvqx6.html",
+     "episode": 194
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 194,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200n53vkqc/i4103wmvqx6.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 194",
+   "released_at_utc": "2026-12-15T10:03:19Z"
   },
   {
    "title": "Da Xia Shou Mu Ren",
@@ -7609,7 +7609,7 @@
     "Twitter",
     "Official Site"
    ],
-   "jp_tv_stations": "テレビ東京",
+   "jp_tv_stations": "テレビ愛知",
    "type": "TV",
    "country": "JP",
    "genres": [
@@ -12408,5 +12408,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T03:34:11Z"
+ "last_checked_utc": "2026-12-19T04:03:32Z"
 }
