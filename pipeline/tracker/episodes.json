@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T14:57+03:00",
+ "generated_at_riyadh": "2026-12-19T15:26+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 53
+   "observations": 54
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 152
   },
-  "youtube": {
-   "ok": true,
-   "observations": 159
-  },
   "hikka": {
    "ok": true,
    "observations": 493
   },
+  "youtube": {
+   "ok": true,
+   "observations": 172
+  },
   "syoboi": {
    "ok": true,
-   "observations": 456
+   "observations": 457
   },
   "bangumi": {
    "ok": true,
-   "observations": 59
+   "observations": 60
   },
   "tvmaze": {
    "ok": true,
@@ -66,52 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
-   "title_en": "Romelia War Chronicle",
-   "title_ar": "سجلات حرب روميليا",
-   "anilist_id": 180894,
-   "anidb_id": 18858,
-   "mal_id": 59787,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-12T12:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl",
-    "tvmaze"
-   ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T12:23:46Z"
-  },
   {
    "title": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
    "title_en": "A Tale of the Secret Saint",
@@ -9066,7 +9020,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, tvmaze)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-19T12:26:55Z"
   },
   {
    "title": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
@@ -9097,13 +9053,30 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze",
+    "youtube"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi",
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": [
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 12: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 13: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 12 بينما القنوات (Abemaアニメ) تبث الحلقة 13 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 13",
+     "Bangumi يعرض الحلقة [12] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
   },
   {
    "title": "Black Clover 2nd Season",
@@ -12348,7 +12321,42 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+   "title_en": "Romelia War Chronicle",
+   "title_ar": "سجلات حرب روميليا",
+   "anilist_id": 180894,
+   "anidb_id": null,
+   "mal_id": 59787,
+   "episode": 13,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-26T12:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "YouTube",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T11:57:46Z"
+ "last_checked_utc": "2026-12-19T12:26:55Z"
 }
