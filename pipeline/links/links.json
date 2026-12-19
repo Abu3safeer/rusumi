@@ -6626,16 +6626,6 @@
   "air_time_utc": "2026-12-19T13:00:00Z",
   "platforms": [
    {
-    "name": "Crunchyroll",
-    "url": "https://www.crunchyroll.com/series/GT00371633",
-    "level": "series",
-    "region": "unknown",
-    "checked_at_utc": "2026-12-19T13:00:04Z",
-    "verified": true,
-    "note": "series page from AniList; loads (HTTP 200)",
-    "source_url": "https://www.crunchyroll.com/series/GT00371633"
-   },
-   {
     "name": "Bilibili TV",
     "url": "https://www.bilibili.tv/en/play/2431959/31509760",
     "level": "episode",
@@ -6664,9 +6654,19 @@
     "verified": true,
     "note": "series page from AniList; loads (HTTP 200)",
     "source_url": "https://www.iq.com/album/1tnlbxdm3vt"
+   },
+   {
+    "name": "Crunchyroll",
+    "url": "https://www.crunchyroll.com/watch/GE00384085JAJP/the-great-saint-of-dawn",
+    "level": "episode",
+    "region": "SA (ar-SA feed)",
+    "checked_at_utc": "2026-12-19T19:19:18Z",
+    "verified": true,
+    "note": "watch page HTTP 200; episode identity from Crunchyroll RSS: A Tale of the Secret Saint Season 1 ep 13 audio ja-JP; matched by number; Arabic subs",
+    "source_url": "https://www.crunchyroll.com/series/GT00371633"
    }
   ],
-  "updated_at_utc": "2026-12-19T13:00:07Z"
+  "updated_at_utc": "2026-12-19T19:19:18Z"
  },
  {
   "anilist_id": 195604,

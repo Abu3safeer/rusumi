@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T21:45+03:00",
+ "generated_at_riyadh": "2026-12-19T22:15+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
   "anilist": {
@@ -21,7 +21,7 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 486
+   "observations": 485
   },
   "shikimori": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 464
+   "observations": 461
   },
   "animeschedule": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 1056
+   "observations": 1079
   },
   "donghua_platforms": {
    "ok": true,
@@ -8319,7 +8319,6 @@
     "anilist",
     "animeschedule",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8337,7 +8336,7 @@
      "Bangumi يعرض الحلقة [12] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T13:26:00Z"
   },
@@ -8857,6 +8856,42 @@
     "Comedy",
     "Drama",
     "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Anne Shirley",
+   "title_en": "Anne Shirley",
+   "title_ar": "آن شيرلي",
+   "anilist_id": 184639,
+   "anidb_id": null,
+   "mal_id": 60334,
+   "episode": 12,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-19T20:10:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Instagram",
+    "YouTube",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "フジテレビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
     "Slice of Life"
    ],
    "is_ecchi": false,
@@ -11975,5 +12010,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T18:45:37Z"
+ "last_checked_utc": "2026-12-19T19:15:26Z"
 }
