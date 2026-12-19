@@ -1,23 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-19T11:08+03:00",
+ "generated_at_riyadh": "2026-12-19T11:30+03:00",
  "window_riyadh": "2026-12-12..2026-12-26",
  "sources": {
-  "discovery_anilist": {
-   "ok": true,
-   "shows": 287
-  },
-  "discovery_jikan": {
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  "discovery_kitsu": {
-   "ok": true,
-   "confirmed": 58
-  },
   "anilist": {
    "ok": true,
-   "observations": 50
+   "observations": 51
   },
   "simkl": {
    "ok": true,
@@ -49,11 +37,11 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 420
+   "observations": 425
   },
   "bangumi": {
    "ok": true,
-   "observations": 55
+   "observations": 57
   },
   "tvmaze": {
    "ok": true,
@@ -78,52 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Shuiro no Kamen",
-   "title_en": "The Vermilion Mask",
-   "title_ar": "القناع القرمزي",
-   "anilist_id": 195571,
-   "anidb_id": 19448,
-   "mal_id": 61999,
-   "episode": 10,
-   "episode_total": null,
-   "air_time_utc": "2026-12-12T08:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "Twitter"
-   ],
-   "jp_tv_stations": "Abemaアニメ / BS日テレ / STV札幌テレビ / 中京テレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Drama",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-12T08:49:30Z"
-  },
   {
    "title": "Meitantei Conan",
    "title_en": "Detective Conan",
@@ -7593,6 +7535,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
     "syoboi"
@@ -7603,7 +7546,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E11 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T10:03:55Z"
   },
@@ -8901,7 +8844,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8910,7 +8852,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T07:36:10Z"
   },
@@ -9045,7 +8987,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-19T08:30:16Z"
   },
   {
    "title": "Meitantei Conan",
@@ -9099,6 +9043,37 @@
    "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 90,
+   "episode_total": 104,
+   "air_time_utc": "2026-12-19T09:20:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Marronnier Oukoku no Shichinin no Kishi",
    "title_en": "The Seven Knights of the Marronnier Kingdom",
    "title_ar": "فرسان مملكة مارونييه السبعة",
@@ -9122,15 +9097,28 @@
     "Romance"
    ],
    "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "livechart",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "hikka"
+   ],
+   "cross_check": {
+    "notes": [
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 12) — لا يُحتسب"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Huo Wang",
@@ -12340,7 +12328,42 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Shuiro no Kamen",
+   "title_en": "The Vermilion Mask",
+   "title_ar": "القناع القرمزي",
+   "anilist_id": 195571,
+   "anidb_id": null,
+   "mal_id": 61999,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-26T08:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "Twitter"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T08:08:28Z"
+ "last_checked_utc": "2026-12-19T08:30:16Z"
 }
