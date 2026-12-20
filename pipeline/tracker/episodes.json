@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T16:32+03:00",
+ "generated_at_riyadh": "2026-12-20T17:02+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 71
+   "observations": 73
   },
   "simkl": {
    "ok": true,
@@ -21,27 +21,27 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 527
+   "observations": 525
   },
   "shikimori": {
    "ok": true,
    "observations": 146
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 240
+   "observations": 484
   },
   "animeschedule": {
    "ok": true,
    "observations": 244
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 485
+   "observations": 252
   },
   "bangumi": {
    "ok": true,
-   "observations": 64
+   "observations": 66
   },
   "tvmaze": {
    "ok": true,
@@ -66,53 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "TANK CHAIR: Sensha Isu",
-   "title_en": "TANK CHAIR",
-   "title_ar": "الكرسي الدبابة",
-   "anilist_id": 209499,
-   "anidb_id": 19952,
-   "mal_id": 63751,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-13T14:00:00Z",
-   "platform": [
-    "TikTok",
-    "Official Site",
-    "Instagram",
-    "Twitter",
-    "Official Site",
-    "Prime Video"
-   ],
-   "jp_tv_stations": "BS11イレブン / TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T14:25:20Z"
-  },
   {
    "title": "Dragon Ball Super: Beerus",
    "title_en": "Dragon Ball Super: Beerus",
@@ -4302,43 +4255,6 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
-   "title": "BanG Dream! Yume∞Mita",
-   "title_en": "BanG Dream! YUME∞MITA",
-   "title_ar": null,
-   "anilist_id": 198376,
-   "anidb_id": null,
-   "mal_id": 62430,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-17T14:00:00Z",
-   "platform": [
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
    "title": "Golden Kamuy 4th Season",
    "title_en": "Golden Kamuy Season 4",
    "title_ar": "غولدن كاموي",
@@ -4519,6 +4435,43 @@
     "Slice of Life"
    ],
    "is_ecchi": true,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "BanG Dream! Yume∞Mita",
+   "title_en": "BanG Dream! YUME∞MITA",
+   "title_ar": null,
+   "anilist_id": 198376,
+   "anidb_id": null,
+   "mal_id": 62430,
+   "episode": 12,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-17T15:00:00Z",
+   "platform": [
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "BS日テレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -5745,8 +5698,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 60",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -7023,41 +6976,6 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
-   "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
-   "title_en": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
-   "title_ar": null,
-   "anilist_id": 192808,
-   "anidb_id": null,
-   "mal_id": 61687,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-19T11:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
    "title": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
    "title_en": "Romelia War Chronicle",
    "title_ar": "سجلات حرب روميليا",
@@ -7237,8 +7155,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8240,6 +8158,41 @@
    "release_status": "held_low_confidence"
   },
   {
+   "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
+   "title_en": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
+   "title_ar": null,
+   "anilist_id": 192808,
+   "anidb_id": null,
+   "mal_id": 61687,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-20T01:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "PUI PUI Molcar: DRIVING SCHOOL",
    "title_en": "Pui Pui Molcar Driving School",
    "title_ar": "بوي بوي مولكار",
@@ -8542,7 +8495,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8556,7 +8508,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T08:11:16Z"
   },
@@ -8594,7 +8546,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8608,7 +8559,7 @@
      "tvmaze: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الجزء/الموسم (حسب Fribb episode_offset)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T08:11:16Z"
   },
@@ -8866,16 +8817,16 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T13:00:56Z"
   },
@@ -8974,7 +8925,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T14:02:16Z"
   },
   {
    "title": "Dragon Ball Super: Beerus",
@@ -9210,13 +9163,65 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 13) — لا يُحتسب",
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
+   "title_en": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
+   "title_ar": "حصلت على مهارة غش في عالم آخر، وأصبحت لا مثيل لي في العالم الحقيقي أيضًا.",
+   "anilist_id": 153845,
+   "anidb_id": null,
+   "mal_id": 52830,
+   "episode": 12,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-20T15:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "Bilibili TV",
+    "YouTube",
+    "Netflix"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Kanata Kara",
@@ -9245,13 +9250,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Kanojo no Tomodachi",
@@ -12225,7 +12241,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "TANK CHAIR: Sensha Isu",
+   "title_en": "TANK CHAIR",
+   "title_ar": "الكرسي الدبابة",
+   "anilist_id": 209499,
+   "anidb_id": null,
+   "mal_id": 63751,
+   "episode": 13,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-27T14:00:00Z",
+   "platform": [
+    "TikTok",
+    "Official Site",
+    "Instagram",
+    "Twitter",
+    "Official Site",
+    "Prime Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T13:32:21Z"
+ "last_checked_utc": "2026-12-20T14:02:16Z"
 }
