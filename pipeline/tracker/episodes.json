@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T10:39+03:00",
+ "generated_at_riyadh": "2026-12-20T11:11+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 64
+   "observations": 65
   },
   "simkl": {
    "ok": true,
@@ -29,23 +29,23 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 458
+   "observations": 466
   },
   "animeschedule": {
    "ok": true,
    "observations": 244
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 57
+   "observations": 215
   },
   "tvmaze": {
    "ok": true,
-   "observations": 831
+   "observations": 832
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 0
+   "observations": 58
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,104 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Aoashi 2nd Season",
-   "title_en": "Aoashi Season 2",
-   "title_ar": "أواشي",
-   "anilist_id": 191788,
-   "anidb_id": 19318,
-   "mal_id": 61603,
-   "episode": 11,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-13T08:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T08:24:23Z"
-  },
-  {
-   "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
-   "title_en": "Mission: Yozakura Family Season 2 Part 2",
-   "title_ar": "مهمة: عائلة يوزاكورا - الموسم الثاني الجزء الثاني",
-   "anilist_id": 213657,
-   "anidb_id": 20142,
-   "mal_id": 64503,
-   "episode": 10,
-   "episode_total": null,
-   "air_time_utc": "2026-12-13T08:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "TikTok",
-    "Hulu",
-    "Disney Plus"
-   ],
-   "jp_tv_stations": "CBCテレビ / HBC北海道放送 / MBS毎日放送 / TBS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 49",
-     "syoboi: ترقيم تراكمي: 49 = الحلقة 10 داخل الموسم",
-     "tvmaze: ترقيم تراكمي: 22 − 12 = الحلقة 10 داخل الجزء/الموسم (حسب Fribb episode_offset)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T08:24:23Z"
-  },
   {
    "title": "Diamond no Ace act II: Second Season Part 2",
    "title_en": "Ace of the Diamond act II -Second Season-",
@@ -4653,13 +4555,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T12:59:16Z"
   },
@@ -4992,7 +4895,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -5000,7 +4904,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 1)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T15:14:22Z"
   },
@@ -6584,13 +6488,14 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl"
+    "simkl",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T23:28:25Z"
   },
@@ -7574,7 +7479,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [
     "bangumi",
@@ -7583,11 +7489,11 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 12: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 13: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 12 بينما القنوات (Abemaアニメ) تبث الحلقة 13 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 13",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 12: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 13: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 12 بينما القنوات (Abemaアニメ) تبث الحلقة 13 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze, youtube) تعرض الحلقة 13",
      "Bangumi يعرض الحلقة [12] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T13:26:00Z"
   },
@@ -8067,13 +7973,14 @@
     "crunchyroll",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T16:32:52Z"
   },
@@ -8301,15 +8208,17 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
-    "syoboi"
+    "syoboi",
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T23:00:28Z"
   },
@@ -8596,7 +8505,10 @@
    "episode_total": null,
    "air_time_utc": "2026-12-20T01:00:00Z",
    "platform": [
-    "Official Site"
+    "Official Site",
+    "Twitter",
+    "TikTok",
+    "Instagram"
    ],
    "jp_tv_stations": null,
    "type": "TV_SHORT",
@@ -8792,15 +8704,17 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi"
+    "bangumi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 27 = الترقيم التراكمي 53"
+     "Bangumi: الموسم الحلقة 27 = الترقيم التراكمي 53",
+     "youtube: ترقيم تراكمي: 53 = الحلقة 27 داخل الموسم"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, youtube)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -8943,7 +8857,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T08:11:16Z"
   },
   {
    "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
@@ -8994,7 +8910,9 @@
      "tvmaze: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الجزء/الموسم (حسب Fribb episode_offset)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T08:11:16Z"
   },
   {
    "title": "Diamond no Ace act II: Second Season Part 2",
@@ -9063,13 +8981,20 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "livechart"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
   },
   {
    "title": "Sazae-san",
@@ -11954,7 +11879,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+   "title_en": "Mission: Yozakura Family Season 2 Part 2",
+   "title_ar": "مهمة: عائلة يوزاكورا - الموسم الثاني الجزء الثاني",
+   "anilist_id": 213657,
+   "anidb_id": null,
+   "mal_id": 64503,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-27T08:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "TikTok",
+    "Hulu",
+    "Disney Plus"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T07:39:40Z"
+ "last_checked_utc": "2026-12-20T08:11:16Z"
 }
