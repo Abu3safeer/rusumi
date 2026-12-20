@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T14:43+03:00",
+ "generated_at_riyadh": "2026-12-20T15:00+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 66
+   "observations": 67
   },
   "simkl": {
    "ok": true,
@@ -37,15 +37,15 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 226
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 59
+   "observations": 238
   },
   "tvmaze": {
    "ok": true,
    "observations": 948
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 60
   },
   "donghua_platforms": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 187,
+   "shows": 186,
    "with_ar": 140
   }
  },
@@ -66,35 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Time Bokan Series: Yatterman",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 3008,
-   "anidb_id": null,
-   "mal_id": 3008,
-   "episode": 107,
-   "episode_total": 108,
-   "air_time_utc": "2026-12-13T11:55:00Z",
-   "platform": [],
-   "jp_tv_stations": "BS12トゥエルビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
    "title_en": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
@@ -8945,13 +8916,16 @@
     "bangumi",
     "hikka",
     "livechart",
-    "syoboi"
+    "syoboi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi, youtube)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T12:00:16Z"
   },
   {
    "title": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
@@ -9027,13 +9001,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Mahou no Shimai LuluttoLilly Part 2",
@@ -12183,7 +12168,38 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Umayuru: Full Gate!",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 215835,
+   "anidb_id": null,
+   "mal_id": 64867,
+   "episode": 13,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-27T12:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T11:43:30Z"
+ "last_checked_utc": "2026-12-20T12:00:16Z"
 }
