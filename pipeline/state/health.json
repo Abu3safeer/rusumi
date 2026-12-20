@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 238,
+  "secs": 205,
   "episodes": 304,
   "held": 12,
   "watchlist": 305,
@@ -12,7 +12,7 @@
    },
    "simkl": {
     "ok": true,
-    "observations": 767
+    "observations": 778
    },
    "crunchyroll": {
     "ok": true,
@@ -24,31 +24,31 @@
    },
    "hikka": {
     "ok": true,
-    "observations": 532
+    "observations": 531
    },
    "shikimori": {
     "ok": true,
     "observations": 148
    },
-   "syoboi": {
-    "ok": true,
-    "observations": 435
-   },
    "animeschedule": {
     "ok": true,
     "observations": 244
+   },
+   "syoboi": {
+    "ok": true,
+    "observations": 439
    },
    "bangumi": {
     "ok": true,
     "observations": 54
    },
+   "youtube": {
+    "ok": true,
+    "observations": 181
+   },
    "tvmaze": {
     "ok": true,
     "observations": 812
-   },
-   "youtube": {
-    "ok": true,
-    "observations": 129
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-20T04:49:53Z",
- "run_at_utc": "2026-12-20T04:54:33Z",
+ "tracker_run_utc": "2026-12-20T05:20:08Z",
+ "run_at_utc": "2026-12-20T05:24:17Z",
  "mode": "live",
- "run_secs": 280,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50582719346",
+ "run_secs": 249,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50585343530",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 238
+   "secs": 205
   },
   "match": {
    "rc": 0,
-   "secs": 27
+   "secs": 28
   },
   "links": {
    "rc": 0,
@@ -83,15 +83,15 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 3
+   "secs": 1
   },
   "publish": {
    "rc": 0,
-   "secs": 10
+   "secs": 11
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "telegram": {
    "rc": 0,
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-20T04:54:33Z",
+  "run_utc": "2026-12-20T05:24:17Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,7 +130,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-20T04:54:33Z",
+  "checked_utc": "2026-12-20T05:24:16Z",
   "site_hash": "a9ffe421f9b45f4b",
   "result": "throttled",
   "next_allowed_utc": "2026-12-20T06:22:07Z",
