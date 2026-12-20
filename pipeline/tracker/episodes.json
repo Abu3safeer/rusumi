@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T12:44+03:00",
+ "generated_at_riyadh": "2026-12-20T13:14+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
@@ -27,6 +27,10 @@
    "ok": true,
    "observations": 147
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 485
+  },
   "youtube": {
    "ok": true,
    "observations": 215
@@ -34,10 +38,6 @@
   "animeschedule": {
    "ok": true,
    "observations": 244
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 479
   },
   "bangumi": {
    "ok": true,
@@ -5953,8 +5953,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 60",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -6333,7 +6333,7 @@
    "anidb_id": null,
    "mal_id": 64718,
    "episode": 13,
-   "episode_total": null,
+   "episode_total": 14,
    "air_time_utc": "2026-12-18T23:00:00Z",
    "platform": [
     "Twitter",
@@ -7444,8 +7444,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -9423,13 +9423,28 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "platform:Tencent Video",
+    "simkl",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200aaogpgh/e4103rsakoi.html",
+     "episode": 172
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 172",
+   "release_status": "released",
+   "platform_episode": 172,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200aaogpgh/e4103rsakoi.html",
+   "released_at_utc": "2026-12-20T10:14:29Z"
   },
   {
    "title": "Yuusanchi! from Yuuhachi",
@@ -10917,7 +10932,7 @@
    "anidb_id": null,
    "mal_id": 64718,
    "episode": 14,
-   "episode_total": null,
+   "episode_total": 14,
    "air_time_utc": "2026-12-25T23:00:00Z",
    "platform": [
     "Twitter",
@@ -12150,5 +12165,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T09:44:27Z"
+ "last_checked_utc": "2026-12-20T10:14:29Z"
 }
