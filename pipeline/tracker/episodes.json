@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T10:08+03:00",
+ "generated_at_riyadh": "2026-12-20T10:39+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 63
+   "observations": 64
   },
   "simkl": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 451
+   "observations": 458
   },
   "animeschedule": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 812
+   "observations": 831
   },
   "youtube": {
    "ok": true,
@@ -66,56 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Ao no Hako Season 2",
-   "title_en": "Blue Box Season 2",
-   "title_ar": "الصندوق الأزرق (الموسم 2)",
-   "anilist_id": 189123,
-   "anidb_id": 19249,
-   "mal_id": 61323,
-   "episode": 10,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-13T07:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Netflix",
-    "TikTok",
-    "Instagram"
-   ],
-   "jp_tv_stations": "Abemaアニメ / BS-TBS / CBCテレビ / HBC北海道放送",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Romance",
-    "Slice of Life",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 10 = الترقيم التراكمي 35",
-     "syoboi: ترقيم تراكمي: 35 = الحلقة 10 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T07:51:58Z"
-  },
   {
    "title": "Aoashi 2nd Season",
    "title_en": "Aoashi Season 2",
@@ -8944,7 +8894,9 @@
      "syoboi: ترقيم تراكمي: 36 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T07:39:40Z"
   },
   {
    "title": "Aoashi 2nd Season",
@@ -9068,13 +9020,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "syoboi: ترقيم تراكمي: 24 − 13 = الحلقة 11 داخل الجزء/الموسم (حسب Fribb episode_offset)"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Holo no Graffiti",
@@ -11955,7 +11918,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Ao no Hako Season 2",
+   "title_en": "Blue Box Season 2",
+   "title_ar": "الصندوق الأزرق - الموسم الثاني",
+   "anilist_id": 189123,
+   "anidb_id": null,
+   "mal_id": 61323,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-27T07:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Netflix",
+    "TikTok",
+    "Instagram"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Romance",
+    "Slice of Life",
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T07:08:07Z"
+ "last_checked_utc": "2026-12-20T07:39:40Z"
 }
