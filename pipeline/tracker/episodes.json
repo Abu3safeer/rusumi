@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T12:14+03:00",
+ "generated_at_riyadh": "2026-12-20T12:44+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 66
+   "observations": 65
   },
   "simkl": {
    "ok": true,
@@ -25,7 +25,7 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 148
+   "observations": 147
   },
   "youtube": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 475
+   "observations": 479
   },
   "bangumi": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 832
+   "observations": 948
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,46 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Sazae-san",
-   "title_en": null,
-   "title_ar": "سازاي سان",
-   "anilist_id": 2406,
-   "anidb_id": 1830,
-   "mal_id": 2406,
-   "episode": 2862,
-   "episode_total": null,
-   "air_time_utc": "2026-12-13T09:30:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "sources_conflicting": [
-    "animeschedule",
-    "livechart"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 1 sources agree (anilist)",
-   "release_status": "held_low_confidence"
-  },
   {
    "title": "Time Bokan Series: Yatterman",
    "title_en": null,
@@ -8856,7 +8816,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -8867,7 +8826,7 @@
      "syoboi: ترقيم تراكمي: 24 − 13 = الحلقة 11 داخل الجزء/الموسم (حسب Fribb episode_offset)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T08:43:01Z"
   },
@@ -8950,7 +8909,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, hikka)"
+   "notes": "auto: 2 sources agree (anilist, hikka)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T09:44:27Z"
   },
   {
    "title": "Umayuru: Full Gate!",
@@ -12154,7 +12115,40 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Sazae-san",
+   "title_en": null,
+   "title_ar": "سازاي-سان",
+   "anilist_id": 2406,
+   "anidb_id": null,
+   "mal_id": 2406,
+   "episode": 2864,
+   "episode_total": null,
+   "air_time_utc": "2026-12-27T09:30:00Z",
+   "platform": [
+    "Official Site",
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T09:14:23Z"
+ "last_checked_utc": "2026-12-20T09:44:27Z"
 }
