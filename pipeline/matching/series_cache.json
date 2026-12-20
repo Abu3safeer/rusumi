@@ -418,7 +418,7 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 397,
+     "from_anilist_episode": 398,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -2175,6 +2175,27 @@
      "season": 1,
      "offset": 0,
      "from_anilist_episode": 5,
+     "mapping": "none; resolved by mapped"
+    }
+   }
+  },
+  "219548": {
+   "series_romaji": "Spirit Circle",
+   "anidb_aid": 20521,
+   "tvdb_series_id": 484832,
+   "tvdb_slug": "484832",
+   "tmdb_tv_id": 341099,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 7,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 7,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -9950,6 +9971,32 @@
    "relations": {
     "edges": []
    }
+  },
+  "219548": {
+   "id": 219548,
+   "title": {
+    "romaji": "Spirit Circle",
+    "english": "Spirit Circle",
+    "native": "スピリットサークル"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": 18,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/219548",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 68071,
+       "title": {
+        "romaji": "Spirit Circle"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -12322,6 +12369,54 @@
    "airingAt": 1798360200,
    "episode": 12,
    "mediaId": 213658
+  },
+  "118123:398": {
+   "id": 416939,
+   "airingAt": 1798362000,
+   "episode": 398,
+   "mediaId": 118123
+  },
+  "219548:1": {
+   "id": 425177,
+   "airingAt": 1798362000,
+   "episode": 1,
+   "mediaId": 219548
+  },
+  "219548:2": {
+   "id": 425178,
+   "airingAt": 1798362000,
+   "episode": 2,
+   "mediaId": 219548
+  },
+  "219548:3": {
+   "id": 425179,
+   "airingAt": 1798362000,
+   "episode": 3,
+   "mediaId": 219548
+  },
+  "219548:4": {
+   "id": 425180,
+   "airingAt": 1798362000,
+   "episode": 4,
+   "mediaId": 219548
+  },
+  "219548:5": {
+   "id": 425181,
+   "airingAt": 1798362000,
+   "episode": 5,
+   "mediaId": 219548
+  },
+  "219548:6": {
+   "id": 425182,
+   "airingAt": 1798362000,
+   "episode": 6,
+   "mediaId": 219548
+  },
+  "219548:7": {
+   "id": 425183,
+   "airingAt": 1798362000,
+   "episode": 7,
+   "mediaId": 219548
   }
  },
  "episode_lists": {
@@ -264022,7 +264117,247 @@
      }
     ]
    }
+  },
+  "tvdb:484832": {
+   "official": {
+    "fetched_at": 1797758307.6980038,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 12074778,
+      "title": "TBA",
+      "date": "2026-12-27",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 12074779,
+      "title": "TBA",
+      "date": "2026-12-27",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 12074780,
+      "title": "TBA",
+      "date": "2026-12-27",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 12074781,
+      "title": "TBA",
+      "date": "2026-12-27",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 12074782,
+      "title": "TBA",
+      "date": "2026-12-27",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 12074783,
+      "title": "TBA",
+      "date": "2026-12-27",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 12074784,
+      "title": "TBA",
+      "date": "2026-12-27",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 12074785,
+      "title": "TBA",
+      "date": "2027-01-08",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 12074786,
+      "title": "TBA",
+      "date": "2027-01-15",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 12074787,
+      "title": "TBA",
+      "date": "2027-01-22",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 12074788,
+      "title": "TBA",
+      "date": "2027-01-29",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 12074789,
+      "title": "TBA",
+      "date": "2027-02-05",
+      "official_season": 1,
+      "official_number": 12
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 12074790,
+      "title": "TBA",
+      "date": "2027-02-12",
+      "official_season": 1,
+      "official_number": 13
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 12074791,
+      "title": "TBA",
+      "date": "2027-02-19",
+      "official_season": 1,
+      "official_number": 14
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 12074792,
+      "title": "TBA",
+      "date": "2027-02-26",
+      "official_season": 1,
+      "official_number": 15
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 12074793,
+      "title": "TBA",
+      "date": "2027-03-05",
+      "official_season": 1,
+      "official_number": 16
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 12074794,
+      "title": "TBA",
+      "date": "2027-03-12",
+      "official_season": 1,
+      "official_number": 17
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 12074795,
+      "title": "TBA",
+      "date": "2027-03-19",
+      "official_season": 1,
+      "official_number": 18
+     }
+    ]
+   }
+  },
+  "tmdb:341099": {
+   "1": {
+    "fetched_at": 1797758308.2428412,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 8078000,
+      "url": "https://www.themoviedb.org/tv/341099/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2026-12-27"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8234189,
+      "url": "https://www.themoviedb.org/tv/341099/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2026-12-27"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 8234195,
+      "url": "https://www.themoviedb.org/tv/341099/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2026-12-27"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 8234200,
+      "url": "https://www.themoviedb.org/tv/341099/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2026-12-27"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 8234204,
+      "url": "https://www.themoviedb.org/tv/341099/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2026-12-27"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 8234207,
+      "url": "https://www.themoviedb.org/tv/341099/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2026-12-27"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 8234213,
+      "url": "https://www.themoviedb.org/tv/341099/season/1/episode/7",
+      "title": "Episode 7",
+      "date": "2026-12-27"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 8235452,
+      "url": "https://www.themoviedb.org/tv/341099/season/1/episode/8",
+      "title": "Episode 8",
+      "date": "2027-01-08"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-20T11:46:57+03:00"
+ "updated_at_riyadh": "2026-12-20T12:18:29+03:00"
 }

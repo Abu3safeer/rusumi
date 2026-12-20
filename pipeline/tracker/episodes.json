@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T11:43+03:00",
+ "generated_at_riyadh": "2026-12-20T12:14+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
@@ -37,7 +37,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 471
+   "observations": 475
   },
   "bangumi": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 186,
+   "shows": 187,
    "with_ar": 140
   }
  },
@@ -66,47 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Holo no Graffiti",
-   "title_en": null,
-   "title_ar": "رسومات هولو",
-   "anilist_id": 118123,
-   "anidb_id": 15971,
-   "mal_id": 44042,
-   "episode": 396,
-   "episode_total": null,
-   "air_time_utc": "2026-12-13T09:00:00Z",
-   "platform": [
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "simkl"
-   ],
-   "sources_conflicting": [
-    "livechart"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, simkl)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T09:26:20Z"
-  },
   {
    "title": "Sazae-san",
    "title_en": null,
@@ -6034,10 +5993,6 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 60",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 53)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
     ]
@@ -6136,7 +6091,6 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 4)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: AT-X؛ الحلقة 11: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 10 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 11"
     ]
@@ -6210,7 +6164,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6220,7 +6173,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T15:25:32Z"
   },
@@ -8800,9 +8753,9 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8810,10 +8763,12 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T08:11:16Z"
   },
@@ -8853,7 +8808,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8866,7 +8820,7 @@
      "tvmaze: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الجزء/الموسم (حسب Fribb episode_offset)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T08:11:16Z"
   },
@@ -8899,6 +8853,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -8908,10 +8863,11 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: ترقيم تراكمي: 24 − 13 = الحلقة 11 داخل الجزء/الموسم (حسب Fribb episode_offset)",
      "syoboi: ترقيم تراكمي: 24 − 13 = الحلقة 11 داخل الجزء/الموسم (حسب Fribb episode_offset)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, shikimori, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T08:43:01Z"
   },
@@ -8952,7 +8908,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T09:14:23Z"
   },
   {
    "title": "Sazae-san",
@@ -11912,7 +11870,291 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 398,
+   "episode_total": null,
+   "air_time_utc": "2026-12-27T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Spirit Circle",
+   "title_en": "Spirit Circle",
+   "title_ar": null,
+   "anilist_id": 219548,
+   "anidb_id": null,
+   "mal_id": 65323,
+   "episode": 1,
+   "episode_total": 18,
+   "air_time_utc": "2026-12-27T09:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Spirit Circle",
+   "title_en": "Spirit Circle",
+   "title_ar": null,
+   "anilist_id": 219548,
+   "anidb_id": null,
+   "mal_id": 65323,
+   "episode": 2,
+   "episode_total": 18,
+   "air_time_utc": "2026-12-27T09:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Spirit Circle",
+   "title_en": "Spirit Circle",
+   "title_ar": null,
+   "anilist_id": 219548,
+   "anidb_id": null,
+   "mal_id": 65323,
+   "episode": 3,
+   "episode_total": 18,
+   "air_time_utc": "2026-12-27T09:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Spirit Circle",
+   "title_en": "Spirit Circle",
+   "title_ar": null,
+   "anilist_id": 219548,
+   "anidb_id": null,
+   "mal_id": 65323,
+   "episode": 4,
+   "episode_total": 18,
+   "air_time_utc": "2026-12-27T09:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Spirit Circle",
+   "title_en": "Spirit Circle",
+   "title_ar": null,
+   "anilist_id": 219548,
+   "anidb_id": null,
+   "mal_id": 65323,
+   "episode": 5,
+   "episode_total": 18,
+   "air_time_utc": "2026-12-27T09:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Spirit Circle",
+   "title_en": "Spirit Circle",
+   "title_ar": null,
+   "anilist_id": 219548,
+   "anidb_id": null,
+   "mal_id": 65323,
+   "episode": 6,
+   "episode_total": 18,
+   "air_time_utc": "2026-12-27T09:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Spirit Circle",
+   "title_en": "Spirit Circle",
+   "title_ar": null,
+   "anilist_id": 219548,
+   "anidb_id": null,
+   "mal_id": 65323,
+   "episode": 7,
+   "episode_total": 18,
+   "air_time_utc": "2026-12-27T09:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T08:43:01Z"
+ "last_checked_utc": "2026-12-20T09:14:23Z"
 }
