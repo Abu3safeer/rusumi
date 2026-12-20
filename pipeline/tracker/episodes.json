@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T02:59+03:00",
+ "generated_at_riyadh": "2026-12-20T03:28+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 61
+   "observations": 62
   },
   "simkl": {
    "ok": true,
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 148
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 189
+   "observations": 424
   },
   "animeschedule": {
    "ok": true,
    "observations": 244
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 426
+   "observations": 189
   },
   "bangumi": {
    "ok": true,
-   "observations": 67
+   "observations": 68
   },
   "tvmaze": {
    "ok": true,
-   "observations": 1143
+   "observations": 812
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,46 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Punirunes Puni 4",
-   "title_en": null,
-   "title_ar": "بونيرونز - بوني 4",
-   "anilist_id": 216860,
-   "anidb_id": 20451,
-   "mal_id": null,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-13T00:16:00Z",
-   "platform": [
-    "Twitter",
-    "Instagram"
-   ],
-   "jp_tv_stations": "テレビ愛知 / テレビ東京",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 5 sources agree (anilist, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T00:41:46Z"
-  },
   {
    "title": "Kimetsu no Yaiba: Yuukaku-hen",
    "title_en": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
@@ -6685,8 +6645,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8143,8 +8103,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8782,7 +8742,6 @@
     "animeschedule",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -8790,7 +8749,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T23:00:28Z"
   },
@@ -8943,7 +8902,9 @@
      "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 7) — لا يُحتسب"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, bangumi, hikka, livechart, simkl, syoboi)"
+   "notes": "auto: 6 sources agree (anilist, bangumi, hikka, livechart, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T00:28:40Z"
   },
   {
    "title": "Kimetsu no Yaiba: Yuukaku-hen",
@@ -9046,13 +9007,25 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi",
+    "livechart",
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": [
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: アニメLIVE؛ الحلقة 11: テレビ朝日)",
+     "Bangumi يعرض الحلقة [11] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (テレビ朝日) → Bangumi يتبع جدول التلفزيون وليس المنصات",
+     "تنبيه: 3 مصادر مستقلة (bangumi, livechart, syoboi) تعرض الحلقة 11 بدل 12 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ]
+   },
+   "notes": "auto: 2 sources agree (anilist, simkl)"
   },
   {
    "title": "Wushen Zhuzai: Da Wei Pian",
@@ -12033,7 +12006,38 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Punirunes Puni 4",
+   "title_en": null,
+   "title_ar": "بونيرونز - بوني 4",
+   "anilist_id": 216860,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 13,
+   "episode_total": null,
+   "air_time_utc": "2026-12-27T00:16:00Z",
+   "platform": [
+    "Twitter",
+    "Instagram"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-19T23:59:13Z"
+ "last_checked_utc": "2026-12-20T00:28:40Z"
 }
