@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 258,
+  "secs": 215,
   "episodes": 301,
   "held": 12,
   "watchlist": 305,
@@ -14,33 +14,33 @@
     "ok": true,
     "observations": 798
    },
+   "crunchyroll": {
+    "ok": true,
+    "observations": 50
+   },
    "livechart": {
     "ok": true,
     "observations": 116
    },
-   "syoboi": {
+   "hikka": {
     "ok": true,
-    "observations": 463
-   },
-   "animeschedule": {
-    "ok": true,
-    "observations": 244
+    "observations": 516
    },
    "shikimori": {
     "ok": true,
     "observations": 141
    },
-   "hikka": {
+   "syoboi": {
     "ok": true,
-    "observations": 517
-   },
-   "crunchyroll": {
-    "ok": false,
-    "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    "observations": 460
    },
    "youtube": {
     "ok": true,
     "observations": 201
+   },
+   "animeschedule": {
+    "ok": true,
+    "observations": 447
    },
    "bangumi": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-20T19:42:25Z",
- "run_at_utc": "2026-12-20T19:47:28Z",
+ "tracker_run_utc": "2026-12-20T20:13:05Z",
+ "run_at_utc": "2026-12-20T20:17:26Z",
  "mode": "live",
- "run_secs": 303,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50671108668",
+ "run_secs": 261,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50674300743",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 257
+   "secs": 214
   },
   "match": {
    "rc": 0,
-   "secs": 31
+   "secs": 27
   },
   "links": {
    "rc": 0,
@@ -83,11 +83,11 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 3
+   "secs": 4
   },
   "publish": {
    "rc": 0,
-   "secs": 8
+   "secs": 13
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -104,18 +104,18 @@
   "missing": {
    "anidb_eid": 98,
    "tvdb": 27,
-   "tmdb": 24,
+   "tmdb": 23,
    "episode_link": 32,
    "cover": 0
   },
   "due": {
    "match": 1,
-   "links": 0,
+   "links": 1,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-20T19:47:28Z",
+  "run_utc": "2026-12-20T20:17:26Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-20T19:47:28Z",
-  "site_hash": "318aa93a5654a1ef",
+  "checked_utc": "2026-12-20T20:17:26Z",
+  "site_hash": "2f4adde3a2815cbf",
   "result": "throttled",
   "next_allowed_utc": "2026-12-20T22:16:25Z",
   "last_push_utc": "2026-12-20T19:16:25Z"
