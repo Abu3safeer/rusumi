@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T14:13+03:00",
+ "generated_at_riyadh": "2026-12-20T14:43+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 65
+   "observations": 66
   },
   "simkl": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 487
+   "observations": 488
   },
   "animeschedule": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 58
+   "observations": 59
   },
   "tvmaze": {
    "ok": true,
@@ -8982,13 +8982,24 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Oji-san wa Kawaii Mono ga Osuki.",
@@ -12174,5 +12185,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T11:13:48Z"
+ "last_checked_utc": "2026-12-20T11:43:30Z"
 }

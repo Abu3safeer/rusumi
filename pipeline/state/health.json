@@ -1,14 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 228,
+  "secs": 227,
   "episodes": 310,
   "held": 11,
   "watchlist": 305,
   "sources": {
    "anilist": {
     "ok": true,
-    "observations": 65
+    "observations": 66
    },
    "simkl": {
     "ok": true,
@@ -32,7 +32,7 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 487
+    "observations": 488
    },
    "animeschedule": {
     "ok": true,
@@ -44,7 +44,7 @@
    },
    "bangumi": {
     "ok": true,
-    "observations": 58
+    "observations": 59
    },
    "tvmaze": {
     "ok": true,
@@ -63,35 +63,35 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-20T11:13:48Z",
- "run_at_utc": "2026-12-20T11:17:54Z",
+ "tracker_run_utc": "2026-12-20T11:43:30Z",
+ "run_at_utc": "2026-12-20T11:48:20Z",
  "mode": "live",
- "run_secs": 246,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50617783156",
+ "run_secs": 290,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50620635428",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 228
+   "secs": 227
   },
   "match": {
    "rc": 0,
-   "secs": 0
+   "secs": 28
   },
   "links": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "enrich": {
    "rc": 0,
-   "secs": 2
+   "secs": 1
   },
   "publish": {
    "rc": 0,
-   "secs": 11
+   "secs": 33
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
@@ -109,13 +109,13 @@
    "cover": 0
   },
   "due": {
-   "match": 0,
-   "links": 0,
+   "match": 1,
+   "links": 1,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-20T11:17:54Z",
+  "run_utc": "2026-12-20T11:48:20Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-20T11:17:53Z",
-  "site_hash": "6bdb35d81d7e5b5e",
+  "checked_utc": "2026-12-20T11:48:20Z",
+  "site_hash": "87b8732ce732b496",
   "result": "throttled",
   "next_allowed_utc": "2026-12-20T12:48:48Z",
   "last_push_utc": "2026-12-20T09:48:48Z"
