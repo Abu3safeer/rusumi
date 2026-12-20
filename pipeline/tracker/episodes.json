@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T09:06+03:00",
+ "generated_at_riyadh": "2026-12-20T09:36+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 60
+   "observations": 61
   },
   "simkl": {
    "ok": true,
@@ -21,23 +21,23 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 530
+   "observations": 528
   },
   "shikimori": {
    "ok": true,
    "observations": 148
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 448
+  },
   "animeschedule": {
    "ok": true,
    "observations": 244
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 445
-  },
   "bangumi": {
    "ok": true,
-   "observations": 54
+   "observations": 55
   },
   "tvmaze": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 43
+   "observations": 13
   },
   "donghua_platforms": {
    "ok": true,
@@ -6227,8 +6227,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -7719,8 +7719,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8501,7 +8501,6 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8510,7 +8509,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, bangumi, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T00:28:40Z"
   },
@@ -8581,7 +8580,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8590,7 +8588,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T00:46:31Z"
   },
@@ -8845,17 +8843,15 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
-    "youtube"
+    "bangumi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 27 = الترقيم التراكمي 53",
-     "youtube: ترقيم تراكمي: 53 = الحلقة 27 داخل الموسم"
+     "Bangumi: الموسم الحلقة 27 = الترقيم التراكمي 53"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, youtube)",
+   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -8929,13 +8925,27 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 36",
+     "syoboi: ترقيم تراكمي: 36 = الحلقة 11 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Aoashi 2nd Season",
@@ -11920,5 +11930,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T06:06:08Z"
+ "last_checked_utc": "2026-12-20T06:36:32Z"
 }
