@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T15:00+03:00",
+ "generated_at_riyadh": "2026-12-20T15:30+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 147
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 488
-  },
   "animeschedule": {
    "ok": true,
    "observations": 244
   },
   "youtube": {
    "ok": true,
-   "observations": 238
+   "observations": 240
   },
-  "tvmaze": {
+  "syoboi": {
    "ok": true,
-   "observations": 948
+   "observations": 488
   },
   "bangumi": {
    "ok": true,
    "observations": 60
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 948
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,54 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-   "title_en": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-   "title_ar": "وُلدت من جديد مرتزقًا فضائيًا: استيقظتُ أقود أقوى سفينة فضاء!",
-   "anilist_id": 186541,
-   "anidb_id": 19142,
-   "mal_id": 60948,
-   "episode": 11,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-13T12:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "Abemaアニメ / BS11イレブン / TOKYO MX / 中京テレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Drama",
-    "Mecha",
-    "Romance",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T12:56:05Z"
-  },
   {
    "title": "Oji-san wa Kawaii Mono ga Osuki.",
    "title_en": "Uncle's Obsession with Cute Things",
@@ -5924,8 +5876,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 60",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -7416,8 +7368,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8973,7 +8925,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T12:30:57Z"
   },
   {
    "title": "Oji-san wa Kawaii Mono ga Osuki.",
@@ -9048,13 +9002,26 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 24",
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 11) — لا يُحتسب",
+     "syoboi: ترقيم تراكمي: 24 = الحلقة 12 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)"
   },
   {
    "title": "TANK CHAIR: Sensha Isu",
@@ -12199,7 +12166,44 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+   "title_en": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+   "title_ar": "وُلدت من جديد مرتزقًا فضائيًا: استيقظتُ أقود أقوى سفينة فضاء!",
+   "anilist_id": 186541,
+   "anidb_id": null,
+   "mal_id": 60948,
+   "episode": 13,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-27T12:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Mecha",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T12:00:16Z"
+ "last_checked_utc": "2026-12-20T12:30:57Z"
 }
