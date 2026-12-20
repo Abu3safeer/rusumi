@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T18:34+03:00",
+ "generated_at_riyadh": "2026-12-20T19:05+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
@@ -25,11 +25,11 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 145
+   "observations": 141
   },
   "syoboi": {
    "ok": true,
-   "observations": 481
+   "observations": 482
   },
   "animeschedule": {
    "ok": true,
@@ -66,51 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Kanojo no Tomodachi",
-   "title_en": "My Girlfriend's Friend",
-   "title_ar": "صديقة حبيبتي",
-   "anilist_id": 211877,
-   "anidb_id": 20040,
-   "mal_id": 64131,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-13T16:05:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "OceanVeil"
-   ],
-   "jp_tv_stations": "AT-X / TOKYO MX",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Ecchi",
-    "Romance"
-   ],
-   "is_ecchi": true,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T16:34:43Z"
-  },
   {
    "title": "Kanojo no Tomodachi Mini Anime Gekijou",
    "title_en": "My Girlfriend's Friend Mini Anime",
@@ -6688,7 +6643,6 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 12: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 13: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 12 بينما القنوات (Abemaアニメ) تبث الحلقة 13 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 13",
      "Bangumi يعرض الحلقة [12] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
@@ -8766,17 +8720,18 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 13) — لا يُحتسب",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T15:03:04Z"
   },
@@ -8851,6 +8806,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -8861,7 +8817,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T15:03:04Z"
   },
@@ -8906,7 +8862,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T16:05:01Z"
   },
   {
    "title": "Kanojo no Tomodachi Mini Anime Gekijou",
@@ -8991,6 +8949,44 @@
     "notes": []
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "SLAM DUNK",
+   "title_en": "Slam Dunk",
+   "title_ar": "سلام دانك",
+   "anilist_id": 170,
+   "anidb_id": null,
+   "mal_id": 170,
+   "episode": 37,
+   "episode_total": 101,
+   "air_time_utc": "2026-12-20T16:50:00Z",
+   "platform": [
+    "Crunchyroll",
+    "iQ",
+    "Bilibili TV",
+    "WeTV",
+    "YouTube",
+    "Netflix"
+   ],
+   "jp_tv_stations": "TVhテレビ北海道",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Slice of Life",
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "JK Dark Summoner to Deki......Dei Nai!?",
@@ -11966,5 +11962,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T15:34:54Z"
+ "last_checked_utc": "2026-12-20T16:05:01Z"
 }
