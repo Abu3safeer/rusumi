@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T03:46+03:00",
+ "generated_at_riyadh": "2026-12-20T04:16+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 62
+   "observations": 65
   },
   "simkl": {
    "ok": true,
@@ -21,7 +21,7 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 479
+   "observations": 536
   },
   "shikimori": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 429
+   "observations": 433
   },
   "animeschedule": {
    "ok": true,
@@ -37,11 +37,11 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 189
+   "observations": 204
   },
   "bangumi": {
    "ok": true,
-   "observations": 68
+   "observations": 70
   },
   "tvmaze": {
    "ok": true,
@@ -66,93 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Wushen Zhuzai",
-   "title_en": "The God of War Dominates",
-   "title_ar": "إله الحرب المسيطر",
-   "anilist_id": 117168,
-   "anidb_id": null,
-   "mal_id": 41409,
-   "episode": 717,
-   "episode_total": 272,
-   "air_time_utc": "2026-12-13T01:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/i41034oq13h.html",
-     "episode": 717
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 717,
-   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/i41034oq13h.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 717",
-   "released_at_utc": "2026-12-13T02:00:08Z"
-  },
-  {
-   "title": "Pop Pap Polters",
-   "title_en": null,
-   "title_ar": "بوب باب بولترز",
-   "anilist_id": 217787,
-   "anidb_id": 20452,
-   "mal_id": 64211,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-13T01:00:00Z",
-   "platform": [
-    "Official Site"
-   ],
-   "jp_tv_stations": "アニメLIVE / テレビ朝日",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "simkl"
-   ],
-   "sources_conflicting": [
-    "bangumi",
-    "livechart",
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: アニメLIVE؛ الحلقة 10: テレビ朝日)",
-     "Bangumi يعرض الحلقة [10] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (テレビ朝日) → Bangumi يتبع جدول التلفزيون وليس المنصات",
-     "تنبيه: 3 مصادر مستقلة (bangumi, livechart, syoboi) تعرض الحلقة 10 بدل 11 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
-    ]
-   },
-   "notes": "auto: 2 sources agree (anilist, simkl)",
-   "release_status": "held_low_confidence"
-  },
   {
    "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
    "title_en": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
@@ -8818,9 +8731,7 @@
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": [
-     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 7) — لا يُحتسب"
-    ]
+    "notes": []
    },
    "notes": "auto: 6 sources agree (anilist, bangumi, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
@@ -8947,7 +8858,8 @@
      "تنبيه: 3 مصادر مستقلة (bangumi, livechart, syoboi) تعرض الحلقة 11 بدل 12 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, simkl)"
+   "notes": "auto: 2 sources agree (anilist, simkl)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
@@ -8985,6 +8897,41 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "PUI PUI Molcar: DRIVING SCHOOL",
+   "title_en": "Pui Pui Molcar Driving School",
+   "title_ar": "بوي بوي مولكار",
+   "anilist_id": 150188,
+   "anidb_id": null,
+   "mal_id": 51986,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-20T01:56:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube",
+    "Instagram",
+    "Twitter",
+    "Netflix",
+    "TikTok"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Wushen Zhuzai: Da Wei Pian",
    "title_en": null,
    "title_ar": "سيّد إله القتال: فصل داوي",
@@ -9007,26 +8954,20 @@
     "Fantasy"
    ],
    "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 0,
+   "confidence": "low",
    "sources_agreed": [
-    "anilist",
-    "platform:Tencent Video"
+    "anilist"
+   ],
+   "sources_conflicting": [
+    "animeschedule"
    ],
    "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m4103emw2xx.html",
-     "episode": 718
-    }
+    "notes": []
    },
-   "notes": "auto: official platform list (Tencent Video) latest = 718 (offset 282)",
-   "release_status": "released",
-   "platform_episode": 718,
-   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m4103emw2xx.html",
-   "released_at_utc": "2026-12-15T01:51:51Z"
+   "notes": "auto: 1 sources agree (anilist)"
   },
   {
    "title": "Wu Dong Qiankun 7",
@@ -9057,10 +8998,14 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "platform:Tencent Video",
-    "simkl"
+    "simkl",
+    "tvmaze"
    ],
+   "sources_conflicting": [],
    "cross_check": {
+    "notes": [],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc002006ukshj8/l4103bl6av5.html",
@@ -9100,13 +9045,20 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 27 = الترقيم التراكمي 53"
+    ]
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi)"
   },
   {
    "title": "Ao no Hako Season 2",
@@ -12027,5 +11979,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T00:46:31Z"
+ "last_checked_utc": "2026-12-20T01:16:06Z"
 }
