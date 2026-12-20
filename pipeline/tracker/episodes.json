@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T00:11+03:00",
+ "generated_at_riyadh": "2026-12-21T00:43+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
@@ -27,9 +27,13 @@
    "ok": true,
    "observations": 143
   },
+  "youtube": {
+   "ok": true,
+   "observations": 201
+  },
   "syoboi": {
    "ok": true,
-   "observations": 452
+   "observations": 441
   },
   "animeschedule": {
    "ok": true,
@@ -38,10 +42,6 @@
   "bangumi": {
    "ok": true,
    "observations": 63
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 201
   },
   "tvmaze": {
    "ok": true,
@@ -8480,8 +8480,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -11837,5 +11837,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T21:11:57Z"
+ "last_checked_utc": "2026-12-20T21:43:10Z"
 }

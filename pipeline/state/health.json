@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 212,
+  "secs": 205,
   "episodes": 301,
   "held": 12,
   "watchlist": 305,
@@ -30,9 +30,13 @@
     "ok": true,
     "observations": 143
    },
+   "youtube": {
+    "ok": true,
+    "observations": 201
+   },
    "syoboi": {
     "ok": true,
-    "observations": 452
+    "observations": 441
    },
    "animeschedule": {
     "ok": true,
@@ -41,10 +45,6 @@
    "bangumi": {
     "ok": true,
     "observations": 63
-   },
-   "youtube": {
-    "ok": true,
-    "observations": 201
    },
    "tvmaze": {
     "ok": true,
@@ -63,15 +63,15 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-20T21:11:57Z",
- "run_at_utc": "2026-12-20T21:17:37Z",
+ "tracker_run_utc": "2026-12-20T21:43:10Z",
+ "run_at_utc": "2026-12-20T21:48:19Z",
  "mode": "live",
- "run_secs": 340,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50680515606",
+ "run_secs": 309,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50683836362",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 212
+   "secs": 205
   },
   "match": {
    "rc": 0,
@@ -79,23 +79,23 @@
   },
   "links": {
    "rc": 0,
-   "secs": 4
+   "secs": 0
   },
   "enrich": {
    "rc": 0,
-   "secs": 110
+   "secs": 94
   },
   "publish": {
    "rc": 0,
-   "secs": 12
+   "secs": 8
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "telegram": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   }
  },
  "ok": true,
@@ -105,7 +105,7 @@
    "anidb_eid": 98,
    "tvdb": 27,
    "tmdb": 23,
-   "episode_link": 31,
+   "episode_link": 30,
    "cover": 0
   },
   "due": {
@@ -115,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-20T21:17:37Z",
+  "run_utc": "2026-12-20T21:48:19Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-20T21:17:36Z",
-  "site_hash": "c9549f8f5de4b056",
+  "checked_utc": "2026-12-20T21:48:19Z",
+  "site_hash": "71bc776a02c3a2f8",
   "result": "throttled",
   "next_allowed_utc": "2026-12-20T22:16:25Z",
   "last_push_utc": "2026-12-20T19:16:25Z"
