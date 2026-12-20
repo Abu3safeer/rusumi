@@ -1,8 +1,8 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 229,
-  "episodes": 302,
+  "secs": 277,
+  "episodes": 301,
   "held": 12,
   "watchlist": 305,
   "sources": {
@@ -24,23 +24,23 @@
    },
    "hikka": {
     "ok": true,
-    "observations": 520
+    "observations": 519
    },
    "shikimori": {
     "ok": true,
     "observations": 141
    },
-   "youtube": {
-    "ok": true,
-    "observations": 201
-   },
    "syoboi": {
     "ok": true,
-    "observations": 473
+    "observations": 469
    },
    "animeschedule": {
     "ok": true,
     "observations": 244
+   },
+   "youtube": {
+    "ok": true,
+    "observations": 201
    },
    "bangumi": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-20T18:10:59Z",
- "run_at_utc": "2026-12-20T18:15:32Z",
+ "tracker_run_utc": "2026-12-20T18:41:08Z",
+ "run_at_utc": "2026-12-20T18:46:25Z",
  "mode": "live",
- "run_secs": 273,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50661332227",
+ "run_secs": 317,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50664596914",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 229
+   "secs": 277
   },
   "match": {
    "rc": 0,
-   "secs": 26
+   "secs": 25
   },
   "links": {
    "rc": 0,
@@ -87,7 +87,7 @@
   },
   "publish": {
    "rc": 0,
-   "secs": 11
+   "secs": 12
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -95,7 +95,7 @@
   },
   "telegram": {
    "rc": 0,
-   "secs": 5
+   "secs": 0
   }
  },
  "ok": true,
@@ -115,8 +115,8 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-20T18:15:27Z",
-  "sent": 1,
+  "run_utc": "2026-12-20T18:46:25Z",
+  "sent": 0,
   "queue_left": 0,
   "ok": true,
   "error": null,
@@ -130,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-20T18:15:27Z",
-  "site_hash": "7051ea9a4d4b23cc",
+  "checked_utc": "2026-12-20T18:46:25Z",
+  "site_hash": "18932dd387609692",
   "result": "throttled",
   "next_allowed_utc": "2026-12-20T19:09:32Z",
   "last_push_utc": "2026-12-20T16:09:32Z"
