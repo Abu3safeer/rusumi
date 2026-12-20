@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T11:11+03:00",
+ "generated_at_riyadh": "2026-12-20T11:43+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 65
+   "observations": 66
   },
   "simkl": {
    "ok": true,
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 148
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 466
+   "observations": 215
   },
   "animeschedule": {
    "ok": true,
    "observations": 244
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 215
-  },
-  "tvmaze": {
-   "ok": true,
-   "observations": 832
+   "observations": 471
   },
   "bangumi": {
    "ok": true,
    "observations": 58
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 832
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,49 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Diamond no Ace act II: Second Season Part 2",
-   "title_en": "Ace of the Diamond act II -Second Season-",
-   "title_ar": "دايا نو إيس",
-   "anilist_id": 213658,
-   "anidb_id": 20143,
-   "mal_id": 64505,
-   "episode": 10,
-   "episode_total": null,
-   "air_time_utc": "2026-12-13T08:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "AT-X / テレビ愛知 / テレビ東京",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "syoboi: ترقيم تراكمي: 23 − 13 = الحلقة 10 داخل الجزء/الموسم (حسب Fribb episode_offset)"
-    ]
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T08:54:53Z"
-  },
   {
    "title": "Holo no Graffiti",
    "title_en": null,
@@ -6081,8 +6038,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -7574,8 +7531,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8796,7 +8753,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8808,7 +8764,7 @@
      "syoboi: ترقيم تراكمي: 36 = الحلقة 11 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T07:39:40Z"
   },
@@ -8955,7 +8911,9 @@
      "syoboi: ترقيم تراكمي: 24 − 13 = الحلقة 11 داخل الجزء/الموسم (حسب Fribb episode_offset)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T08:43:01Z"
   },
   {
    "title": "Holo no Graffiti",
@@ -9021,13 +8979,20 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "animeschedule",
+    "livechart"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 2 sources agree (anilist, hikka)"
   },
   {
    "title": "Umayuru: Full Gate!",
@@ -11915,7 +11880,39 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Diamond no Ace act II: Second Season Part 2",
+   "title_en": "Ace of the Diamond act II -Second Season-",
+   "title_ar": "آيس أوف ذا دايموند Act II - الموسم الثاني الجزء الثاني",
+   "anilist_id": 213658,
+   "anidb_id": null,
+   "mal_id": 64505,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-27T08:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T08:11:16Z"
+ "last_checked_utc": "2026-12-20T08:43:01Z"
 }
