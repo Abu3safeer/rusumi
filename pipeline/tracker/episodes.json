@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T18:03+03:00",
+ "generated_at_riyadh": "2026-12-20T18:34+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 67
+   "observations": 69
   },
   "simkl": {
    "ok": true,
@@ -21,27 +21,27 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 523
+   "observations": 522
   },
   "shikimori": {
    "ok": true,
    "observations": 145
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 216
+   "observations": 481
   },
   "animeschedule": {
    "ok": true,
    "observations": 244
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 480
+   "observations": 201
   },
   "bangumi": {
    "ok": true,
-   "observations": 61
+   "observations": 63
   },
   "tvmaze": {
    "ok": true,
@@ -5292,8 +5292,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 60",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -6774,8 +6774,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8257,11 +8257,10 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 0,
+   "confidence": "low",
    "sources_agreed": [
-    "anilist",
-    "hikka"
+    "anilist"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8270,9 +8269,8 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, hikka)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-20T09:44:27Z"
+   "notes": "auto: 1 sources agree (anilist)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Umayuru: Full Gate!",
@@ -8550,7 +8548,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8559,7 +8556,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T14:33:04Z"
   },
@@ -8668,7 +8665,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8679,7 +8675,7 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T14:33:04Z"
   },
@@ -8717,7 +8713,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8730,7 +8725,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T14:33:04Z"
   },
@@ -8766,6 +8761,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -8780,7 +8776,7 @@
      "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T15:03:04Z"
   },
@@ -8895,13 +8891,22 @@
    "is_ecchi": true,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "livechart",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Kanojo no Tomodachi Mini Anime Gekijou",
@@ -8929,13 +8934,19 @@
    "is_ecchi": true,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "hikka",
+    "livechart"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 4 sources agree (anilist, bangumi, hikka, livechart)"
   },
   {
    "title": "Dark Summoner to Dekiteiru",
@@ -8964,13 +8975,22 @@
    "is_ecchi": true,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "livechart",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)"
   },
   {
    "title": "JK Dark Summoner to Deki......Dei Nai!?",
@@ -11843,42 +11863,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "TANK CHAIR: Sensha Isu",
-   "title_en": "TANK CHAIR",
-   "title_ar": "الكرسي الدبابة",
-   "anilist_id": 209499,
-   "anidb_id": null,
-   "mal_id": 63751,
-   "episode": 13,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-27T14:00:00Z",
-   "platform": [
-    "TikTok",
-    "Official Site",
-    "Instagram",
-    "Twitter",
-    "Official Site",
-    "Prime Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Dragon Ball Super: Beerus",
    "title_en": "Dragon Ball Super: Beerus",
    "title_ar": "دراغون بول سوبر: بيروس",
@@ -11982,5 +11966,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T15:03:04Z"
+ "last_checked_utc": "2026-12-20T15:34:54Z"
 }
