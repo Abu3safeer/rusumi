@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T05:15+03:00",
+ "generated_at_riyadh": "2026-12-20T05:48+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 148
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 435
+   "observations": 204
   },
   "animeschedule": {
    "ok": true,
    "observations": 244
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 203
+   "observations": 435
   },
   "bangumi": {
    "ok": true,
@@ -50,7 +50,7 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 26,
-   "new_records": 12,
+   "new_records": 11,
    "errors": 0
   },
   "arabic_titles": {
@@ -6229,8 +6229,8 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -7687,8 +7687,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8748,21 +8748,30 @@
     "Fantasy"
    ],
    "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 0,
-   "confidence": "low",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "platform:Tencent Video"
    ],
    "sources_conflicting": [
     "animeschedule"
    ],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/j4103mmdeb2.html",
+     "episode": 719
+    }
    },
-   "notes": "auto: 1 sources agree (anilist)",
-   "release_status": "held_no_platform_listing"
+   "notes": "auto: official platform list (Tencent Video) latest = 719 (offset 283)",
+   "release_status": "released",
+   "platform_episode": 719,
+   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/j4103mmdeb2.html",
+   "released_at_utc": "2026-12-20T02:48:02Z"
   },
   {
    "title": "Wu Dong Qiankun 7",
@@ -8845,15 +8854,17 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi"
+    "bangumi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 27 = الترقيم التراكمي 53"
+     "Bangumi: الموسم الحلقة 27 = الترقيم التراكمي 53",
+     "youtube: ترقيم تراكمي: 53 = الحلقة 27 داخل الموسم"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, youtube)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -11818,6 +11829,39 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 437,
+   "episode_total": 506,
+   "air_time_utc": "2026-12-27T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -11885,5 +11929,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T02:15:42Z"
+ "last_checked_utc": "2026-12-20T02:48:02Z"
 }
