@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T00:43+03:00",
+ "generated_at_riyadh": "2026-12-21T01:13+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
@@ -21,19 +21,19 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 510
+   "observations": 509
   },
   "shikimori": {
    "ok": true,
    "observations": 143
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 435
+  },
   "youtube": {
    "ok": true,
    "observations": 201
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 441
   },
   "animeschedule": {
    "ok": true,
@@ -8480,8 +8480,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -8649,14 +8649,13 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "hikka",
     "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, bangumi, hikka, livechart)",
+   "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T16:35:15Z"
   },
@@ -8885,6 +8884,42 @@
    "genres": [
     "Horror",
     "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "NG Kishi Ramune & 40",
+   "title_en": "NG Knight Lamune & 40",
+   "title_ar": "اللعبة الكبرى",
+   "anilist_id": 2084,
+   "anidb_id": null,
+   "mal_id": 2084,
+   "episode": 21,
+   "episode_total": 38,
+   "air_time_utc": "2026-12-20T23:00:00Z",
+   "platform": [
+    "Crunchyroll",
+    "RetroCrush"
+   ],
+   "jp_tv_stations": "TOKYO MX2",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Mecha",
+    "Sci-Fi"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -11837,5 +11872,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T21:43:10Z"
+ "last_checked_utc": "2026-12-20T22:13:52Z"
 }
