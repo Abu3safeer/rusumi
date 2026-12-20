@@ -1,8 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T06:47+03:00",
+ "generated_at_riyadh": "2026-12-20T07:18+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 282
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 54
+  },
   "anilist": {
    "ok": true,
    "observations": 60
@@ -21,7 +33,7 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 536
+   "observations": 532
   },
   "shikimori": {
    "ok": true,
@@ -29,23 +41,23 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 434
-  },
-  "animeschedule": {
-   "ok": true,
-   "observations": 244
+   "observations": 435
   },
   "youtube": {
    "ok": true,
    "observations": 204
   },
-  "tvmaze": {
+  "animeschedule": {
    "ok": true,
-   "observations": 812
+   "observations": 244
   },
   "bangumi": {
    "ok": true,
    "observations": 54
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 812
   },
   "donghua_platforms": {
    "ok": true,
@@ -8201,7 +8213,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8213,7 +8224,7 @@
      "syoboi: ترقيم تراكمي: 97 = الحلقة 37 داخل الموسم"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T22:31:04Z"
   },
@@ -8243,14 +8254,13 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "hikka",
     "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, bangumi, hikka, livechart)",
+   "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T22:31:04Z"
   },
@@ -8284,14 +8294,13 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, hikka, livechart)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T22:31:04Z"
   },
@@ -11929,5 +11938,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T03:47:47Z"
+ "last_checked_utc": "2026-12-20T04:18:22Z"
 }
