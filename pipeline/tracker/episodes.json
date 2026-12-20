@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T04:16+03:00",
+ "generated_at_riyadh": "2026-12-20T04:46+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
@@ -29,7 +29,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 433
+   "observations": 434
   },
   "animeschedule": {
    "ok": true,
@@ -66,41 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
-   "title_en": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
-   "title_ar": null,
-   "anilist_id": 192808,
-   "anidb_id": null,
-   "mal_id": 61687,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-13T01:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "PUI PUI Molcar: DRIVING SCHOOL",
    "title_en": "Pui Pui Molcar Driving School",
@@ -6478,7 +6443,6 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 52)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 50)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 51)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 49)",
      "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
@@ -8653,6 +8617,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -8663,7 +8628,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T23:59:13Z"
   },
@@ -8806,7 +8771,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -8814,7 +8778,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T00:46:31Z"
   },
@@ -11979,5 +11943,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T01:16:06Z"
+ "last_checked_utc": "2026-12-20T01:46:13Z"
 }
