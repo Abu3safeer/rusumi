@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T13:43+03:00",
+ "generated_at_riyadh": "2026-12-20T14:13+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 64
+   "observations": 65
   },
   "simkl": {
    "ok": true,
-   "observations": 778
+   "observations": 798
   },
   "crunchyroll": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 486
+   "observations": 487
   },
   "animeschedule": {
    "ok": true,
@@ -37,11 +37,11 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 215
+   "observations": 226
   },
   "bangumi": {
    "ok": true,
-   "observations": 57
+   "observations": 58
   },
   "tvmaze": {
    "ok": true,
@@ -6441,7 +6441,8 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "livechart"
+    "livechart",
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -6449,7 +6450,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E13 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -8936,13 +8937,21 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)"
   },
   {
    "title": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
@@ -12165,5 +12174,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T10:43:42Z"
+ "last_checked_utc": "2026-12-20T11:13:48Z"
 }
