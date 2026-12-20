@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T17:02+03:00",
+ "generated_at_riyadh": "2026-12-20T17:33+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 73
+   "observations": 72
   },
   "simkl": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
+   "observations": 58
   },
   "livechart": {
    "ok": true,
@@ -21,7 +21,7 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 525
+   "observations": 524
   },
   "shikimori": {
    "ok": true,
@@ -29,15 +29,15 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 484
-  },
-  "animeschedule": {
-   "ok": true,
-   "observations": 244
+   "observations": 482
   },
   "youtube": {
    "ok": true,
    "observations": 252
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 244
   },
   "bangumi": {
    "ok": true,
@@ -55,8 +55,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 186,
-   "with_ar": 140
+   "shows": 184,
+   "with_ar": 138
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -66,279 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Dragon Ball Super: Beerus",
-   "title_en": "Dragon Ball Super: Beerus",
-   "title_ar": "دراغون بول سوبر: بيروس",
-   "anilist_id": 206814,
-   "anidb_id": 19859,
-   "mal_id": 63367,
-   "episode": 10,
-   "episode_total": null,
-   "air_time_utc": "2026-12-13T14:15:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "東海テレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T14:25:20Z"
-  },
-  {
-   "title": "MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen",
-   "title_en": "MASHLE: MAGIC AND MUSCLES Season 2",
-   "title_ar": "ماشل",
-   "anilist_id": 166610,
-   "anidb_id": null,
-   "mal_id": 55813,
-   "episode": 23,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-13T14:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "Twitter",
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
-   "title_en": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-   "title_ar": "نبيل متجسّد يرتقي بمهارة التقييم - الموسم الثالث",
-   "anilist_id": 185756,
-   "anidb_id": 19070,
-   "mal_id": 60601,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-13T14:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "iQ",
-    "Bilibili TV",
-    "YouTube"
-   ],
-   "jp_tv_stations": "CBCテレビ / HBC北海道放送 / MBS毎日放送 / TBS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "youtube: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T15:02:58Z"
-  },
-  {
-   "title": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
-   "title_en": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
-   "title_ar": "رغم أنني نبيلة خجولة جدًا، قبلتُ رهان خطيبي الداهية",
-   "anilist_id": 200455,
-   "anidb_id": 19650,
-   "mal_id": 62753,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-13T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "AT-X / BS朝日 / HTB北海道テレビ / KBS京都",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T15:02:58Z"
-  },
-  {
-   "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-   "title_en": "Full Clearing Another World under a Goddess with Zero Believers",
-   "title_ar": "غزو عالم آخر مع إلهة بلا أتباع",
-   "anilist_id": 205896,
-   "anidb_id": 19822,
-   "mal_id": 63292,
-   "episode": 10,
-   "episode_total": null,
-   "air_time_utc": "2026-12-13T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "BS朝日",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T15:02:58Z"
-  },
-  {
-   "title": "Tempal: Item no Chikara",
-   "title_en": "Overgeared",
-   "title_ar": "تمبال: قوة الأدوات",
-   "anilist_id": 212888,
-   "anidb_id": 20077,
-   "mal_id": 64340,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-13T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "Crunchyroll",
-    "Twitter",
-    "Instagram",
-    "TikTok"
-   ],
-   "jp_tv_stations": "BS11イレブン / TOKYO MX",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-13T15:02:58Z"
-  },
   {
    "title": "Hotel Inhumans 2nd Season",
    "title_en": "HOTEL INHUMANS Season 2",
@@ -6185,7 +5912,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl"
    ],
@@ -6195,7 +5921,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E13 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -6273,7 +5999,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6283,7 +6008,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -6705,7 +6430,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6713,12 +6437,9 @@
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)"
-    ]
+    "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T08:30:16Z"
   },
@@ -6963,6 +6684,41 @@
     "Mecha",
     "Romance",
     "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
+   "title_en": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
+   "title_ar": null,
+   "anilist_id": 192808,
+   "anidb_id": null,
+   "mal_id": 61687,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-19T11:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Slice of Life"
    ],
    "is_ecchi": false,
    "new_or_rerun": "rerun",
@@ -8158,41 +7914,6 @@
    "release_status": "held_low_confidence"
   },
   {
-   "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
-   "title_en": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
-   "title_ar": null,
-   "anilist_id": 192808,
-   "anidb_id": null,
-   "mal_id": 61687,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-20T01:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
    "title": "PUI PUI Molcar: DRIVING SCHOOL",
    "title_en": "Pui Pui Molcar Driving School",
    "title_ar": "بوي بوي مولكار",
@@ -8593,7 +8314,6 @@
     "anilist",
     "animeschedule",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8605,7 +8325,7 @@
      "syoboi: ترقيم تراكمي: 24 − 13 = الحلقة 11 داخل الجزء/الموسم (حسب Fribb episode_offset)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T08:43:01Z"
   },
@@ -8769,6 +8489,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -8779,7 +8500,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T12:30:57Z"
   },
@@ -8815,6 +8536,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -8824,9 +8546,11 @@
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)"
+    ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T13:00:56Z"
   },
@@ -8974,7 +8698,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T14:33:04Z"
   },
   {
    "title": "MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen",
@@ -9078,6 +8804,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -9087,9 +8814,13 @@
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)"
+    ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T14:33:04Z"
   },
   {
    "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
@@ -9122,6 +8853,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -9132,10 +8864,14 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 8)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-20T14:33:04Z"
   },
   {
    "title": "Hotel Inhumans 2nd Season",
@@ -12277,7 +12013,76 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Dragon Ball Super: Beerus",
+   "title_en": "Dragon Ball Super: Beerus",
+   "title_ar": "دراغون بول سوبر: بيروس",
+   "anilist_id": 206814,
+   "anidb_id": null,
+   "mal_id": 63367,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-27T14:15:00Z",
+   "platform": [
+    "Official Site",
+    "Official Site",
+    "Twitter",
+    "Netflix",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+   "title_en": "Full Clearing Another World under a Goddess with Zero Believers",
+   "title_ar": "غزو عالم آخر مع إلهة بلا أتباع",
+   "anilist_id": 205896,
+   "anidb_id": null,
+   "mal_id": 63292,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2026-12-27T14:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T14:02:16Z"
+ "last_checked_utc": "2026-12-20T14:33:04Z"
 }
