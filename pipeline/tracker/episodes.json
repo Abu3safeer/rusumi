@@ -1,20 +1,8 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-20T07:18+03:00",
+ "generated_at_riyadh": "2026-12-20T07:49+03:00",
  "window_riyadh": "2026-12-13..2026-12-27",
  "sources": {
-  "discovery_anilist": {
-   "ok": true,
-   "shows": 282
-  },
-  "discovery_jikan": {
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  "discovery_kitsu": {
-   "ok": true,
-   "confirmed": 54
-  },
   "anilist": {
    "ok": true,
    "observations": 60
@@ -43,10 +31,6 @@
    "ok": true,
    "observations": 435
   },
-  "youtube": {
-   "ok": true,
-   "observations": 204
-  },
   "animeschedule": {
    "ok": true,
    "observations": 244
@@ -58,6 +42,10 @@
   "tvmaze": {
    "ok": true,
    "observations": 812
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 129
   },
   "donghua_platforms": {
    "ok": true,
@@ -4715,14 +4703,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T12:59:16Z"
   },
@@ -5055,8 +5042,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -5064,7 +5050,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 1)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-17T15:14:22Z"
   },
@@ -11938,5 +11924,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-20T04:18:22Z"
+ "last_checked_utc": "2026-12-20T04:49:53Z"
 }
