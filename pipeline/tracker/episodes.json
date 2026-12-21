@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T14:17+03:00",
+ "generated_at_riyadh": "2026-12-21T14:53+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 67
+   "observations": 68
   },
   "simkl": {
    "ok": true,
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 142
   },
+  "youtube": {
+   "ok": true,
+   "observations": 232
+  },
   "syoboi": {
    "ok": true,
-   "observations": 477
+   "observations": 479
   },
   "animeschedule": {
    "ok": true,
    "observations": 447
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 232
+   "observations": 60
   },
   "tvmaze": {
    "ok": true,
    "observations": 560
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 56
   },
   "donghua_platforms": {
    "ok": true,
@@ -4316,6 +4316,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
     "tvmaze"
@@ -4324,7 +4325,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T12:03:11Z"
   },
@@ -4420,6 +4421,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "simkl",
     "syoboi"
    ],
@@ -4429,7 +4431,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T12:35:13Z"
   },
@@ -4530,6 +4532,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
     "syoboi",
@@ -4539,7 +4542,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T17:24:22Z"
   },
@@ -8128,8 +8131,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -9042,6 +9045,42 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Basilisk: Kouga Ninpouchou",
+   "title_en": "Basilisk",
+   "title_ar": "باسيليسك",
+   "anilist_id": 67,
+   "anidb_id": null,
+   "mal_id": 67,
+   "episode": 11,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-21T12:25:00Z",
+   "platform": [
+    "Hulu",
+    "Crunchyroll",
+    "Twitter",
+    "Official Site"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
    "title_en": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
    "title_ar": "مرحبًا، أنا ساحرة… وحبيبي يطلب مني جرعة حب!",
@@ -9066,13 +9105,55 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 25,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-21T12:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Tensei Goblin Dakedo Shitsumon Aru?",
@@ -11902,5 +11983,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T11:17:52Z"
+ "last_checked_utc": "2026-12-21T11:53:59Z"
 }
