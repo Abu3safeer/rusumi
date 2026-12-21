@@ -1,39 +1,35 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T21:33+03:00",
+ "generated_at_riyadh": "2026-12-21T22:02+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 63
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50
-  },
   "simkl": {
    "ok": true,
    "observations": 834
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50
   },
   "livechart": {
    "ok": true,
    "observations": 116
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 451
+  },
   "hikka": {
    "ok": true,
-   "observations": 590
+   "observations": 589
   },
   "shikimori": {
    "ok": true,
    "observations": 140
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 454
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 256
   },
   "animeschedule": {
    "ok": true,
@@ -42,6 +38,10 @@
   "bangumi": {
    "ok": true,
    "observations": 56
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 256
   },
   "tvmaze": {
    "ok": true,
@@ -8516,7 +8516,6 @@
     "anilist",
     "animeschedule",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8534,7 +8533,7 @@
      "Bangumi يعرض الحلقة [11] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T13:03:35Z"
   },
@@ -11700,5 +11699,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T18:33:38Z"
+ "last_checked_utc": "2026-12-21T19:02:57Z"
 }
