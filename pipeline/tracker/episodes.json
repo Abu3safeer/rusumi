@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T09:41+03:00",
+ "generated_at_riyadh": "2026-12-21T10:12+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
@@ -19,17 +19,17 @@
    "ok": true,
    "observations": 116
   },
-  "syoboi": {
+  "hikka": {
    "ok": true,
-   "observations": 442
+   "observations": 595
   },
   "shikimori": {
    "ok": true,
    "observations": 142
   },
-  "hikka": {
+  "syoboi": {
    "ok": true,
-   "observations": 595
+   "observations": 445
   },
   "animeschedule": {
    "ok": true,
@@ -8922,13 +8922,14 @@
     "animeschedule",
     "hikka",
     "livechart",
-    "simkl"
+    "simkl",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T02:28:23Z"
   },
@@ -11834,5 +11835,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T06:41:25Z"
+ "last_checked_utc": "2026-12-21T07:12:50Z"
 }
