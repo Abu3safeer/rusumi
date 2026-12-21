@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T13:17+03:00",
+ "generated_at_riyadh": "2026-12-21T13:47+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
@@ -9,7 +9,7 @@
   },
   "simkl": {
    "ok": true,
-   "observations": 805
+   "observations": 834
   },
   "crunchyroll": {
    "ok": true,
@@ -27,17 +27,17 @@
    "ok": true,
    "observations": 142
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 232
+   "observations": 478
   },
   "animeschedule": {
    "ok": true,
    "observations": 447
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 474
+   "observations": 232
   },
   "bangumi": {
    "ok": true,
@@ -66,34 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "UFO Robo Grendizer",
-   "title_en": "UFO Robo Grendizer",
-   "title_ar": "مغامرات الفضاء - جريندايزر",
-   "anilist_id": 1985,
-   "anidb_id": null,
-   "mal_id": 1985,
-   "episode": 50,
-   "episode_total": 74,
-   "air_time_utc": "2026-12-14T10:30:00Z",
-   "platform": [],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mecha"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Mahou no Princess Minky Momo",
    "title_en": "Fairy Princess Minky Momo",
@@ -3838,13 +3810,14 @@
     }
    },
    "sources_agreed": [
-    "platform:Tencent Video"
+    "platform:Tencent Video",
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
    "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
+   "confidence": "high",
+   "verification_level": 2,
    "platform_episode": 26,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200w9z1axf/r4103y62jmz.html",
    "notes": "auto: official platform list (Tencent Video) latest = 26",
@@ -4614,8 +4587,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 60",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
@@ -6130,8 +6103,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8158,8 +8131,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -11869,5 +11842,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T10:17:40Z"
+ "last_checked_utc": "2026-12-21T10:47:23Z"
 }
