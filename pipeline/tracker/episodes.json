@@ -1,8 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T03:13+03:00",
+ "generated_at_riyadh": "2026-12-21T03:20+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 274
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 48
+  },
   "anilist": {
    "ok": true,
    "observations": 69
@@ -29,7 +41,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 428
+   "observations": 427
   },
   "youtube": {
    "ok": true,
@@ -11835,5 +11847,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T00:13:59Z"
+ "last_checked_utc": "2026-12-21T00:20:53Z"
 }
