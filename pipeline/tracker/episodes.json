@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T15:23+03:00",
+ "generated_at_riyadh": "2026-12-21T16:03+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
@@ -13,7 +13,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50
+   "observations": 51
   },
   "livechart": {
    "ok": true,
@@ -21,15 +21,15 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 593
+   "observations": 592
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 476
   },
   "shikimori": {
    "ok": true,
    "observations": 142
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 480
   },
   "animeschedule": {
    "ok": true,
@@ -66,174 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Basilisk: Kouga Ninpouchou",
-   "title_en": "Basilisk",
-   "title_ar": "باسيليسك",
-   "anilist_id": 67,
-   "anidb_id": null,
-   "mal_id": 67,
-   "episode": 10,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-14T12:25:00Z",
-   "platform": [
-    "Hulu",
-    "Crunchyroll",
-    "Twitter",
-    "Official Site"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
-   "title_en": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-   "title_ar": "مرحبًا، أنا ساحرة… وحبيبي يطلب مني جرعة حب!",
-   "anilist_id": 207191,
-   "anidb_id": null,
-   "mal_id": 63409,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-14T12:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-14T12:41:17Z"
-  },
-  {
-   "title": "Dokonjou Gaeru",
-   "title_en": "The Gutsy Frog",
-   "title_ar": null,
-   "anilist_id": 5618,
-   "anidb_id": null,
-   "mal_id": 5618,
-   "episode": 14,
-   "episode_total": 103,
-   "air_time_utc": "2026-12-14T12:30:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "J:COM BS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Tensei Goblin Dakedo Shitsumon Aru?",
-   "title_en": "So What's Wrong with Getting Reborn as a Goblin?",
-   "title_ar": "وُلدت من جديد غوبلن… ألديكم أسئلة؟",
-   "anilist_id": 209219,
-   "anidb_id": null,
-   "mal_id": 63712,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-14T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze",
-    "youtube"
-   ],
-   "sources_conflicting": [
-    "bangumi",
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 11: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 10 بينما القنوات (Abemaアニメ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 11",
-     "Bangumi يعرض الحلقة [10] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-14T13:11:11Z"
-  },
   {
    "title": "PSYЯEN",
    "title_en": "PSYREN",
@@ -4688,7 +4520,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "simkl",
     "syoboi",
@@ -4698,7 +4529,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T15:25:32Z"
   },
@@ -6034,6 +5865,7 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 179)",
      "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
@@ -6076,7 +5908,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6086,7 +5917,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T14:33:40Z"
   },
@@ -8750,7 +8581,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "hikka",
     "livechart",
     "simkl",
     "youtube"
@@ -8759,7 +8589,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T02:28:23Z"
   },
@@ -9042,6 +8872,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -9051,9 +8882,13 @@
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)"
+    ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-21T13:03:35Z"
   },
   {
    "title": "Dokonjou Gaeru",
@@ -9123,6 +8958,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -9137,11 +8973,14 @@
    ],
    "cross_check": {
     "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12",
      "Bangumi يعرض الحلقة [11] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
+   "notes": "auto: 10 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-21T13:03:35Z"
   },
   {
    "title": "PSYЯEN",
@@ -9171,13 +9010,26 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Mahou Shoujo Ikusei Keikaku: restart",
@@ -11931,5 +11783,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T12:23:34Z"
+ "last_checked_utc": "2026-12-21T13:03:35Z"
 }
