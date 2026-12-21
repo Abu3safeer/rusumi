@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T20:34+03:00",
+ "generated_at_riyadh": "2026-12-21T21:03+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
@@ -25,15 +25,15 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 141
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 459
+   "observations": 140
   },
   "youtube": {
    "ok": true,
    "observations": 256
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 457
   },
   "animeschedule": {
    "ok": true,
@@ -7485,8 +7485,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -8194,7 +8194,7 @@
    "anidb_id": null,
    "mal_id": 65119,
    "episode": 12,
-   "episode_total": null,
+   "episode_total": 12,
    "air_time_utc": "2026-12-21T03:00:00Z",
    "platform": [
     "YouTube",
@@ -8871,7 +8871,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze",
@@ -8881,7 +8880,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T17:04:29Z"
   },
@@ -9481,7 +9480,7 @@
    "anidb_id": null,
    "mal_id": 64084,
    "episode": 12,
-   "episode_total": null,
+   "episode_total": 12,
    "air_time_utc": "2026-12-23T13:00:00Z",
    "platform": [
     "Official Site",
@@ -10781,6 +10780,38 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Tanuki to Kitsune (TV)",
+   "title_en": "Raccoon Dog & Fox",
+   "title_ar": "الراكون والثعلب",
+   "anilist_id": 218011,
+   "anidb_id": null,
+   "mal_id": 64028,
+   "episode": 13,
+   "episode_total": null,
+   "air_time_utc": "2026-12-26T22:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Instagram"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Koupen-chan",
    "title_en": null,
    "title_ar": "كوبين-تشان",
@@ -11704,5 +11735,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T17:34:33Z"
+ "last_checked_utc": "2026-12-21T18:03:58Z"
 }
