@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T07:01+03:00",
+ "generated_at_riyadh": "2026-12-21T07:33+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 69
   },
-  "simkl": {
-   "ok": true,
-   "observations": 798
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50
+  },
+  "simkl": {
+   "ok": true,
+   "observations": 798
   },
   "livechart": {
    "ok": true,
@@ -23,13 +23,13 @@
    "ok": true,
    "observations": 595
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 428
-  },
   "shikimori": {
    "ok": true,
    "observations": 143
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 429
   },
   "animeschedule": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 53
+   "observations": 0
   },
   "donghua_platforms": {
    "ok": true,
@@ -5136,14 +5136,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl",
-    "youtube"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T23:28:25Z"
   },
@@ -6118,8 +6117,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [
     "bangumi",
@@ -6127,11 +6125,11 @@
    ],
    "cross_check": {
     "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 12: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 13: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 12 بينما القنوات (Abemaアニメ) تبث الحلقة 13 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 13",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 12: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 13: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 12 بينما القنوات (Abemaアニメ) تبث الحلقة 13 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 13",
      "Bangumi يعرض الحلقة [12] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T13:26:00Z"
   },
@@ -7414,17 +7412,15 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
-    "youtube"
+    "bangumi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 27 = الترقيم التراكمي 53",
-     "youtube: ترقيم تراكمي: 53 = الحلقة 27 داخل الموسم"
+     "Bangumi: الموسم الحلقة 27 = الترقيم التراكمي 53"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, youtube)",
+   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -11838,5 +11834,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T04:01:46Z"
+ "last_checked_utc": "2026-12-21T04:33:03Z"
 }
