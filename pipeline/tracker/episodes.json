@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T18:16+03:00",
+ "generated_at_riyadh": "2026-12-21T19:20+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 63
+   "observations": 64
   },
   "simkl": {
    "ok": true,
@@ -21,23 +21,23 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 592
+   "observations": 591
   },
   "shikimori": {
    "ok": true,
-   "observations": 142
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 244
+   "observations": 141
   },
   "syoboi": {
    "ok": true,
-   "observations": 476
+   "observations": 468
   },
   "animeschedule": {
    "ok": true,
    "observations": 445
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 256
   },
   "tvmaze": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 51
+   "observations": 54
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,75 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Nige Jouzu no Wakagimi 2nd Season",
-   "title_en": "The Elusive Samurai Season 2",
-   "title_ar": null,
-   "anilist_id": 182616,
-   "anidb_id": null,
-   "mal_id": 60059,
-   "episode": 23,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-14T15:30:00Z",
-   "platform": [
-    "Twitter",
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "iQ"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku",
-   "title_en": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
-   "title_ar": null,
-   "anilist_id": 208044,
-   "anidb_id": null,
-   "mal_id": 63508,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-14T15:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "BSフジ",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "One Punch Man 3",
    "title_en": "One-Punch Man Season 3",
@@ -4559,6 +4490,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
     "syoboi"
@@ -4566,10 +4498,11 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "syoboi: ترقيم تراكمي: 62 − 50 = الحلقة 12 داخل الجزء/الموسم (حسب Fribb episode_offset)"
+     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 62",
+     "syoboi: ترقيم تراكمي: 62 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T16:24:21Z"
   },
@@ -4668,6 +4601,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
     "youtube"
@@ -4676,7 +4610,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T23:28:25Z"
   },
@@ -4750,6 +4684,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl"
    ],
@@ -4759,7 +4694,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E13 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, simkl)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -4791,14 +4726,17 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "syoboi"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [
+     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25"
+    ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -4833,6 +4771,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
     "syoboi",
@@ -4842,7 +4781,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -4915,18 +4854,17 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
-    "bangumi"
+    "animeschedule"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi)",
+   "notes": "auto: 2 sources agree (anilist, animeschedule)",
    "release_status": "held_no_platform_listing"
   },
   {
@@ -4998,7 +4936,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "platform:Tencent Video",
     "simkl",
     "tvmaze"
@@ -5131,7 +5068,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "simkl",
     "syoboi",
@@ -5141,7 +5077,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T07:36:10Z"
   },
@@ -7767,8 +7703,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -9046,6 +8982,77 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "One Punch Man 3",
+   "title_en": "One-Punch Man Season 3",
+   "title_ar": "ون بنش مان 3",
+   "anilist_id": 153800,
+   "anidb_id": null,
+   "mal_id": 52807,
+   "episode": 35,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-21T16:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Instagram",
+    "Hulu",
+    "Netflix",
+    "Disney Plus"
+   ],
+   "jp_tv_stations": "テレビ東京",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Captain Tsubasa (2018)",
+   "title_en": "Captain Tsubasa (2018)",
+   "title_ar": "كابتن ماجد",
+   "anilist_id": 100745,
+   "anidb_id": null,
+   "mal_id": 36934,
+   "episode": 25,
+   "episode_total": 52,
+   "air_time_utc": "2026-12-21T17:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Amazon Prime Video"
+   ],
+   "jp_tv_stations": "BS12トゥエルビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Mahou Shoujo Ikusei Keikaku: restart",
    "title_en": "MAGICAL GIRL RAISING PROJECT restart",
    "title_ar": "مشروع تنشئة الفتيات السحريات: البداية من جديد",
@@ -9074,13 +9081,25 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze",
+    "youtube"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
   },
   {
    "title": "Kyouran Reijou Nia Liston",
@@ -11833,5 +11852,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T15:16:19Z"
+ "last_checked_utc": "2026-12-21T16:20:54Z"
 }
