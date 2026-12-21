@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T05:59+03:00",
+ "generated_at_riyadh": "2026-12-21T06:30+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 70
+   "observations": 69
   },
   "simkl": {
    "ok": true,
@@ -19,10 +19,6 @@
    "ok": true,
    "observations": 116
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 422
-  },
   "hikka": {
    "ok": true,
    "observations": 595
@@ -31,21 +27,25 @@
    "ok": true,
    "observations": 143
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 425
+  },
   "animeschedule": {
    "ok": true,
    "observations": 447
   },
-  "youtube": {
-   "ok": true,
-   "observations": 226
-  },
   "bangumi": {
    "ok": true,
-   "observations": 62
+   "observations": 61
   },
   "tvmaze": {
    "ok": true,
    "observations": 560
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 151
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,46 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Maomao no Hitorigoto 3rd Season",
-   "title_en": null,
-   "title_ar": "مذكرات الصيدلانية",
-   "anilist_id": 218532,
-   "anidb_id": null,
-   "mal_id": 65119,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-14T03:00:00Z",
-   "platform": [
-    "YouTube",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "livechart"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "livechart: ترقيم تراكمي: 59 = الحلقة 11 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-14T03:24:40Z"
-  },
   {
    "title": "Hotaru no Yomeiri: Choitashi",
    "title_en": null,
@@ -5176,14 +5136,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl",
-    "youtube"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T23:28:25Z"
   },
@@ -6651,14 +6610,13 @@
     "crunchyroll",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T16:32:52Z"
   },
@@ -8971,14 +8929,13 @@
     "animeschedule",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T02:28:23Z"
   },
@@ -9019,7 +8976,9 @@
      "livechart: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, bangumi, hikka, livechart)"
+   "notes": "auto: 4 sources agree (anilist, bangumi, hikka, livechart)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-21T03:30:18Z"
   },
   {
    "title": "Hotaru no Yomeiri: Choitashi",
@@ -11882,5 +11841,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T02:59:37Z"
+ "last_checked_utc": "2026-12-21T03:30:18Z"
 }
