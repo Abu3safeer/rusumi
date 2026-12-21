@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T16:44+03:00",
+ "generated_at_riyadh": "2026-12-21T18:16+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 67
+   "observations": 63
   },
   "simkl": {
    "ok": true,
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 142
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 476
-  },
   "youtube": {
    "ok": true,
    "observations": 244
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 476
+  },
   "animeschedule": {
    "ok": true,
-   "observations": 447
+   "observations": 445
   },
   "tvmaze": {
    "ok": true,
-   "observations": 562
+   "observations": 583
   },
   "bangumi": {
    "ok": true,
-   "observations": 54
+   "observations": 51
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,124 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "PSYЯEN",
-   "title_en": "PSYREN",
-   "title_ar": "سايرن",
-   "anilist_id": 204011,
-   "anidb_id": null,
-   "mal_id": 63098,
-   "episode": 8,
-   "episode_total": null,
-   "air_time_utc": "2026-12-14T14:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-14T14:10:26Z"
-  },
-  {
-   "title": "Dogul Wang",
-   "title_en": "Tomb Raider King",
-   "title_ar": null,
-   "anilist_id": 184356,
-   "anidb_id": null,
-   "mal_id": 63316,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-14T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "YouTube",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": "BSフジ",
-   "type": "TV",
-   "country": "KR",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Love Hina",
-   "title_en": "Love Hina",
-   "title_ar": null,
-   "anilist_id": 189,
-   "anidb_id": null,
-   "mal_id": 189,
-   "episode": 2,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-14T15:00:00Z",
-   "platform": [
-    "OceanVeil"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Nige Jouzu no Wakagimi 2nd Season",
    "title_en": "The Elusive Samurai Season 2",
@@ -4868,7 +4750,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "simkl"
    ],
@@ -4878,7 +4759,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E13 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -4910,17 +4791,14 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "syoboi"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25"
-    ]
+    "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -4955,7 +4833,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "simkl",
     "syoboi",
@@ -4965,7 +4842,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T00:32:22Z"
   },
@@ -7890,8 +7767,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -8578,6 +8455,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
     "youtube"
@@ -8586,7 +8464,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T02:28:23Z"
   },
@@ -8957,7 +8835,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze",
@@ -8974,7 +8851,7 @@
      "Bangumi يعرض الحلقة [11] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T13:03:35Z"
   },
@@ -9012,9 +8889,9 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9022,10 +8899,151 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-21T15:16:19Z"
+  },
+  {
+   "title": "Dogul Wang",
+   "title_en": "Tomb Raider King",
+   "title_ar": null,
+   "anilist_id": 184356,
+   "anidb_id": null,
+   "mal_id": 63316,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-21T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "YouTube",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": "BSフジ",
+   "type": "TV",
+   "country": "KR",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Love Hina",
+   "title_en": "Love Hina",
+   "title_ar": null,
+   "anilist_id": 189,
+   "anidb_id": null,
+   "mal_id": 189,
+   "episode": 7,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-21T15:00:00Z",
+   "platform": [
+    "OceanVeil"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Nige Jouzu no Wakagimi 2nd Season",
+   "title_en": "The Elusive Samurai Season 2",
+   "title_ar": null,
+   "anilist_id": 182616,
+   "anidb_id": null,
+   "mal_id": 60059,
+   "episode": 24,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-21T15:30:00Z",
+   "platform": [
+    "Twitter",
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "iQ"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku",
+   "title_en": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
+   "title_ar": null,
+   "anilist_id": 208044,
+   "anidb_id": null,
+   "mal_id": 63508,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-21T15:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "BSフジ",
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Mahou Shoujo Ikusei Keikaku: restart",
@@ -11777,7 +11795,43 @@
    ],
    "cross_check": {},
    "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "PSYЯEN",
+   "title_en": "PSYREN",
+   "title_ar": "سايرن",
+   "anilist_id": 204011,
+   "anidb_id": null,
+   "mal_id": 63098,
+   "episode": 10,
+   "episode_total": null,
+   "air_time_utc": "2026-12-28T14:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T13:44:09Z"
+ "last_checked_utc": "2026-12-21T15:16:19Z"
 }
