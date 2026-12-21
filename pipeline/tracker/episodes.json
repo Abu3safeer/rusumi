@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T14:53+03:00",
+ "generated_at_riyadh": "2026-12-21T15:23+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
@@ -27,25 +27,25 @@
    "ok": true,
    "observations": 142
   },
-  "youtube": {
-   "ok": true,
-   "observations": 232
-  },
   "syoboi": {
    "ok": true,
-   "observations": 479
+   "observations": 480
   },
   "animeschedule": {
    "ok": true,
    "observations": 447
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 60
+   "observations": 244
   },
   "tvmaze": {
    "ok": true,
    "observations": 560
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 55
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,69 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Mahou no Princess Minky Momo",
-   "title_en": "Fairy Princess Minky Momo",
-   "title_ar": "مغامرات حنين",
-   "anilist_id": 518,
-   "anidb_id": null,
-   "mal_id": 518,
-   "episode": 11,
-   "episode_total": 63,
-   "air_time_utc": "2026-12-14T11:57:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Instagram",
-    "Twitter"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mahou Shoujo"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Dokonjou Gaeru",
-   "title_en": "The Gutsy Frog",
-   "title_ar": null,
-   "anilist_id": 5618,
-   "anidb_id": null,
-   "mal_id": 5618,
-   "episode": 13,
-   "episode_total": 103,
-   "air_time_utc": "2026-12-14T12:00:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "J:COM BS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Basilisk: Kouga Ninpouchou",
    "title_en": "Basilisk",
@@ -4421,7 +4358,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "simkl",
     "syoboi"
    ],
@@ -4431,7 +4367,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, simkl, syoboi)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T12:35:13Z"
   },
@@ -4532,7 +4468,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "simkl",
     "syoboi",
@@ -4542,7 +4477,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T17:24:22Z"
   },
@@ -4578,7 +4513,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "simkl",
     "syoboi"
@@ -4586,12 +4520,11 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 60",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 60 − 48 = الحلقة 12 داخل الجزء/الموسم (حسب Fribb episode_offset)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T14:04:00Z"
   },
@@ -4629,7 +4562,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "simkl",
     "syoboi"
@@ -4638,7 +4570,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T14:34:04Z"
   },
@@ -4674,7 +4606,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "simkl",
     "syoboi",
@@ -4689,7 +4620,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: AT-X؛ الحلقة 11: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 10 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 11"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-18T14:34:04Z"
   },
@@ -8131,8 +8062,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -9187,13 +9118,30 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze",
+    "youtube"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi",
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": [
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12",
+     "Bangumi يعرض الحلقة [11] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze, youtube)"
   },
   {
    "title": "PSYЯEN",
@@ -11983,5 +11931,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T11:53:59Z"
+ "last_checked_utc": "2026-12-21T12:23:34Z"
 }
