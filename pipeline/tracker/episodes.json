@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T21:03+03:00",
+ "generated_at_riyadh": "2026-12-21T21:33+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 63
   },
-  "simkl": {
-   "ok": true,
-   "observations": 834
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50
+  },
+  "simkl": {
+   "ok": true,
+   "observations": 834
   },
   "livechart": {
    "ok": true,
@@ -21,19 +21,19 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 591
+   "observations": 590
   },
   "shikimori": {
    "ok": true,
    "observations": 140
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 454
+  },
   "youtube": {
    "ok": true,
    "observations": 256
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 457
   },
   "animeschedule": {
    "ok": true,
@@ -66,40 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Hotel Inhumans",
-   "title_en": "HOTEL INHUMANS",
-   "title_ar": "فندق اللاإنسانيين",
-   "anilist_id": 184034,
-   "anidb_id": null,
-   "mal_id": 60260,
-   "episode": 11,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-14T18:20:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "テレビ東京",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Wushen Zhuzai",
    "title_en": "The God of War Dominates",
@@ -7485,8 +7451,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -8466,7 +8432,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8478,7 +8443,7 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T13:03:35Z"
   },
@@ -11735,5 +11700,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T18:03:58Z"
+ "last_checked_utc": "2026-12-21T18:33:38Z"
 }
