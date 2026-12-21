@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T03:52+03:00",
+ "generated_at_riyadh": "2026-12-21T04:22+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 68
+   "observations": 70
   },
   "simkl": {
    "ok": true,
@@ -21,27 +21,27 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 508
+   "observations": 595
   },
   "shikimori": {
    "ok": true,
    "observations": 143
   },
-  "youtube": {
-   "ok": true,
-   "observations": 201
-  },
   "syoboi": {
    "ok": true,
-   "observations": 426
+   "observations": 422
   },
   "animeschedule": {
    "ok": true,
    "observations": 447
   },
+  "youtube": {
+   "ok": true,
+   "observations": 212
+  },
   "bangumi": {
    "ok": true,
-   "observations": 63
+   "observations": 65
   },
   "tvmaze": {
    "ok": true,
@@ -8413,8 +8413,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -8927,12 +8927,17 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "hikka",
     "platform:Tencent Video",
     "simkl",
     "tvmaze"
    ],
+   "sources_conflicting": [],
    "cross_check": {
+    "notes": [
+     "bangumi: ترقيم داخل الموسم: 44 = التراكمي 172"
+    ],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc00200aaogpgh/e4103rsakoi.html",
@@ -8970,13 +8975,21 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)"
   },
   {
    "title": "Maomao no Hitorigoto 3rd Season",
@@ -11835,5 +11848,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T00:52:07Z"
+ "last_checked_utc": "2026-12-21T01:22:02Z"
 }
