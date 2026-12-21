@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T12:15+03:00",
+ "generated_at_riyadh": "2026-12-21T12:45+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 70
+   "observations": 69
   },
   "simkl": {
    "ok": true,
@@ -23,25 +23,25 @@
    "ok": true,
    "observations": 593
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 465
-  },
   "shikimori": {
    "ok": true,
    "observations": 142
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 466
   },
   "animeschedule": {
    "ok": true,
    "observations": 447
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 62
-  },
   "youtube": {
    "ok": true,
    "observations": 232
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 61
   },
   "tvmaze": {
    "ok": true,
@@ -8981,6 +8981,34 @@
    "released_at_utc": "2026-12-21T09:15:52Z"
   },
   {
+   "title": "UFO Robo Grendizer",
+   "title_en": "UFO Robo Grendizer",
+   "title_ar": "مغامرات الفضاء - جريندايزر",
+   "anilist_id": 1985,
+   "anidb_id": null,
+   "mal_id": 1985,
+   "episode": 51,
+   "episode_total": 74,
+   "air_time_utc": "2026-12-21T10:30:00Z",
+   "platform": [],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mecha"
+   ],
+   "is_ecchi": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
    "title_en": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
    "title_ar": "مرحبًا، أنا ساحرة… وحبيبي يطلب مني جرعة حب!",
@@ -11841,5 +11869,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T09:15:52Z"
+ "last_checked_utc": "2026-12-21T09:45:53Z"
 }
