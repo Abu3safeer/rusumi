@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-21T12:45+03:00",
+ "generated_at_riyadh": "2026-12-21T13:17+03:00",
  "window_riyadh": "2026-12-14..2026-12-28",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 69
+   "observations": 67
   },
   "simkl": {
    "ok": true,
@@ -27,21 +27,21 @@
    "ok": true,
    "observations": 142
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 466
+   "observations": 232
   },
   "animeschedule": {
    "ok": true,
    "observations": 447
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 232
+   "observations": 474
   },
   "bangumi": {
    "ok": true,
-   "observations": 61
+   "observations": 59
   },
   "tvmaze": {
    "ok": true,
@@ -66,49 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Tunshi Xingkong 4",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 166219,
-   "anidb_id": null,
-   "mal_id": 56524,
-   "episode": 254,
-   "episode_total": 175,
-   "air_time_utc": "2026-12-14T10:04:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/324olz7ilvo2j5f/o4103dq86kl.html",
-     "episode": 254
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 254,
-   "platform_episode_url": "https://v.qq.com/x/cover/324olz7ilvo2j5f/o4103dq86kl.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 254",
-   "released_at_utc": "2026-12-14T10:04:05Z"
-  },
   {
    "title": "UFO Robo Grendizer",
    "title_en": "UFO Robo Grendizer",
@@ -4657,8 +4614,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 60",
-     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "syoboi: ترقيم تراكمي: 60 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
@@ -6173,8 +6130,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8201,8 +8158,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -8979,6 +8936,49 @@
    "notes": "auto: 2 sources agree (anilist, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T09:15:52Z"
+  },
+  {
+   "title": "Tunshi Xingkong 4",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 166219,
+   "anidb_id": null,
+   "mal_id": 56524,
+   "episode": 255,
+   "episode_total": 175,
+   "air_time_utc": "2026-12-21T10:17:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/324olz7ilvo2j5f/w4103hjqavl.html",
+     "episode": 255
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 255,
+   "platform_episode_url": "https://v.qq.com/x/cover/324olz7ilvo2j5f/w4103hjqavl.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 255",
+   "released_at_utc": "2026-12-21T10:17:40Z"
   },
   {
    "title": "UFO Robo Grendizer",
@@ -11869,5 +11869,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-21T09:45:53Z"
+ "last_checked_utc": "2026-12-21T10:17:40Z"
 }
