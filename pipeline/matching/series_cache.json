@@ -116,14 +116,14 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 12,
+     "from_anilist_episode": 13,
      "mapping": "default season; resolved by mapped"
     },
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 12,
-     "mapping": "default season; resolved by mapped"
+     "from_anilist_episode": 13,
+     "mapping": "default season; resolved by mapped-date-conflict"
     }
    },
    "tvdb_slug": "gensou-suikoden"
@@ -616,13 +616,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 12,
-     "mapping": "default season; resolved by mapped"
+     "from_anilist_episode": 13,
+     "mapping": "default season; resolved by mapped-date-conflict"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 12,
+     "from_anilist_episode": 13,
      "mapping": "default season; resolved by mapped"
     }
    }
@@ -2048,13 +2048,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 11,
+     "from_anilist_episode": 12,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 11,
+     "from_anilist_episode": 12,
      "mapping": "default season; resolved by mapped"
     }
    }
@@ -12493,6 +12493,30 @@
    "airingAt": 1798322400,
    "episode": 13,
    "mediaId": 218011
+  },
+  "187316:13": {
+   "id": 422452,
+   "airingAt": 1798554600,
+   "episode": 13,
+   "mediaId": 187316
+  },
+  "206949:13": {
+   "id": 424323,
+   "airingAt": 1798547100,
+   "episode": 13,
+   "mediaId": 206949
+  },
+  "187990:12": {
+   "id": 425046,
+   "airingAt": 1798552800,
+   "episode": 12,
+   "mediaId": 187990
+  },
+  "204656:52": {
+   "id": 425609,
+   "airingAt": 1798550700,
+   "episode": 52,
+   "mediaId": 204656
   }
  },
  "episode_lists": {
@@ -66145,7 +66169,7 @@
   },
   "tmdb:285710": {
    "1": {
-    "fetched_at": 1797345491.7347097,
+    "fetched_at": 1797953705.8391006,
     "episodes": [
      {
       "season": 1,
@@ -66232,7 +66256,7 @@
       "episode": 11,
       "id": 7903493,
       "url": "https://www.themoviedb.org/tv/285710/season/1/episode/11",
-      "title": "Meeting Again",
+      "title": "Reunion",
       "date": "2026-12-15"
      },
      {
@@ -66240,7 +66264,7 @@
       "episode": 12,
       "id": 7903495,
       "url": "https://www.themoviedb.org/tv/285710/season/1/episode/12",
-      "title": "Episode 12",
+      "title": "The Ultimate Recipe! A Fierce Cook-Off!",
       "date": "2026-12-22"
      },
      {
@@ -67129,7 +67153,7 @@
   },
   "tvdb:483116": {
    "official": {
-    "fetched_at": 1797908374.7535179,
+    "fetched_at": 1797953699.3172674,
     "episodes": [
      {
       "season": 1,
@@ -67244,7 +67268,7 @@
   },
   "tmdb:309202": {
    "1": {
-    "fetched_at": 1797908374.8319025,
+    "fetched_at": 1797953699.5264356,
     "episodes": [
      {
       "season": 1,
@@ -169919,8 +169943,17 @@
   },
   "tvdb:482279": {
    "official": {
-    "fetched_at": 1797345491.3119762,
+    "fetched_at": 1797953704.9756641,
     "episodes": [
+     {
+      "season": 0,
+      "episode": 1,
+      "id": 12146895,
+      "title": "「幻想水滸伝」年末特別番組",
+      "date": "2026-12-29",
+      "official_season": 0,
+      "official_number": 1
+     },
      {
       "season": 1,
       "episode": 1,
@@ -170024,7 +170057,7 @@
       "season": 1,
       "episode": 12,
       "id": 12016799,
-      "title": "TBA",
+      "title": "究極のレシピ！激烈料理対決！！",
       "date": "2026-12-22",
       "official_season": 1,
       "official_number": 12
@@ -170033,8 +170066,8 @@
       "season": 1,
       "episode": 13,
       "id": 12016800,
-      "title": "TBA",
-      "date": "2026-12-29",
+      "title": "獣の紋章",
+      "date": "2027-01-05",
       "official_season": 1,
       "official_number": 13
      },
@@ -170043,7 +170076,7 @@
       "episode": 14,
       "id": 12016801,
       "title": "TBA",
-      "date": "2027-01-05",
+      "date": "2027-01-12",
       "official_season": 1,
       "official_number": 14
      },
@@ -170052,7 +170085,7 @@
       "episode": 15,
       "id": 12016802,
       "title": "TBA",
-      "date": "2027-01-12",
+      "date": "2027-01-19",
       "official_season": 1,
       "official_number": 15
      },
@@ -170061,7 +170094,7 @@
       "episode": 16,
       "id": 12016803,
       "title": "TBA",
-      "date": "2027-01-19",
+      "date": "2027-01-26",
       "official_season": 1,
       "official_number": 16
      },
@@ -170070,7 +170103,7 @@
       "episode": 17,
       "id": 12016804,
       "title": "TBA",
-      "date": "2027-01-26",
+      "date": "2027-02-02",
       "official_season": 1,
       "official_number": 17
      },
@@ -170079,7 +170112,7 @@
       "episode": 18,
       "id": 12016805,
       "title": "TBA",
-      "date": "2027-02-02",
+      "date": "2027-02-09",
       "official_season": 1,
       "official_number": 18
      },
@@ -170088,7 +170121,7 @@
       "episode": 19,
       "id": 12016806,
       "title": "TBA",
-      "date": "2027-02-09",
+      "date": "2027-02-16",
       "official_season": 1,
       "official_number": 19
      },
@@ -170097,7 +170130,7 @@
       "episode": 20,
       "id": 12016807,
       "title": "TBA",
-      "date": "2027-02-16",
+      "date": "2027-02-23",
       "official_season": 1,
       "official_number": 20
      },
@@ -170106,7 +170139,7 @@
       "episode": 21,
       "id": 12016808,
       "title": "TBA",
-      "date": "2027-02-23",
+      "date": "2027-03-02",
       "official_season": 1,
       "official_number": 21
      },
@@ -170115,7 +170148,7 @@
       "episode": 22,
       "id": 12016809,
       "title": "TBA",
-      "date": "2027-03-02",
+      "date": "2027-03-09",
       "official_season": 1,
       "official_number": 22
      },
@@ -170124,7 +170157,7 @@
       "episode": 23,
       "id": 12016810,
       "title": "TBA",
-      "date": "2027-03-09",
+      "date": "2027-03-16",
       "official_season": 1,
       "official_number": 23
      }
@@ -174786,7 +174819,7 @@
   },
   "tvdb:473266": {
    "official": {
-    "fetched_at": 1797338290.039406,
+    "fetched_at": 1797953702.631598,
     "episodes": [
      {
       "season": 0,
@@ -174924,6 +174957,15 @@
       "official_number": 15
      },
      {
+      "season": 0,
+      "episode": 16,
+      "id": 12137471,
+      "title": "リノキスは見た 第11話 お嬢様の水着が見たい",
+      "date": "2026-12-16",
+      "official_season": 0,
+      "official_number": 16
+     },
+     {
       "season": 1,
       "episode": 1,
       "id": 11582239,
@@ -175026,7 +175068,7 @@
       "season": 1,
       "episode": 12,
       "id": 12022175,
-      "title": "TBA",
+      "title": "冒険家デビュー",
       "date": "2026-12-22",
       "official_season": 1,
       "official_number": 12
@@ -175035,8 +175077,8 @@
       "season": 1,
       "episode": 13,
       "id": 12022176,
-      "title": "TBA",
-      "date": "2026-12-29",
+      "title": "お姫様の新企画",
+      "date": "2027-01-05",
       "official_season": 1,
       "official_number": 13
      },
@@ -175045,7 +175087,7 @@
       "episode": 14,
       "id": 12022177,
       "title": "TBA",
-      "date": "2027-01-05",
+      "date": "2027-01-12",
       "official_season": 1,
       "official_number": 14
      },
@@ -175054,7 +175096,7 @@
       "episode": 15,
       "id": 12022178,
       "title": "TBA",
-      "date": "2027-01-12",
+      "date": "2027-01-19",
       "official_season": 1,
       "official_number": 15
      },
@@ -175063,7 +175105,7 @@
       "episode": 16,
       "id": 12022179,
       "title": "TBA",
-      "date": "2027-01-19",
+      "date": "2027-01-26",
       "official_season": 1,
       "official_number": 16
      },
@@ -175072,7 +175114,7 @@
       "episode": 17,
       "id": 12022180,
       "title": "TBA",
-      "date": "2027-01-26",
+      "date": "2027-02-02",
       "official_season": 1,
       "official_number": 17
      },
@@ -175081,7 +175123,7 @@
       "episode": 18,
       "id": 12022181,
       "title": "TBA",
-      "date": "2027-02-02",
+      "date": "2027-02-09",
       "official_season": 1,
       "official_number": 18
      },
@@ -175090,7 +175132,7 @@
       "episode": 19,
       "id": 12022182,
       "title": "TBA",
-      "date": "2027-02-09",
+      "date": "2027-02-16",
       "official_season": 1,
       "official_number": 19
      },
@@ -175099,7 +175141,7 @@
       "episode": 20,
       "id": 12022183,
       "title": "TBA",
-      "date": "2027-02-16",
+      "date": "2027-02-23",
       "official_season": 1,
       "official_number": 20
      },
@@ -175108,7 +175150,7 @@
       "episode": 21,
       "id": 12022184,
       "title": "TBA",
-      "date": "2027-02-23",
+      "date": "2027-03-02",
       "official_season": 1,
       "official_number": 21
      },
@@ -175117,7 +175159,7 @@
       "episode": 22,
       "id": 12022185,
       "title": "TBA",
-      "date": "2027-03-02",
+      "date": "2027-03-09",
       "official_season": 1,
       "official_number": 22
      },
@@ -175126,7 +175168,7 @@
       "episode": 23,
       "id": 12022186,
       "title": "TBA",
-      "date": "2027-03-09",
+      "date": "2027-03-16",
       "official_season": 1,
       "official_number": 23
      },
@@ -175135,7 +175177,7 @@
       "episode": 24,
       "id": 12022187,
       "title": "TBA",
-      "date": "2027-03-16",
+      "date": "2027-03-23",
       "official_season": 1,
       "official_number": 24
      },
@@ -175144,7 +175186,7 @@
       "episode": 25,
       "id": 12022188,
       "title": "TBA",
-      "date": "2027-03-23",
+      "date": "2027-03-30",
       "official_season": 1,
       "official_number": 25
      }
@@ -175153,7 +175195,7 @@
   },
   "tmdb:312850": {
    "1": {
-    "fetched_at": 1797338290.4325361,
+    "fetched_at": 1797953703.1891525,
     "episodes": [
      {
       "season": 1,
@@ -175248,7 +175290,7 @@
       "episode": 12,
       "id": 7894945,
       "url": "https://www.themoviedb.org/tv/312850/season/1/episode/12",
-      "title": "Episode 12",
+      "title": "An Adventuring Debut",
       "date": "2026-12-22"
      },
      {
@@ -200854,7 +200896,7 @@
   },
   "tvdb:480471": {
    "official": {
-    "fetched_at": 1797908375.068415,
+    "fetched_at": 1797953699.9808888,
     "episodes": [
      {
       "season": 1,
@@ -201086,7 +201128,7 @@
   },
   "tmdb:326695": {
    "1": {
-    "fetched_at": 1797908375.1579006,
+    "fetched_at": 1797953700.1817546,
     "episodes": [
      {
       "season": 1,
@@ -257210,7 +257252,7 @@
   },
   "tvdb:475488": {
    "official": {
-    "fetched_at": 1797343707.3596072,
+    "fetched_at": 1797953703.7484212,
     "episodes": [
      {
       "season": 0,
@@ -257315,7 +257357,7 @@
       "season": 1,
       "episode": 11,
       "id": 12022276,
-      "title": "TBA",
+      "title": "BEFORE THE REVOLUTION",
       "date": "2026-12-22",
       "official_season": 1,
       "official_number": 11
@@ -257334,7 +257376,7 @@
   },
   "tmdb:316551": {
    "1": {
-    "fetched_at": 1797343707.6926584,
+    "fetched_at": 1797953704.253789,
     "episodes": [
      {
       "season": 1,
@@ -257421,7 +257463,7 @@
       "episode": 11,
       "id": 7904500,
       "url": "https://www.themoviedb.org/tv/316551/season/1/episode/11",
-      "title": "Episode 11",
+      "title": "Before the Revolution",
       "date": "2026-12-22"
      },
      {
@@ -264786,5 +264828,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-22T17:57:19+03:00"
+ "updated_at_riyadh": "2026-12-22T18:35:05+03:00"
 }
