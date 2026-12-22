@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-22T23:42+03:00",
- "window_riyadh": "2026-12-15..2026-12-29",
+ "generated_at_riyadh": "2026-12-23T00:12+03:00",
+ "window_riyadh": "2026-12-16..2026-12-30",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 49
+   "observations": 50
   },
   "simkl": {
    "ok": true,
@@ -17,19 +17,19 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 110
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 592
+   "observations": 106
   },
   "syoboi": {
    "ok": true,
-   "observations": 407
+   "observations": 396
   },
   "shikimori": {
    "ok": true,
-   "observations": 137
+   "observations": 136
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 591
   },
   "animeschedule": {
    "ok": true,
@@ -37,15 +37,15 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 223
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 42
+   "observations": 238
   },
   "tvmaze": {
    "ok": true,
    "observations": 474
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 42
   },
   "donghua_platforms": {
    "ok": true,
@@ -8534,8 +8534,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "crunchyroll: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
+     "crunchyroll: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
      "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
      "tvmaze: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
@@ -8744,7 +8744,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8755,7 +8754,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -8981,13 +8980,19 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "hikka",
+    "livechart",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 4 sources agree (anilist, hikka, livechart, simkl)"
   },
   {
    "title": "Yi Nian Yongheng 4",
@@ -11541,5 +11546,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-22T20:42:20Z"
+ "last_checked_utc": "2026-12-22T21:12:05Z"
 }
