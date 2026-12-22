@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 294,
+  "secs": 225,
   "episodes": 297,
   "held": 12,
   "watchlist": 305,
@@ -34,6 +34,10 @@
     "ok": true,
     "observations": 403
    },
+   "youtube": {
+    "ok": true,
+    "observations": 186
+   },
    "animeschedule": {
     "ok": true,
     "observations": 445
@@ -45,10 +49,6 @@
    "tvmaze": {
     "ok": true,
     "observations": 458
-   },
-   "youtube": {
-    "ok": true,
-    "observations": 11
    },
    "donghua_platforms": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-22T03:49:57Z",
- "run_at_utc": "2026-12-22T03:55:10Z",
+ "tracker_run_utc": "2026-12-22T04:20:56Z",
+ "run_at_utc": "2026-12-22T04:25:18Z",
  "mode": "live",
- "run_secs": 313,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50966529148",
+ "run_secs": 262,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/50971146641",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 294
+   "secs": 226
   },
   "match": {
    "rc": 0,
-   "secs": 0
+   "secs": 24
   },
   "links": {
    "rc": 0,
@@ -83,19 +83,19 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 4
+   "secs": 0
   },
   "publish": {
    "rc": 0,
-   "secs": 10
+   "secs": 9
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 3
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   }
  },
  "ok": true,
@@ -109,13 +109,13 @@
    "cover": 0
   },
   "due": {
-   "match": 0,
+   "match": 1,
    "links": 0,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-22T03:55:10Z",
+  "run_utc": "2026-12-22T04:25:17Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,9 +130,10 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-22T03:55:07Z",
-  "site_hash": "c55e9120aac34833",
-  "result": "pushed",
+  "checked_utc": "2026-12-22T04:25:17Z",
+  "site_hash": "cebaa4495afb8f8d",
+  "result": "throttled",
+  "next_allowed_utc": "2026-12-22T06:55:07Z",
   "last_push_utc": "2026-12-22T03:55:07Z"
  }
 }
