@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-22T12:38+03:00",
+ "generated_at_riyadh": "2026-12-22T13:09+03:00",
  "window_riyadh": "2026-12-15..2026-12-29",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "simkl": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 440
+   "observations": 445
   },
   "youtube": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 46
+   "observations": 45
   },
   "tvmaze": {
    "ok": true,
@@ -66,51 +66,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Yi Nian Yongheng 4",
-   "title_en": null,
-   "title_ar": "أبدية في لحظة - الموسم الرابع",
-   "anilist_id": 199409,
-   "anidb_id": null,
-   "mal_id": 62248,
-   "episode": 24,
-   "episode_total": 46,
-   "air_time_utc": "2026-12-15T10:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/c4103l2gma0.html",
-     "episode": 24
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 24,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/c4103l2gma0.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 24",
-   "released_at_utc": "2026-12-15T10:03:19Z"
-  },
   {
    "title": "Dokonjou Gaeru",
    "title_en": "The Gutsy Frog",
@@ -3351,6 +3306,54 @@
    "released_at_utc": "2026-12-18T10:03:55Z"
   },
   {
+   "title": "Huo Wang",
+   "title_en": "Huo Wang",
+   "title_ar": "هوو وانغ",
+   "anilist_id": 205907,
+   "anidb_id": null,
+   "mal_id": 59637,
+   "episode": 5,
+   "episode_total": 18,
+   "air_time_utc": "2026-12-18T10:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Horror",
+    "Psychological",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/x4103f3w1uh.html",
+     "episode": 5
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 5,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/x4103f3w1uh.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 5",
+   "released_at_utc": "2026-12-18T10:03:55Z"
+  },
+  {
    "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
    "title_en": null,
    "title_ar": "شينكانسن هينكي روبو شينكاليون",
@@ -4837,60 +4840,6 @@
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released"
-  },
-  {
-   "title": "Huo Wang",
-   "title_en": "Huo Wang",
-   "title_ar": "هوو وانغ",
-   "anilist_id": 205907,
-   "anidb_id": null,
-   "mal_id": 59637,
-   "episode": 5,
-   "episode_total": 18,
-   "air_time_utc": "2026-12-19T10:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Horror",
-    "Psychological",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "platform:Tencent Video",
-    "simkl",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/x4103f3w1uh.html",
-     "episode": 5
-    }
-   },
-   "notes": "auto: official platform list (Tencent Video) latest = 5",
-   "release_status": "released",
-   "platform_episode": 5,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/x4103f3w1uh.html",
-   "released_at_utc": "2026-12-18T10:03:55Z"
   },
   {
    "title": "Kidou Senshi Gundam Unicorn RE: 0096",
@@ -8889,6 +8838,52 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Zhe Tian",
+   "title_en": "Shrouding the Heavens",
+   "title_ar": null,
+   "anilist_id": 137671,
+   "anidb_id": null,
+   "mal_id": 51289,
+   "episode": 195,
+   "episode_total": 208,
+   "air_time_utc": "2026-12-22T09:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200n53vkqc/y4103xk3pcx.html",
+     "episode": 195
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 195,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200n53vkqc/y4103xk3pcx.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 195",
+   "released_at_utc": "2026-12-22T10:09:27Z"
+  },
+  {
    "title": "Kyouran Reijou Nia Liston",
    "title_en": "Nia Liston: The Merciless Maiden",
    "title_ar": "نيا ليستون: الآنسة التي لا ترحم",
@@ -9265,13 +9260,28 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "platform:Tencent Video",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/v4103ujty5i.html",
+     "episode": 25
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 25",
+   "release_status": "released",
+   "platform_episode": 25,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/v4103ujty5i.html",
+   "released_at_utc": "2026-12-22T10:09:27Z"
   },
   {
    "title": "Da Xia Shou Mu Ren",
@@ -11671,5 +11681,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-22T09:38:47Z"
+ "last_checked_utc": "2026-12-22T10:09:27Z"
 }
