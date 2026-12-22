@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-22T08:54+03:00",
+ "generated_at_riyadh": "2026-12-22T09:34+03:00",
  "window_riyadh": "2026-12-15..2026-12-29",
  "sources": {
   "anilist": {
@@ -29,11 +29,15 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 407
+   "observations": 411
   },
   "animeschedule": {
    "ok": true,
    "observations": 445
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 49
   },
   "tvmaze": {
    "ok": true,
@@ -41,17 +45,13 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 15
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 48
+   "observations": 66
   },
   "donghua_platforms": {
-   "ok": true,
+   "ok": false,
    "shows": 26,
    "new_records": 12,
-   "errors": 0
+   "errors": 1
   },
   "arabic_titles": {
    "ok": true,
@@ -5117,7 +5117,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [
     "bangumi",
@@ -5125,11 +5126,11 @@
    ],
    "cross_check": {
     "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 12: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 13: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 12 بينما القنوات (Abemaアニメ) تبث الحلقة 13 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 13",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 12: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 13: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 12 بينما القنوات (Abemaアニメ) تبث الحلقة 13 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 13",
      "Bangumi يعرض الحلقة [12] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T13:26:00Z"
   },
@@ -6801,13 +6802,14 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "syoboi"
+    "syoboi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T12:00:16Z"
   },
@@ -6845,6 +6847,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -6855,7 +6858,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T12:30:57Z"
   },
@@ -7254,16 +7257,18 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T15:03:04Z"
   },
@@ -11659,5 +11664,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-22T05:54:44Z"
+ "last_checked_utc": "2026-12-22T06:34:50Z"
 }
