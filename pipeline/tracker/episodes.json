@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-22T20:44+03:00",
+ "generated_at_riyadh": "2026-12-22T21:13+03:00",
  "window_riyadh": "2026-12-15..2026-12-29",
  "sources": {
   "anilist": {
@@ -29,7 +29,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 434
+   "observations": 432
   },
   "animeschedule": {
    "ok": true,
@@ -8904,6 +8904,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "syoboi",
@@ -8914,10 +8915,10 @@
    ],
    "cross_check": {
     "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BSフジ؛ الحلقة 11: フジテレビ). التفسير المرجّح: القنوات (BSフジ) تبث الحلقة 10 بينما القنوات (フジテレビ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, tvmaze) تعرض الحلقة 11"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BSフジ؛ الحلقة 11: フジテレビ). التفسير المرجّح: القنوات (BSフジ) تبث الحلقة 10 بينما القنوات (フジテレビ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, tvmaze) تعرض الحلقة 11"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T17:12:49Z"
   },
@@ -11580,5 +11581,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-22T17:44:59Z"
+ "last_checked_utc": "2026-12-22T18:13:26Z"
 }
