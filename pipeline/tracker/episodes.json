@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-22T21:13+03:00",
+ "generated_at_riyadh": "2026-12-22T21:43+03:00",
  "window_riyadh": "2026-12-15..2026-12-29",
  "sources": {
   "anilist": {
@@ -21,27 +21,27 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 597
+   "observations": 596
   },
   "shikimori": {
    "ok": true,
    "observations": 137
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 432
-  },
-  "animeschedule": {
-   "ok": true,
-   "observations": 445
-  },
   "youtube": {
    "ok": true,
    "observations": 223
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 429
+  },
   "bangumi": {
    "ok": true,
    "observations": 42
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 445
   },
   "tvmaze": {
    "ok": true,
@@ -6475,8 +6475,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -8242,7 +8242,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8252,7 +8251,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -11440,41 +11439,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Kyouran Reijou Nia Liston",
-   "title_en": "Nia Liston: The Merciless Maiden",
-   "title_ar": "نيا ليستون: الآنسة التي لا ترحم",
-   "anilist_id": 206949,
-   "anidb_id": null,
-   "mal_id": 63382,
-   "episode": 13,
-   "episode_total": 25,
-   "air_time_utc": "2026-12-29T12:25:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "HIDIVE",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "mofusand",
    "title_en": null,
    "title_ar": "موفوساند",
@@ -11581,5 +11545,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-22T18:13:26Z"
+ "last_checked_utc": "2026-12-22T18:43:45Z"
 }
