@@ -1,8 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-22T19:32+03:00",
+ "generated_at_riyadh": "2026-12-22T20:12+03:00",
  "window_riyadh": "2026-12-15..2026-12-29",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 265
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 39
+  },
   "anilist": {
    "ok": true,
    "observations": 49
@@ -13,7 +25,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 52
+   "observations": 50
   },
   "livechart": {
    "ok": true,
@@ -29,7 +41,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 435
+   "observations": 434
   },
   "animeschedule": {
    "ok": true,
@@ -39,13 +51,13 @@
    "ok": true,
    "observations": 223
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 42
+  },
   "tvmaze": {
    "ok": true,
    "observations": 462
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 38
   },
   "donghua_platforms": {
    "ok": true,
@@ -55,8 +67,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 187,
-   "with_ar": 139
+   "shows": 186,
+   "with_ar": 138
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -66,139 +78,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Sora wa Akai Kawa no Hotori",
-   "title_en": "Red River",
-   "title_ar": "على ضفاف النهر الأحمر",
-   "anilist_id": 207809,
-   "anidb_id": null,
-   "mal_id": 63489,
-   "episode": 24,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-15T16:35:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "TikTok",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-15T16:59:15Z"
-  },
-  {
-   "title": "DARK MACHINE: The Animation",
-   "title_en": "DARK MACHINE THE ANIMATION",
-   "title_ar": "دارك ماشين: الأنمي",
-   "anilist_id": 179876,
-   "anidb_id": null,
-   "mal_id": 59415,
-   "episode": 10,
-   "episode_total": 11,
-   "air_time_utc": "2026-12-15T16:45:00Z",
-   "platform": [
-    "YouTube",
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mecha",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: BSフジ؛ الحلقة 10: フジテレビ). التفسير المرجّح: القنوات (BSフジ) تبث الحلقة 9 بينما القنوات (フジテレビ) تبث الحلقة 10 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 10"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-15T16:59:15Z"
-  },
-  {
-   "title": "BanG Dream! Ave Mujica",
-   "title_en": "Ave Mujica - The Die is Cast -",
-   "title_ar": "بانج دريم",
-   "anilist_id": 169295,
-   "anidb_id": null,
-   "mal_id": 56653,
-   "episode": 11,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-15T17:05:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube",
-    "Twitter",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "日本テレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Music",
-    "Psychological"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "mofusand",
    "title_en": null,
@@ -5138,16 +5017,19 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
-    "simkl"
-   ],
-   "sources_conflicting": [
+    "simkl",
     "syoboi"
    ],
+   "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [
+     "Bangumi: الموسم الحلقة 37 = الترقيم التراكمي 97",
+     "syoboi: ترقيم تراكمي: 97 = الحلقة 37 داخل الموسم"
+    ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, simkl)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T22:31:04Z"
   },
@@ -5172,17 +5054,18 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
+    "bangumi",
     "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, livechart)",
+   "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T22:31:04Z"
   },
@@ -5215,13 +5098,14 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, livechart)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T22:31:04Z"
   },
@@ -5254,6 +5138,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart",
     "simkl",
     "syoboi",
@@ -5263,7 +5148,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T23:00:28Z"
   },
@@ -7826,7 +7711,7 @@
     "Crunchyroll",
     "iQ"
    ],
-   "jp_tv_stations": "TOKYO MX",
+   "jp_tv_stations": "BS11イレブン",
    "type": "TV",
    "country": "JP",
    "genres": [
@@ -8665,8 +8550,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "crunchyroll: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
+     "crunchyroll: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
      "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
      "tvmaze: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
     ]
@@ -9046,7 +8931,9 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BSフジ؛ الحلقة 11: フジテレビ). التفسير المرجّح: القنوات (BSフジ) تبث الحلقة 10 بينما القنوات (フジテレビ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, tvmaze) تعرض الحلقة 11"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-22T17:12:49Z"
   },
   {
    "title": "BanG Dream! Ave Mujica",
@@ -11707,5 +11594,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-22T16:32:34Z"
+ "last_checked_utc": "2026-12-22T17:12:49Z"
 }
