@@ -1,23 +1,11 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 332,
+  "secs": 205,
   "episodes": 294,
   "held": 12,
   "watchlist": 306,
   "sources": {
-   "discovery_anilist": {
-    "ok": true,
-    "shows": 265
-   },
-   "discovery_jikan": {
-    "ok": false,
-    "error": "<urlopen error [Errno 101] Network is unreachable>"
-   },
-   "discovery_kitsu": {
-    "ok": true,
-    "confirmed": 39
-   },
    "anilist": {
     "ok": true,
     "observations": 49
@@ -36,7 +24,7 @@
    },
    "hikka": {
     "ok": true,
-    "observations": 598
+    "observations": 597
    },
    "shikimori": {
     "ok": true,
@@ -60,7 +48,7 @@
    },
    "tvmaze": {
     "ok": true,
-    "observations": 462
+    "observations": 463
    },
    "donghua_platforms": {
     "ok": true,
@@ -75,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-22T17:12:49Z",
- "run_at_utc": "2026-12-22T17:19:00Z",
+ "tracker_run_utc": "2026-12-22T17:44:59Z",
+ "run_at_utc": "2026-12-22T17:50:27Z",
  "mode": "live",
- "run_secs": 371,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/51119696094",
+ "run_secs": 328,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/51126699364",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 332
+   "secs": 205
   },
   "match": {
    "rc": 0,
-   "secs": 24
+   "secs": 21
   },
   "links": {
    "rc": 0,
@@ -95,11 +83,11 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 1
+   "secs": 89
   },
   "publish": {
    "rc": 0,
-   "secs": 12
+   "secs": 8
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -127,7 +115,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-22T17:19:00Z",
+  "run_utc": "2026-12-22T17:50:27Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -142,8 +130,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-22T17:19:00Z",
-  "site_hash": "43ad25d5a374594e",
+  "checked_utc": "2026-12-22T17:50:27Z",
+  "site_hash": "939b50857893344d",
   "result": "throttled",
   "next_allowed_utc": "2026-12-22T19:47:07Z",
   "last_push_utc": "2026-12-22T16:47:07Z"

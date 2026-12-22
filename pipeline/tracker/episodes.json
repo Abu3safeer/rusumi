@@ -1,20 +1,8 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-22T20:12+03:00",
+ "generated_at_riyadh": "2026-12-22T20:44+03:00",
  "window_riyadh": "2026-12-15..2026-12-29",
  "sources": {
-  "discovery_anilist": {
-   "ok": true,
-   "shows": 265
-  },
-  "discovery_jikan": {
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  "discovery_kitsu": {
-   "ok": true,
-   "confirmed": 39
-  },
   "anilist": {
    "ok": true,
    "observations": 49
@@ -33,7 +21,7 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 598
+   "observations": 597
   },
   "shikimori": {
    "ok": true,
@@ -57,7 +45,7 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 462
+   "observations": 463
   },
   "donghua_platforms": {
    "ok": true,
@@ -8334,7 +8322,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8344,7 +8331,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -8919,7 +8906,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "syoboi",
     "tvmaze"
    ],
@@ -8931,7 +8917,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BSフジ؛ الحلقة 11: フジテレビ). التفسير المرجّح: القنوات (BSフジ) تبث الحلقة 10 بينما القنوات (フジテレビ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, tvmaze) تعرض الحلقة 11"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T17:12:49Z"
   },
@@ -11594,5 +11580,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-22T17:12:49Z"
+ "last_checked_utc": "2026-12-22T17:44:59Z"
 }
