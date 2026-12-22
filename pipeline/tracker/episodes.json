@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-22T04:25+03:00",
+ "generated_at_riyadh": "2026-12-22T04:55+03:00",
  "window_riyadh": "2026-12-15..2026-12-29",
  "sources": {
   "anilist": {
@@ -27,13 +27,13 @@
    "ok": true,
    "observations": 138
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 406
-  },
   "youtube": {
    "ok": true,
-   "observations": 212
+   "observations": 213
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 405
   },
   "animeschedule": {
    "ok": true,
@@ -6433,8 +6433,8 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 0,
+   "confidence": "low",
    "sources_agreed": [
     "anilist",
     "platform:Tencent Video"
@@ -6443,17 +6443,10 @@
     "animeschedule"
    ],
    "cross_check": {
-    "notes": [],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/j4103mmdeb2.html",
-     "episode": 719
-    }
+    "notes": []
    },
-   "notes": "auto: official platform list (Tencent Video) latest = 719 (offset 283)",
+   "notes": "auto: 2 sources agree (anilist, platform:Tencent Video)",
    "release_status": "released",
-   "platform_episode": 719,
-   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/j4103mmdeb2.html",
    "released_at_utc": "2026-12-20T02:48:02Z"
   },
   {
@@ -7362,8 +7355,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -8001,7 +7994,7 @@
    "cross_check": {
     "official_platform": {
      "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjYwMTExNzMzNg==.html",
+     "url": "https://v.youku.com/v_show/id_XNjU1MDAwNzc0MA==.html",
      "episode": 23
     }
    },
@@ -8016,7 +8009,7 @@
    "confidence": "high",
    "verification_level": 2,
    "platform_episode": 23,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjYwMTExNzMzNg==.html",
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjU1MDAwNzc0MA==.html",
    "notes": "auto: official platform list (Youku) latest = 23",
    "released_at_utc": "2026-12-21T01:51:47Z"
   },
@@ -8127,17 +8120,18 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "livechart"
+    "livechart",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, livechart)",
+   "notes": "auto: 3 sources agree (anilist, livechart, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T09:15:52Z"
   },
@@ -8853,6 +8847,95 @@
    ],
    "cross_check": {},
    "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Lian Qi Shiwan Nian",
+   "title_en": null,
+   "title_ar": "مئة ألف عام من تكرير التشي",
+   "anilist_id": 165524,
+   "anidb_id": null,
+   "mal_id": 54437,
+   "episode": 405,
+   "episode_total": 420,
+   "air_time_utc": "2026-12-22T01:00:00Z",
+   "platform": [
+    "WeTV",
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002006n62s11/i4103rwcqv2.html",
+     "episode": 405
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 405,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006n62s11/i4103rwcqv2.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 405",
+   "released_at_utc": "2026-12-22T01:55:45Z"
+  },
+  {
+   "title": "Wan Jie Du Zun 3",
+   "title_en": null,
+   "title_ar": "سيّد العوالم العشرة آلاف - الموسم الثالث",
+   "anilist_id": 185720,
+   "anidb_id": null,
+   "mal_id": 60418,
+   "episode": 237,
+   "episode_total": 280,
+   "air_time_utc": "2026-12-22T02:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/z4103kkouuj.html",
+     "episode": 511
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 511,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/z4103kkouuj.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 511 (offset 274)",
+   "released_at_utc": "2026-12-22T01:55:45Z"
   },
   {
    "title": "Kyouran Reijou Nia Liston",
@@ -11637,5 +11720,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-22T01:25:47Z"
+ "last_checked_utc": "2026-12-22T01:55:45Z"
 }
