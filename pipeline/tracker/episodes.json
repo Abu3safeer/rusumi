@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-22T07:20+03:00",
+ "generated_at_riyadh": "2026-12-22T07:51+03:00",
  "window_riyadh": "2026-12-15..2026-12-29",
  "sources": {
   "anilist": {
@@ -31,10 +31,6 @@
    "ok": true,
    "observations": 403
   },
-  "youtube": {
-   "ok": true,
-   "observations": 186
-  },
   "animeschedule": {
    "ok": true,
    "observations": 445
@@ -46,6 +42,10 @@
   "tvmaze": {
    "ok": true,
    "observations": 458
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 78
   },
   "donghua_platforms": {
    "ok": true,
@@ -5646,14 +5646,13 @@
     "crunchyroll",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-19T16:32:52Z"
   },
@@ -6805,14 +6804,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "syoboi",
-    "youtube"
+    "syoboi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T12:00:16Z"
   },
@@ -6901,8 +6899,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -6910,7 +6907,7 @@
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T13:00:56Z"
   },
@@ -7261,18 +7258,16 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 25",
-     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم",
-     "youtube: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 25 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T15:03:04Z"
   },
@@ -8033,18 +8028,17 @@
    "is_ecchi": false,
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "livechart",
-    "youtube"
+    "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, livechart, youtube)",
+   "notes": "auto: 2 sources agree (anilist, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T09:15:52Z"
   },
@@ -8653,14 +8647,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T17:04:29Z"
   },
@@ -11672,5 +11665,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-22T04:20:56Z"
+ "last_checked_utc": "2026-12-22T04:51:04Z"
 }
