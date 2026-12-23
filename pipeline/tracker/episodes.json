@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-23T23:58+03:00",
- "window_riyadh": "2026-12-16..2027-04-01",
+ "generated_at_riyadh": "2026-12-24T00:31+03:00",
+ "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
@@ -12,15 +12,15 @@
    "observations": 865,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 132,
-   "secs": 0
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 130,
+   "secs": 0
   },
   "bangumi": {
    "ok": true,
@@ -29,38 +29,38 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 106,
+   "observations": 100,
    "secs": 1
   },
   "youtube": {
    "ok": true,
    "observations": 144,
-   "secs": 3
+   "secs": 2
   },
   "hikka": {
    "ok": true,
-   "observations": 590,
+   "observations": 587,
    "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 354,
+   "observations": 339,
    "secs": 8
   },
   "animeschedule": {
    "ok": true,
-   "observations": 443,
-   "secs": 11
+   "observations": 199,
+   "secs": 10
   },
   "tvmaze": {
    "ok": true,
-   "observations": 438,
-   "secs": 48
+   "observations": 480,
+   "secs": 42
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 20,
+   "new_records": 21,
    "errors": 0
   },
   "arabic_titles": {
@@ -317,8 +317,7 @@
    },
    "sources_agreed": [
     "platform:Youku",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -1747,8 +1746,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -1845,8 +1843,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -2918,8 +2915,7 @@
    },
    "sources_agreed": [
     "platform:iQIYI",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -3000,8 +2996,7 @@
    },
    "sources_agreed": [
     "platform:Bilibili",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -3389,8 +3384,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -4870,8 +4864,7 @@
    },
    "sources_agreed": [
     "platform:Youku",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -6270,8 +6263,7 @@
    },
    "sources_agreed": [
     "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -6315,7 +6307,6 @@
    "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
     "bangumi",
     "simkl",
     "tvmaze",
@@ -6327,7 +6318,7 @@
      "bangumi: ترقيم داخل الموسم: 44 = التراكمي 172"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, simkl, tvmaze, platform:Tencent Video)",
+   "notes": "auto: 5 sources agree (anilist, bangumi, simkl, tvmaze, platform:Tencent Video)",
    "release_status": "released",
    "released_at_utc": "2026-12-20T10:14:29Z"
   },
@@ -6363,8 +6354,7 @@
    },
    "sources_agreed": [
     "platform:Youku",
-    "simkl",
-    "animeschedule"
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
@@ -6406,7 +6396,6 @@
    "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
     "bangumi",
     "livechart",
     "simkl",
@@ -6416,7 +6405,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T02:28:23Z"
   },
@@ -9167,7 +9156,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -9179,7 +9167,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -9216,7 +9204,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -9226,7 +9213,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -9802,7 +9789,6 @@
    "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
     "hikka",
     "platform:Bilibili",
     "simkl"
@@ -58133,5 +58119,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-23T20:58:36Z"
+ "last_checked_utc": "2026-12-23T21:31:57Z"
 }
