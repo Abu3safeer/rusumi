@@ -10,6 +10,7 @@ Re-run incrementally:  python3 /workspace/anime-matching/match.py
   --retry-partial  also re-match entries that are not fully matched (default: on)
   --no-retry       only match keys that are new
 """
+import datetime
 import argparse, datetime as dt, gzip, hashlib, html, json, os, re, sys, time, unicodedata
 import urllib.request, urllib.parse, urllib.error
 import xml.etree.ElementTree as ET
@@ -1273,6 +1274,8 @@ def load_series_rules():
     except Exception:
         return {}
 
+MATCH_AHEAD_DAYS = float(os.environ.get("MATCH_AHEAD_DAYS", "14"))
+
 def filter_source_episodes(eps):
     kept, skipped = [], []
     for e in eps:
@@ -1285,6 +1288,17 @@ def filter_source_episodes(eps):
             skipped.append((e, "rerun")); continue
         if not isinstance(e.get("episode"), int):
             skipped.append((e, "episode is not a single number (%r)" % (e.get("episode"),))); continue
+        # far-future scheduled episodes (the tracker lists the whole next season) are matched later, once they are
+        # within MATCH_AHEAD_DAYS; otherwise the first run after a season listing would match 1000+ episodes at once
+        t = e.get("air_time_utc")
+        if t and e.get("release_status") is None:
+            try:
+                at = datetime.datetime.fromisoformat(str(t).replace("Z", "+00:00"))
+                if at.tzinfo is None: at = at.replace(tzinfo=datetime.timezone.utc)
+                if at > datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=MATCH_AHEAD_DAYS):
+                    skipped.append((e, "scheduled more than %d days ahead" % MATCH_AHEAD_DAYS)); continue
+            except Exception:
+                pass
         kept.append(e)
     # release_status: skip records that have the field with a value other than "released" (even FORCE_INCLUDE ones)
     kept2 = []

@@ -61,8 +61,10 @@ def bilibili(season_id):
            and e.get("badge") != "预告" and e.get("section_type") != 1]
     if not eps: return None
     e = max(eps, key=lambda x: int(x["title"]))
+    alleps = sorted([{"episode": int(x["title"]), "url": "https://www.bilibili.com/bangumi/play/ep%s" % x["ep_id"],
+                      "publish_ms": (x.get("pub_time") or 0) * 1000} for x in eps], key=lambda x: x["episode"])
     return {"episode": int(e["title"]), "url": "https://www.bilibili.com/bangumi/play/ep%s" % e["ep_id"], "title": e.get("long_title"),
-            "platform": "Bilibili", "publish_ms": (e.get("pub_time") or 0) * 1000}
+            "platform": "Bilibili", "publish_ms": (e.get("pub_time") or 0) * 1000, "episodes": alleps}
 
 PAT = {"tencent": r"v\.qq\.com/(?:x/cover|detail/[a-z]|x/page)/([a-z0-9]{15})",
        "iqiyi_url": r"iqiyi\.com/(?:a_|v_)([a-z0-9]+)\.html",

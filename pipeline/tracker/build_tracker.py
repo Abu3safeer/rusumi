@@ -422,6 +422,14 @@ def main():
         for rk, r in recs.items():
             if r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and not r.get("is_rerun") and r.get("release_status", "").startswith("held") and r["episode"] > ep:
                 r["release_status"] = "not_released_delayed"; r["notes"] += "; official platform latest = %d" % ep
+        # aired CN records up to the platform's latest episode were held only because no platform listing was known: release them
+        for rk, r in recs.items():
+            if r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and not r.get("is_rerun") \
+               and r.get("release_status") == "held_no_platform_listing" and r["episode"] <= ep \
+               and r.get("air_time_utc", "") <= now.strftime("%Y-%m-%dT%H:%M:%SZ"):
+                r["release_status"] = "released"
+                r["sources_agreed"] = sorted(set(r.get("sources_agreed", []) + ["platform:" + best["platform"]]))
+                r["notes"] = (r.get("notes") or "") + "; official platform latest = %d" % ep
         for rk in [rk for rk, r in recs.items() if r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and r["episode"] < ep
                    and r.get("air_time_utc", "") > now.strftime("%Y-%m-%dT%H:%M:%SZ") and not r.get("is_rerun")]:
             del recs[rk]   # AniList schedules a number the platform already passed -> its numbering is off
@@ -446,6 +454,26 @@ def main():
                   "platform_episode": best["episode"], "platform_episode_url": best.get("url"),
                   "notes": "auto: official platform list (%s) latest = %d%s" % (best["platform"], best["episode"], " (offset %d)" % off if off else "")})
         r["cross_check"] = dict(r.get("cross_check") or {}, official_platform={"platform": best["platform"], "url": best.get("url"), "episode": best["episode"]})
+        # earlier released platform episodes that no source listed (e.g. a show with no AniList schedule that dropped several
+        # episodes at once): add those aired within keep_days_back, with the platform publish time
+        for o in obs_:
+            for pe in o.get("episodes") or []:
+                pep = pe["episode"] - off
+                if pep < 1 or pep >= ep or not pe.get("publish_ms"): continue
+                pkey = "%s:%s" % (aid, pep)
+                if pkey in recs: continue
+                pair = datetime.fromtimestamp(pe["publish_ms"] / 1000, UTC)
+                if pair > now or pair < keep_from: continue
+                m = meta.get(aid)
+                if not m:
+                    try: m = meta_for([aid]).get(aid); meta[aid] = m
+                    except Exception: m = None
+                if not m or adult(m): continue
+                pr = base_rec(aid, pep, pair.strftime("%Y-%m-%dT%H:%M:%SZ"), m); pr["cross_check"] = {}
+                pr.update({"new_or_rerun": "new", "is_rerun": False, "release_status": "released", "confidence": "medium",
+                           "verification_level": 1, "sources_agreed": ["platform:" + o["platform"]], "platform_episode": pe["episode"],
+                           "platform_episode_url": pe.get("url"), "notes": "auto: official platform list (%s) episode %d" % (o["platform"], pe["episode"])})
+                recs[pkey] = pr; dn += 1
     save(dst_p, dst); status["donghua_platforms"] = {"ok": derr == 0, "shows": len(dmap), "new_records": dn, "errors": derr}
     # 4) carry forward older records (keep_days_back) not re-observed; keep human-verified fields
     for e in prev_eps:
