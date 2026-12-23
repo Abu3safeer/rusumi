@@ -51,16 +51,41 @@ SOURCE_INFO = {
 }
 
 # ----------------------------------------------------------------------------- http
+import threading
+_DL = threading.local()  # per-thread deadline for the current source fetch (set by build_tracker.run_cc)
+
+def set_deadline(t):
+    _DL.t = t
+
+class SourceDeadline(Exception):
+    pass
+
+def check_deadline():
+    """Raise SourceDeadline once the current source has used its time budget, so one slow source cannot stall the tracker."""
+    t = getattr(_DL, "t", None)
+    if t is not None and time.monotonic() > t:
+        raise SourceDeadline("source time budget exhausted")
+
 def http(url, data=None, headers=None, timeout=40, retries=2, method=None):
     h = {"User-Agent": UA}
     if headers:
         h.update(headers)
     last = None
     for i in range(retries + 1):
+        check_deadline()
         try:
             req = urllib.request.Request(url, data=data, headers=h, method=method)
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.read()
+                chunks = []
+                while True:  # read in pieces so the deadline is checked while a slow body arrives
+                    check_deadline()
+                    c = r.read1(65536)
+                    if not c:
+                        break
+                    chunks.append(c)
+                return b"".join(chunks)
+        except SourceDeadline:
+            raise
         except Exception as e:  # noqa
             last = e
             time.sleep(1.5 * (i + 1))
@@ -550,88 +575,139 @@ def _bgm_search(q):
                         {"Content-Type": "application/json", "User-Agent": "abdulaziz/anime-tracker-crosscheck"}))
     return j.get("data") or []
 
+_BGM_EP_CACHE = os.path.join(CACHE, "bangumi_episodes.json")
+_BGM_EP_TTL = 6 * 3600   # episode lists change at most weekly; re-reading every subject on every run made Bangumi take >20 min
+_bgm_ep_mem = None
+
 def _bgm_episodes(sid):
-    j = json.loads(http(f"https://api.bgm.tv/v0/episodes?subject_id={sid}&limit=1000",
-                        headers={"User-Agent": "abdulaziz/anime-tracker-crosscheck"}))
-    return [e for e in j.get("data") or [] if e.get("type") == 0]
+    global _bgm_ep_mem
+    if _bgm_ep_mem is None:
+        try:
+            _bgm_ep_mem = json.load(open(_BGM_EP_CACHE))
+        except Exception:
+            _bgm_ep_mem = {}
+    c = _bgm_ep_mem.get(str(sid))
+    if c and time.time() - c.get("t", 0) < _BGM_EP_TTL:
+        return c["eps"]
+    try:
+        j = json.loads(http(f"https://api.bgm.tv/v0/episodes?subject_id={sid}&limit=1000",
+                            headers={"User-Agent": "abdulaziz/anime-tracker-crosscheck"}))
+    except SourceDeadline:
+        if c:
+            return c["eps"]   # budget exhausted: an older copy is better than nothing
+        raise
+    except Exception:
+        if c:
+            return c["eps"]
+        raise
+    eps = [e for e in j.get("data") or [] if e.get("type") == 0]
+    _bgm_ep_mem[str(sid)] = {"t": time.time(), "eps": eps}
+    return eps
+
+def save_bgm_episode_cache():
+    if _bgm_ep_mem is None:
+        return
+    keep = {k: v for k, v in _bgm_ep_mem.items() if time.time() - v.get("t", 0) < 3 * 86400}
+    try:
+        os.makedirs(CACHE, exist_ok=True)
+        json.dump(keep, open(_BGM_EP_CACHE + ".tmp", "w"))
+        os.replace(_BGM_EP_CACHE + ".tmp", _BGM_EP_CACHE)
+    except Exception:
+        pass
 
 def fetch_bangumi(maps, baseline, start, end):
     out = []
     changed = False
     d0 = (start.astimezone(JST) - timedelta(days=1)).date()
     d1 = (end.astimezone(JST) + timedelta(days=1)).date()
+    partial = False
     for b in baseline:
-        al = b["ids"]["anilist"]
-        sid = maps.bgm_subjects.get(str(al))
-        titles = b.get("titles") or [b["title"]]
-        if not sid:
-            cands = []
-            for q in [t for t in titles if t][:3]:
-                try:
-                    cands += _bgm_search(q)
-                except Exception:
-                    pass
-            def covers(c):
-                try:
-                    eps = _bgm_episodes(c["id"])
-                except Exception:
-                    return False
-                for e in eps:
-                    ad = e.get("airdate") or ""
-                    if len(ad) == 10 and d0.isoformat() <= ad <= d1.isoformat():
-                        return True
-                return False
-            best = None
-            tset = {norm(t) for t in titles}
-            seen_ids = set()
-            uniq = []
-            for c in cands:
-                if c["id"] not in seen_ids:
-                    seen_ids.add(c["id"])
-                    uniq.append(c)
-            exact = [c for c in uniq if norm(c.get("name")) in tset or norm(c.get("name_cn")) in tset]
-            for c in exact:
-                if covers(c):
-                    best = c
-                    break
-            if not best:
-                # franchise split on Bangumi (e.g. 仙逆 -> 仙逆 年番3): subject whose episodes
-                # carry ep or 'sort' (absolute) equal to the baseline episode on a nearby date
-                for c in uniq[:10]:
+        try:
+            al = b["ids"]["anilist"]
+            sid = maps.bgm_subjects.get(str(al))
+            titles = b.get("titles") or [b["title"]]
+            if not sid:
+                cands = []
+                for q in [t for t in titles if t][:3]:
+                    try:
+                        cands += _bgm_search(q)
+                    except Exception as _e:
+                        if isinstance(_e, SourceDeadline):
+                            raise
+                        pass
+                def covers(c):
                     try:
                         eps = _bgm_episodes(c["id"])
-                    except Exception:
-                        continue
+                    except Exception as _e:
+                        if isinstance(_e, SourceDeadline):
+                            raise
+                        return False
                     for e in eps:
                         ad = e.get("airdate") or ""
-                        if len(ad) == 10 and d0.isoformat() <= ad <= d1.isoformat() and b["ep"] in (e.get("ep"), e.get("sort")):
-                            best = c
-                            break
-                    if best:
+                        if len(ad) == 10 and d0.isoformat() <= ad <= d1.isoformat():
+                            return True
+                    return False
+                best = None
+                tset = {norm(t) for t in titles}
+                seen_ids = set()
+                uniq = []
+                for c in cands:
+                    if c["id"] not in seen_ids:
+                        seen_ids.add(c["id"])
+                        uniq.append(c)
+                exact = [c for c in uniq if norm(c.get("name")) in tset or norm(c.get("name_cn")) in tset]
+                for c in exact:
+                    if covers(c):
+                        best = c
                         break
-            if not best and exact:
-                best = exact[0]
-            if best:
-                sid = best["id"]
-                maps.bgm_subjects[str(al)] = sid
-                changed = True
-        if not sid:
-            continue
-        try:
-            eps = _bgm_episodes(sid)
-        except Exception:
-            continue
-        for e in eps:
-            ad = e.get("airdate") or ""
-            if len(ad) != 10:
+                if not best:
+                    # franchise split on Bangumi (e.g. 仙逆 -> 仙逆 年番3): subject whose episodes
+                    # carry ep or 'sort' (absolute) equal to the baseline episode on a nearby date
+                    for c in uniq[:10]:
+                        try:
+                            eps = _bgm_episodes(c["id"])
+                        except Exception as _e:
+                            if isinstance(_e, SourceDeadline):
+                                raise
+                            continue
+                        for e in eps:
+                            ad = e.get("airdate") or ""
+                            if len(ad) == 10 and d0.isoformat() <= ad <= d1.isoformat() and b["ep"] in (e.get("ep"), e.get("sort")):
+                                best = c
+                                break
+                        if best:
+                            break
+                if not best and exact:
+                    best = exact[0]
+                if best:
+                    sid = best["id"]
+                    maps.bgm_subjects[str(al)] = sid
+                    changed = True
+            if not sid:
                 continue
-            if not (d0.isoformat() <= ad <= d1.isoformat()):
+            try:
+                eps = _bgm_episodes(sid)
+            except Exception as _e:
+                if isinstance(_e, SourceDeadline):
+                    raise
                 continue
-            out.append(obs("bangumi", b["title"], e.get("ep"), air=None, air_date=ad, release="original",
-                           ids={"anilist": al, "bangumi": sid}, sort=e.get("sort"),
-                           episode_title=e.get("name")))
+            for e in eps:
+                ad = e.get("airdate") or ""
+                if len(ad) != 10:
+                    continue
+                if not (d0.isoformat() <= ad <= d1.isoformat()):
+                    continue
+                out.append(obs("bangumi", b["title"], e.get("ep"), air=None, air_date=ad, release="original",
+                               ids={"anilist": al, "bangumi": sid}, sort=e.get("sort"),
+                               episode_title=e.get("name")))
+        except SourceDeadline:
+            partial = True
+            break
     if changed:
         maps.save("bangumi_subjects.json", maps.bgm_subjects)
+    save_bgm_episode_cache()
+    if partial:
+        sys.stderr.write("[bangumi] time budget exhausted; returning partial result (%d observations)\n" % len(out))
     return out
 
 YT_NS = {"a": "http://www.w3.org/2005/Atom"}
