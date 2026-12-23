@@ -1,13 +1,4 @@
 {
- "214974:25": {
-  "first_seen_utc": "2026-12-16T02:01:46Z",
-  "attempts": 8,
-  "next_try_utc": "2026-12-24T20:06:52Z",
-  "missing": [
-   "anidb_eid"
-  ],
-  "last_try_utc": "2026-12-21T20:06:52Z"
- },
  "216620:17": {
   "first_seen_utc": "2026-12-16T10:00:45Z",
   "attempts": 8,
@@ -430,6 +421,17 @@
   ],
   "last_try_utc": "2026-12-22T02:59:13Z"
  },
+ "206215:6": {
+  "first_seen_utc": "2026-12-20T02:19:18Z",
+  "attempts": 6,
+  "next_try_utc": "2026-12-23T19:17:02Z",
+  "missing": [
+   "anidb_eid",
+   "tvdb",
+   "tmdb"
+  ],
+  "last_try_utc": "2026-12-22T19:17:02Z"
+ },
  "180894:12": {
   "first_seen_utc": "2026-12-19T12:00:40Z",
   "attempts": 6,
@@ -613,17 +615,6 @@
    "tmdb"
   ],
   "last_try_utc": "2026-12-22T19:47:02Z"
- },
- "206215:6": {
-  "first_seen_utc": "2026-12-20T02:19:18Z",
-  "attempts": 6,
-  "next_try_utc": "2026-12-23T19:17:02Z",
-  "missing": [
-   "anidb_eid",
-   "tvdb",
-   "tmdb"
-  ],
-  "last_try_utc": "2026-12-22T19:17:02Z"
  },
  "155723:719": {
   "first_seen_utc": "2026-12-20T02:19:18Z",
@@ -959,8 +950,7 @@
   "missing": [
    "anidb_eid",
    "tvdb",
-   "tmdb",
-   "episode_link"
+   "tmdb"
   ],
   "last_try_utc": "2026-12-22T18:46:50Z"
  },
@@ -1030,5 +1020,25 @@
    "episode_link"
   ],
   "last_try_utc": "2026-12-22T23:33:25Z"
+ },
+ "199409:25": {
+  "first_seen_utc": "2026-12-23T02:05:44Z",
+  "attempts": 1,
+  "next_try_utc": "2026-12-23T03:05:44Z",
+  "missing": [
+   "anidb_eid",
+   "tvdb",
+   "tmdb"
+  ],
+  "last_try_utc": "2026-12-23T02:05:44Z"
+ },
+ "214974:27": {
+  "first_seen_utc": "2026-12-23T02:05:44Z",
+  "attempts": 1,
+  "next_try_utc": "2026-12-23T03:05:44Z",
+  "missing": [
+   "anidb_eid"
+  ],
+  "last_try_utc": "2026-12-23T02:05:44Z"
  }
 }
