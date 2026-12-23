@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-23T22:23+03:00",
+ "generated_at_riyadh": "2026-12-23T22:54+03:00",
  "window_riyadh": "2026-12-16..2027-04-01",
  "sources": {
   "anilist": {
@@ -20,7 +20,7 @@
   "shikimori": {
    "ok": true,
    "observations": 132,
-   "secs": 0
+   "secs": 1
   },
   "bangumi": {
    "ok": true,
@@ -32,40 +32,40 @@
    "observations": 106,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 144,
-   "secs": 3
-  },
   "hikka": {
    "ok": true,
    "observations": 590,
-   "secs": 5
+   "secs": 3
   },
   "syoboi": {
    "ok": true,
-   "observations": 357,
-   "secs": 8
+   "observations": 364,
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
    "observations": 445,
-   "secs": 10
+   "secs": 11
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 144,
+   "secs": 16
   },
   "tvmaze": {
    "ok": true,
    "observations": 414,
-   "secs": 42
+   "secs": 46
   },
   "donghua_platforms": {
    "ok": true,
-   "shows": 36,
-   "new_records": 19,
+   "shows": 40,
+   "new_records": 21,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 279,
+   "shows": 280,
    "with_ar": 141
   }
  },
@@ -285,6 +285,50 @@
    "notes": "auto: 3 sources agree (anilist, bangumi, simkl); official platform latest = 5",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
+  },
+  {
+   "title": "Dongda Gao Wu Xueyuan",
+   "title_en": "Oriental Martial Academy",
+   "title_ar": null,
+   "anilist_id": 212969,
+   "anidb_id": null,
+   "mal_id": 62707,
+   "episode": 23,
+   "episode_total": null,
+   "air_time_utc": "2026-12-17T02:00:00Z",
+   "platform": [
+    "Youku"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Youku",
+     "url": "https://v.youku.com/v_show/id_XNjUzOTQ4ODc4NA==.html",
+     "episode": 23
+    }
+   },
+   "sources_agreed": [
+    "platform:Youku",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 23,
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjUzOTQ4ODc4NA==.html",
+   "notes": "auto: official platform list (Youku) latest = 23",
+   "released_at_utc": "2026-12-23T19:54:16Z"
   },
   {
    "title": "Diyi Xulie 2",
@@ -4816,25 +4860,28 @@
     "Fantasy"
    ],
    "is_ecchi": false,
+   "season": "صيف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Youku",
+     "url": "https://v.youku.com/v_show/id_XNjUzMDk4OTU3Ng==.html",
+     "episode": 53
+    }
+   },
+   "sources_agreed": [
+    "platform:Youku",
+    "simkl",
+    "animeschedule"
+   ],
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
+   "release_status": "released",
    "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 27 = الترقيم التراكمي 53",
-     "youtube: ترقيم تراكمي: 53 = الحلقة 27 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, youtube)",
-   "release_status": "held_no_platform_listing"
+   "verification_level": 2,
+   "platform_episode": 53,
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjUzMDk4OTU3Ng==.html",
+   "notes": "auto: official platform list (Youku) latest = 53 (offset 26)",
+   "released_at_utc": "2026-12-23T19:54:16Z"
   },
   {
    "title": "Wushen Zhuzai: Da Wei Pian",
@@ -8789,11 +8836,14 @@
     "syoboi",
     "tvmaze"
    ],
-   "sources_conflicting": [],
+   "sources_conflicting": [
+    "syoboi"
+   ],
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 5: YouTube؛ الحلقة 12: AT-X / BS日テレ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 5 بينما القنوات (AT-X / BS日テレ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 7 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
@@ -58084,5 +58134,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-23T19:23:21Z"
+ "last_checked_utc": "2026-12-23T19:54:16Z"
 }
