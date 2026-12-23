@@ -92,6 +92,16 @@ def enrich_season(aid, ser_i):
     return "%s %s" % (_SEASON_AR[se], y) if se in _SEASON_AR and y else None
 
 _SER_I = None
+def season_from_air(t):
+    """Last resort for shows AniList gives no season (e.g. monthly ONAs): the broadcast season of the episode's Riyadh air date."""
+    try:
+        d = datetime.datetime.fromisoformat(str(t).replace("Z", "+00:00"))
+        if d.tzinfo is None: d = d.replace(tzinfo=datetime.timezone.utc)
+        d = d.astimezone(RIYADH)
+        return "%s %s" % (_SEASON_AR[["WINTER", "SPRING", "SUMMER", "FALL"][(d.month - 1) // 3]], d.year)
+    except Exception:
+        return None
+
 def _season_pick(*vals_aid):
     """First real season label among the publisher cache, the tracker record, the season catalog and enrich.json.
     'غير محدد' is treated as missing."""
@@ -210,7 +220,7 @@ def normalize():
             "tvdb_id": e.get("tvdb_id"), "tmdb_id": e.get("tmdb_id"),
             "title": e.get("title"), "title_en": e.get("title_en"), "title_ar": x.get("title_ar") or e.get("title_ar"),
             "episode": e.get("episode"), "episode_total": e.get("episode_total"),
-            "season": _season_pick(x.get("season"), e.get("season"), aid),
+            "season": _season_pick(x.get("season"), e.get("season"), aid) or season_from_air(e.get("air_time_utc")),
             "air_time_utc": e.get("air_time_utc"),
             "platforms": plats,
             "medium": MEDIUM.get((e.get("type") or "").upper(), "other"),
@@ -518,6 +528,14 @@ def update_series_archive(tree, data, ser_i, blocked=frozenset(), rr=frozenset()
     for aid, a in arch.items():
         p = os.path.join(SERIES_STATE, aid + ".json")
         if load(p, None) != a: cj(p, a)
+    # catalog records (season catalog shows without episodes) live only in state/series; load those not reached above,
+    # otherwise their page is never written
+    if os.path.isdir(SERIES_STATE):
+        for fn in sorted(os.listdir(SERIES_STATE)):
+            aid = fn[:-5]
+            if not fn.endswith(".json") or aid in arch: continue
+            a = load(os.path.join(SERIES_STATE, fn), None)
+            if isinstance(a, dict) and a.get("catalog"): arch[aid] = a
     # publish
     out_dir = os.path.join(tree, "data", "series"); os.makedirs(out_dir, exist_ok=True)
     changed = []; index = []
@@ -530,6 +548,9 @@ def update_series_archive(tree, data, ser_i, blocked=frozenset(), rr=frozenset()
         pub_eps = []
         for e in eps:
             pub_eps.append({k: e.get(k) for k in EP_FIELDS if e.get(k) not in (None, "", [], {}) or k in ("episode",)})
+        if a.get("catalog") and not (si.get("title") or si.get("title_en") or si.get("title_romaji")):
+            ct = meta.get("title") or (catalog().get(str(aid)) or {}).get("title")
+            if ct: si = dict(si, title=ct)
         pub = {"series_info": si, "episodes": pub_eps}
         p = os.path.join(out_dir, aid + ".json")
         if not pub_eps and not a.get("catalog"):
@@ -869,6 +890,7 @@ def fill_day_seasons(tree):
                 v = enrich_season("", {}) or None
                 se, y = si.get("season"), si.get("year")
                 if se in _SEASON_AR and y: v = "%s %s" % (_SEASON_AR[se], y)
+            if not v: v = season_from_air(e.get("air_time_utc"))
             if v:
                 e["season"] = v; mod = True; filled += 1
             elif cur == "غير محدد":

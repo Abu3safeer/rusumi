@@ -71,12 +71,42 @@ PAT = {"tencent": r"v\.qq\.com/(?:x/cover|detail/[a-z]|x/page)/([a-z0-9]{15})",
        "youku": r"youku\.(?:com|tv)/.*?[?&]s=([0-9a-f]{20})",
        # locale prefixes such as /zh-Hans/ are allowed; media/md<id> links are resolved to the season id
        "bilibili": r"bilibili\.com/(?:[a-zA-Z-]+/)?bangumi/play/ss(\d+)",
-       "bilibili_md": r"bilibili\.com/(?:[a-zA-Z-]+/)?bangumi/media/md(\d+)"}
+       "bilibili_md": r"bilibili\.com/(?:[a-zA-Z-]+/)?bangumi/media/md(\d+)",
+       # video links (v_show/id_...) carry no show id; the show id is read from the video page
+       "youku_vid": r"youku\.(?:com|tv)/(?:v/)?v_show/id_([A-Za-z0-9=]+)",
+       # iQiyi international (iq.com) album pages
+       "iq_album": r"iq\.com/(?:[a-z-]+/)?album/([A-Za-z0-9-]+)"}
 
 def bilibili_season_from_media(md):
     j = json.loads(CC.http("https://api.bilibili.com/pgc/review/user?media_id=%s" % md, headers=UA))
     sid = ((j.get("result") or {}).get("media") or {}).get("season_id")
     return str(sid) if sid else None
+
+def youku_show_from_video(vid):
+    b = CC.http("https://v.youku.com/v_show/id_%s.html" % vid, headers=UA).decode("utf-8", "replace")
+    m = re.search(r'"showId":\s*"([0-9a-f]{20})"', b)
+    return m.group(1) if m else None
+
+def iq_album(slug):
+    """Latest released episode of an iq.com album, from the public album page data (__NEXT_DATA__)."""
+    url = "https://www.iq.com/album/%s" % slug
+    b = CC.http(url, headers=UA).decode("utf-8", "replace")
+    m = re.search(r'<script[^>]*id="__NEXT_DATA__"[^>]*>(.*?)</script>', b, re.S)
+    if not m: return None
+    alb = ((json.loads(m.group(1)).get("props") or {}).get("initialState") or {}).get("album") or {}
+    info = alb.get("videoAlbumInfo") or {}
+    n = info.get("maxOrder")
+    if not isinstance(n, int) or n < 1: return None
+    pub = None
+    for lst in (alb.get("cacheAlbumList") or {}).values() if isinstance(alb.get("cacheAlbumList"), dict) else []:
+        for e in lst or []:
+            if isinstance(e, dict) and e.get("order") == n and e.get("contentType") in (None, 1):
+                try:
+                    pub = int(datetime.datetime.fromisoformat(str(e.get("publishTime"))).replace(tzinfo=datetime.timezone(datetime.timedelta(hours=8))).timestamp() * 1000)
+                except Exception: pub = None
+    return {"episode": n, "url": url, "title": info.get("name"), "platform": "iQIYI", "publish_ms": pub}
+
+import datetime
 
 def ids_from_links(links):
     out = {}
@@ -85,6 +115,18 @@ def ids_from_links(links):
         for k, p in PAT.items():
             m = re.search(p, u)
             if m and k not in out:
+                if k == "youku_vid":
+                    if "youku" in out: continue
+                    try:
+                        sid = youku_show_from_video(m.group(1))
+                        if sid: out["youku"] = sid
+                    except Exception:
+                        pass
+                    continue
+                if k == "iq_album":
+                    if "iq_album" in out: continue
+                    out["iq_album"] = m.group(1)
+                    continue
                 if k == "bilibili_md":
                     if "bilibili" in out: continue
                     try:
@@ -100,7 +142,8 @@ def latest_for(ent):
     """Try every mapped platform; return the highest released episode seen (platform numbering) + all observations."""
     obs = []; errs = []
     for k, fn in (("tencent", lambda v: tencent(v)), ("iqiyi", lambda v: iqiyi(v)),
-                  ("youku", lambda v: youku(v, ent.get("youku_keyword") or ent.get("native") or ent.get("title"))), ("bilibili", lambda v: bilibili(v))):
+                  ("youku", lambda v: youku(v, ent.get("youku_keyword") or ent.get("native") or ent.get("title"))), ("bilibili", lambda v: bilibili(v)),
+                  ("iq_album", lambda v: iq_album(v))):
         v = ent.get(k)
         if not v: continue
         try:
