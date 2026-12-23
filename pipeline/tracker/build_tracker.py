@@ -4,7 +4,7 @@ Discovery (AniList seasons/airing + Jikan/Kitsu seasons) -> multi-source verific
 Syoboi, Crunchyroll RSS, Simkl, TVmaze, AnimeSchedule, Bangumi, YouTube, Hikka, Shikimori) -> episodes.json (schema 1, same
 fields the old bot wrote) + watchlist.json + health section. No AI.
 Usage: build_tracker.py [--out PATH] [--links PATH] [--state DIR]"""
-import argparse, json, os, sys, time, urllib.request
+import argparse, re, json, os, sys, time, urllib.request
 from datetime import datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -347,9 +347,9 @@ def main():
         a = auto.get(str(i))
         if not a: return True
         age = now - datetime.fromisoformat(a.get("checked_utc", "2000-01-01T00:00:00+00:00"))
-        mapped = any(a.get(p_) for p_ in ("tencent", "iqiyi", "youku", "bilibili"))
+        mapped = any(a.get(p_) for p_ in ("tencent", "iqiyi", "youku", "bilibili", "iq_album"))
         # unmapped shows are retried daily (their AniList links may appear later, or link formats may become supported)
-        return age > (timedelta(days=3) if mapped else timedelta(hours=CFG.get("donghua_unmap_retry_hours", 24)))
+        return age > (timedelta(days=3) if mapped else timedelta(hours=CFG.get("donghua_unmap_retry_hours", 1)))
     need = [i for i in cn_ids if _stale(i)]
     if need:
         try:
@@ -361,18 +361,34 @@ def main():
             save(auto_p, auto)
         except Exception as e: status["donghua_automap"] = {"ok": False, "error": str(e)[:160]}
     for k, v in auto.items():
-        if k not in dmap and k not in retired and any(v.get(p) for p in ("tencent", "iqiyi", "youku", "bilibili")): dmap[k] = v
+        if k not in dmap and k not in retired and any(v.get(p) for p in ("tencent", "iqiyi", "youku", "bilibili", "iq_album")): dmap[k] = v
     ENR = load("/workspace/anime-enrichment/enrich.json", {}).get("series", {}) or load(os.path.join(ROOT, "enrichment/enrich.json"), {}).get("series", {})
     dst_p = os.path.join(a.state, "donghua_state.json"); dst = load(dst_p, {}); dn = derr = 0
     for k, ent in dmap.items():
         best, obs_, errs = DH.latest_for(ent)
         if errs: derr += 1
         if not best: continue
-        aid = int(k); off = int(ent.get("episode_offset") or 0)
+        aid = int(k); off = int(ent.get("episode_offset") or (auto.get(k) or {}).get("episode_offset") or 0)
         if not off and not ent.get("anilist_numbering_wrong"):
             al = [r["episode"] for r in recs.values() if r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and not r.get("is_rerun")
                   and "anilist" in (r.get("sources_agreed") or []) and r["air_time_utc"] <= now.strftime("%Y-%m-%dT%H:%M:%SZ")]
-            if al and best["episode"] - max(al) > 50:   # platform numbers cumulatively (e.g. 507 = season ep 233)
+            if not al or best["episode"] - max(al) <= 50:
+                # smaller cumulative offsets (e.g. Youku 53 = season episode 27): use the Bangumi season/absolute pair
+                # recorded by the cross-check ("الموسم الحلقة 27 = الترقيم التراكمي 53")
+                for r in list(recs.values()) + [x for x in prev_eps if isinstance(x, dict)]:
+                    if off or r.get("anilist_id") != aid: continue
+                    for note in ((r.get("cross_check") or {}).get("notes") or []):
+                        mm = re.search(r"الحلقة (\d+) = الترقيم التراكمي (\d+)", str(note)) or re.search(r"ترقيم تراكمي: (\d+) = الحلقة (\d+)", str(note))
+                        if mm:
+                            a_, b_ = int(mm.group(1)), int(mm.group(2))
+                            se_, cu_ = (a_, b_) if b_ > a_ else (b_, a_)
+                            # only when AniList itself counts within the season (its latest aired number is below the absolute one)
+                            if 0 <= best["episode"] - cu_ < 3 and al and max(al) <= se_ + 2 \
+                                        and not any(x.get("anilist_id") == aid and isinstance(x.get("episode"), int) and x["episode"] > se_ + 2
+                                                    and str(x.get("release_status") or "") == "released" for x in prev_eps):
+                                off = cu_ - se_
+                                if k in auto and off: auto[k]["episode_offset"] = off; save(auto_p, auto)
+            if not off and al and best["episode"] - max(al) > 50:   # platform numbers cumulatively (e.g. 507 = season ep 233)
                 off = best["episode"] - max(al); ent["episode_offset_auto"] = off
                 if k in auto: auto[k]["episode_offset"] = off; save(auto_p, auto)
         ep = best["episode"] - off
@@ -430,7 +446,7 @@ def main():
                 r["release_status"] = "released"
                 r["sources_agreed"] = sorted(set(r.get("sources_agreed", []) + ["platform:" + best["platform"]]))
                 r["notes"] = (r.get("notes") or "") + "; official platform latest = %d" % ep
-        for rk in [rk for rk, r in recs.items() if r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and r["episode"] < ep
+        for rk in [rk for rk, r in recs.items() if not ent.get("anilist_numbering_wrong") and r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and r["episode"] < ep
                    and r.get("air_time_utc", "") > now.strftime("%Y-%m-%dT%H:%M:%SZ") and not r.get("is_rerun")]:
             del recs[rk]   # AniList schedules a number the platform already passed -> its numbering is off
         if air < keep_from: continue
@@ -485,6 +501,29 @@ def main():
                 if e.get(f) and not recs[k].get(f): recs[k][f] = e[f]
             continue
         if air >= keep_from and (air < vstart or e.get("is_rerun") or e.get("release_status")): recs[k] = e
+    # older held CN records (outside the 72 h verification window) are carried forward above, after the platform pass:
+    # release those the official platform has since passed, unless a source contradicts their number
+    for k, r in recs.items():
+        if r.get("release_status") != "held_no_platform_listing" or r.get("is_rerun") or not isinstance(r.get("episode"), int): continue
+        st = dst.get(str(r.get("anilist_id"))) or {}
+        pe = st.get("episode")
+        if not isinstance(pe, int) or r["episode"] > pe: continue
+        if r.get("air_time_utc", "") > now.strftime("%Y-%m-%dT%H:%M:%SZ"): continue
+        # the official platform listing episode >= this number is the authority for CN releases, even if other sources disagree
+        r["release_status"] = "released"
+        if st.get("platform"): r["sources_agreed"] = sorted(set(r.get("sources_agreed", []) + ["platform:" + st["platform"]]))
+        r["notes"] = (r.get("notes") or "") + "; official platform latest = %d" % pe
+    # non-CN episodes held only for low confidence, whose air time passed more than low_confidence_release_hours ago and that no
+    # source contradicts, are released (AniList is the primary schedule; a single unconfirmed airing should not stay hidden for days)
+    lc_h = float(CFG.get("low_confidence_release_hours", 12))
+    for k, r in recs.items():
+        if r.get("release_status") != "held_low_confidence" or r.get("is_rerun") or r.get("country") == "CN": continue
+        if r.get("sources_conflicting"): continue
+        try: air = datetime.fromisoformat(str(r.get("air_time_utc")).replace("Z", "+00:00"))
+        except Exception: continue
+        if air <= now - timedelta(hours=lc_h):
+            r["release_status"] = "released"
+            r["notes"] = (r.get("notes") or "") + "; released after %d h without contradicting source" % int(lc_h)
     # released_at_utc = first time the pipeline marked the episode released (Telegram cutover filter uses it)
     prev_rel = {"%s:%s" % (e.get("anilist_id"), e.get("episode")): e.get("released_at_utc") for e in prev_eps if e.get("released_at_utc")}
     for k, r in recs.items():
