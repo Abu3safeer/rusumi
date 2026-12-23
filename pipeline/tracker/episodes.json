@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T01:49+03:00",
+ "generated_at_riyadh": "2026-12-24T02:19+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
@@ -9,18 +9,18 @@
   },
   "simkl": {
    "ok": true,
-   "observations": 865,
+   "observations": 868,
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 129,
    "secs": 0
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 0
-  },
-  "shikimori": {
-   "ok": true,
-   "observations": 130,
-   "secs": 0
+   "secs": 1
   },
   "bangumi": {
    "ok": true,
@@ -32,11 +32,6 @@
    "observations": 101,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 144,
-   "secs": 2
-  },
   "hikka": {
    "ok": true,
    "observations": 586,
@@ -44,8 +39,13 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 330,
-   "secs": 8
+   "observations": 326,
+   "secs": 6
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 144,
+   "secs": 6
   },
   "animeschedule": {
    "ok": true,
@@ -54,8 +54,8 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 480,
-   "secs": 42
+   "observations": 529,
+   "secs": 57
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,34 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Mahou no Angel Sweet Mint",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 2040,
-   "anidb_id": null,
-   "mal_id": 2040,
-   "episode": 17,
-   "episode_total": 47,
-   "air_time_utc": "2026-12-16T23:00:00Z",
-   "platform": [],
-   "jp_tv_stations": "TOKYO MX2",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mahou Shoujo"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Da Xia Shou Mu Ren",
    "title_en": "The Guardian of Daxia",
@@ -8039,17 +8011,18 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "bangumi"
+    "bangumi",
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, bangumi)",
+   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -58148,5 +58121,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-23T22:49:02Z"
+ "last_checked_utc": "2026-12-23T23:19:16Z"
 }
