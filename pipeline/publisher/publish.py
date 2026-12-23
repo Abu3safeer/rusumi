@@ -70,6 +70,38 @@ def enrichment():
 def season_from(ep):
     return None
 
+CATALOG = os.path.join(os.path.dirname(BASE), "state", "season_catalog.json")   # written by the tracker
+_SEASON_AR = {"WINTER": "شتاء", "SPRING": "ربيع", "SUMMER": "صيف", "FALL": "خريف"}
+_CAT = None
+
+def catalog():
+    global _CAT
+    if _CAT is None:
+        d = load(CATALOG, {}) or {}
+        _CAT = {str(k): v for k, v in (d.get("shows") or {}).items() if isinstance(v, dict)}
+    return _CAT
+
+def catalog_season(aid):
+    c = catalog().get(str(aid)) or {}
+    se, y = c.get("season"), c.get("season_year")
+    return "%s %s" % (_SEASON_AR[se], y) if se in _SEASON_AR and y else None
+
+def enrich_season(aid, ser_i):
+    si = (ser_i or {}).get(str(aid)) or {}
+    se, y = si.get("season"), si.get("year")
+    return "%s %s" % (_SEASON_AR[se], y) if se in _SEASON_AR and y else None
+
+_SER_I = None
+def _season_pick(*vals_aid):
+    """First real season label among the publisher cache, the tracker record, the season catalog and enrich.json.
+    'غير محدد' is treated as missing."""
+    *vals, aid = vals_aid
+    global _SER_I
+    if _SER_I is None: _SER_I = load_enrich()[0]
+    for v in list(vals) + [catalog_season(aid), enrich_season(aid, _SER_I)]:
+        if v and str(v).strip() and str(v).strip() != "غير محدد": return v
+    return None
+
 
 MATCHES = os.environ.get("MATCHES_FILE", "/workspace/anime-matching/matches.json")
 DB_URL = {"anidb": "https://anidb.net/anime/%s", "tvdb": "https://thetvdb.com/dereferrer/series/%s", "tmdb": "https://www.themoviedb.org/tv/%s", "mal": "https://myanimelist.net/anime/%s"}
@@ -178,7 +210,7 @@ def normalize():
             "tvdb_id": e.get("tvdb_id"), "tmdb_id": e.get("tmdb_id"),
             "title": e.get("title"), "title_en": e.get("title_en"), "title_ar": x.get("title_ar") or e.get("title_ar"),
             "episode": e.get("episode"), "episode_total": e.get("episode_total"),
-            "season": x.get("season") or e.get("season"),
+            "season": _season_pick(x.get("season"), e.get("season"), aid),
             "air_time_utc": e.get("air_time_utc"),
             "platforms": plats,
             "medium": MEDIUM.get((e.get("type") or "").upper(), "other"),
@@ -500,7 +532,7 @@ def update_series_archive(tree, data, ser_i, blocked=frozenset(), rr=frozenset()
             pub_eps.append({k: e.get(k) for k in EP_FIELDS if e.get(k) not in (None, "", [], {}) or k in ("episode",)})
         pub = {"series_info": si, "episodes": pub_eps}
         p = os.path.join(out_dir, aid + ".json")
-        if not pub_eps:
+        if not pub_eps and not a.get("catalog"):
             if os.path.exists(p): os.remove(p); changed.append("data/series/%s.json" % aid)
             continue   # series left with no (non-rerun) episodes: not published
         if load(p, None) != pub: cj(p, pub); changed.append("data/series/%s.json" % aid)
@@ -537,7 +569,7 @@ def update_series_archive(tree, data, ser_i, blocked=frozenset(), rr=frozenset()
 
 # ---------------- change detection (skip build/git when nothing changed) ----------------
 HASH_STATE = os.path.join(STATE, "input_hashes.json")
-INPUTS = {"episodes": SRC, "matches": MATCHES, "links": LINKS, "enrich": ENRICH}
+INPUTS = {"episodes": SRC, "matches": MATCHES, "links": LINKS, "enrich": ENRICH, "catalog": os.path.join(os.path.dirname(BASE), "state", "season_catalog.json")}
 
 def _sha_file(p):
     try:
@@ -820,6 +852,73 @@ def delayed_series():
             out[aid] = {"last_official_episode": e.get("last_official_episode")}
     return out
 
+def fill_day_seasons(tree):
+    """Fill missing / 'غير محدد' season labels in already published day files (past days are never re-merged otherwise)."""
+    ddir = os.path.join(tree, "data", "days"); changed = []; filled = 0
+    if not os.path.isdir(ddir): return changed
+    ser_i = load_enrich()[0]
+    for fn in sorted(os.listdir(ddir)):
+        if not fn.endswith(".json"): continue
+        p = os.path.join(ddir, fn); j = load(p, {}) or {}; mod = False
+        for e in j.get("episodes", []):
+            cur = e.get("season")
+            if cur and str(cur).strip() != "غير محدد": continue
+            v = _season_pick(None, None, str(e.get("anilist_id") or ""))
+            if not v:
+                si = e.get("series_info") or {}
+                v = enrich_season("", {}) or None
+                se, y = si.get("season"), si.get("year")
+                if se in _SEASON_AR and y: v = "%s %s" % (_SEASON_AR[se], y)
+            if v:
+                e["season"] = v; mod = True; filled += 1
+            elif cur == "غير محدد":
+                e.pop("season", None); mod = True
+        if mod:
+            j["u"] = datetime.datetime.now(RIYADH).isoformat(timespec="seconds"); cj(p, j); changed.append("data/days/" + fn)
+    if filled or changed: print("[season] filled %d episode season labels in %d day files" % (filled, len(changed)))
+    return changed
+
+def add_catalog_series(blocked=frozenset()):
+    """Season catalog shows that have no archived episode yet (new-season shows before their first listed episode, and shows
+    without an AniList airing schedule) get a series archive record, so their page exists before/when they start.
+    Only shows whose AniList season is the current or next season, or that are RELEASING, are added."""
+    cat = catalog()
+    if not cat: return 0
+    os.makedirs(SERIES_STATE, exist_ok=True)
+    now = datetime.datetime.now(RIYADH)
+    order = ["WINTER", "SPRING", "SUMMER", "FALL"]
+    cs = order[(now.month - 1) // 3]; cy = now.year
+    ni = (order.index(cs) + 1) % 4; ns, ny = order[ni], cy + (1 if ni == 0 else 0)
+    added = 0
+    for aid, c in cat.items():
+        if c.get("adult") or str(aid) in blocked: continue
+        in_season = (c.get("season"), c.get("season_year")) in ((cs, cy), (ns, ny))
+        if not (in_season or c.get("status") == "RELEASING"): continue
+        p = os.path.join(SERIES_STATE, aid + ".json")
+        a = load(p, None)
+        if a is None:
+            a = {"anilist_id": int(aid) if aid.isdigit() else aid, "series_info": {}, "meta": {}, "episodes": {}}
+            added += 1
+        before = json.dumps(a, sort_keys=True, ensure_ascii=False)
+        a["catalog"] = True
+        meta = a.setdefault("meta", {})
+        for k, v in (("title", c.get("title")), ("title_en", c.get("title_en")), ("episode_total", c.get("episodes"))):
+            if v not in (None, "") and not meta.get(k): meta[k] = v
+        si = a.get("series_info") if isinstance(a.get("series_info"), dict) else {}
+        base = {"title": c.get("title"), "title_en": c.get("title_en"), "title_native": c.get("title_native"),
+                "title_ar": c.get("synonym_ar"), "cover_url": c.get("cover_url"), "format": c.get("format"),
+                "status": c.get("status"), "season": c.get("season"), "year": c.get("season_year"),
+                "episode_total": c.get("episodes"), "start_date": c.get("start_date"), "is_adult": bool(c.get("adult"))}
+        if not c.get("has_schedule"): base["schedule_status"] = "no_anilist_schedule"
+        merged = dict(si)
+        for k, v in base.items():
+            if v not in (None, "") and merged.get(k) in (None, "", [], {}): merged[k] = v
+        if c.get("has_schedule"): merged.pop("schedule_status", None)
+        a["series_info"] = merged
+        if json.dumps(a, sort_keys=True, ensure_ascii=False) != before: cj(p, a)
+    if added: print("[catalog] new series archive records: %d" % added)
+    return added
+
 def main():
     dry = "--dry-run" in sys.argv; build_only = "--build-only" in sys.argv
     force = "--force" in sys.argv
@@ -846,6 +945,10 @@ def main():
         files += [f for f in rch if f not in files]
         print("[rerun] excluded episode keys: %d | removed from published day files: %d" % (len(rr), rrem))
     except Exception as ex: print("[rerun] purge skipped:", str(ex)[:200])          # published day files never receive adult episodes
+    try: files += fill_day_seasons(tree)
+    except Exception as ex: print("[season] fill skipped:", str(ex)[:200])
+    try: add_catalog_series(blocked)
+    except Exception as ex: print("[catalog] skipped:", str(ex)[:200])
     try: files += update_series_archive(tree, data, load_enrich()[0], blocked, rr)   # archive (state/) keeps everything except reruns; tree skips blocked
     except Exception as ex: print("[series] skipped:", str(ex)[:200])
     try:
