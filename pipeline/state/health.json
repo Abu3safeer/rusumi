@@ -1,14 +1,14 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 179,
+  "secs": 205,
   "episodes": 292,
   "held": 12,
   "watchlist": 306,
   "sources": {
    "anilist": {
     "ok": true,
-    "observations": 43
+    "observations": 44
    },
    "simkl": {
     "ok": true,
@@ -32,7 +32,7 @@
    },
    "syoboi": {
     "ok": true,
-    "observations": 363
+    "observations": 361
    },
    "youtube": {
     "ok": true,
@@ -44,7 +44,7 @@
    },
    "bangumi": {
     "ok": true,
-    "observations": 35
+    "observations": 37
    },
    "tvmaze": {
     "ok": true,
@@ -63,19 +63,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-23T00:34:33Z",
- "run_at_utc": "2026-12-23T00:37:42Z",
+ "tracker_run_utc": "2026-12-23T01:03:16Z",
+ "run_at_utc": "2026-12-23T01:07:21Z",
  "mode": "live",
- "run_secs": 189,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/51209509678",
+ "run_secs": 245,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/51214408420",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 178
+   "secs": 206
   },
   "match": {
    "rc": 0,
-   "secs": 0
+   "secs": 24
   },
   "links": {
    "rc": 0,
@@ -87,15 +87,15 @@
   },
   "publish": {
    "rc": 0,
-   "secs": 8
+   "secs": 13
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   }
  },
  "ok": true,
@@ -109,13 +109,13 @@
    "cover": 0
   },
   "due": {
-   "match": 0,
-   "links": 0,
+   "match": 1,
+   "links": 1,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-23T00:37:42Z",
+  "run_utc": "2026-12-23T01:07:20Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -130,7 +130,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-23T00:37:41Z",
+  "checked_utc": "2026-12-23T01:07:20Z",
   "site_hash": "cd8d1910458f8d98",
   "result": "throttled",
   "next_allowed_utc": "2026-12-23T01:51:54Z",
