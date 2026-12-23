@@ -518,12 +518,19 @@ def main():
     # non-CN episodes held only for low confidence, whose air time passed more than low_confidence_release_hours ago and that no
     # source contradicts, are released (AniList is the primary schedule; a single unconfirmed airing should not stay hidden for days)
     lc_h = float(CFG.get("low_confidence_release_hours", 12))
+    prev_by_key = {"%s:%s" % (e.get("anilist_id"), e.get("episode")): e for e in prev_eps if isinstance(e, dict)}
     for k, r in recs.items():
         if r.get("release_status") != "held_low_confidence" or r.get("is_rerun") or r.get("country") == "CN": continue
         if r.get("sources_conflicting"): continue
         try: air = datetime.fromisoformat(str(r.get("air_time_utc")).replace("Z", "+00:00"))
         except Exception: continue
-        if air <= now - timedelta(hours=lc_h):
+        pk = "%s:%s" % (r.get("anilist_id"), r.get("episode"))
+        was_shown = pk in prev_by_key and not prev_by_key[pk].get("release_status") and not prev_by_key[pk].get("is_rerun")
+        if was_shown and air <= now:
+            # the previous output listed this episode without a hold, so it is already on the site: do not hide it again
+            r["release_status"] = "released"
+            r["notes"] = (r.get("notes") or "") + "; kept released: already listed in the previous output"
+        elif air <= now - timedelta(hours=lc_h):
             r["release_status"] = "released"
             r["notes"] = (r.get("notes") or "") + "; released after %d h without contradicting source" % int(lc_h)
     # released_at_utc = first time the pipeline marked the episode released (Telegram cutover filter uses it)
