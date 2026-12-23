@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-23T20:03+03:00",
+ "generated_at_riyadh": "2026-12-23T20:35+03:00",
  "window_riyadh": "2026-12-16..2027-04-01",
  "sources": {
   "anilist": {
@@ -30,22 +30,22 @@
   "bangumi": {
    "ok": true,
    "observations": 28,
-   "secs": 1
+   "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 594,
-   "secs": 4
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 367,
    "secs": 6
   },
   "youtube": {
    "ok": true,
    "observations": 144,
-   "secs": 8
+   "secs": 7
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 366,
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
@@ -54,8 +54,8 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 413,
-   "secs": 56
+   "observations": 414,
+   "secs": 48
   },
   "donghua_platforms": {
    "ok": true,
@@ -9169,6 +9169,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -9179,7 +9180,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -9253,6 +9254,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -9263,10 +9265,12 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 24",
+     "crunchyroll: ترقيم تراكمي: 24 = الحلقة 12 داخل الموسم",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 24)",
      "syoboi: ترقيم تراكمي: 24 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -58083,5 +58087,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-23T17:03:16Z"
+ "last_checked_utc": "2026-12-23T17:35:32Z"
 }
