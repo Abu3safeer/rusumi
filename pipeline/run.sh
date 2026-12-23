@@ -15,7 +15,7 @@ mkdir -p /workspace/anime-secrets && umask 077 && printf 'TMDB_API_KEY=%s\nTVDB_
 rm -rf "$P/publisher/site" "$P/publisher/tree"; mkdir -p "$P/publisher/site" "$P/publisher/tree"
 ( cd "$ROOT" && for f in * .nojekyll .gitlab-ci.yml; do [ -e "$f" ] || continue; case "$f" in pipeline) ;; *) cp -r "$f" "$P/publisher/tree/"; cp -r "$f" "$P/publisher/site/";; esac; done )
 rm -f /tmp/rusumi_steps; declare -A RC; T0=$(date +%s)
-run(){ local name=$1; shift; local t=$(date +%s); echo "::group::$name"; timeout "${STEP_TIMEOUT:-1200}" "$@"; RC[$name]=$?; echo "::endgroup::"; echo "$name rc=${RC[$name]} $(( $(date +%s)-t ))s"; echo "$name ${RC[$name]} $(( $(date +%s)-t ))" >> /tmp/rusumi_steps; }
+run(){ local name=$1; shift; local t=$(date +%s); echo "::group::$name"; timeout "${STEP_TIMEOUT:-1200}" python3 -u "${@:2}"; RC[$name]=$?; echo "::endgroup::"; echo "$name rc=${RC[$name]} $(( $(date +%s)-t ))s"; echo "$name ${RC[$name]} $(( $(date +%s)-t ))" >> /tmp/rusumi_steps; }
 [ "$(step tracker)" = True ] && run tracker python3 "$P/tracker/build_tracker.py"
 eval "$(python3 "$P/gaps.py" | tail -1)"; echo "gaps: match=$MATCH_RETRY links=$LINKS_RETRY enrich=$ENRICH_FORCE"
 if [ "$(step match)" = True ]; then
@@ -54,4 +54,9 @@ H["steps"]={l.split()[0]:{"rc":int(l.split()[1]),"secs":int(l.split()[2])} for l
 H["ok"]=all(v["rc"]==0 for v in H["steps"].values())
 os.makedirs(os.path.dirname(hp),exist_ok=True); json.dump(H,open(hp,"w"),ensure_ascii=False,indent=1)
 PY
+# A failed or timed-out step (e.g. tracker rc=124) must make the workflow run fail visibly instead of reporting success.
+# State written above is still committed by the workflow (the commit step runs with if: always()).
+FAILED=""
+for k in "${!RC[@]}"; do [ "${RC[${k}]}" = 0 ] || FAILED="${FAILED} ${k}=${RC[${k}]}"; done
+if [ -n "${FAILED}" ]; then echo "::error::pipeline steps failed:${FAILED}"; exit 1; fi
 exit 0
