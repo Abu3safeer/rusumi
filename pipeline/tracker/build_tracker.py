@@ -36,7 +36,7 @@ def gql(q, v):
     raise err
 
 META_Q = """query($ids:[Int],$p:Int){Page(page:$p,perPage:50){pageInfo{hasNextPage}
- media(id_in:$ids,type:ANIME){id idMal synonyms isAdult genres countryOfOrigin format status episodes title{romaji english native}
+ media(id_in:$ids,type:ANIME){id idMal synonyms isAdult genres countryOfOrigin format status episodes season seasonYear startDate{year month day} coverImage{large} title{romaji english native}
   nextAiringEpisode{episode airingAt} externalLinks{site url}}}}"""
 SEASON_Q = """query($p:Int,$s:MediaSeason,$y:Int,$st:[MediaStatus]){Page(page:$p,perPage:50){pageInfo{hasNextPage}
  media(season:$s,seasonYear:$y,type:ANIME,status_in:$st,isAdult:false){id idMal isAdult genres countryOfOrigin format status episodes
@@ -55,6 +55,26 @@ def pages(q, v, maxp=20):
 
 def season_of(dt):
     m = dt.month; s = ["WINTER", "SPRING", "SUMMER", "FALL"][(m - 1) // 3]; return s, dt.year
+
+def upcoming_end(now):
+    """End of the upcoming window: the last moment (Riyadh) of the season AFTER the current one, so every announced
+    premiere of the next season is listed well before it starts (was a fixed now + upcoming_days = 7 days)."""
+    r = now.astimezone(RIYADH)
+    s, y = season_of(r)
+    if not CFG.get("upcoming_through_next_season", True):
+        return now + timedelta(days=CFG["upcoming_days"])
+    ns, ny = next_season(s, y)
+    end_month = {"WINTER": 3, "SPRING": 6, "SUMMER": 9, "FALL": 12}[ns]
+    if end_month == 12: end = datetime(ny + 1, 1, 1, tzinfo=RIYADH)
+    else: end = datetime(ny, end_month + 1, 1, tzinfo=RIYADH)
+    return max(end.astimezone(UTC), now + timedelta(days=CFG["upcoming_days"]))
+
+SEASON_AR = {"WINTER": "شتاء", "SPRING": "ربيع", "SUMMER": "صيف", "FALL": "خريف"}
+
+def season_label(season, year):
+    """AniList season + year -> site label such as 'شتاء 2027' (None when AniList has no season)."""
+    if not season or not year or season not in SEASON_AR: return None
+    return "%s %s" % (SEASON_AR[season], year)
 
 def next_season(s, y):
     i = ["WINTER", "SPRING", "SUMMER", "FALL"].index(s); return (["WINTER", "SPRING", "SUMMER", "FALL"][(i + 1) % 4], y + (1 if i == 3 else 0))
@@ -127,6 +147,52 @@ def discover(state, status, now):
         save(wl_p, wl)
     return wl
 
+CATALOG_Q = """query($ids:[Int],$p:Int){Page(page:$p,perPage:50){pageInfo{hasNextPage}
+ media(id_in:$ids,type:ANIME){id idMal isAdult genres countryOfOrigin format status episodes season seasonYear
+  startDate{year month day} coverImage{large} title{romaji english native} synonyms nextAiringEpisode{episode airingAt}
+  airingSchedule(perPage:1){nodes{episode airingAt}}}}}"""
+
+def _date(d):
+    d = d or {}
+    if not d.get("year"): return None
+    return "%04d-%02d%s" % (d["year"], d.get("month") or 1, "-%02d" % d["day"] if d.get("day") else "")
+
+def update_catalog(state, wl, status, now):
+    """Season catalog (state/season_catalog.json): every non-retired watchlist show with AniList season, start date, cover and
+    whether AniList has an airing schedule. The publisher uses it to give new-season shows a page before their first episode is
+    listed, to keep shows without an AniList schedule visible, and to fill season labels. Refreshed every catalog_refresh_hours."""
+    p = os.path.join(state, "season_catalog.json"); cat = load(p, {})
+    shows_old = cat.get("shows", {}) if isinstance(cat, dict) else {}
+    shows = {k: v for k, v in wl.get("shows", {}).items() if not v.get("retired_utc")}
+    try: last = datetime.fromisoformat(str(cat.get("updated_utc")).replace("Z", "+00:00"))
+    except Exception: last = None
+    fresh = last and (now - last) < timedelta(hours=CFG.get("catalog_refresh_hours", 6))
+    if fresh and all(k in shows_old for k in shows):
+        return cat
+    ids = sorted(int(k) for k in shows if k.isdigit())
+    got = {}
+    try:
+        for i in range(0, len(ids), 50):
+            for m in pages(CATALOG_Q, {"ids": ids[i:i + 50]}):
+                nodes = (m.get("airingSchedule") or {}).get("nodes") or []
+                syn = next((x for x in m.get("synonyms") or [] if x and any("\u0600" <= ch <= "\u06ff" for ch in x)), None)
+                got[str(m["id"])] = {"title": m["title"]["romaji"], "title_en": m["title"].get("english"), "title_native": m["title"].get("native"),
+                    "synonym_ar": syn, "mal_id": m.get("idMal"), "format": m.get("format"), "status": m.get("status"),
+                    "country": m.get("countryOfOrigin"), "episodes": m.get("episodes"), "season": m.get("season"), "season_year": m.get("seasonYear"),
+                    "start_date": _date(m.get("startDate")), "cover_url": (m.get("coverImage") or {}).get("large"),
+                    "adult": adult(m), "has_schedule": bool(nodes), "next_airing": (m.get("nextAiringEpisode") or {}).get("airingAt")}
+        out = {}
+        for k in shows:
+            if k in got: out[k] = got[k]
+            elif k in shows_old: out[k] = shows_old[k]
+        cat = {"updated_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "shows": out}
+        save(p, cat)
+        status["season_catalog"] = {"ok": True, "shows": len(out), "no_schedule": sum(1 for v in out.values() if not v.get("has_schedule"))}
+    except Exception as e:
+        status["season_catalog"] = {"ok": False, "error": "%s: %s" % (type(e).__name__, str(e)[:160])}
+        cat = {"updated_utc": cat.get("updated_utc") if isinstance(cat, dict) else None, "shows": shows_old}
+    return cat
+
 def meta_for(ids):
     out = {}; ids = sorted(set(int(i) for i in ids if i))
     for i in range(0, len(ids), 50):
@@ -144,13 +210,35 @@ def run_cc(start, end, status, only_anilist=False):
             "shikimori": lambda: CC.fetch_shikimori(start, end), "youtube": lambda: CC.fetch_youtube(baseline, start, end)}
     jobs = {k: v for k, v in jobs.items() if src.get(k, True)}
     obs = []
-    import concurrent.futures as cf
-    with cf.ThreadPoolExecutor(max_workers=5) as ex:
-        fs = {ex.submit(f): n for n, f in jobs.items()}
-        for f in cf.as_completed(fs):
-            n = fs[f]
-            try: r = f.result(); status[n] = {"ok": True, "observations": len(r)}; obs += r
-            except Exception as e: status[n] = {"ok": False, "error": "%s: %s" % (type(e).__name__, str(e)[:160])}
+    # Each source runs in a daemon thread with its own time budget (CFG source_budget_secs, default 420 s).
+    # A source that is slow or stuck is reported as failed and ignored; it can no longer hold the whole tracker
+    # until the 1200 s step timeout (Bangumi answers took ~30 s per request on 2026-12-23 and did exactly that).
+    import threading, queue as _q
+    budget = float(CFG.get("source_budget_secs", 420))
+    q = _q.Queue()
+    def _worker(n, f):
+        CC.set_deadline(time.monotonic() + budget)
+        t = time.time()
+        try: q.put((n, f(), None, round(time.time() - t)))
+        except BaseException as e: q.put((n, None, e, round(time.time() - t)))
+    pending = set(jobs)
+    for n, f in jobs.items():
+        threading.Thread(target=_worker, args=(n, f), daemon=True, name="src-" + n).start()
+    deadline = time.monotonic() + budget + 30
+    while pending:
+        left = deadline - time.monotonic()
+        if left <= 0: break
+        try: n, r, e, secs = q.get(timeout=left)
+        except _q.Empty: break
+        pending.discard(n)
+        if e is None:
+            status[n] = {"ok": True, "observations": len(r), "secs": secs}; obs += r
+        else:
+            status[n] = {"ok": False, "error": "%s: %s" % (type(e).__name__, str(e)[:160]), "secs": secs}
+        print("source %s %s %ss" % (n, "ok" if e is None else "failed", secs), flush=True)
+    for n in sorted(pending):
+        status[n] = {"ok": False, "error": "timeout: no result within %d s" % int(budget + 30)}
+        print("source %s timeout" % n, flush=True)
     results, unresolved = CC.compare(baseline, obs, maps, start, end)
     try: CC.add_explanations(results)
     except Exception: pass
@@ -173,13 +261,15 @@ def main():
     a_state = a.state
     status = {}; t0 = time.time()
     wl = discover(a.state, status, now)
+    catalog = update_catalog(a.state, wl, status, now)
     prev = load(a.out, {}); prev_eps = prev.get("episodes", []) if isinstance(prev, dict) else []
     links = load(a.links, {})
     lastep_p = os.path.join(a.state, "last_episode.json"); lastep = load(lastep_p, {})
     vstart = now - timedelta(hours=CFG["verify_window_hours_back"]); vend = now + timedelta(hours=1)
     keep_from = now - timedelta(days=CFG["keep_days_back"])
     _, results, allobs = run_cc(vstart.astimezone(RIYADH), vend.astimezone(RIYADH), status)
-    up, _, _ = run_cc(vend.astimezone(RIYADH), (now + timedelta(days=CFG["upcoming_days"])).astimezone(RIYADH), {}, only_anilist=True)
+    up_end = upcoming_end(now)
+    up, _, _ = run_cc(vend.astimezone(RIYADH), up_end.astimezone(RIYADH), {}, only_anilist=True)
     ids = [r["anilist_id"] for r in results] + [o["ids"]["anilist"] for o in up]
     meta = meta_for(ids)
     recs = {}
@@ -189,7 +279,8 @@ def main():
                 "anidb_id": None, "mal_id": m.get("idMal"), "episode": ep, "episode_total": m.get("episodes"),
                 "air_time_utc": air, "platform": [l["site"] for l in (m.get("externalLinks") or []) if l.get("site")][:6],
                 "jp_tv_stations": None, "type": m.get("format"), "country": m.get("countryOfOrigin"),
-                "genres": g, "is_ecchi": any(x.lower() == "ecchi" for x in g)}
+                "genres": g, "is_ecchi": any(x.lower() == "ecchi" for x in g),
+                "season": season_label(m.get("season"), m.get("seasonYear"))}
     # 1) verification window
     for r in results:
         aid = r["anilist_id"]; m = meta.get(aid)
@@ -252,7 +343,14 @@ def main():
     cn_ids = [int(k) for k, v in wl.get("shows", {}).items() if v.get("country") == "CN" and k not in retired] \
              + [i for i, m in meta.items() if m.get("countryOfOrigin") == "CN"]
     cn_ids = sorted(set(cn_ids) - {int(k) for k in dmap})
-    need = [i for i in cn_ids if str(i) not in auto or (now - datetime.fromisoformat(auto[str(i)].get("checked_utc", "2000-01-01T00:00:00+00:00"))) > timedelta(days=3)]
+    def _stale(i):
+        a = auto.get(str(i))
+        if not a: return True
+        age = now - datetime.fromisoformat(a.get("checked_utc", "2000-01-01T00:00:00+00:00"))
+        mapped = any(a.get(p_) for p_ in ("tencent", "iqiyi", "youku", "bilibili"))
+        # unmapped shows are retried daily (their AniList links may appear later, or link formats may become supported)
+        return age > (timedelta(days=3) if mapped else timedelta(hours=CFG.get("donghua_unmap_retry_hours", 24)))
+    need = [i for i in cn_ids if _stale(i)]
     if need:
         try:
             for i, m in meta_for(need).items():
@@ -401,7 +499,7 @@ def main():
             if not cur or e["episode"] > cur["episode"]: lastep[str(e["anilist_id"])] = {"episode": e["episode"], "air": e["air_time_utc"]}
     save(lastep_p, lastep)
     out = {"schema": 1, "generated_at_riyadh": now.astimezone(RIYADH).isoformat(timespec="minutes"),
-           "window_riyadh": "%s..%s" % (keep_from.astimezone(RIYADH).date(), (now + timedelta(days=CFG["upcoming_days"])).astimezone(RIYADH).date()),
+           "window_riyadh": "%s..%s" % (keep_from.astimezone(RIYADH).date(), up_end.astimezone(RIYADH).date()),
            "sources": {k: v for k, v in status.items()}, "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
            "verification_levels": {"2": ">=2 independent sources + AniList", "1": "AniList + 1 source", "0": "AniList only (held if aired)"},
            "episodes": eps, "last_checked_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ")}

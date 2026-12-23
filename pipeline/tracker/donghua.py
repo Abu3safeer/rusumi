@@ -56,7 +56,9 @@ def youku(show_id, keyword):
 
 def bilibili(season_id):
     j = json.loads(CC.http("https://api.bilibili.com/pgc/view/web/season?season_id=%s" % season_id, headers=UA))
-    eps = [e for e in (j.get("result") or {}).get("episodes") or [] if str(e.get("title", "")).isdigit()]
+    # badge 预告 = preview/trailer entry (not released yet); it carries the number of the NEXT episode
+    eps = [e for e in (j.get("result") or {}).get("episodes") or [] if str(e.get("title", "")).isdigit()
+           and e.get("badge") != "预告" and e.get("section_type") != 1]
     if not eps: return None
     e = max(eps, key=lambda x: int(x["title"]))
     return {"episode": int(e["title"]), "url": "https://www.bilibili.com/bangumi/play/ep%s" % e["ep_id"], "title": e.get("long_title"),
@@ -65,7 +67,14 @@ def bilibili(season_id):
 PAT = {"tencent": r"v\.qq\.com/(?:x/cover|detail/[a-z]|x/page)/([a-z0-9]{15})",
        "iqiyi_url": r"iqiyi\.com/(?:a_|v_)([a-z0-9]+)\.html",
        "youku": r"youku\.(?:com|tv)/.*?[?&]s=([0-9a-f]{20})",
-       "bilibili": r"bilibili\.com/bangumi/(?:play/ss|media/md)(\d+)"}
+       # locale prefixes such as /zh-Hans/ are allowed; media/md<id> links are resolved to the season id
+       "bilibili": r"bilibili\.com/(?:[a-zA-Z-]+/)?bangumi/play/ss(\d+)",
+       "bilibili_md": r"bilibili\.com/(?:[a-zA-Z-]+/)?bangumi/media/md(\d+)"}
+
+def bilibili_season_from_media(md):
+    j = json.loads(CC.http("https://api.bilibili.com/pgc/review/user?media_id=%s" % md, headers=UA))
+    sid = ((j.get("result") or {}).get("media") or {}).get("season_id")
+    return str(sid) if sid else None
 
 def ids_from_links(links):
     out = {}
@@ -74,7 +83,14 @@ def ids_from_links(links):
         for k, p in PAT.items():
             m = re.search(p, u)
             if m and k not in out:
-                if k == "bilibili" and "/media/md" in u: continue
+                if k == "bilibili_md":
+                    if "bilibili" in out: continue
+                    try:
+                        sid = bilibili_season_from_media(m.group(1))
+                        if sid: out["bilibili"] = sid; out["bilibili_media"] = m.group(1)
+                    except Exception:
+                        pass
+                    continue
                 out[k] = m.group(1)
     return out
 
