@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T00:31+03:00",
+ "generated_at_riyadh": "2026-12-24T01:02+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
@@ -15,47 +15,47 @@
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 0
+   "secs": 1
   },
   "shikimori": {
    "ok": true,
    "observations": 130,
-   "secs": 0
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 27,
    "secs": 1
   },
   "livechart": {
    "ok": true,
-   "observations": 100,
-   "secs": 1
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 144,
+   "observations": 101,
    "secs": 2
   },
   "hikka": {
    "ok": true,
-   "observations": 587,
+   "observations": 586,
    "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 339,
-   "secs": 8
+   "observations": 337,
+   "secs": 6
   },
   "animeschedule": {
    "ok": true,
    "observations": 199,
    "secs": 10
   },
+  "youtube": {
+   "ok": true,
+   "observations": 144,
+   "secs": 12
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 27,
+   "secs": 17
+  },
   "tvmaze": {
    "ok": true,
    "observations": 480,
-   "secs": 42
+   "secs": 59
   },
   "donghua_platforms": {
    "ok": true,
@@ -9288,7 +9288,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -9303,7 +9302,7 @@
      "syoboi: ترقيم تراكمي: 24 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -9388,6 +9387,35 @@
    "platform_episode_url": "https://v.qq.com/x/cover/mzc0020082u0tna/b41035l2c7e.html",
    "notes": "auto: official platform list (Tencent Video) latest = 18",
    "released_at_utc": "2026-12-23T16:22:58Z"
+  },
+  {
+   "title": "Mahou no Angel Sweet Mint",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 2040,
+   "anidb_id": null,
+   "mal_id": 2040,
+   "episode": 18,
+   "episode_total": 47,
+   "air_time_utc": "2026-12-23T23:00:00Z",
+   "platform": [],
+   "jp_tv_stations": "TOKYO MX2",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mahou Shoujo"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 1990",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Xue Zhong Han Dao Xíng",
@@ -58119,5 +58147,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-23T21:31:57Z"
+ "last_checked_utc": "2026-12-23T22:02:23Z"
 }
