@@ -370,7 +370,9 @@ def main():
         if not best: continue
         aid = int(k); off = int(ent.get("episode_offset") or (auto.get(k) or {}).get("episode_offset") or 0)
         if not off and not ent.get("anilist_numbering_wrong"):
-            al = [r["episode"] for r in recs.values() if r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and not r.get("is_rerun")
+            # older records are carried forward only after this platform pass, so also look at the previous output
+            al = [r["episode"] for r in list(recs.values()) + [x for x in prev_eps if isinstance(x, dict)]
+                  if r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and not r.get("is_rerun")
                   and "anilist" in (r.get("sources_agreed") or []) and r["air_time_utc"] <= now.strftime("%Y-%m-%dT%H:%M:%SZ")]
             if not al or best["episode"] - max(al) <= 50:
                 # smaller cumulative offsets (e.g. Youku 53 = season episode 27): use the Bangumi season/absolute pair
