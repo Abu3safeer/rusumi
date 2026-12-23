@@ -1,13 +1,8 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-23T19:22+03:00",
+ "generated_at_riyadh": "2026-12-23T20:03+03:00",
  "window_riyadh": "2026-12-16..2027-04-01",
  "sources": {
-  "season_catalog": {
-   "ok": true,
-   "shows": 306,
-   "no_schedule": 63
-  },
   "anilist": {
    "ok": true,
    "observations": 30
@@ -17,14 +12,14 @@
    "observations": 865,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 132,
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
@@ -32,10 +27,10 @@
    "observations": 106,
    "secs": 1
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 144,
-   "secs": 3
+   "observations": 28,
+   "secs": 1
   },
   "hikka": {
    "ok": true,
@@ -44,8 +39,13 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 368,
-   "secs": 7
+   "observations": 367,
+   "secs": 6
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 144,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -55,12 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 413,
-   "secs": 48
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 28,
-   "secs": 54
+   "secs": 56
   },
   "donghua_platforms": {
    "ok": true,
@@ -70,7 +65,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 278,
+   "shows": 279,
    "with_ar": 141
   }
  },
@@ -9176,7 +9171,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9185,7 +9179,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -9261,7 +9255,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9273,9 +9266,45 @@
      "syoboi: ترقيم تراكمي: 24 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
+  },
+  {
+   "title": "Mahou Shoujo ni Akogarete",
+   "title_en": "Gushing Over Magical Girls",
+   "title_ar": null,
+   "anilist_id": 162780,
+   "anidb_id": null,
+   "mal_id": 54722,
+   "episode": 12,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-23T16:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "HIDIVE"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Mahou Shoujo",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "season": "شتاء 2024",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Lingjing Xingzhe",
@@ -58054,5 +58083,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-23T16:22:58Z"
+ "last_checked_utc": "2026-12-23T17:03:16Z"
 }
