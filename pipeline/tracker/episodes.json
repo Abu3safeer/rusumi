@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T13:05+03:00",
+ "generated_at_riyadh": "2026-12-24T13:36+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
@@ -19,7 +19,7 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 127,
+   "observations": 128,
    "secs": 0
   },
   "bangumi": {
@@ -44,8 +44,8 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 366,
-   "secs": 8
+   "observations": 374,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -54,8 +54,8 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 470,
-   "secs": 41
+   "observations": 471,
+   "secs": 40
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 281,
-   "with_ar": 141
+   "shows": 280,
+   "with_ar": 140
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,84 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Sylvanian Families: Freya no Colorful Everyday",
-   "title_en": null,
-   "title_ar": "عائلات سيلفانيان: أيام فريا الملوّنة",
-   "anilist_id": 218942,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-17T10:19:00Z",
-   "platform": [
-    "Instagram",
-    "YouTube",
-    "Official Site",
-    "Facebook",
-    "Twitter",
-    "TikTok"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Fantasy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "livechart"
-   ],
-   "sources_conflicting": [
-    "bangumi"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 2 sources agree (anilist, livechart)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-17T10:31:24Z"
-  },
-  {
-   "title": "Mahoutsukai Precure!",
-   "title_en": "Witchy Precure!",
-   "title_ar": null,
-   "anilist_id": 21506,
-   "anidb_id": null,
-   "mal_id": 31884,
-   "episode": 7,
-   "episode_total": 50,
-   "air_time_utc": "2026-12-17T10:31:00Z",
-   "platform": [
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Mahou Shoujo",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Dokonjou Gaeru",
    "title_en": "The Gutsy Frog",
@@ -9098,8 +9020,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -9111,8 +9033,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T10:36:28Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -58527,5 +58450,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T10:05:50Z"
+ "last_checked_utc": "2026-12-24T10:36:28Z"
 }
