@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T15:55+03:00",
+ "generated_at_riyadh": "2026-12-24T16:26+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 28
+   "observations": 27
   },
   "simkl": {
    "ok": true,
@@ -27,20 +27,20 @@
    "observations": 102,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 27,
+   "secs": 2
+  },
   "youtube": {
    "ok": true,
-   "observations": 113,
-   "secs": 1
+   "observations": 101,
+   "secs": 2
   },
   "hikka": {
    "ok": true,
-   "observations": 596,
+   "observations": 595,
    "secs": 4
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 28,
-   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -49,7 +49,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 381,
+   "observations": 380,
    "secs": 10
   },
   "tvmaze": {
@@ -8875,8 +8875,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8888,8 +8888,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T13:26:00Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9112,6 +9113,44 @@
    "episode": 12,
    "episode_total": 13,
    "air_time_utc": "2026-12-24T13:30:00Z",
+   "platform": [
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "BanG Dream! Yume∞Mita",
+   "title_en": "BanG Dream! YUME∞MITA",
+   "title_ar": null,
+   "anilist_id": 198376,
+   "anidb_id": null,
+   "mal_id": 62430,
+   "episode": 13,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-24T14:00:00Z",
    "platform": [
     "Twitter",
     "YouTube",
@@ -58443,5 +58482,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T12:55:27Z"
+ "last_checked_utc": "2026-12-24T13:26:00Z"
 }
