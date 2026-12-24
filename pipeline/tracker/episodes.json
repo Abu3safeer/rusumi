@@ -1,25 +1,25 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T05:59+03:00",
+ "generated_at_riyadh": "2026-12-24T06:09+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 30
+   "observations": 29
   },
   "simkl": {
    "ok": true,
    "observations": 868,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 128,
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
@@ -29,17 +29,17 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 30,
+   "observations": 29,
    "secs": 1
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 321,
-   "secs": 6
   },
   "hikka": {
    "ok": true,
    "observations": 596,
+   "secs": 5
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 323,
    "secs": 7
   },
   "animeschedule": {
@@ -50,17 +50,17 @@
   "tvmaze": {
    "ok": true,
    "observations": 454,
-   "secs": 54
+   "secs": 50
   },
   "youtube": {
    "ok": true,
-   "observations": 51,
-   "secs": 90
+   "observations": 0,
+   "secs": 115
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 22,
+   "new_records": 20,
    "errors": 0
   },
   "arabic_titles": {
@@ -76,84 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Diyi Xulie 2",
-   "title_en": "The First Order 2",
-   "title_ar": null,
-   "anilist_id": 206283,
-   "anidb_id": null,
-   "mal_id": 62945,
-   "episode": 1,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-17T03:00:00Z",
-   "platform": [
-    "Bilibili",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "cross_check": {},
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "sources_agreed": [
-    "platform:Bilibili"
-   ],
-   "platform_episode": 1,
-   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep8427844",
-   "notes": "auto: official platform list (Bilibili) episode 1",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
-  {
-   "title": "Diyi Xulie 2",
-   "title_en": "The First Order 2",
-   "title_ar": null,
-   "anilist_id": 206283,
-   "anidb_id": null,
-   "mal_id": 62945,
-   "episode": 2,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-17T03:00:00Z",
-   "platform": [
-    "Bilibili",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "cross_check": {},
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "sources_agreed": [
-    "platform:Bilibili"
-   ],
-   "platform_episode": 2,
-   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep8427845",
-   "notes": "auto: official platform list (Bilibili) episode 2",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
   {
    "title": "SPY×FAMILY",
    "title_en": "SPY x FAMILY",
@@ -6895,14 +6817,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T17:04:29Z"
   },
@@ -7717,14 +7638,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 6 sources agree (anilist, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -8777,8 +8697,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -8786,7 +8705,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -9336,6 +9255,53 @@
    "platform_episode": 28,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/d410334opv6.html",
    "released_at_utc": "2026-12-24T02:25:45Z"
+  },
+  {
+   "title": "Diyi Xulie 2",
+   "title_en": "The First Order 2",
+   "title_ar": null,
+   "anilist_id": 206283,
+   "anidb_id": null,
+   "mal_id": 62945,
+   "episode": 2,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-24T03:00:00Z",
+   "platform": [
+    "Bilibili",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "anilist",
+    "tvmaze",
+    "platform:Bilibili"
+   ],
+   "sources_conflicting": [
+    "animeschedule",
+    "bangumi",
+    "simkl"
+   ],
+   "cross_check": {
+    "notes": [
+     "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ]
+   },
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -58421,5 +58387,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T02:59:46Z"
+ "last_checked_utc": "2026-12-24T03:09:16Z"
 }
