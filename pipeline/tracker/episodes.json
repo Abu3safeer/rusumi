@@ -1,8 +1,13 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T13:36+03:00",
+ "generated_at_riyadh": "2026-12-24T13:52+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
+  "season_catalog": {
+   "ok": true,
+   "shows": 306,
+   "no_schedule": 62
+  },
   "anilist": {
    "ok": true,
    "observations": 29
@@ -12,19 +17,14 @@
    "observations": 871,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 128,
-   "secs": 0
+   "secs": 1
   },
-  "bangumi": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 29,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
@@ -35,27 +35,32 @@
   "youtube": {
    "ok": true,
    "observations": 113,
-   "secs": 2
+   "secs": 6
   },
   "hikka": {
    "ok": true,
    "observations": 596,
-   "secs": 4
+   "secs": 7
   },
   "syoboi": {
    "ok": true,
    "observations": 374,
-   "secs": 9
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
    "observations": 199,
    "secs": 10
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 29,
+   "secs": 14
+  },
   "tvmaze": {
    "ok": true,
    "observations": 471,
-   "secs": 40
+   "secs": 54
   },
   "donghua_platforms": {
    "ok": true,
@@ -9020,8 +9025,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -9033,9 +9038,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-24T10:36:28Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -58450,5 +58454,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T10:36:28Z"
+ "last_checked_utc": "2026-12-24T10:52:06Z"
 }
