@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T21:41+03:00",
+ "generated_at_riyadh": "2026-12-24T22:12+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
@@ -10,6 +10,11 @@
   "simkl": {
    "ok": true,
    "observations": 886,
+   "secs": 0
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 1
   },
   "shikimori": {
@@ -17,50 +22,45 @@
    "observations": 127,
    "secs": 1
   },
-  "crunchyroll": {
+  "youtube": {
    "ok": true,
-   "observations": 50,
-   "secs": 1
+   "observations": 127,
+   "secs": 3
   },
   "livechart": {
    "ok": true,
    "observations": 102,
-   "secs": 1
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 30,
-   "secs": 6
+   "secs": 3
   },
   "hikka": {
    "ok": true,
    "observations": 593,
-   "secs": 6
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 371,
+   "observations": 368,
    "secs": 7
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 127,
-   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
-   "secs": 11
+   "secs": 10
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 30,
+   "secs": 19
   },
   "tvmaze": {
    "ok": true,
    "observations": 475,
-   "secs": 54
+   "secs": 47
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 20,
+   "new_records": 19,
    "errors": 0
   },
   "arabic_titles": {
@@ -8388,8 +8388,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8401,9 +8401,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-24T18:41:17Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -58285,5 +58284,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T18:41:17Z"
+ "last_checked_utc": "2026-12-24T19:12:37Z"
 }
