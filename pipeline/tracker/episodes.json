@@ -1,30 +1,35 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T15:24+03:00",
+ "generated_at_riyadh": "2026-12-24T15:55+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 29
+   "observations": 28
   },
   "simkl": {
    "ok": true,
    "observations": 886,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 128,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 128,
+   "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 102,
+   "secs": 1
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 113,
    "secs": 1
   },
   "hikka": {
@@ -32,30 +37,25 @@
    "observations": 596,
    "secs": 4
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 113,
-   "secs": 7
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 381,
-   "secs": 7
+   "observations": 28,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 199,
    "secs": 10
   },
-  "bangumi": {
+  "syoboi": {
    "ok": true,
-   "observations": 29,
+   "observations": 381,
    "secs": 10
   },
   "tvmaze": {
    "ok": true,
    "observations": 472,
-   "secs": 58
+   "secs": 40
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 280,
-   "with_ar": 140
+   "shows": 279,
+   "with_ar": 139
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,83 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "FX Senshi Kurumi-chan",
-   "title_en": "FX Fighter Kurumi-chan",
-   "title_ar": "المقاتلة كورومي-تشان في سوق الفوركس",
-   "anilist_id": 206401,
-   "anidb_id": null,
-   "mal_id": 63337,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-17T12:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-17T12:59:16Z"
-  },
-  {
-   "title": "Dokonjou Gaeru",
-   "title_en": "The Gutsy Frog",
-   "title_ar": null,
-   "anilist_id": 5618,
-   "anidb_id": null,
-   "mal_id": 5618,
-   "episode": 20,
-   "episode_total": 103,
-   "air_time_utc": "2026-12-17T12:30:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "J:COM BS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Golden Kamuy 4th Season",
    "title_en": "Golden Kamuy Season 4",
@@ -334,43 +257,6 @@
     "Slice of Life"
    ],
    "is_ecchi": true,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "BanG Dream! Yume∞Mita",
-   "title_en": "BanG Dream! YUME∞MITA",
-   "title_ar": null,
-   "anilist_id": 198376,
-   "anidb_id": null,
-   "mal_id": 62430,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-17T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -8989,8 +8875,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -9002,9 +8888,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-24T12:24:16Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9207,6 +9092,44 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2025",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "BanG Dream! Yume∞Mita",
+   "title_en": "BanG Dream! YUME∞MITA",
+   "title_ar": null,
+   "anilist_id": 198376,
+   "anidb_id": null,
+   "mal_id": 62430,
+   "episode": 12,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-24T13:30:00Z",
+   "platform": [
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -58520,5 +58443,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T12:24:16Z"
+ "last_checked_utc": "2026-12-24T12:55:27Z"
 }
