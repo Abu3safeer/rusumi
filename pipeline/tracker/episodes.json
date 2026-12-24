@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T18:04+03:00",
+ "generated_at_riyadh": "2026-12-24T18:35+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
@@ -27,35 +27,35 @@
    "observations": 102,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 139,
+   "secs": 3
+  },
   "hikka": {
    "ok": true,
-   "observations": 594,
+   "observations": 593,
    "secs": 6
   },
   "bangumi": {
    "ok": true,
    "observations": 30,
-   "secs": 6
+   "secs": 7
   },
   "syoboi": {
    "ok": true,
-   "observations": 379,
-   "secs": 7
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 139,
+   "observations": 382,
    "secs": 8
   },
   "animeschedule": {
    "ok": true,
-   "observations": 200,
+   "observations": 201,
    "secs": 10
   },
   "tvmaze": {
    "ok": true,
    "observations": 475,
-   "secs": 54
+   "secs": 47
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,7 +65,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 279,
+   "shows": 278,
    "with_ar": 139
   }
  },
@@ -76,90 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-   "title_en": "The Exiled Heavy Knight Knows How to Game the System",
-   "title_ar": "الفارس الثقيل المنفي يتقن خبايا اللعبة",
-   "anilist_id": 180136,
-   "anidb_id": null,
-   "mal_id": 59741,
-   "episode": 25,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-17T15:26:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "YouTube",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 23)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-17T15:44:25Z"
-  },
-  {
-   "title": "Isekai no Sata wa Shachiku Shidai",
-   "title_en": "Isekai Office Worker: The Other World's Books Depend on the Bean Counter",
-   "title_ar": null,
-   "anilist_id": 183661,
-   "anidb_id": null,
-   "mal_id": 60226,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-17T15:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
    "title_en": "The Iceblade Sorcerer Shall Rule the World II",
@@ -8555,8 +8471,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8568,8 +8484,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T15:35:47Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8596,12 +8513,11 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
-    "hikka"
+    "animeschedule"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -8609,7 +8525,7 @@
      "livechart: LiveChart يدرج السلسلة كاملة في صفحة واحدة (PetitCure ~Precure Fairies~) ويرقّم تراكمياً: 90 مقابل 13 داخل الموسم — لا يوجد مصدر يعطي فرق الترقيم، فلا يُحتسب كتعارض ولا كتأييد"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "notes": "auto: 2 sources agree (anilist, animeschedule)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T09:30:07Z"
   },
@@ -9175,9 +9091,8 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 1 sources agree (anilist); kept released: already listed in the previous output",
-   "release_status": "released",
-   "released_at_utc": "2026-12-24T15:04:34Z"
+   "notes": "auto: 1 sources agree (anilist)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
@@ -9227,7 +9142,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T15:35:47Z"
   },
   {
    "title": "Giant Gorg",
@@ -58395,5 +58312,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T15:04:34Z"
+ "last_checked_utc": "2026-12-24T15:35:47Z"
 }

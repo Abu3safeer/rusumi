@@ -2869,6 +2869,48 @@
      "mapping": "none; resolved by mapped"
     }
    }
+  },
+  "204579": {
+   "series_romaji": "Jirai nan desu ka? Chihara-san",
+   "anidb_aid": 19791,
+   "tvdb_series_id": 471946,
+   "tvdb_slug": "jirai-nandesuka-chihara-san",
+   "tmdb_tv_id": 309176,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    }
+   }
+  },
+  "183960": {
+   "series_romaji": "Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+   "anidb_aid": 18970,
+   "tvdb_series_id": 456381,
+   "tvdb_slug": "isekai-munchkin-hp-1-no-mama-de-saikyou-saisoku-danjon-kouryaku",
+   "tmdb_tv_id": 276109,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -12603,6 +12645,62 @@
      }
     ]
    }
+  },
+  "183960": {
+   "id": 183960,
+   "title": {
+    "romaji": "Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+    "english": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+    "native": "異世界マンチキン ―HP1のままで最強最速ダンジョン攻略―"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/183960",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 108000,
+       "title": {
+        "romaji": "Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "204579": {
+   "id": 204579,
+   "title": {
+    "romaji": "Jirai nan desu ka? Chihara-san",
+    "english": "Are You a Jirai Girl, Chihara-san?",
+    "native": "地雷なんですか？地原さん"
+   },
+   "synonyms": [
+    "That Girl Is Cute... But Dangerous?",
+    "Jirai Nandesuka? Chihara-san",
+    "Are You a Landmine, Chihara-san?"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/204579",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 137714,
+       "title": {
+        "romaji": "Jirai nan desu ka? Chihara-san"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -15707,6 +15805,18 @@
    "airingAt": 1799334000,
    "episode": 1,
    "mediaId": 219866
+  },
+  "204579:1": {
+   "id": 422553,
+   "airingAt": 1799335560,
+   "episode": 1,
+   "mediaId": 204579
+  },
+  "183960:1": {
+   "id": 423668,
+   "airingAt": 1799335800,
+   "episode": 1,
+   "mediaId": 183960
   }
  },
  "episode_lists": {
@@ -293921,7 +294031,69 @@
      }
     ]
    }
+  },
+  "tvdb:471946": {
+   "official": {
+    "fetched_at": 1798126858.2032778,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11522998,
+      "title": "TBA",
+      "date": "2027-01-08",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:309176": {
+   "1": {
+    "fetched_at": 1798126858.6911006,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 6787077,
+      "url": "https://www.themoviedb.org/tv/309176/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-07"
+     }
+    ]
+   }
+  },
+  "tvdb:456381": {
+   "official": {
+    "fetched_at": 1798126859.0872097,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11155666,
+      "title": "TBA",
+      "date": "2027-01-08",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:276109": {
+   "1": {
+    "fetched_at": 1798126859.7221103,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 5732984,
+      "url": "https://www.themoviedb.org/tv/276109/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-07"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-24T18:09:29+03:00"
+ "updated_at_riyadh": "2026-12-24T18:40:59+03:00"
 }
