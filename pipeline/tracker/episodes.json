@@ -1,11 +1,23 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T11:57+03:00",
+ "generated_at_riyadh": "2026-12-24T12:30+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 258
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 35
+  },
   "anilist": {
    "ok": true,
-   "observations": 30
+   "observations": 29
   },
   "simkl": {
    "ok": true,
@@ -27,35 +39,35 @@
    "observations": 101,
    "secs": 1
   },
-  "hikka": {
+  "bangumi": {
    "ok": true,
-   "observations": 596,
-   "secs": 5
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 362,
-   "secs": 6
+   "observations": 29,
+   "secs": 2
   },
   "youtube": {
    "ok": true,
-   "observations": 118,
-   "secs": 8
+   "observations": 113,
+   "secs": 3
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 596,
+   "secs": 3
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 365,
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
    "observations": 199,
    "secs": 10
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 30,
-   "secs": 35
-  },
   "tvmaze": {
    "ok": true,
-   "observations": 458,
-   "secs": 58
+   "observations": 468,
+   "secs": 47
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,89 +88,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 718,
-   "episode_total": 506,
-   "air_time_utc": "2026-12-17T09:02:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m4103emw2xx.html",
-     "episode": 718
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 718,
-   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m4103emw2xx.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 718",
-   "released_at_utc": "2026-12-17T09:02:46Z"
-  },
-  {
-   "title": "PetitCure: Precure Fairies Season 4",
-   "title_en": null,
-   "title_ar": "بيتي كيور: جنيّات بريكيور - الموسم الرابع",
-   "anilist_id": 217624,
-   "anidb_id": null,
-   "mal_id": 65095,
-   "episode": 12,
-   "episode_total": null,
-   "air_time_utc": "2026-12-17T09:30:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Fantasy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "livechart: LiveChart يدرج السلسلة كاملة في صفحة واحدة (PetitCure ~Precure Fairies~) ويرقّم تراكمياً: 89 مقابل 12 داخل الموسم — لا يوجد مصدر يعطي فرق الترقيم، فلا يُحتسب كتعارض ولا كتأييد"
-    ]
-   },
-   "notes": "auto: 2 sources agree (anilist, animeschedule)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-17T09:32:05Z"
-  },
   {
    "title": "Aikatsu on Parade!",
    "title_en": null,
@@ -9256,8 +9185,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -9269,8 +9198,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T09:30:07Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9310,7 +9240,9 @@
      "livechart: LiveChart يدرج السلسلة كاملة في صفحة واحدة (PetitCure ~Precure Fairies~) ويرقّم تراكمياً: 90 مقابل 13 داخل الموسم — لا يوجد مصدر يعطي فرق الترقيم، فلا يُحتسب كتعارض ولا كتأييد"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T09:30:07Z"
   },
   {
    "title": "Aikatsu on Parade!",
@@ -58648,5 +58580,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T08:57:34Z"
+ "last_checked_utc": "2026-12-24T09:30:07Z"
 }
