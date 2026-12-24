@@ -32,7 +32,7 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 11,
+     "from_anilist_episode": 12,
      "mapping": "none; resolved by mapped-date-conflict"
     }
    }
@@ -2800,6 +2800,61 @@
    "tvdb_series_id": 480189,
    "tvdb_slug": "tora-tsugumi",
    "tmdb_tv_id": 329093,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
+  },
+  "203116": {
+   "series_romaji": "Charisma",
+   "anidb_aid": 19747,
+   "tmdb_tv_id": 342826,
+   "numbering": {
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
+  },
+  "205430": {
+   "series_romaji": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "anidb_aid": 19810,
+   "tvdb_series_id": 472341,
+   "tvdb_slug": "boukensha-license",
+   "tmdb_tv_id": 310112,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    }
+   }
+  },
+  "219866": {
+   "series_romaji": "Isekai Douraku ni Akitara",
+   "anidb_aid": 20546,
+   "tvdb_series_id": 486140,
+   "tvdb_slug": "486140",
+   "tmdb_tv_id": 342019,
    "numbering": {
     "tvdb": {
      "season": 1,
@@ -12315,6 +12370,239 @@
    "relations": {
     "edges": []
    }
+  },
+  "203116": {
+   "id": 203116,
+   "title": {
+    "romaji": "Charisma",
+    "english": null,
+    "native": "カリスマ"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/203116",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 194229,
+       "title": {
+        "romaji": "Charisma Pizza Party"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 189708,
+       "title": {
+        "romaji": "Charisma tte Ii na"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 197643,
+       "title": {
+        "romaji": "Charisma Onsenkyou"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 156132,
+       "title": {
+        "romaji": "Charisma: Charisma na Karera wa Charisma House de Karizumai Chuu"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 188943,
+       "title": {
+        "romaji": "Mecha Mecha Charisma"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 156133,
+       "title": {
+        "romaji": "Charisma: Kyou mo Heiwa desu"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 192298,
+       "title": {
+        "romaji": "Charisma in Da House"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 194945,
+       "title": {
+        "romaji": "Charisma Sabira"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 189085,
+       "title": {
+        "romaji": "Charisma 1-shuukan"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 189509,
+       "title": {
+        "romaji": "Otsucharisma! Bounenkai"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 190325,
+       "title": {
+        "romaji": "Charisma Picnic"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 191059,
+       "title": {
+        "romaji": "Charisma Jamboree"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 196864,
+       "title": {
+        "romaji": "Tottemo Carichuma"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 199438,
+       "title": {
+        "romaji": "FUJIYAMA CHARISMA"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 203250,
+       "title": {
+        "romaji": "Chou Charisma Bon-Odori"
+       }
+      }
+     },
+     {
+      "relationType": "CHARACTER",
+      "node": {
+       "id": 213317,
+       "title": {
+        "romaji": "Roman Jet Charisma"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "205430": {
+   "id": 205430,
+   "title": {
+    "romaji": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+    "english": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+    "native": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/205430",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 157102,
+       "title": {
+        "romaji": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 108801,
+       "title": {
+        "romaji": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "219866": {
+   "id": 219866,
+   "title": {
+    "romaji": "Isekai Douraku ni Akitara",
+    "english": null,
+    "native": "異世界道楽に飽きたら"
+   },
+   "synonyms": [
+    "Living It Up in Another World Until I Get Bored"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/219866",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 126082,
+       "title": {
+        "romaji": "Isekai Douraku ni Akitara"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 219883,
+       "title": {
+        "romaji": "Isekai Douraku ni Akitara"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -15401,6 +15689,24 @@
    "airingAt": 1799332200,
    "episode": 1,
    "mediaId": 214055
+  },
+  "205430:1": {
+   "id": 423925,
+   "airingAt": 1799334000,
+   "episode": 1,
+   "mediaId": 205430
+  },
+  "203116:1": {
+   "id": 424820,
+   "airingAt": 1799333760,
+   "episode": 1,
+   "mediaId": 203116
+  },
+  "219866:1": {
+   "id": 424832,
+   "airingAt": 1799334000,
+   "episode": 1,
+   "mediaId": 219866
   }
  },
  "episode_lists": {
@@ -291535,7 +291841,2087 @@
      }
     ]
    }
+  },
+  "tvdb:471062": {
+   "official": {
+    "fetched_at": 1798124966.297066,
+    "episodes": [
+     {
+      "season": 0,
+      "episode": 1,
+      "id": 11535864,
+      "title": "新チャージシステム",
+      "date": "2023-04-13",
+      "official_season": 0,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11535567,
+      "title": "#1服従（本橋依央）｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2021-10-04",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 11535569,
+      "title": "#2 自愛（テラ）1超人的シェアハウスストーリー『カリスマ』",
+      "date": "2021-10-07",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 11535570,
+      "title": "#3秩序（草薙理解）｜超人的シェアハウス ストーリー『カリスマ』",
+      "date": "2021-10-11",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 11535571,
+      "title": "#4 反発（猿川慧）I トーリー『カリスマ』",
+      "date": "2021-10-14",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 11535572,
+      "title": "#5内罰（湊大瀬）｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2021-10-18",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 11535573,
+      "title": "#6 性（天堂天彦）｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2021-10-21",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 11535574,
+      "title": "#7正邪（伊藤ふみや）｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2021-10-25",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 11535575,
+      "title": "#8海へ｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2021-10-28",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 11535576,
+      "title": "#9不良ですか｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2021-11-08",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 11535577,
+      "title": "#10 世界セクシー大使｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2021-11-11",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 11535578,
+      "title": "#11 デス会議｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2021-11-15",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 11535579,
+      "title": "#12 ウルフ｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2021-11-18",
+      "official_season": 1,
+      "official_number": 12
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 11535580,
+      "title": "#13遭難｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2021-11-22",
+      "official_season": 1,
+      "official_number": 13
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 11535600,
+      "title": "＃14 何かやることありますか？1超人的シェアハウスストーリー『カリスマ』",
+      "date": "2021-11-25",
+      "official_season": 1,
+      "official_number": 14
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 11535601,
+      "title": "#15 オバケの部屋｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2021-11-29",
+      "official_season": 1,
+      "official_number": 15
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 11535602,
+      "title": "#16 甘党｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2021-12-02",
+      "official_season": 1,
+      "official_number": 16
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 11535603,
+      "title": "#17 足つぼ1超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2021-12-06",
+      "official_season": 1,
+      "official_number": 17
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 11535604,
+      "title": "#18寝ろ|超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2021-12-09",
+      "official_season": 1,
+      "official_number": 18
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 11535605,
+      "title": "＃19 ふみやと依利|超人的シェアハウスストーリー『カリスマ』",
+      "date": "2020-12-20",
+      "official_season": 1,
+      "official_number": 19
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 11535606,
+      "title": "＃20Xmasパーティー｜超人的シェアハウス ストーリー『カリスマ』",
+      "date": "2021-12-23",
+      "official_season": 1,
+      "official_number": 20
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 11535728,
+      "title": "#21理解の朝｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2021-12-27",
+      "official_season": 1,
+      "official_number": 21
+     },
+     {
+      "season": 1,
+      "episode": 22,
+      "id": 11535729,
+      "title": "#22 新年のご挨拶｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-01-03",
+      "official_season": 1,
+      "official_number": 22
+     },
+     {
+      "season": 1,
+      "episode": 23,
+      "id": 11535730,
+      "title": "#23 ゼリー｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2022-01-06",
+      "official_season": 1,
+      "official_number": 23
+     },
+     {
+      "season": 1,
+      "episode": 24,
+      "id": 11535731,
+      "title": "#24 Mじゃない｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-01-10",
+      "official_season": 1,
+      "official_number": 24
+     },
+     {
+      "season": 1,
+      "episode": 25,
+      "id": 11535732,
+      "title": "#25 大瀬と遊ぼう｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-01-13",
+      "official_season": 1,
+      "official_number": 25
+     },
+     {
+      "season": 1,
+      "episode": 26,
+      "id": 11535733,
+      "title": "#26 訪問者|超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2022-01-17",
+      "official_season": 1,
+      "official_number": 26
+     },
+     {
+      "season": 1,
+      "episode": 27,
+      "id": 11535734,
+      "title": "#27 ふしだらの与一｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-01-20",
+      "official_season": 1,
+      "official_number": 27
+     },
+     {
+      "season": 1,
+      "episode": 28,
+      "id": 11535735,
+      "title": "#28カオティックハウス｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-01-27",
+      "official_season": 1,
+      "official_number": 28
+     },
+     {
+      "season": 1,
+      "episode": 29,
+      "id": 11535736,
+      "title": "#29テラ会議｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-01-31",
+      "official_season": 1,
+      "official_number": 29
+     },
+     {
+      "season": 1,
+      "episode": 30,
+      "id": 11535737,
+      "title": "#30買い出し|超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-02-03",
+      "official_season": 1,
+      "official_number": 30
+     },
+     {
+      "season": 1,
+      "episode": 31,
+      "id": 11535738,
+      "title": "#31負けられない戦い｜超人的シェアハウス ストーリー『カリスマ』",
+      "date": "2022-02-07",
+      "official_season": 1,
+      "official_number": 31
+     },
+     {
+      "season": 1,
+      "episode": 32,
+      "id": 11535739,
+      "title": "#32 いっせーの一せ｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-02-10",
+      "official_season": 1,
+      "official_number": 32
+     },
+     {
+      "season": 1,
+      "episode": 33,
+      "id": 11535740,
+      "title": "#33バレンタイン巡査｜超人的シェアハウス ストーリー『カリスマ』",
+      "date": "2022-02-14",
+      "official_season": 1,
+      "official_number": 33
+     },
+     {
+      "season": 1,
+      "episode": 34,
+      "id": 11535741,
+      "title": "#34 ふみやを詰める｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-02-17",
+      "official_season": 1,
+      "official_number": 34
+     },
+     {
+      "season": 1,
+      "episode": 35,
+      "id": 11535742,
+      "title": "#35 セクシー相談室｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-02-21",
+      "official_season": 1,
+      "official_number": 35
+     },
+     {
+      "season": 1,
+      "episode": 36,
+      "id": 11535743,
+      "title": "#36 僕はテラ｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-02-24",
+      "official_season": 1,
+      "official_number": 36
+     },
+     {
+      "season": 1,
+      "episode": 37,
+      "id": 11535744,
+      "title": "#37大瀬ムーブ｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-03-03",
+      "official_season": 1,
+      "official_number": 37
+     },
+     {
+      "season": 1,
+      "episode": 38,
+      "id": 11535745,
+      "title": "#38インタビューふみや|超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-03-07",
+      "official_season": 1,
+      "official_number": 38
+     },
+     {
+      "season": 1,
+      "episode": 39,
+      "id": 11535746,
+      "title": "#39 今日の晩ごはん｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-03-10",
+      "official_season": 1,
+      "official_number": 39
+     },
+     {
+      "season": 1,
+      "episode": 40,
+      "id": 11535747,
+      "title": "#40 インタビュー大瀬|超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-03-14",
+      "official_season": 1,
+      "official_number": 40
+     },
+     {
+      "season": 1,
+      "episode": 41,
+      "id": 11535774,
+      "title": "#41結婚式|超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2022-03-17",
+      "official_season": 1,
+      "official_number": 41
+     },
+     {
+      "season": 1,
+      "episode": 42,
+      "id": 11535775,
+      "title": "#42インタビューテラ｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-03-21",
+      "official_season": 1,
+      "official_number": 42
+     },
+     {
+      "season": 1,
+      "episode": 43,
+      "id": 11535776,
+      "title": "#43 お花見｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2022-03-24",
+      "official_season": 1,
+      "official_number": 43
+     },
+     {
+      "season": 1,
+      "episode": 44,
+      "id": 11535778,
+      "title": "#44 インタビュー理解|超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-04-04",
+      "official_season": 1,
+      "official_number": 44
+     },
+     {
+      "season": 1,
+      "episode": 45,
+      "id": 11535780,
+      "title": "#45 CLUB天彦｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-04-07",
+      "official_season": 1,
+      "official_number": 45
+     },
+     {
+      "season": 1,
+      "episode": 46,
+      "id": 11535781,
+      "title": "＃46 インタビュー猿川｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-04-11",
+      "official_season": 1,
+      "official_number": 46
+     },
+     {
+      "season": 1,
+      "episode": 47,
+      "id": 11535782,
+      "title": "#47風呂｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2022-04-14",
+      "official_season": 1,
+      "official_number": 47
+     },
+     {
+      "season": 1,
+      "episode": 48,
+      "id": 11535783,
+      "title": "#48インタビュー天彦｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-04-18",
+      "official_season": 1,
+      "official_number": 48
+     },
+     {
+      "season": 1,
+      "episode": 49,
+      "id": 11535784,
+      "title": "#49心配|超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2022-04-21",
+      "official_season": 1,
+      "official_number": 49
+     },
+     {
+      "season": 1,
+      "episode": 50,
+      "id": 11535785,
+      "title": "#50 インタビュー依央利|超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-04-25",
+      "official_season": 1,
+      "official_number": 50
+     },
+     {
+      "season": 1,
+      "episode": 51,
+      "id": 11535786,
+      "title": "#51譲れねぇ｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-04-28",
+      "official_season": 1,
+      "official_number": 51
+     },
+     {
+      "season": 1,
+      "episode": 52,
+      "id": 11535787,
+      "title": "#52かりちゅま｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-05-05",
+      "official_season": 1,
+      "official_number": 52
+     },
+     {
+      "season": 1,
+      "episode": 53,
+      "id": 11535788,
+      "title": "#53描く大瀬｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-05-09",
+      "official_season": 1,
+      "official_number": 53
+     },
+     {
+      "season": 1,
+      "episode": 54,
+      "id": 11535789,
+      "title": "#54 避難訓練｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-05-12",
+      "official_season": 1,
+      "official_number": 54
+     },
+     {
+      "season": 1,
+      "episode": 55,
+      "id": 11535790,
+      "title": "#55滅私！｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2022-05-16",
+      "official_season": 1,
+      "official_number": 55
+     },
+     {
+      "season": 1,
+      "episode": 56,
+      "id": 11535791,
+      "title": "#56 いおとさる｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-05-19",
+      "official_season": 1,
+      "official_number": 56
+     },
+     {
+      "season": 1,
+      "episode": 57,
+      "id": 11535792,
+      "title": "#57 国民栄誉賞｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-05-23",
+      "official_season": 1,
+      "official_number": 57
+     },
+     {
+      "season": 1,
+      "episode": 58,
+      "id": 11535793,
+      "title": "#58セクシーでなくっちゃ♥|超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-05-26",
+      "official_season": 1,
+      "official_number": 58
+     },
+     {
+      "season": 1,
+      "episode": 59,
+      "id": 11535794,
+      "title": "#59 歯みがき（朝）1超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-06-02",
+      "official_season": 1,
+      "official_number": 59
+     },
+     {
+      "season": 1,
+      "episode": 60,
+      "id": 11535795,
+      "title": "#60雨｜超人的シェアハウスストーリー『カ リスマ』",
+      "date": "2022-06-06",
+      "official_season": 1,
+      "official_number": 60
+     },
+     {
+      "season": 1,
+      "episode": 61,
+      "id": 11535796,
+      "title": "#61誕プレ｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2022-06-13",
+      "official_season": 1,
+      "official_number": 61
+     },
+     {
+      "season": 1,
+      "episode": 62,
+      "id": 11535797,
+      "title": "#62鶴｜超人的シェアハウスストーリー『カ リスマ』",
+      "date": "2022-05-16",
+      "official_season": 1,
+      "official_number": 62
+     },
+     {
+      "season": 1,
+      "episode": 63,
+      "id": 11535798,
+      "title": "#63気圧｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2022-06-20",
+      "official_season": 1,
+      "official_number": 63
+     },
+     {
+      "season": 1,
+      "episode": 64,
+      "id": 11535799,
+      "title": "#64 さようなら|超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-06-23",
+      "official_season": 1,
+      "official_number": 64
+     },
+     {
+      "season": 1,
+      "episode": 65,
+      "id": 11535800,
+      "title": "＃65 合法だよ！理解くん｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-06-30",
+      "official_season": 1,
+      "official_number": 65
+     },
+     {
+      "season": 1,
+      "episode": 66,
+      "id": 11535801,
+      "title": "#66気合い入れる｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-07-04",
+      "official_season": 1,
+      "official_number": 66
+     },
+     {
+      "season": 1,
+      "episode": 67,
+      "id": 11535802,
+      "title": "#67 七タ ～天彦星と依央利姫〜｜超人的 シェアハウスストーリー『カリスマ』",
+      "date": "2022-07-07",
+      "official_season": 1,
+      "official_number": 67
+     },
+     {
+      "season": 1,
+      "episode": 68,
+      "id": 11535803,
+      "title": "#68暑い｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2022-07-11",
+      "official_season": 1,
+      "official_number": 68
+     },
+     {
+      "season": 1,
+      "episode": 69,
+      "id": 11535804,
+      "title": "#69かりちゅま 流しそうめん｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-07-14",
+      "official_season": 1,
+      "official_number": 69
+     },
+     {
+      "season": 1,
+      "episode": 70,
+      "id": 11535805,
+      "title": "#70テラと大瀬|超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-07-18",
+      "official_season": 1,
+      "official_number": 70
+     },
+     {
+      "season": 1,
+      "episode": 71,
+      "id": 11535806,
+      "title": "#71海｜超人的シェアハウスストーリー『カ リスマ』",
+      "date": "2022-07-21",
+      "official_season": 1,
+      "official_number": 71
+     },
+     {
+      "season": 1,
+      "episode": 72,
+      "id": 11535807,
+      "title": "#72夏祭り|超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2022-07-25",
+      "official_season": 1,
+      "official_number": 72
+     },
+     {
+      "season": 1,
+      "episode": 73,
+      "id": 11535808,
+      "title": "#73 伊藤ふみや｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-07-28",
+      "official_season": 1,
+      "official_number": 73
+     },
+     {
+      "season": 1,
+      "episode": 74,
+      "id": 11535809,
+      "title": "#74 チャージさせて｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2022-08-04",
+      "official_season": 1,
+      "official_number": 74
+     },
+     {
+      "season": 2,
+      "episode": 75,
+      "id": 11535818,
+      "title": "#75帰りたい｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-04-02",
+      "official_season": 2,
+      "official_number": 75
+     },
+     {
+      "season": 2,
+      "episode": 76,
+      "id": 11535819,
+      "title": "#76 常識人ライフ｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-04-13",
+      "official_season": 2,
+      "official_number": 76
+     },
+     {
+      "season": 2,
+      "episode": 77,
+      "id": 11535820,
+      "title": "#77 白い部屋｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-04-20",
+      "official_season": 2,
+      "official_number": 77
+     },
+     {
+      "season": 2,
+      "episode": 78,
+      "id": 11535822,
+      "title": "#78 ぶちのめせ！1超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-04-27",
+      "official_season": 2,
+      "official_number": 78
+     },
+     {
+      "season": 2,
+      "episode": 79,
+      "id": 11535823,
+      "title": "#79 里帰り|超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2023-05-11",
+      "official_season": 2,
+      "official_number": 79
+     },
+     {
+      "season": 2,
+      "episode": 80,
+      "id": 11535824,
+      "title": "#80 再会｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2023-05-18",
+      "official_season": 2,
+      "official_number": 80
+     },
+     {
+      "season": 2,
+      "episode": 81,
+      "id": 11535825,
+      "title": "#81 Yes or No｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-05-25",
+      "official_season": 2,
+      "official_number": 81
+     },
+     {
+      "season": 2,
+      "episode": 82,
+      "id": 11535826,
+      "title": "#82 故郷｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2023-06-01",
+      "official_season": 2,
+      "official_number": 82
+     },
+     {
+      "season": 2,
+      "episode": 83,
+      "id": 11535827,
+      "title": "#83 天堂家｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2023-06-15",
+      "official_season": 2,
+      "official_number": 83
+     },
+     {
+      "season": 2,
+      "episode": 84,
+      "id": 11535828,
+      "title": "#84やるべきこと｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-06-22",
+      "official_season": 2,
+      "official_number": 84
+     },
+     {
+      "season": 2,
+      "episode": 85,
+      "id": 11535829,
+      "title": "#85 buddy｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2023-06-29",
+      "official_season": 2,
+      "official_number": 85
+     },
+     {
+      "season": 2,
+      "episode": 86,
+      "id": 11535841,
+      "title": "#86 リビドー1超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-07-06",
+      "official_season": 2,
+      "official_number": 86
+     },
+     {
+      "season": 2,
+      "episode": 87,
+      "id": 11535842,
+      "title": "#87 バスは来ない｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-07-20",
+      "official_season": 2,
+      "official_number": 87
+     },
+     {
+      "season": 2,
+      "episode": 88,
+      "id": 11535843,
+      "title": "#88 なんか変｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-07-27",
+      "official_season": 2,
+      "official_number": 88
+     },
+     {
+      "season": 2,
+      "episode": 89,
+      "id": 11535844,
+      "title": "#89 トラップ|超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-08-03",
+      "official_season": 2,
+      "official_number": 89
+     },
+     {
+      "season": 2,
+      "episode": 90,
+      "id": 11535845,
+      "title": "#90 帰る｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2023-08-10",
+      "official_season": 2,
+      "official_number": 90
+     },
+     {
+      "season": 2,
+      "episode": 91,
+      "id": 11535846,
+      "title": "#91入居者|超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2023-10-12",
+      "official_season": 2,
+      "official_number": 91
+     },
+     {
+      "season": 2,
+      "episode": 92,
+      "id": 11535847,
+      "title": "#92 二人の関係｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-10-19",
+      "official_season": 2,
+      "official_number": 92
+     },
+     {
+      "season": 2,
+      "episode": 93,
+      "id": 11535848,
+      "title": "#93 ハロウィン｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-10-26",
+      "official_season": 2,
+      "official_number": 93
+     },
+     {
+      "season": 2,
+      "episode": 94,
+      "id": 11535849,
+      "title": "#94 仮装｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2023-11-02",
+      "official_season": 2,
+      "official_number": 94
+     },
+     {
+      "season": 2,
+      "episode": 95,
+      "id": 11535850,
+      "title": "#95 愛｜超人的シェアハウスストーリー『カ リスマ』",
+      "date": "2023-11-16",
+      "official_season": 2,
+      "official_number": 95
+     },
+     {
+      "season": 2,
+      "episode": 96,
+      "id": 11535851,
+      "title": "#96勇気｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2023-11-23",
+      "official_season": 2,
+      "official_number": 96
+     },
+     {
+      "season": 2,
+      "episode": 97,
+      "id": 11535852,
+      "title": "#97 希望｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2023-11-30",
+      "official_season": 2,
+      "official_number": 97
+     },
+     {
+      "season": 2,
+      "episode": 98,
+      "id": 11535853,
+      "title": "#98 リカピュア｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-12-07",
+      "official_season": 2,
+      "official_number": 98
+     },
+     {
+      "season": 2,
+      "episode": 99,
+      "id": 11535854,
+      "title": "#99 Xmasプレゼント｜超人的シェアハウス ストーリー『カリスマ』",
+      "date": "2023-12-21",
+      "official_season": 2,
+      "official_number": 99
+     },
+     {
+      "season": 2,
+      "episode": 100,
+      "id": 11535855,
+      "title": "＃100大晦日|超人的シェアハウスストーリー『カリスマ』",
+      "date": "2023-12-28",
+      "official_season": 2,
+      "official_number": 100
+     },
+     {
+      "season": 2,
+      "episode": 101,
+      "id": 11535856,
+      "title": "＃101新年のご挨拶 2024｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2024-01-01",
+      "official_season": 2,
+      "official_number": 101
+     },
+     {
+      "season": 2,
+      "episode": 102,
+      "id": 11535857,
+      "title": "#102 風邪|超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2024-01-04",
+      "official_season": 2,
+      "official_number": 102
+     },
+     {
+      "season": 2,
+      "episode": 103,
+      "id": 11535858,
+      "title": "#103 君が必要｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2024-01-11",
+      "official_season": 2,
+      "official_number": 103
+     },
+     {
+      "season": 2,
+      "episode": 104,
+      "id": 11535859,
+      "title": "#104 命｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2024-01-18",
+      "official_season": 2,
+      "official_number": 104
+     },
+     {
+      "season": 2,
+      "episode": 105,
+      "id": 11535860,
+      "title": "#105 あ〜｜超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2024-02-01",
+      "official_season": 2,
+      "official_number": 105
+     },
+     {
+      "season": 2,
+      "episode": 106,
+      "id": 11535861,
+      "title": "#106 one day｜超人的シェアハウスストーリー『カリスマ』",
+      "date": "2024-02-08",
+      "official_season": 2,
+      "official_number": 106
+     },
+     {
+      "season": 2,
+      "episode": 107,
+      "id": 11535862,
+      "title": "＃107 仮住1超人的シェアハウスストーリー 『カリスマ』",
+      "date": "2024-02-15",
+      "official_season": 2,
+      "official_number": 107
+     }
+    ]
+   }
+  },
+  "tmdb:270896": {
+   "1": {
+    "fetched_at": 1798124966.6461697,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 5585904,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/1",
+      "title": "Obedience (Iori Motohashi): Superhuman Sharehouse Story Track 1",
+      "date": "2021-10-03"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 5585916,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/2",
+      "title": "Self-Love (Terra): Superhuman Sharehouse Story Track 2",
+      "date": "2021-10-06"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 5585919,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/3",
+      "title": "Order (Rikai Kusanagi): Superhuman Sharehouse Story Track 3",
+      "date": "2021-10-10"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 5585920,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/4",
+      "title": "Rebel (Kei Sarukawa): Superhuman Sharehouse Story Track 4",
+      "date": "2021-10-13"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 5585921,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/5",
+      "title": "Internal Punishment (Ohse Minato): Superhuman Sharehouse Story Track 5",
+      "date": "2021-10-17"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 5585924,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/6",
+      "title": "Sex (Amahiko Tendo): Superhuman Sharehouse Story Track 6",
+      "date": "2021-10-20"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 5585940,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/7",
+      "title": "Right and Wrong (Fumiya Ito): Superhuman Sharehouse Story Track 7",
+      "date": "2021-10-24"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 5585958,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/8",
+      "title": "To the Sea: Superhuman Sharehouse Story Track 8",
+      "date": "2021-10-27"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 8099533,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/9",
+      "title": "Are You a Delinquent?: Superhuman Sharehouse Story Track 9",
+      "date": "2021-11-07"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 8099534,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/10",
+      "title": "Minister of Sexy Affairs: Superhuman Sharehouse Story Track 10",
+      "date": "2021-11-10"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 8099535,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/11",
+      "title": "Death Conference: Superhuman Sharehouse Story Track 11",
+      "date": "2021-11-14"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 8099536,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/12",
+      "title": "Wolf: Superhuman Sharehouse Story Track 12",
+      "date": "2021-11-17"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 8099537,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/13",
+      "title": "Stranded: Superhuman Sharehouse Story Track 13",
+      "date": "2021-11-21"
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 8099538,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/14",
+      "title": "Is There Anything You’d Like Me to Do?: Superhuman Sharehouse Story Track 14",
+      "date": "2021-11-24"
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 8099539,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/15",
+      "title": "A Ghost's Chamber: Superhuman Sharehouse Story Track 15",
+      "date": "2021-11-28"
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 8099540,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/16",
+      "title": "Sweet Tooth: Superhuman Sharehouse Story Track 16",
+      "date": "2021-12-01"
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 8099541,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/17",
+      "title": "Foot Reflexology: Superhuman Sharehouse Story Track 17",
+      "date": "2021-12-05"
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 8099542,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/18",
+      "title": "Go to Bed: Superhuman Sharehouse Story Track 18",
+      "date": "2021-12-08"
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 8099543,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/19",
+      "title": "Fumiya and Iori: Superhuman Sharehouse Story Track 19",
+      "date": "2021-12-19"
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 8099544,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/20",
+      "title": "Christmas Party: Superhuman Sharehouse Story Track 20",
+      "date": "2021-12-22"
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 8099546,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/21",
+      "title": "Rikai's Morning: Superhuman Sharehouse Story Track 21",
+      "date": "2021-12-26"
+     },
+     {
+      "season": 1,
+      "episode": 22,
+      "id": 8099548,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/22",
+      "title": "New Year's Greetings: Superhuman Sharehouse Story Track 22",
+      "date": "2022-01-02"
+     },
+     {
+      "season": 1,
+      "episode": 23,
+      "id": 8099549,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/23",
+      "title": "Jelly: Superhuman Sharehouse Story Track 23",
+      "date": "2022-01-05"
+     },
+     {
+      "season": 1,
+      "episode": 24,
+      "id": 8099550,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/24",
+      "title": "Not Masochistic: Superhuman Sharehouse Story Track 24",
+      "date": "2022-01-09"
+     },
+     {
+      "season": 1,
+      "episode": 25,
+      "id": 8099553,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/25",
+      "title": "Let's Play with Ohse: Superhuman Sharehouse Story Track 25",
+      "date": "2022-01-12"
+     },
+     {
+      "season": 1,
+      "episode": 26,
+      "id": 8099555,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/26",
+      "title": "A Visitor: Superhuman Sharehouse Story Track 26",
+      "date": "2022-01-16"
+     },
+     {
+      "season": 1,
+      "episode": 27,
+      "id": 8099556,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/27",
+      "title": "Lewd Yoichi: Superhuman Sharehouse Story Track 27",
+      "date": "2022-01-19"
+     },
+     {
+      "season": 1,
+      "episode": 28,
+      "id": 8099557,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/28",
+      "title": "Chaotic House: Superhuman Sharehouse Story Track 28",
+      "date": "2022-01-26"
+     },
+     {
+      "season": 1,
+      "episode": 29,
+      "id": 8099560,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/29",
+      "title": "Terra Conference: Superhuman Sharehouse Story Track 29",
+      "date": "2022-01-30"
+     },
+     {
+      "season": 1,
+      "episode": 30,
+      "id": 8099561,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/30",
+      "title": "Grocery Shopping: Superhuman Sharehouse Story Track 30",
+      "date": "2022-02-02"
+     },
+     {
+      "season": 1,
+      "episode": 31,
+      "id": 8099565,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/31",
+      "title": "A Fight One Can't Lose: Superhuman Sharehouse Story Track 31",
+      "date": "2022-02-06"
+     },
+     {
+      "season": 1,
+      "episode": 32,
+      "id": 8099570,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/32",
+      "title": "One, Two, Three, Go!: Superhuman Sharehouse Story Track 32",
+      "date": "2022-02-09"
+     },
+     {
+      "season": 1,
+      "episode": 33,
+      "id": 8099575,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/33",
+      "title": "Officer Valentine: Superhuman Sharehouse Story Track 33",
+      "date": "2022-02-13"
+     },
+     {
+      "season": 1,
+      "episode": 34,
+      "id": 8099577,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/34",
+      "title": "Questioning Fumiya: Superhuman Sharehouse Story Track 34",
+      "date": "2022-02-16"
+     },
+     {
+      "season": 1,
+      "episode": 35,
+      "id": 8099580,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/35",
+      "title": "The Sexy Counseling Room: Superhuman Sharehouse Story Track 35",
+      "date": "2022-02-20"
+     },
+     {
+      "season": 1,
+      "episode": 36,
+      "id": 8099582,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/36",
+      "title": "I am Terra: Superhuman Sharehouse Story Track 36",
+      "date": "2022-02-23"
+     },
+     {
+      "season": 1,
+      "episode": 37,
+      "id": 8099583,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/37",
+      "title": "Ohse Behavior: Superhuman Sharehouse Story Track 37",
+      "date": "2022-03-02"
+     },
+     {
+      "season": 1,
+      "episode": 38,
+      "id": 8099584,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/38",
+      "title": "Interview with Fumiya: Superhuman Sharehouse Story Track 38",
+      "date": "2022-03-06"
+     },
+     {
+      "season": 1,
+      "episode": 39,
+      "id": 8099588,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/39",
+      "title": "Today's Dinner: Superhuman Sharehouse Story Track 39",
+      "date": "2022-03-09"
+     },
+     {
+      "season": 1,
+      "episode": 40,
+      "id": 8099589,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/40",
+      "title": "Interview with Ohse: Superhuman Sharehouse Story Track 40",
+      "date": "2022-03-13"
+     },
+     {
+      "season": 1,
+      "episode": 41,
+      "id": 8099591,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/41",
+      "title": "Wedding: Superhuman Sharehouse Story Track 41",
+      "date": "2022-03-16"
+     },
+     {
+      "season": 1,
+      "episode": 42,
+      "id": 8099593,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/42",
+      "title": "Interview with Terra: Superhuman Sharehouse Story Track 42",
+      "date": "2022-03-20"
+     },
+     {
+      "season": 1,
+      "episode": 43,
+      "id": 8099594,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/43",
+      "title": "Cherry Blossom Picnic: Superhuman Sharehouse Story Track 43",
+      "date": "2022-03-23"
+     },
+     {
+      "season": 1,
+      "episode": 44,
+      "id": 8099595,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/44",
+      "title": "Interview with Rikai: Superhuman Sharehouse Story Track 44",
+      "date": "2022-04-03"
+     },
+     {
+      "season": 1,
+      "episode": 45,
+      "id": 8099596,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/45",
+      "title": "Club Amahiko: Superhuman Sharehouse Story Track 45",
+      "date": "2022-04-06"
+     },
+     {
+      "season": 1,
+      "episode": 46,
+      "id": 8099598,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/46",
+      "title": "Interview with Sarukawa: Superhuman Sharehouse Story Track 46",
+      "date": "2022-04-10"
+     },
+     {
+      "season": 1,
+      "episode": 47,
+      "id": 8099599,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/47",
+      "title": "A Bath: Superhuman Sharehouse Story Track 47",
+      "date": "2022-04-13"
+     },
+     {
+      "season": 1,
+      "episode": 48,
+      "id": 8099600,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/48",
+      "title": "Interview with Amahiko: Superhuman Sharehouse Story Track 48",
+      "date": "2022-04-17"
+     },
+     {
+      "season": 1,
+      "episode": 49,
+      "id": 8099601,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/49",
+      "title": "Worried: Superhuman Sharehouse Story Track 49",
+      "date": "2022-04-20"
+     },
+     {
+      "season": 1,
+      "episode": 50,
+      "id": 8099602,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/50",
+      "title": "Interview with Iori: Superhuman Sharehouse Story Track 50",
+      "date": "2022-04-24"
+     },
+     {
+      "season": 1,
+      "episode": 51,
+      "id": 8099603,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/51",
+      "title": "Won't Budge: Superhuman Sharehouse Story Track 51",
+      "date": "2022-04-27"
+     },
+     {
+      "season": 1,
+      "episode": 52,
+      "id": 8099607,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/52",
+      "title": "Kawizma!: Superhuman Sharehouse Story Track 52",
+      "date": "2022-05-04"
+     },
+     {
+      "season": 1,
+      "episode": 53,
+      "id": 8099608,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/53",
+      "title": "Ohse the Artist: Superhuman Sharehouse Story Track 53",
+      "date": "2022-05-08"
+     },
+     {
+      "season": 1,
+      "episode": 54,
+      "id": 8099610,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/54",
+      "title": "Evacuation Drill: Superhuman Sharehouse Story Track 54",
+      "date": "2022-05-11"
+     },
+     {
+      "season": 1,
+      "episode": 55,
+      "id": 8099611,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/55",
+      "title": "Self-sacrifice!: Superhuman Sharehouse Story Track 55",
+      "date": "2022-05-15"
+     },
+     {
+      "season": 1,
+      "episode": 56,
+      "id": 8099612,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/56",
+      "title": "Io and Saru: Superhuman Sharehouse Story Track 56",
+      "date": "2022-05-18"
+     },
+     {
+      "season": 1,
+      "episode": 57,
+      "id": 8099614,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/57",
+      "title": "People's Honor Award: Superhuman Sharehouse Story Track 57",
+      "date": "2022-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 58,
+      "id": 8099615,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/58",
+      "title": "Gotta Be Sexy♥: Superhuman Sharehouse Story Track 58",
+      "date": "2022-05-25"
+     },
+     {
+      "season": 1,
+      "episode": 59,
+      "id": 8099617,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/59",
+      "title": "Teeth Brushing (Morning): Superhuman Sharehouse Story Track 59",
+      "date": "2022-06-01"
+     },
+     {
+      "season": 1,
+      "episode": 60,
+      "id": 8099618,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/60",
+      "title": "Rain: Superhuman Sharehouse Story Track 60",
+      "date": "2022-06-05"
+     },
+     {
+      "season": 1,
+      "episode": 61,
+      "id": 8099620,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/61",
+      "title": "Birthday Present: Superhuman Sharehouse Story Track 61",
+      "date": "2022-06-12"
+     },
+     {
+      "season": 1,
+      "episode": 62,
+      "id": 8099621,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/62",
+      "title": "Crane: Superhuman Sharehouse Story Track 62",
+      "date": "2022-06-15"
+     },
+     {
+      "season": 1,
+      "episode": 63,
+      "id": 8099622,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/63",
+      "title": "The Pressure System: Superhuman Sharehouse Story Track 63",
+      "date": "2022-06-19"
+     },
+     {
+      "season": 1,
+      "episode": 64,
+      "id": 8099623,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/64",
+      "title": "Goodbye: Superhuman Sharehouse Story Track 64",
+      "date": "2022-06-22"
+     },
+     {
+      "season": 1,
+      "episode": 65,
+      "id": 8099624,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/65",
+      "title": "It's Totally Legal, Rikai: Superhuman Sharehouse Story Track 65",
+      "date": "2022-06-29"
+     },
+     {
+      "season": 1,
+      "episode": 66,
+      "id": 8099626,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/66",
+      "title": "Game Face: Superhuman Sharehouse Story Track 66",
+      "date": "2022-07-03"
+     },
+     {
+      "season": 1,
+      "episode": 67,
+      "id": 8099627,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/67",
+      "title": "The Star-Crossed Lovers, Amahiko and Princess Iori: Superhuman Sharehouse Story Track 67",
+      "date": "2022-07-06"
+     },
+     {
+      "season": 1,
+      "episode": 68,
+      "id": 8099630,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/68",
+      "title": "It's Too Hot: Superhuman Sharehouse Story Track 68",
+      "date": "2022-07-10"
+     },
+     {
+      "season": 1,
+      "episode": 69,
+      "id": 8099631,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/69",
+      "title": "Kawizma The Flowing Somen Noodles: Superhuman Sharehouse Story Track 69",
+      "date": "2022-07-13"
+     },
+     {
+      "season": 1,
+      "episode": 70,
+      "id": 8099633,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/70",
+      "title": "Terra and Ohse: Superhuman Sharehouse Story Track 70",
+      "date": "2022-07-17"
+     },
+     {
+      "season": 1,
+      "episode": 71,
+      "id": 8099635,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/71",
+      "title": "The Beach: Superhuman Sharehouse Story Track 71",
+      "date": "2022-07-20"
+     },
+     {
+      "season": 1,
+      "episode": 72,
+      "id": 8099637,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/72",
+      "title": "Summer Festival: Superhuman Sharehouse Story Track 72",
+      "date": "2022-07-24"
+     },
+     {
+      "season": 1,
+      "episode": 73,
+      "id": 8099639,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/73",
+      "title": "Fumiya Ito: Superhuman Sharehouse Story Track 73",
+      "date": "2022-07-27"
+     },
+     {
+      "season": 1,
+      "episode": 74,
+      "id": 8099640,
+      "url": "https://www.themoviedb.org/tv/270896/season/1/episode/74",
+      "title": "Let Me Recharge: Superhuman Sharehouse Story Track 74",
+      "date": "2022-08-03"
+     }
+    ]
+   },
+   "2": {
+    "fetched_at": 1798124966.735748,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 75,
+      "id": 5588511,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/75",
+      "title": "I Want to go Home: Superhuman Sharehouse Story Track 75",
+      "date": "2023-04-05"
+     },
+     {
+      "season": 2,
+      "episode": 76,
+      "id": 5588512,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/76",
+      "title": "Common Sense Life: Superhuman Sharehouse Story Track 76",
+      "date": "2023-04-12"
+     },
+     {
+      "season": 2,
+      "episode": 77,
+      "id": 5588513,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/77",
+      "title": "White Room: Superhuman Sharehouse Story Track 77",
+      "date": "2023-04-19"
+     },
+     {
+      "season": 2,
+      "episode": 78,
+      "id": 5588515,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/78",
+      "title": "Tear Them a New One!: Superhuman Sharehouse Story Track 78",
+      "date": "2023-04-26"
+     },
+     {
+      "season": 2,
+      "episode": 79,
+      "id": 5588519,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/79",
+      "title": "Coming Home: Superhuman Sharehouse Story Track 79",
+      "date": "2023-05-10"
+     },
+     {
+      "season": 2,
+      "episode": 80,
+      "id": 5588520,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/80",
+      "title": "Reunion: Superhuman Sharehouse Story Track 80",
+      "date": "2023-05-17"
+     },
+     {
+      "season": 2,
+      "episode": 81,
+      "id": 8099649,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/81",
+      "title": "Yes or No: Superhuman Sharehouse Story Track 81",
+      "date": "2023-05-24"
+     },
+     {
+      "season": 2,
+      "episode": 82,
+      "id": 8099654,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/82",
+      "title": "Hometown: Superhuman Sharehouse Story Track 82",
+      "date": "2023-05-31"
+     },
+     {
+      "season": 2,
+      "episode": 83,
+      "id": 8099655,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/83",
+      "title": "Tendo Residence: Superhuman Sharehouse Story Track 83",
+      "date": "2023-06-14"
+     },
+     {
+      "season": 2,
+      "episode": 84,
+      "id": 8099656,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/84",
+      "title": "What I must do: Superhuman Sharehouse Story Track 84",
+      "date": "2023-06-21"
+     },
+     {
+      "season": 2,
+      "episode": 85,
+      "id": 8099657,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/85",
+      "title": "buddy: Superhuman Sharehouse Story Track 85",
+      "date": "2023-06-28"
+     },
+     {
+      "season": 2,
+      "episode": 86,
+      "id": 8099658,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/86",
+      "title": "Libido: Superhuman Sharehouse Story Track 86",
+      "date": "2023-07-05"
+     },
+     {
+      "season": 2,
+      "episode": 87,
+      "id": 8099659,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/87",
+      "title": "No bus is coming: Superhuman Sharehouse Story Track 87",
+      "date": "2023-07-19"
+     },
+     {
+      "season": 2,
+      "episode": 88,
+      "id": 8099660,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/88",
+      "title": "Something weird: Superhuman Sharehouse Story Track 88",
+      "date": "2023-07-26"
+     },
+     {
+      "season": 2,
+      "episode": 89,
+      "id": 8099661,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/89",
+      "title": "Trap: Superhuman Sharehouse Story Track 89",
+      "date": "2023-08-02"
+     },
+     {
+      "season": 2,
+      "episode": 90,
+      "id": 8099662,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/90",
+      "title": "Go home: Superhuman Sharehouse Story Track 90",
+      "date": "2023-08-09"
+     },
+     {
+      "season": 2,
+      "episode": 91,
+      "id": 8099663,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/91",
+      "title": "Residents: Superhuman Sharehouse Story Track 91",
+      "date": "2023-10-11"
+     },
+     {
+      "season": 2,
+      "episode": 92,
+      "id": 8099664,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/92",
+      "title": "Their Relationship: Superhuman Sharehouse Story Track 92",
+      "date": "2023-10-18"
+     },
+     {
+      "season": 2,
+      "episode": 93,
+      "id": 8099667,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/93",
+      "title": "Halloween: Superhuman Sharehouse Story Track 93",
+      "date": "2023-10-25"
+     },
+     {
+      "season": 2,
+      "episode": 94,
+      "id": 8099668,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/94",
+      "title": "Disguise: Superhuman Sharehouse Story Track 94",
+      "date": "2023-11-01"
+     },
+     {
+      "season": 2,
+      "episode": 95,
+      "id": 8099669,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/95",
+      "title": "Love: Superhuman Sharehouse Story Track 95",
+      "date": "2023-11-15"
+     },
+     {
+      "season": 2,
+      "episode": 96,
+      "id": 8099670,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/96",
+      "title": "Courage: Superhuman Sharehouse Story Track 96",
+      "date": "2023-11-22"
+     },
+     {
+      "season": 2,
+      "episode": 97,
+      "id": 8099671,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/97",
+      "title": "Hope: Superhuman Sharehouse Story Track 97",
+      "date": "2023-11-29"
+     },
+     {
+      "season": 2,
+      "episode": 98,
+      "id": 8099672,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/98",
+      "title": "Rikapure: Superhuman Sharehouse Story Track 98",
+      "date": "2023-12-06"
+     },
+     {
+      "season": 2,
+      "episode": 99,
+      "id": 8099673,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/99",
+      "title": "Xmas Present: Superhuman Sharehouse Story Track 99",
+      "date": "2023-12-20"
+     },
+     {
+      "season": 2,
+      "episode": 100,
+      "id": 8099674,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/100",
+      "title": "New Year's Eve: Superhuman Sharehouse Story Track 100",
+      "date": "2023-12-27"
+     },
+     {
+      "season": 2,
+      "episode": 101,
+      "id": 8099675,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/101",
+      "title": "New Year's Greeting 2024: Superhuman Sharehouse Story Track 101",
+      "date": "2023-12-31"
+     },
+     {
+      "season": 2,
+      "episode": 102,
+      "id": 8099676,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/102",
+      "title": "Common Cold: Superhuman Sharehouse Story Track 102",
+      "date": "2024-01-03"
+     },
+     {
+      "season": 2,
+      "episode": 103,
+      "id": 8099677,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/103",
+      "title": "You're Needed: Superhuman Sharehouse Story Track 103",
+      "date": "2024-01-10"
+     },
+     {
+      "season": 2,
+      "episode": 104,
+      "id": 8099678,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/104",
+      "title": "Foundation: Superhuman Sharehouse Story Track 104",
+      "date": "2024-01-17"
+     },
+     {
+      "season": 2,
+      "episode": 105,
+      "id": 8099679,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/105",
+      "title": "Ah~: Superhuman Sharehouse Story Track 105",
+      "date": "2024-01-31"
+     },
+     {
+      "season": 2,
+      "episode": 106,
+      "id": 8099680,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/106",
+      "title": "one day: Superhuman Sharehouse Story Track 106",
+      "date": "2024-02-07"
+     },
+     {
+      "season": 2,
+      "episode": 107,
+      "id": 8099681,
+      "url": "https://www.themoviedb.org/tv/270896/season/2/episode/107",
+      "title": "Charisma: Superhuman Sharehouse Story Track 107",
+      "date": "2024-02-14"
+     }
+    ]
+   }
+  },
+  "tmdb:55585": {
+   "1": {
+    "fetched_at": 1798124966.91289,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 933655,
+      "url": "https://www.themoviedb.org/tv/55585/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2012-11-12"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 933653,
+      "url": "https://www.themoviedb.org/tv/55585/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2012-11-19"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 933654,
+      "url": "https://www.themoviedb.org/tv/55585/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2012-11-26"
+     }
+    ]
+   }
+  },
+  "tmdb:322633": {
+   "1": {
+    "fetched_at": 1798124967.092508,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 7276371,
+      "url": "https://www.themoviedb.org/tv/322633/season/1/episode/1",
+      "title": "That Guy Was Selling It",
+      "date": "2024-09-24"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 7276380,
+      "url": "https://www.themoviedb.org/tv/322633/season/1/episode/2",
+      "title": "Please Don't Be Racist, We Are Friends",
+      "date": "2025-09-09"
+     }
+    ]
+   }
+  },
+  "tmdb:210953": {
+   "1": {
+    "fetched_at": 1798124967.2793038,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 3973598,
+      "url": "https://www.themoviedb.org/tv/210953/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2022-11-02"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 4090447,
+      "url": "https://www.themoviedb.org/tv/210953/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2022-11-09"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 4090448,
+      "url": "https://www.themoviedb.org/tv/210953/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2022-11-16"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 4090449,
+      "url": "https://www.themoviedb.org/tv/210953/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2022-11-23"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 4090450,
+      "url": "https://www.themoviedb.org/tv/210953/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2022-11-30"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 4090451,
+      "url": "https://www.themoviedb.org/tv/210953/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2022-12-07"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 4090452,
+      "url": "https://www.themoviedb.org/tv/210953/season/1/episode/7",
+      "title": "Episode 7",
+      "date": "2022-12-14"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 4090453,
+      "url": "https://www.themoviedb.org/tv/210953/season/1/episode/8",
+      "title": "Episode 8",
+      "date": "2022-12-21"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 4090454,
+      "url": "https://www.themoviedb.org/tv/210953/season/1/episode/9",
+      "title": "Episode 9",
+      "date": "2022-12-28"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 4090455,
+      "url": "https://www.themoviedb.org/tv/210953/season/1/episode/10",
+      "title": "Episode 10",
+      "date": "2023-01-04"
+     }
+    ]
+   }
+  },
+  "tmdb:72162": {
+   "1": {
+    "fetched_at": 1798124967.4622889,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 1326041,
+      "url": "https://www.themoviedb.org/tv/72162/season/1/episode/1",
+      "title": "Dicks",
+      "date": "2017-06-01"
+     }
+    ]
+   }
+  },
+  "tmdb:342826": {
+   "1": {
+    "fetched_at": 1798124967.73512,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 8154401,
+      "url": "https://www.themoviedb.org/tv/342826/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-07"
+     }
+    ]
+   }
+  },
+  "tvdb:472341": {
+   "official": {
+    "fetched_at": 1798124967.9150229,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11538821,
+      "title": "TBA",
+      "date": "2027-01-08",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:310112": {
+   "1": {
+    "fetched_at": 1798124968.216757,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 6817907,
+      "url": "https://www.themoviedb.org/tv/310112/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-08"
+     }
+    ]
+   }
+  },
+  "tvdb:486140": {
+   "official": {
+    "fetched_at": 1798124968.3473034,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 12125444,
+      "title": "TBA",
+      "date": "2027-01-08",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:342019": {
+   "1": {
+    "fetched_at": 1798124968.9491105,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 8126736,
+      "url": "https://www.themoviedb.org/tv/342019/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-07"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-24T17:38:09+03:00"
+ "updated_at_riyadh": "2026-12-24T18:09:29+03:00"
 }

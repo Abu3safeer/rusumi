@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T17:28+03:00",
+ "generated_at_riyadh": "2026-12-24T18:04+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
@@ -29,18 +29,23 @@
   },
   "hikka": {
    "ok": true,
-   "observations": 595,
+   "observations": 594,
+   "secs": 6
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 30,
    "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 380,
+   "observations": 379,
    "secs": 7
   },
   "youtube": {
    "ok": true,
    "observations": 139,
-   "secs": 7
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -49,13 +54,8 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 476,
+   "observations": 475,
    "secs": 54
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 30,
-   "secs": 319
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 280,
-   "with_ar": 140
+   "shows": 279,
+   "with_ar": 139
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,326 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Golden Kamuy 4th Season",
-   "title_en": "Golden Kamuy Season 4",
-   "title_ar": "غولدن كاموي",
-   "anilist_id": 142343,
-   "anidb_id": null,
-   "mal_id": 50528,
-   "episode": 48,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-17T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Shin Samurai-den YAIBA",
-   "title_en": "YAIBA: Samurai Legend",
-   "title_ar": "يايبا: أسطورة الساموراي",
-   "anilist_id": 177476,
-   "anidb_id": null,
-   "mal_id": 58812,
-   "episode": 15,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-17T14:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "TikTok",
-    "Netflix",
-    "Hulu",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Girls und Panzer: Motto Love Love Sakusen desu!",
-   "title_en": null,
-   "title_ar": "فتيات ودبابات: المزيد من خطط الحب!",
-   "anilist_id": 188034,
-   "anidb_id": null,
-   "mal_id": 61227,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-17T14:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 2 sources agree (anilist, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-19T13:56:15Z"
-  },
-  {
-   "title": "Koori no Jouheki 2nd Season",
-   "title_en": "The Ramparts of Ice Season 2",
-   "title_ar": "أسوار الجليد - الموسم الثاني",
-   "anilist_id": 213805,
-   "anidb_id": null,
-   "mal_id": 64534,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-17T14:56:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Netflix"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 12 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-17T15:14:22Z"
-  },
-  {
-   "title": "Love Hina",
-   "title_en": "Love Hina",
-   "title_ar": null,
-   "anilist_id": 189,
-   "anidb_id": null,
-   "mal_id": 189,
-   "episode": 5,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-17T15:00:00Z",
-   "platform": [
-    "OceanVeil"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Tetsuryou! meet with Tetsudou Musume",
-   "title_en": "TETSURYO! Meet With Tetsudou Musume",
-   "title_ar": "تيتسوريو! لقاء مع فتيات السكك الحديدية",
-   "anilist_id": 199594,
-   "anidb_id": null,
-   "mal_id": 62615,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-17T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "HIDIVE",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 1)"
-    ]
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-17T15:14:22Z"
-  },
-  {
-   "title": "Kizu darake Seijo yori Houfuku wo Komete Season2",
-   "title_en": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
-   "title_ar": "بكل انتقام وإخلاص، القدّيسة المحطّمة - الموسم الثاني",
-   "anilist_id": 212144,
-   "anidb_id": null,
-   "mal_id": 64180,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-17T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-17T15:14:22Z"
-  },
-  {
-   "title": "Yuusanchi! from Yuuhachi",
-   "title_en": "YU-SANCHi! from YU-HACHi",
-   "title_ar": "يوسانتشي! من يوهاتشي",
-   "anilist_id": 214593,
-   "anidb_id": null,
-   "mal_id": 64717,
-   "episode": 22,
-   "episode_total": null,
-   "air_time_utc": "2026-12-17T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "bangumi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 2 sources agree (anilist, bangumi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-18T14:34:04Z"
-  },
   {
    "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
    "title_en": "The Exiled Heavy Knight Knows How to Game the System",
@@ -8875,8 +8555,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8888,9 +8568,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-24T14:28:23Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9287,7 +8966,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, syoboi)"
+   "notes": "auto: 2 sources agree (anilist, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T15:04:34Z"
   },
   {
    "title": "Koori no Jouheki 2nd Season",
@@ -9337,7 +9018,9 @@
      "syoboi: ترقيم تراكمي: 27 = الحلقة 13 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T15:04:34Z"
   },
   {
    "title": "Love Hina",
@@ -9418,7 +9101,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 2)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T15:04:34Z"
   },
   {
    "title": "FX Senshi Kurumi-chan",
@@ -9490,7 +9175,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 1 sources agree (anilist)"
+   "notes": "auto: 1 sources agree (anilist); kept released: already listed in the previous output",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T15:04:34Z"
   },
   {
    "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
@@ -9541,6 +9228,42 @@
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Giant Gorg",
+   "title_en": "Giant Gorg",
+   "title_ar": "العملاق غورغ",
+   "anilist_id": 3327,
+   "anidb_id": null,
+   "mal_id": 3327,
+   "episode": 2,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-24T15:30:00Z",
+   "platform": [
+    "Tubi TV",
+    "Crunchyroll",
+    "Amazon Prime Video",
+    "RetroCrush"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 1984",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
@@ -58672,5 +58395,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T14:28:23Z"
+ "last_checked_utc": "2026-12-24T15:04:34Z"
 }
