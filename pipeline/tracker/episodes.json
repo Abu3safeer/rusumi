@@ -1,26 +1,26 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T03:53+03:00",
+ "generated_at_riyadh": "2026-12-24T04:23+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 29
+   "observations": 31
   },
   "simkl": {
    "ok": true,
    "observations": 868,
    "secs": 0
   },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 0
+  },
   "shikimori": {
    "ok": true,
    "observations": 129,
    "secs": 0
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
   },
   "livechart": {
    "ok": true,
@@ -29,23 +29,23 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 28,
-   "secs": 1
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 596,
-   "secs": 4
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 321,
-   "secs": 6
+   "observations": 31,
+   "secs": 2
   },
   "youtube": {
    "ok": true,
    "observations": 144,
-   "secs": 9
+   "secs": 3
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 596,
+   "secs": 5
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 319,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -55,12 +55,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 454,
-   "secs": 60
+   "secs": 42
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 21,
+   "new_records": 20,
    "errors": 0
   },
   "arabic_titles": {
@@ -9423,10 +9423,13 @@
    "confidence": "high",
    "sources_agreed": [
     "anilist",
+    "bangumi",
     "platform:Tencent Video",
     "simkl"
    ],
+   "sources_conflicting": [],
    "cross_check": {
+    "notes": [],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc00200a7a7znw/k4103cxec18.html",
@@ -9464,13 +9467,18 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)"
   },
   {
    "title": "Diyi Xulie 2",
@@ -58121,5 +58129,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T00:53:37Z"
+ "last_checked_utc": "2026-12-24T01:23:45Z"
 }
