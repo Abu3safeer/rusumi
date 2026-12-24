@@ -1,13 +1,8 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T20:11+03:00",
+ "generated_at_riyadh": "2026-12-24T20:38+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
-  "season_catalog": {
-   "ok": true,
-   "shows": 306,
-   "no_schedule": 62
-  },
   "anilist": {
    "ok": true,
    "observations": 37
@@ -37,30 +32,30 @@
    "observations": 127,
    "secs": 3
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 30,
+   "secs": 5
+  },
   "hikka": {
    "ok": true,
    "observations": 593,
-   "secs": 3
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 380,
-   "secs": 9
+   "observations": 378,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
    "secs": 10
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 30,
-   "secs": 34
-  },
   "tvmaze": {
    "ok": true,
    "observations": 475,
-   "secs": 48
+   "secs": 47
   },
   "donghua_platforms": {
    "ok": true,
@@ -81,41 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Yasei no Last Boss ga Arawareta!",
-   "title_en": "A Wild Last Boss Appeared!",
-   "title_ar": null,
-   "anilist_id": 180523,
-   "anidb_id": null,
-   "mal_id": 59644,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-17T17:20:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "ファミリー劇場",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Mazenchu",
    "title_en": null,
@@ -8428,8 +8388,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8441,8 +8401,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T17:38:54Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9214,7 +9175,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9226,7 +9186,9 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T17:38:54Z"
   },
   {
    "title": "Zhen Hun Jie 5",
@@ -58322,5 +58284,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T17:11:39Z"
+ "last_checked_utc": "2026-12-24T17:38:54Z"
 }
