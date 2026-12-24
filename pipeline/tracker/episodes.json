@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T19:09+03:00",
+ "generated_at_riyadh": "2026-12-24T19:40+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 37
+   "observations": 38
   },
   "simkl": {
    "ok": true,
@@ -30,21 +30,21 @@
   "youtube": {
    "ok": true,
    "observations": 139,
-   "secs": 3
+   "secs": 2
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 31,
+   "secs": 4
   },
   "hikka": {
    "ok": true,
    "observations": 593,
-   "secs": 4
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 30,
-   "secs": 4
+   "secs": 5
   },
   "syoboi": {
    "ok": true,
-   "observations": 382,
+   "observations": 381,
    "secs": 8
   },
   "animeschedule": {
@@ -55,7 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 475,
-   "secs": 48
+   "secs": 46
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,54 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
-   "title_en": "The Iceblade Sorcerer Shall Rule the World II",
-   "title_ar": "ساحر سيف الجليد سيحكم العالم - الجزء الثاني",
-   "anilist_id": 212503,
-   "anidb_id": null,
-   "mal_id": 64254,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-17T16:28:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-17T16:50:39Z"
-  },
   {
    "title": "Yasei no Last Boss ga Arawareta!",
    "title_en": "A Wild Last Boss Appeared!",
@@ -8471,8 +8423,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8484,8 +8436,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T16:40:34Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9079,7 +9032,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -9087,13 +9039,13 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:35:47Z"
   },
@@ -9185,6 +9137,42 @@
    "released_at_utc": "2026-12-24T15:04:34Z"
   },
   {
+   "title": "Yasei no Last Boss ga Arawareta!",
+   "title_en": "A Wild Last Boss Appeared!",
+   "title_ar": null,
+   "anilist_id": 180523,
+   "anidb_id": null,
+   "mal_id": 59644,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-24T17:20:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "ファミリー劇場",
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2025",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
    "title_en": "The Iceblade Sorcerer Shall Rule the World II",
    "title_ar": "ساحر سيف الجليد سيحكم العالم - الجزء الثاني",
@@ -9212,13 +9200,26 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Zhen Hun Jie 5",
@@ -58314,5 +58315,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T16:09:11Z"
+ "last_checked_utc": "2026-12-24T16:40:34Z"
 }
