@@ -1,20 +1,15 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T13:52+03:00",
+ "generated_at_riyadh": "2026-12-24T14:22+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
-  "season_catalog": {
-   "ok": true,
-   "shows": 306,
-   "no_schedule": 62
-  },
   "anilist": {
    "ok": true,
    "observations": 29
   },
   "simkl": {
    "ok": true,
-   "observations": 871,
+   "observations": 886,
    "secs": 0
   },
   "shikimori": {
@@ -32,19 +27,24 @@
    "observations": 102,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 29,
+   "secs": 2
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 596,
+   "secs": 6
+  },
   "youtube": {
    "ok": true,
    "observations": 113,
    "secs": 6
   },
-  "hikka": {
-   "ok": true,
-   "observations": 596,
-   "secs": 7
-  },
   "syoboi": {
    "ok": true,
-   "observations": 374,
+   "observations": 377,
    "secs": 7
   },
   "animeschedule": {
@@ -52,14 +52,9 @@
    "observations": 199,
    "secs": 10
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 29,
-   "secs": 14
-  },
   "tvmaze": {
    "ok": true,
-   "observations": 471,
+   "observations": 472,
    "secs": 54
   },
   "donghua_platforms": {
@@ -9025,8 +9020,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -9038,8 +9033,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T11:22:37Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9141,6 +9137,38 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2016",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 30,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-24T12:00:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 1972",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -58454,5 +58482,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T10:52:06Z"
+ "last_checked_utc": "2026-12-24T11:22:37Z"
 }
