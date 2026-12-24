@@ -1,51 +1,46 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T04:23+03:00",
+ "generated_at_riyadh": "2026-12-24T05:25+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 31
+   "observations": 30
   },
   "simkl": {
    "ok": true,
    "observations": 868,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 129,
-   "secs": 0
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 101,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 31,
-   "secs": 2
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 144,
-   "secs": 3
-  },
   "hikka": {
    "ok": true,
    "observations": 596,
    "secs": 5
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 30,
+   "secs": 5
+  },
   "syoboi": {
    "ok": true,
-   "observations": 319,
-   "secs": 8
+   "observations": 318,
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
@@ -55,17 +50,22 @@
   "tvmaze": {
    "ok": true,
    "observations": 454,
-   "secs": 42
+   "secs": 58
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 27,
+   "secs": 97
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 20,
+   "new_records": 21,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 280,
+   "shows": 281,
    "with_ar": 141
   }
  },
@@ -76,231 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Da Xia Shou Mu Ren",
-   "title_en": "The Guardian of Daxia",
-   "title_ar": "حارس مقابر داشيا",
-   "anilist_id": 214974,
-   "anidb_id": null,
-   "mal_id": 62218,
-   "episode": 26,
-   "episode_total": 59,
-   "air_time_utc": "2026-12-17T01:50:00Z",
-   "platform": [
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/a410349hcup.html",
-     "episode": 26
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "hikka"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 26,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/a410349hcup.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 26",
-   "released_at_utc": "2026-12-17T01:50:24Z"
-  },
-  {
-   "title": "Xue Zhong Han Dao Xíng",
-   "title_en": "Warriors Brisk in Snow",
-   "title_ar": null,
-   "anilist_id": 122510,
-   "anidb_id": null,
-   "mal_id": 62740,
-   "episode": 1,
-   "episode_total": 30,
-   "air_time_utc": "2026-12-17T02:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo",
-    "WeTV",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "sources_conflicting": [
-    "bangumi",
-    "simkl"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 3 sources agree (anilist, bangumi, simkl); official platform latest = 5",
-   "release_status": "released",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
-  {
-   "title": "Xue Zhong Han Dao Xíng",
-   "title_en": "Warriors Brisk in Snow",
-   "title_ar": null,
-   "anilist_id": 122510,
-   "anidb_id": null,
-   "mal_id": 62740,
-   "episode": 2,
-   "episode_total": 30,
-   "air_time_utc": "2026-12-17T02:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo",
-    "WeTV",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "sources_conflicting": [
-    "bangumi",
-    "simkl"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 3 sources agree (anilist, bangumi, simkl); official platform latest = 5",
-   "release_status": "released",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
-  {
-   "title": "Xue Zhong Han Dao Xíng",
-   "title_en": "Warriors Brisk in Snow",
-   "title_ar": null,
-   "anilist_id": 122510,
-   "anidb_id": null,
-   "mal_id": 62740,
-   "episode": 3,
-   "episode_total": 30,
-   "air_time_utc": "2026-12-17T02:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo",
-    "WeTV",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "sources_conflicting": [
-    "bangumi",
-    "simkl"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 3 sources agree (anilist, bangumi, simkl); official platform latest = 5",
-   "release_status": "released",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
-  {
-   "title": "Dongda Gao Wu Xueyuan",
-   "title_en": "Oriental Martial Academy",
-   "title_ar": null,
-   "anilist_id": 212969,
-   "anidb_id": null,
-   "mal_id": 62707,
-   "episode": 23,
-   "episode_total": null,
-   "air_time_utc": "2026-12-17T02:00:00Z",
-   "platform": [
-    "Youku"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjUzOTQ4ODc4NA==.html",
-     "episode": 23
-    }
-   },
-   "sources_agreed": [
-    "platform:Youku",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 23,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjUzOTQ4ODc4NA==.html",
-   "notes": "auto: official platform list (Youku) latest = 23",
-   "released_at_utc": "2026-12-23T19:54:16Z"
-  },
   {
    "title": "Diyi Xulie 2",
    "title_en": "The First Order 2",
@@ -6447,18 +6222,17 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "livechart",
-    "youtube"
+    "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, livechart, youtube)",
+   "notes": "auto: 2 sources agree (anilist, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T09:15:52Z"
   },
@@ -6759,8 +6533,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [
     "bangumi",
@@ -6769,11 +6542,11 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: BS11イレブン / TOKYO MX / サンテレビジョン؛ الحلقة 12: Abemaアニメ). التفسير المرجّح: القنوات (BS11イレブン / TOKYO MX / サンテレビジョン) تبث الحلقة 11 بينما القنوات (Abemaアニメ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12",
      "Bangumi يعرض الحلقة [11] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (BS11イレブン / TOKYO MX / サンテレビジョン) → Bangumi يتبع جدول التلفزيون وليس المنصات"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T13:03:35Z"
   },
@@ -7083,14 +6856,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-21T17:04:29Z"
   },
@@ -7758,14 +7530,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -7906,14 +7677,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 6 sources agree (anilist, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -8067,14 +7837,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -8452,23 +8221,15 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "hikka",
-    "platform:Tencent Video",
-    "simkl"
+    "simkl",
+    "platform:Tencent Video"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": [],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/x4103se5cko.html",
-     "episode": 27
-    }
+    "notes": []
    },
-   "notes": "auto: official platform list (Tencent Video) latest = 27",
+   "notes": "auto: 4 sources agree (anilist, bangumi, simkl, platform:Tencent Video)",
    "release_status": "released",
-   "platform_episode": 27,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/x4103se5cko.html",
    "released_at_utc": "2026-12-23T02:02:29Z"
   },
   {
@@ -9443,6 +9204,50 @@
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
   {
+   "title": "Dongda Gao Wu Xueyuan",
+   "title_en": "Oriental Martial Academy",
+   "title_ar": null,
+   "anilist_id": 212969,
+   "anidb_id": null,
+   "mal_id": 62707,
+   "episode": 24,
+   "episode_total": null,
+   "air_time_utc": "2026-12-24T02:00:00Z",
+   "platform": [
+    "Youku"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Youku",
+     "url": "https://v.youku.com/v_show/id_XNjU0ODU2Mjc2NA==.html",
+     "episode": 24
+    }
+   },
+   "sources_agreed": [
+    "platform:Youku",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 24,
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjU0ODU2Mjc2NA==.html",
+   "notes": "auto: official platform list (Youku) latest = 24",
+   "released_at_utc": "2026-12-24T02:25:45Z"
+  },
+  {
    "title": "Da Xia Shou Mu Ren",
    "title_en": "The Guardian of Daxia",
    "title_ar": "حارس مقابر داشيا",
@@ -9472,13 +9277,24 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
+    "hikka",
+    "platform:Tencent Video",
     "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/d410334opv6.html",
+     "episode": 28
+    }
    },
-   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)"
+   "notes": "auto: official platform list (Tencent Video) latest = 28",
+   "release_status": "released",
+   "platform_episode": 28,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/d410334opv6.html",
+   "released_at_utc": "2026-12-24T02:25:45Z"
   },
   {
    "title": "Diyi Xulie 2",
@@ -9512,9 +9328,18 @@
    "sources_agreed": [
     "anilist",
     "platform:Bilibili",
+    "simkl",
+    "tvmaze"
+   ],
+   "sources_conflicting": [
+    "animeschedule",
+    "bangumi",
     "simkl"
    ],
    "cross_check": {
+    "notes": [
+     "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ],
     "official_platform": {
      "platform": "Bilibili",
      "url": "https://www.bilibili.com/bangumi/play/ep8427845",
@@ -19230,6 +19055,84 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206874,
+   "anidb_id": null,
+   "mal_id": 63632,
+   "episode": 1,
+   "episode_total": null,
+   "air_time_utc": "2027-01-16T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Twitter",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206874,
+   "anidb_id": null,
+   "mal_id": 63632,
+   "episode": 2,
+   "episode_total": null,
+   "air_time_utc": "2027-01-16T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Twitter",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
    "title_en": null,
    "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
@@ -23214,6 +23117,45 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206874,
+   "anidb_id": null,
+   "mal_id": 63632,
+   "episode": 3,
+   "episode_total": null,
+   "air_time_utc": "2027-01-23T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Twitter",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
    "title_en": null,
    "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
@@ -27076,6 +27018,45 @@
    ],
    "is_ecchi": false,
    "season": "صيف 2023",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206874,
+   "anidb_id": null,
+   "mal_id": 63632,
+   "episode": 4,
+   "episode_total": null,
+   "air_time_utc": "2027-01-30T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Twitter",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -31195,6 +31176,45 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206874,
+   "anidb_id": null,
+   "mal_id": 63632,
+   "episode": 5,
+   "episode_total": null,
+   "air_time_utc": "2027-02-06T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Twitter",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
    "title_en": null,
    "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
@@ -34969,6 +34989,45 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206874,
+   "anidb_id": null,
+   "mal_id": 63632,
+   "episode": 6,
+   "episode_total": null,
+   "air_time_utc": "2027-02-13T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Twitter",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
    "title_en": null,
    "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
@@ -38712,6 +38771,45 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206874,
+   "anidb_id": null,
+   "mal_id": 63632,
+   "episode": 7,
+   "episode_total": null,
+   "air_time_utc": "2027-02-20T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Twitter",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
    "title_en": null,
    "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
@@ -42373,6 +42471,45 @@
    ],
    "is_ecchi": false,
    "season": "صيف 2023",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206874,
+   "anidb_id": null,
+   "mal_id": 63632,
+   "episode": 8,
+   "episode_total": null,
+   "air_time_utc": "2027-02-27T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Twitter",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -46128,6 +46265,45 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206874,
+   "anidb_id": null,
+   "mal_id": 63632,
+   "episode": 9,
+   "episode_total": null,
+   "air_time_utc": "2027-03-06T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Twitter",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
    "title_en": null,
    "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
@@ -49644,6 +49820,45 @@
    ],
    "is_ecchi": false,
    "season": "صيف 2023",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206874,
+   "anidb_id": null,
+   "mal_id": 63632,
+   "episode": 10,
+   "episode_total": null,
+   "air_time_utc": "2027-03-13T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Twitter",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -53214,6 +53429,45 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206874,
+   "anidb_id": null,
+   "mal_id": 63632,
+   "episode": 11,
+   "episode_total": null,
+   "air_time_utc": "2027-03-20T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Twitter",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
    "title_en": null,
    "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
@@ -56423,6 +56677,45 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206874,
+   "anidb_id": null,
+   "mal_id": 63632,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2027-03-27T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Twitter",
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
    "title_en": null,
    "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
@@ -58129,5 +58422,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T01:23:45Z"
+ "last_checked_utc": "2026-12-24T02:25:45Z"
 }
