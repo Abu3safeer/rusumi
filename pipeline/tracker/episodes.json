@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T06:09+03:00",
+ "generated_at_riyadh": "2026-12-24T06:40+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
@@ -15,16 +15,11 @@
   "shikimori": {
    "ok": true,
    "observations": 128,
-   "secs": 1
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
-  },
-  "livechart": {
-   "ok": true,
-   "observations": 101,
    "secs": 1
   },
   "bangumi": {
@@ -32,14 +27,19 @@
    "observations": 29,
    "secs": 1
   },
+  "livechart": {
+   "ok": true,
+   "observations": 101,
+   "secs": 1
+  },
   "hikka": {
    "ok": true,
    "observations": 596,
-   "secs": 5
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 323,
+   "observations": 324,
    "secs": 7
   },
   "animeschedule": {
@@ -50,12 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 454,
-   "secs": 50
+   "secs": 44
   },
   "youtube": {
    "ok": true,
    "observations": 0,
-   "secs": 115
+   "secs": 110
   },
   "donghua_platforms": {
    "ok": true,
@@ -9287,8 +9287,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -9300,8 +9300,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T03:40:55Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -17584,6 +17585,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "SEKIRO: NO DEFEAT",
+   "title_en": "Sekiro: No Defeat",
+   "title_ar": null,
+   "anilist_id": 197620,
+   "anidb_id": null,
+   "mal_id": 65066,
+   "episode": 2,
+   "episode_total": 8,
+   "air_time_utc": "2027-01-13T13:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Kekkaishi no Ichirinka",
    "title_en": "Bride of the Barrier Master",
    "title_ar": null,
@@ -21649,6 +21686,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "SEKIRO: NO DEFEAT",
+   "title_en": "Sekiro: No Defeat",
+   "title_ar": null,
+   "anilist_id": 197620,
+   "anidb_id": null,
+   "mal_id": 65066,
+   "episode": 3,
+   "episode_total": 8,
+   "air_time_utc": "2027-01-20T13:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Kekkaishi no Ichirinka",
    "title_en": "Bride of the Barrier Master",
    "title_ar": null,
@@ -25628,6 +25701,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "SEKIRO: NO DEFEAT",
+   "title_en": "Sekiro: No Defeat",
+   "title_ar": null,
+   "anilist_id": 197620,
+   "anidb_id": null,
+   "mal_id": 65066,
+   "episode": 4,
+   "episode_total": 8,
+   "air_time_utc": "2027-01-27T13:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Kekkaishi no Ichirinka",
    "title_en": "Bride of the Barrier Master",
    "title_ar": null,
@@ -29498,6 +29607,42 @@
     "Fantasy",
     "Mystery",
     "Romance"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "SEKIRO: NO DEFEAT",
+   "title_en": "Sekiro: No Defeat",
+   "title_ar": null,
+   "anilist_id": 197620,
+   "anidb_id": null,
+   "mal_id": 65066,
+   "episode": 5,
+   "episode_total": 8,
+   "air_time_utc": "2027-02-03T13:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -33588,6 +33733,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "SEKIRO: NO DEFEAT",
+   "title_en": "Sekiro: No Defeat",
+   "title_ar": null,
+   "anilist_id": 197620,
+   "anidb_id": null,
+   "mal_id": 65066,
+   "episode": 6,
+   "episode_total": 8,
+   "air_time_utc": "2027-02-10T13:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Kekkaishi no Ichirinka",
    "title_en": "Bride of the Barrier Master",
    "title_ar": null,
@@ -37370,6 +37551,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "SEKIRO: NO DEFEAT",
+   "title_en": "Sekiro: No Defeat",
+   "title_ar": null,
+   "anilist_id": 197620,
+   "anidb_id": null,
+   "mal_id": 65066,
+   "episode": 7,
+   "episode_total": 8,
+   "air_time_utc": "2027-02-17T13:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Kekkaishi no Ichirinka",
    "title_en": "Bride of the Barrier Master",
    "title_ar": null,
@@ -41101,6 +41318,42 @@
     "Fantasy",
     "Mystery",
     "Romance"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "SEKIRO: NO DEFEAT",
+   "title_en": "Sekiro: No Defeat",
+   "title_ar": null,
+   "anilist_id": 197620,
+   "anidb_id": null,
+   "mal_id": 65066,
+   "episode": 8,
+   "episode_total": 8,
+   "air_time_utc": "2027-02-24T13:30:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -58387,5 +58640,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T03:09:16Z"
+ "last_checked_utc": "2026-12-24T03:40:55Z"
 }
