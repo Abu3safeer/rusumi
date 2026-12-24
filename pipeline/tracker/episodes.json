@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-24T18:35+03:00",
+ "generated_at_riyadh": "2026-12-24T19:09+03:00",
  "window_riyadh": "2026-12-17..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,14 +12,14 @@
    "observations": 886,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 128,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
+   "secs": 1
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 128,
    "secs": 1
   },
   "livechart": {
@@ -35,12 +35,12 @@
   "hikka": {
    "ok": true,
    "observations": 593,
-   "secs": 6
+   "secs": 4
   },
   "bangumi": {
    "ok": true,
    "observations": 30,
-   "secs": 7
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
@@ -55,7 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 475,
-   "secs": 47
+   "secs": 48
   },
   "donghua_platforms": {
    "ok": true,
@@ -8471,8 +8471,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8484,9 +8484,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-24T15:35:47Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8887,58 +8886,6 @@
    "released_at_utc": "2026-12-24T15:04:34Z"
   },
   {
-   "title": "Koori no Jouheki 2nd Season",
-   "title_en": "The Ramparts of Ice Season 2",
-   "title_ar": "أسوار الجليد - الموسم الثاني",
-   "anilist_id": 213805,
-   "anidb_id": null,
-   "mal_id": 64534,
-   "episode": 13,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-24T14:56:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Netflix"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "hikka",
-    "livechart",
-    "shikimori",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 27",
-     "syoboi: ترقيم تراكمي: 27 = الحلقة 13 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-24T15:04:34Z"
-  },
-  {
    "title": "Love Hina",
    "title_en": "Love Hina",
    "title_ar": null,
@@ -9006,10 +8953,10 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -9017,7 +8964,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 2)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:04:34Z"
   },
@@ -9129,6 +9076,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -9139,10 +9087,13 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:35:47Z"
   },
@@ -9181,6 +9132,57 @@
    ],
    "cross_check": {},
    "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Koori no Jouheki 2nd Season",
+   "title_en": "The Ramparts of Ice Season 2",
+   "title_ar": "أسوار الجليد - الموسم الثاني",
+   "anilist_id": 213805,
+   "anidb_id": null,
+   "mal_id": 64534,
+   "episode": 13,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-24T15:56:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Netflix"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 2,
+   "confidence": "high",
+   "sources_agreed": [
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 27",
+     "syoboi: ترقيم تراكمي: 27 = الحلقة 13 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-24T15:04:34Z"
   },
   {
    "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
@@ -58312,5 +58314,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-24T15:35:47Z"
+ "last_checked_utc": "2026-12-24T16:09:11Z"
 }
