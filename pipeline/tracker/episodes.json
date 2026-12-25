@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T15:50+03:00",
+ "generated_at_riyadh": "2026-12-25T16:21+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 41
+   "observations": 40
   },
   "simkl": {
    "ok": true,
@@ -15,47 +15,47 @@
   "shikimori": {
    "ok": true,
    "observations": 123,
-   "secs": 0
+   "secs": 1
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 0
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 99,
    "secs": 1
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 145,
-   "secs": 2
+   "observations": 34,
+   "secs": 4
   },
   "hikka": {
    "ok": true,
-   "observations": 604,
-   "secs": 4
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 35,
+   "observations": 603,
    "secs": 5
   },
   "syoboi": {
    "ok": true,
    "observations": 402,
-   "secs": 9
+   "secs": 7
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 145,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
-   "secs": 28
+   "secs": 10
   },
   "tvmaze": {
    "ok": true,
    "observations": 393,
-   "secs": 46
+   "secs": 59
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,42 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Ibitte Konai Gibo to Gishi",
-   "title_en": "My Stepmother and Stepsisters Aren’t Wicked",
-   "title_ar": null,
-   "anilist_id": 196356,
-   "anidb_id": null,
-   "mal_id": 62102,
-   "episode": 10,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-18T13:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "iQ",
-    "Amazon Prime Video",
-    "YouTube",
-    "YouTube"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Toaru Anbu no ITEM",
    "title_en": "A Certain Dark Item",
@@ -7573,8 +7537,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -7586,9 +7550,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T12:50:31Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8228,8 +8191,8 @@
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
@@ -8582,8 +8545,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T13:21:49Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -57924,5 +57888,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T12:50:31Z"
+ "last_checked_utc": "2026-12-25T13:21:49Z"
 }
