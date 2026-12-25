@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T12:58+03:00",
+ "generated_at_riyadh": "2026-12-25T13:14+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -20,17 +20,12 @@
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 0
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 99,
    "secs": 1
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 145,
-   "secs": 2
   },
   "bangumi": {
    "ok": true,
@@ -40,12 +35,17 @@
   "hikka": {
    "ok": true,
    "observations": 604,
-   "secs": 4
+   "secs": 5
   },
   "syoboi": {
    "ok": true,
-   "observations": 385,
-   "secs": 8
+   "observations": 391,
+   "secs": 7
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 145,
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
@@ -55,12 +55,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 393,
-   "secs": 46
+   "secs": 56
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 41,
-   "new_records": 19,
+   "new_records": 18,
    "errors": 0
   },
   "arabic_titles": {
@@ -76,151 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Douluo Dalu 2: Jueshi Tangmen",
-   "title_en": "Soul Land 2: The Peerless Tang Clan",
-   "title_ar": "أرض الأرواح 2: عشيرة تانغ الفريدة",
-   "anilist_id": 137683,
-   "anidb_id": null,
-   "mal_id": 51836,
-   "episode": 184,
-   "episode_total": 202,
-   "air_time_utc": "2026-12-18T10:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2023",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200xf3rir6/i4103bb1k6r.html",
-     "episode": 184
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 184,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200xf3rir6/i4103bb1k6r.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 184",
-   "released_at_utc": "2026-12-18T10:03:55Z"
-  },
-  {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 145,
-   "episode_total": null,
-   "air_time_utc": "2026-12-18T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E11 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
-    ]
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-18T10:03:55Z"
-  },
-  {
-   "title": "Huo Wang",
-   "title_en": "Huo Wang",
-   "title_ar": "هوو وانغ",
-   "anilist_id": 205907,
-   "anidb_id": null,
-   "mal_id": 59637,
-   "episode": 5,
-   "episode_total": 18,
-   "air_time_utc": "2026-12-18T10:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Horror",
-    "Psychological",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/x4103f3w1uh.html",
-     "episode": 5
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 5,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/x4103f3w1uh.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 5",
-   "released_at_utc": "2026-12-18T10:03:55Z"
-  },
   {
    "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
    "title_en": null,
@@ -8000,8 +7855,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8013,8 +7868,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T10:14:53Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8654,8 +8510,8 @@
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
@@ -9009,9 +8865,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T09:58:46Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -9248,7 +9103,9 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E12 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T10:14:53Z"
   },
   {
    "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
@@ -9307,6 +9164,40 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2021",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Azur Lane: Bisoku Zenshin! Ni!!",
+   "title_en": "Anime AzurLane: Slow Ahead! Season 2",
+   "title_ar": null,
+   "anilist_id": 169080,
+   "anidb_id": null,
+   "mal_id": 56613,
+   "episode": 9,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-25T11:14:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Ecchi",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "season": "صيف 2026",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -58650,5 +58541,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T09:58:46Z"
+ "last_checked_utc": "2026-12-25T10:14:53Z"
 }
