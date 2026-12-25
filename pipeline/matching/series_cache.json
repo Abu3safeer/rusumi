@@ -3019,6 +3019,27 @@
      "mapping": "none; resolved by mapped"
     }
    }
+  },
+  "202564": {
+   "series_romaji": "Kakunaru Ue wa",
+   "anidb_aid": 19731,
+   "tvdb_series_id": 470719,
+   "tvdb_slug": "now-that-we-draw",
+   "tmdb_tv_id": 306231,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -13006,6 +13027,34 @@
      }
     ]
    }
+  },
+  "202564": {
+   "id": 202564,
+   "title": {
+    "romaji": "Kakunaru Ue wa",
+    "english": "Now That We Draw",
+    "native": "描くなるうえは"
+   },
+   "synonyms": [
+    "Now That We Draw"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/202564",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 161433,
+       "title": {
+        "romaji": "Kakunaru Ue wa"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -16158,6 +16207,12 @@
    "airingAt": 1799421300,
    "episode": 1,
    "mediaId": 189121
+  },
+  "202564:1": {
+   "id": 424400,
+   "airingAt": 1799422200,
+   "episode": 1,
+   "mediaId": 202564
   }
  },
  "episode_lists": {
@@ -292615,7 +292670,7 @@
   },
   "tvdb:471062": {
    "official": {
-    "fetched_at": 1798170020.5386353,
+    "fetched_at": 1798214083.6287894,
     "episodes": [
      {
       "season": 0,
@@ -293594,7 +293649,7 @@
   },
   "tmdb:270896": {
    "1": {
-    "fetched_at": 1798170020.6501532,
+    "fetched_at": 1798214083.8730536,
     "episodes": [
      {
       "season": 1,
@@ -294191,7 +294246,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798170020.6986616,
+    "fetched_at": 1798214083.9972718,
     "episodes": [
      {
       "season": 2,
@@ -294462,7 +294517,7 @@
   },
   "tmdb:55585": {
    "1": {
-    "fetched_at": 1798170020.7776713,
+    "fetched_at": 1798214084.194505,
     "episodes": [
      {
       "season": 1,
@@ -294493,7 +294548,7 @@
   },
   "tmdb:322633": {
    "1": {
-    "fetched_at": 1798170020.8558626,
+    "fetched_at": 1798214084.3973203,
     "episodes": [
      {
       "season": 1,
@@ -294516,7 +294571,7 @@
   },
   "tmdb:210953": {
    "1": {
-    "fetched_at": 1798170020.9482026,
+    "fetched_at": 1798214084.6000636,
     "episodes": [
      {
       "season": 1,
@@ -294603,7 +294658,7 @@
   },
   "tmdb:72162": {
    "1": {
-    "fetched_at": 1798170021.039476,
+    "fetched_at": 1798214084.7921278,
     "episodes": [
      {
       "season": 1,
@@ -294618,7 +294673,7 @@
   },
   "tmdb:342826": {
    "1": {
-    "fetched_at": 1798170021.1543117,
+    "fetched_at": 1798214084.9887075,
     "episodes": [
      {
       "season": 1,
@@ -297537,7 +297592,38 @@
      }
     ]
    }
+  },
+  "tvdb:470719": {
+   "official": {
+    "fetched_at": 1798214085.8077025,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11468983,
+      "title": "TBA",
+      "date": "2027-01-09",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:306231": {
+   "1": {
+    "fetched_at": 1798214086.2439063,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 6707778,
+      "url": "https://www.themoviedb.org/tv/306231/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-09"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-25T18:18:49+03:00"
+ "updated_at_riyadh": "2026-12-25T18:54:46+03:00"
 }
