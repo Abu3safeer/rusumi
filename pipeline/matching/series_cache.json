@@ -2977,6 +2977,48 @@
      "mapping": "none; resolved by mapped"
     }
    }
+  },
+  "186822": {
+   "series_romaji": "Ki ni Natteru Hito ga Otoko ja Nakatta",
+   "anidb_aid": 19167,
+   "tvdb_series_id": 460416,
+   "tvdb_slug": "ki-ni-natteru-hito-ga-otoko-janakatta",
+   "tmdb_tv_id": 284751,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    }
+   }
+  },
+  "189121": {
+   "series_romaji": "BanG Dream! MyGO!!!!! // Ave Mujica",
+   "anidb_aid": 19918,
+   "tvdb_series_id": 486195,
+   "tvdb_slug": "bang-dream-mygo-ave-mujica",
+   "tmdb_tv_id": 339929,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -12903,6 +12945,67 @@
      }
     ]
    }
+  },
+  "186822": {
+   "id": 186822,
+   "title": {
+    "romaji": "Ki ni Natteru Hito ga Otoko ja Nakatta",
+    "english": "The Guy She Was Interested In Wasn't a Guy At All",
+    "native": "気になってる人が男じゃなかった"
+   },
+   "synonyms": [
+    "The Person She Fell For Wasn't A Boy",
+    "TGSWIIWAGAA",
+    "Kinioto",
+    "きにおと",
+    "Chłopak, który jej się spodobał, wcale nie jest chłopakiem",
+    "O cara que estou a fim não é um cara?!"
+   ],
+   "format": "TV",
+   "episodes": 12,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/186822",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 149544,
+       "title": {
+        "romaji": "Ki ni Natteru Hito ga Otoko ja Nakatta"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "189121": {
+   "id": 189121,
+   "title": {
+    "romaji": "BanG Dream! MyGO!!!!! // Ave Mujica",
+    "english": null,
+    "native": "BanG Dream! MyGO!!!!! // Ave Mujica"
+   },
+   "synonyms": [
+    "BanG Dream! It's MyGO!!!!! / Ave Mujica - The Die is Cast - Sequel "
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/189121",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 197543,
+       "title": {
+        "romaji": "BanG Dream! Ave Mujica: prima aurora"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -16043,6 +16146,18 @@
    "airingAt": 1799418600,
    "episode": 8,
    "mediaId": 219548
+  },
+  "186822:1": {
+   "id": 425023,
+   "airingAt": 1799419500,
+   "episode": 1,
+   "mediaId": 186822
+  },
+  "189121:1": {
+   "id": 425195,
+   "airingAt": 1799421300,
+   "episode": 1,
+   "mediaId": 189121
   }
  },
  "episode_lists": {
@@ -276845,7 +276960,7 @@
   },
   "tvdb:479650": {
    "official": {
-    "fetched_at": 1798168107.7558084,
+    "fetched_at": 1798211926.684315,
     "episodes": [
      {
       "season": 1,
@@ -276861,7 +276976,7 @@
   },
   "tmdb:337733": {
    "1": {
-    "fetched_at": 1798168107.9494188,
+    "fetched_at": 1798211926.9251006,
     "episodes": [
      {
       "season": 1,
@@ -297261,7 +297376,168 @@
      }
     ]
    }
+  },
+  "tvdb:460416": {
+   "official": {
+    "fetched_at": 1798211927.8003843,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 10972495,
+      "title": "TBA",
+      "date": "2027-01-08",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 12129452,
+      "title": "TBA",
+      "date": "2027-01-15",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 12129453,
+      "title": "TBA",
+      "date": "2027-01-22",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 12129454,
+      "title": "TBA",
+      "date": "2027-01-29",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 12129455,
+      "title": "TBA",
+      "date": "2027-02-05",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 12129456,
+      "title": "TBA",
+      "date": "2027-02-12",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 12129457,
+      "title": "TBA",
+      "date": "2027-02-19",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 12129458,
+      "title": "TBA",
+      "date": "2027-02-26",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 12129459,
+      "title": "TBA",
+      "date": "2027-03-05",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 12129460,
+      "title": "TBA",
+      "date": "2027-03-12",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 12129461,
+      "title": "TBA",
+      "date": "2027-03-19",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 12129462,
+      "title": "TBA",
+      "date": "2027-03-26",
+      "official_season": 1,
+      "official_number": 12
+     }
+    ]
+   }
+  },
+  "tmdb:284751": {
+   "1": {
+    "fetched_at": 1798211928.146785,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 5992794,
+      "url": "https://www.themoviedb.org/tv/284751/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-08"
+     }
+    ]
+   }
+  },
+  "tvdb:486195": {
+   "official": {
+    "fetched_at": 1798211928.457174,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 12127516,
+      "title": "TBA",
+      "date": "2027-01-09",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:339929": {
+   "1": {
+    "fetched_at": 1798211929.0833628,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 8009151,
+      "url": "https://www.themoviedb.org/tv/339929/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-08"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-25T17:40:40+03:00"
+ "updated_at_riyadh": "2026-12-25T18:18:49+03:00"
 }
