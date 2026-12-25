@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T00:38+03:00",
+ "generated_at_riyadh": "2026-12-26T01:09+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
@@ -19,7 +19,7 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 121,
+   "observations": 120,
    "secs": 0
   },
   "livechart": {
@@ -29,8 +29,8 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 98,
-   "secs": 1
+   "observations": 107,
+   "secs": 2
   },
   "bangumi": {
    "ok": true,
@@ -42,20 +42,20 @@
    "observations": 593,
    "secs": 4
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 377,
-   "secs": 9
-  },
   "animeschedule": {
    "ok": true,
    "observations": 201,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 373,
+   "secs": 10
+  },
   "tvmaze": {
    "ok": true,
    "observations": 514,
-   "secs": 20
+   "secs": 21
   },
   "donghua_platforms": {
    "ok": true,
@@ -6961,8 +6961,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6974,8 +6974,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T22:09:01Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7969,9 +7970,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T21:38:47Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8897,13 +8897,59 @@
    "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)"
+  },
+  {
+   "title": "Cardfight!! Vanguard",
+   "title_en": "Cardfight Vanguard",
+   "title_ar": null,
+   "anilist_id": 9539,
+   "anidb_id": null,
+   "mal_id": 9539,
+   "episode": 29,
+   "episode_total": 65,
+   "air_time_utc": "2026-12-25T23:00:00Z",
+   "platform": [
+    "Official Site",
+    "Crackle",
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Official Site"
+   ],
+   "jp_tv_stations": "テレビ愛知",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2011",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Rilakkuma",
@@ -57600,5 +57646,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T21:38:47Z"
+ "last_checked_utc": "2026-12-25T22:09:01Z"
 }
