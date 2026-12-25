@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T22:01+03:00",
+ "generated_at_riyadh": "2026-12-25T22:32+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -20,42 +20,42 @@
   "shikimori": {
    "ok": true,
    "observations": 121,
-   "secs": 1
+   "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 99,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 29,
-   "secs": 4
-  },
   "youtube": {
    "ok": true,
    "observations": 98,
-   "secs": 5
+   "secs": 2
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 29,
+   "secs": 3
   },
   "hikka": {
    "ok": true,
    "observations": 594,
-   "secs": 6
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 408,
-   "secs": 8
+   "secs": 4
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 405,
+   "secs": 10
+  },
   "tvmaze": {
    "ok": true,
-   "observations": 490,
-   "secs": 32
+   "observations": 496,
+   "secs": 20
   },
   "donghua_platforms": {
    "ok": true,
@@ -7007,8 +7007,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -7020,9 +7020,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T19:01:41Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8016,8 +8015,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T19:32:24Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -57613,5 +57613,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T19:01:41Z"
+ "last_checked_utc": "2026-12-25T19:32:24Z"
 }
