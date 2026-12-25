@@ -1,46 +1,46 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T18:06+03:00",
+ "generated_at_riyadh": "2026-12-25T19:20+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 35
+   "observations": 36
   },
   "simkl": {
    "ok": true,
    "observations": 895,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 123,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
   },
-  "livechart": {
+  "shikimori": {
    "ok": true,
-   "observations": 99,
+   "observations": 122,
    "secs": 1
   },
   "youtube": {
    "ok": true,
    "observations": 98,
+   "secs": 1
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 99,
    "secs": 2
   },
   "hikka": {
    "ok": true,
-   "observations": 603,
-   "secs": 5
+   "observations": 596,
+   "secs": 2
   },
   "syoboi": {
    "ok": true,
-   "observations": 402,
-   "secs": 8
+   "observations": 405,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -50,17 +50,17 @@
   "tvmaze": {
    "ok": true,
    "observations": 393,
-   "secs": 35
+   "secs": 30
   },
   "bangumi": {
    "ok": false,
    "error": "timeout: no result within 450 s"
   },
   "donghua_platforms": {
-   "ok": true,
+   "ok": false,
    "shows": 41,
    "new_records": 19,
-   "errors": 0
+   "errors": 1
   },
   "arabic_titles": {
    "ok": true,
@@ -75,115 +75,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Yu☆Gi☆Oh! GO RUSH!!",
-   "title_en": "Yu-Gi-Oh! GO RUSH!!",
-   "title_ar": "يوغي يو! : غو راش !!",
-   "anilist_id": 142842,
-   "anidb_id": null,
-   "mal_id": 50607,
-   "episode": 67,
-   "episode_total": 151,
-   "air_time_utc": "2026-12-18T15:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Disney Plus"
-   ],
-   "jp_tv_stations": "BSテレ東",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "ONE PIECE",
-   "title_en": "ONE PIECE",
-   "title_ar": "ون بيس",
-   "anilist_id": 21,
-   "anidb_id": null,
-   "mal_id": 21,
-   "episode": 1001,
-   "episode_total": null,
-   "air_time_utc": "2026-12-18T16:00:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Official Site",
-    "Hulu",
-    "Netflix",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": "BSフジ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Anne Shirley",
-   "title_en": "Anne Shirley",
-   "title_ar": "آن شيرلي",
-   "anilist_id": 184639,
-   "anidb_id": null,
-   "mal_id": 60334,
-   "episode": 11,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-18T16:15:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Instagram",
-    "YouTube",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "UHB北海道文化放送",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Tokyo Revengers: Santen Sensou-hen",
    "title_en": "Tokyo Revengers: War of the Three Titans Arc",
@@ -5845,7 +5736,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -5856,10 +5746,10 @@
    ],
    "cross_check": {
     "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BSフジ؛ الحلقة 11: フジテレビ). التفسير المرجّح: القنوات (BSフジ) تبث الحلقة 10 بينما القنوات (フジテレビ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 11"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 10: BSフジ؛ الحلقة 11: フジテレビ). التفسير المرجّح: القنوات (BSフジ) تبث الحلقة 10 بينما القنوات (フジテレビ) تبث الحلقة 11 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 11"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T17:12:49Z"
   },
@@ -6445,7 +6335,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6456,12 +6345,11 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 5: YouTube؛ الحلقة 12: AT-X / BS日テレ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 5 بينما القنوات (AT-X / BS日テレ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 7 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 5: YouTube؛ الحلقة 12: AT-X / BS日テレ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 5 بينما القنوات (AT-X / BS日テレ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 7 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -6570,7 +6458,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6582,7 +6469,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -6620,7 +6507,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6633,7 +6519,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -6824,7 +6710,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6834,7 +6719,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -7253,8 +7138,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -7265,9 +7150,8 @@
      "تنبيه: 2 مصادر مستقلة (animeschedule, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T15:06:44Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7905,8 +7789,8 @@
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
@@ -8254,8 +8138,9 @@
      "تنبيه: 2 مصادر مستقلة (animeschedule, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T16:20:35Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8431,7 +8316,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "hikka",
     "livechart",
     "syoboi"
    ],
@@ -8439,7 +8323,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, syoboi)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T09:58:46Z"
   },
@@ -8478,7 +8362,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8489,7 +8372,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E12 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T10:14:53Z"
   },
@@ -8807,6 +8690,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -8820,7 +8704,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: ABEMA特設その他 / AT-X / BS11イレブン / TOKYO MX؛ الحلقة 12: ABEMA特設その他 / AT-X / BS11イレブン / TOKYO MX)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T13:53:56Z"
   },
@@ -8857,9 +8741,9 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8869,11 +8753,14 @@
    ],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T15:06:44Z"
   },
@@ -9090,13 +8977,24 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "syoboi: ترقيم تراكمي: 63 − 50 = الحلقة 13 داخل الجزء/الموسم (حسب Fribb episode_offset)"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
   },
   {
    "title": "Ghost Meets Gal!",
@@ -57792,5 +57690,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T15:06:44Z"
+ "last_checked_utc": "2026-12-25T16:20:35Z"
 }

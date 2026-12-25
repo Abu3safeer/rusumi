@@ -3040,6 +3040,27 @@
      "mapping": "default season; resolved by mapped"
     }
    }
+  },
+  "205130": {
+   "series_romaji": "Historié",
+   "anidb_aid": 19802,
+   "tvdb_series_id": 472221,
+   "tvdb_slug": "historie",
+   "tmdb_tv_id": 309681,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 2,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 2,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -13055,6 +13076,32 @@
      }
     ]
    }
+  },
+  "205130": {
+   "id": 205130,
+   "title": {
+    "romaji": "Historié",
+    "english": null,
+    "native": "ヒストリエ"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/205130",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 32924,
+       "title": {
+        "romaji": "Historie"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -16213,6 +16260,18 @@
    "airingAt": 1799422200,
    "episode": 1,
    "mediaId": 202564
+  },
+  "205130:1": {
+   "id": 424448,
+   "airingAt": 1799425380,
+   "episode": 1,
+   "mediaId": 205130
+  },
+  "205130:2": {
+   "id": 424449,
+   "airingAt": 1799425380,
+   "episode": 2,
+   "mediaId": 205130
   }
  },
  "episode_lists": {
@@ -277165,7 +277224,7 @@
   },
   "tvdb:445583": {
    "official": {
-    "fetched_at": 1798043390.687348,
+    "fetched_at": 1798216322.043657,
     "episodes": [
      {
       "season": 1,
@@ -277181,7 +277240,7 @@
   },
   "tmdb:245198": {
    "1": {
-    "fetched_at": 1798043391.2580874,
+    "fetched_at": 1798216322.6151133,
     "episodes": [
      {
       "season": 1,
@@ -277189,7 +277248,7 @@
       "id": 5114253,
       "url": "https://www.themoviedb.org/tv/245198/season/1/episode/1",
       "title": "Episode 1",
-      "date": null
+      "date": "2027-01-02"
      }
     ]
    }
@@ -294931,7 +294990,7 @@
   },
   "tvdb:477377": {
    "official": {
-    "fetched_at": 1798171941.0032172,
+    "fetched_at": 1798216308.5524771,
     "episodes": [
      {
       "season": 1,
@@ -294965,7 +295024,7 @@
   },
   "tmdb:116753": {
    "1": {
-    "fetched_at": 1798171941.2827997,
+    "fetched_at": 1798216308.656002,
     "episodes": [
      {
       "season": 1,
@@ -295234,7 +295293,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798171941.2985914,
+    "fetched_at": 1798216308.6930652,
     "episodes": [
      {
       "season": 2,
@@ -295407,7 +295466,7 @@
     ]
    },
    "3": {
-    "fetched_at": 1798171941.3149233,
+    "fetched_at": 1798216308.7311058,
     "episodes": [
      {
       "season": 3,
@@ -295780,7 +295839,7 @@
     ]
    },
    "4": {
-    "fetched_at": 1798171941.3292954,
+    "fetched_at": 1798216308.7977154,
     "episodes": [
      {
       "season": 4,
@@ -295953,7 +296012,7 @@
     ]
    },
    "5": {
-    "fetched_at": 1798171941.3424096,
+    "fetched_at": 1798216308.843043,
     "episodes": [
      {
       "season": 5,
@@ -297623,7 +297682,55 @@
      }
     ]
    }
+  },
+  "tvdb:472221": {
+   "official": {
+    "fetched_at": 1798216323.1440551,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11532937,
+      "title": "地球",
+      "date": "2027-01-09",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 12117990,
+      "title": "図書室",
+      "date": "2027-01-09",
+      "official_season": 1,
+      "official_number": 2
+     }
+    ]
+   }
+  },
+  "tmdb:309681": {
+   "1": {
+    "fetched_at": 1798216323.6047826,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 6802183,
+      "url": "https://www.themoviedb.org/tv/309681/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-09"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8171031,
+      "url": "https://www.themoviedb.org/tv/309681/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2027-01-09"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-25T18:54:46+03:00"
+ "updated_at_riyadh": "2026-12-25T19:32:03+03:00"
 }
