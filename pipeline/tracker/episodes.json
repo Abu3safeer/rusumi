@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T15:19+03:00",
+ "generated_at_riyadh": "2026-12-25T15:50+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,15 +12,15 @@
    "observations": 895,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
-  },
   "shikimori": {
    "ok": true,
    "observations": 123,
-   "secs": 1
+   "secs": 0
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 0
   },
   "livechart": {
    "ok": true,
@@ -30,32 +30,32 @@
   "youtube": {
    "ok": true,
    "observations": 145,
-   "secs": 3
+   "secs": 2
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 604,
+   "secs": 4
   },
   "bangumi": {
    "ok": true,
    "observations": 35,
    "secs": 5
   },
-  "hikka": {
-   "ok": true,
-   "observations": 604,
-   "secs": 6
-  },
   "syoboi": {
    "ok": true,
-   "observations": 400,
-   "secs": 7
+   "observations": 402,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
-   "secs": 10
+   "secs": 28
   },
   "tvmaze": {
    "ok": true,
    "observations": 393,
-   "secs": 54
+   "secs": 46
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 279,
-   "with_ar": 139
+   "shows": 278,
+   "with_ar": 138
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,80 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Aoki Denshou: Welsh & Shedar",
-   "title_en": "Welsh & Shedar",
-   "title_ar": "الأسطورة الزرقاء: ويلش وشيدار",
-   "anilist_id": 216895,
-   "anidb_id": null,
-   "mal_id": 65009,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-18T12:25:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
-    ]
-   },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-18T12:35:13Z"
-  },
-  {
-   "title": "Dokonjou Gaeru",
-   "title_en": "The Gutsy Frog",
-   "title_ar": null,
-   "anilist_id": 5618,
-   "anidb_id": null,
-   "mal_id": 5618,
-   "episode": 23,
-   "episode_total": 103,
-   "air_time_utc": "2026-12-18T12:30:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "J:COM BS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Ibitte Konai Gibo to Gishi",
    "title_en": "My Stepmother and Stepsisters Aren’t Wicked",
@@ -7647,8 +7573,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -7660,8 +7586,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T12:50:31Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8655,9 +8582,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T12:19:09Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -9206,13 +9132,27 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": [
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: ABEMA特設その他 / AT-X / BS11イレブン / TOKYO MX؛ الحلقة 12: ABEMA特設その他 / AT-X / BS11イレブン / TOKYO MX)"
+    ]
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Hotaru no Yomeiri",
@@ -57984,5 +57924,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T12:19:09Z"
+ "last_checked_utc": "2026-12-25T12:50:31Z"
 }
