@@ -1,51 +1,51 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T11:26+03:00",
+ "generated_at_riyadh": "2026-12-25T11:57+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 38
+   "observations": 39
   },
   "simkl": {
    "ok": true,
    "observations": 891,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 124,
-   "secs": 0
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 0
+   "secs": 1
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 124,
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 99,
-   "secs": 1
+   "secs": 2
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 605,
+   "secs": 2
   },
   "youtube": {
    "ok": true,
    "observations": 145,
    "secs": 3
   },
-  "hikka": {
-   "ok": true,
-   "observations": 605,
-   "secs": 5
-  },
   "bangumi": {
    "ok": true,
-   "observations": 33,
-   "secs": 6
+   "observations": 34,
+   "secs": 3
   },
   "syoboi": {
    "ok": true,
-   "observations": 375,
-   "secs": 7
+   "observations": 382,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -55,7 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 392,
-   "secs": 45
+   "secs": 41
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,38 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Hana no Ko Lunlun",
-   "title_en": "Angel",
-   "title_ar": "سوسن الزهرة الجميلة",
-   "anilist_id": 2230,
-   "anidb_id": null,
-   "mal_id": 2230,
-   "episode": 18,
-   "episode_total": 50,
-   "air_time_utc": "2026-12-18T08:30:00Z",
-   "platform": [
-    "Official Site"
-   ],
-   "jp_tv_stations": "東映チャンネル",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Mahou Shoujo"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Aikatsu!",
    "title_en": null,
@@ -8150,8 +8118,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8163,9 +8131,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T08:26:23Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9161,8 +9128,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, hikka, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, hikka); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T08:57:38Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -9333,13 +9301,22 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, syoboi)"
   },
   {
    "title": "BEYBLADE X",
@@ -58685,5 +58662,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T08:26:23Z"
+ "last_checked_utc": "2026-12-25T08:57:38Z"
 }
