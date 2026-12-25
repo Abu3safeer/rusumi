@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T04:48+03:00",
+ "generated_at_riyadh": "2026-12-25T05:23+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -24,44 +24,44 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 98,
+   "observations": 99,
    "secs": 1
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 142,
-   "secs": 3
+   "observations": 33,
+   "secs": 6
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 337,
+   "secs": 6
   },
   "hikka": {
    "ok": true,
    "observations": 607,
-   "secs": 5
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 334,
-   "secs": 6
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
-   "secs": 11
+   "secs": 10
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 142,
+   "secs": 15
   },
   "tvmaze": {
    "ok": true,
    "observations": 392,
-   "secs": 54
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 32,
-   "secs": 224
+   "secs": 51
   },
   "donghua_platforms": {
-   "ok": true,
+   "ok": false,
    "shows": 40,
    "new_records": 20,
-   "errors": 0
+   "errors": 1
   },
   "arabic_titles": {
    "ok": true,
@@ -76,178 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Wu Shang Shen Di 2",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 134107,
-   "anidb_id": null,
-   "mal_id": 48956,
-   "episode": 667,
-   "episode_total": 620,
-   "air_time_utc": "2026-12-18T01:57:00Z",
-   "platform": [
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200ilydv1a/t4103uaxbgo.html",
-     "episode": 667
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 667,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200ilydv1a/t4103uaxbgo.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 667",
-   "released_at_utc": "2026-12-18T01:57:06Z"
-  },
-  {
-   "title": "Zhu Xian Final",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 206189,
-   "anidb_id": null,
-   "mal_id": 62990,
-   "episode": 26,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-18T01:57:00Z",
-   "platform": [
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200w9z1axf/r4103y62jmz.html",
-     "episode": 26
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 26,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200w9z1axf/r4103y62jmz.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 26",
-   "released_at_utc": "2026-12-18T01:57:06Z"
-  },
-  {
-   "title": "Xue Zhong Han Dao Xíng",
-   "title_en": "Warriors Brisk in Snow",
-   "title_ar": null,
-   "anilist_id": 122510,
-   "anidb_id": null,
-   "mal_id": 62740,
-   "episode": 4,
-   "episode_total": 30,
-   "air_time_utc": "2026-12-18T02:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo",
-    "WeTV",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "simkl",
-    "platform:Tencent Video"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 4 sources agree (anilist, bangumi, simkl, platform:Tencent Video)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-18T02:06:22Z"
-  },
-  {
-   "title": "Ni Tian Zhizun",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 136862,
-   "anidb_id": null,
-   "mal_id": 49448,
-   "episode": 576,
-   "episode_total": 580,
-   "air_time_utc": "2026-12-18T02:00:00Z",
-   "platform": [
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200azkttu2/k4103b79b8d.html",
-     "episode": 576
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 576,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200azkttu2/k4103b79b8d.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 576",
-   "released_at_utc": "2026-12-18T01:57:06Z"
-  },
   {
    "title": "Zhen Hun Jie 5",
    "title_en": "RAKSHASA STREET 5",
@@ -8399,8 +8227,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8412,8 +8240,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T02:23:05Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9323,6 +9152,49 @@
    "released_at_utc": "2026-12-25T01:48:25Z"
   },
   {
+   "title": "Cang Yuan Tu 3",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206270,
+   "anidb_id": null,
+   "mal_id": 62651,
+   "episode": 109,
+   "episode_total": null,
+   "air_time_utc": "2026-12-25T02:23:00Z",
+   "platform": [
+    "Youku"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Youku",
+     "url": "https://v.youku.com/v_show/id_XNjYxOTQzMzkyMA==.html",
+     "episode": 109
+    }
+   },
+   "sources_agreed": [
+    "platform:Youku"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 109,
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjYxOTQzMzkyMA==.html",
+   "notes": "auto: official platform list (Youku) latest = 109",
+   "released_at_utc": "2026-12-25T02:23:05Z"
+  },
+  {
    "title": "Zhen Hun Jie 5",
    "title_en": "RAKSHASA STREET 5",
    "title_ar": "شارع راكشاسا - الموسم الخامس",
@@ -9356,7 +9228,15 @@
     "platform:Bilibili",
     "simkl"
    ],
+   "sources_conflicting": [
+    "animeschedule",
+    "bangumi",
+    "simkl"
+   ],
    "cross_check": {
+    "notes": [
+     "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ],
     "official_platform": {
      "platform": "Bilibili",
      "url": "https://www.bilibili.com/bangumi/play/ep8058425",
@@ -15750,7 +15630,7 @@
     "Twitter"
    ],
    "jp_tv_stations": null,
-   "type": "TV",
+   "type": "TV_SHORT",
    "country": "JP",
    "genres": [
     "Comedy"
@@ -19703,7 +19583,7 @@
     "Twitter"
    ],
    "jp_tv_stations": null,
-   "type": "TV",
+   "type": "TV_SHORT",
    "country": "JP",
    "genres": [
     "Comedy"
@@ -23762,7 +23642,7 @@
     "Twitter"
    ],
    "jp_tv_stations": null,
-   "type": "TV",
+   "type": "TV_SHORT",
    "country": "JP",
    "genres": [
     "Comedy"
@@ -27710,7 +27590,7 @@
     "Twitter"
    ],
    "jp_tv_stations": null,
-   "type": "TV",
+   "type": "TV_SHORT",
    "country": "JP",
    "genres": [
     "Comedy"
@@ -31928,7 +31808,7 @@
     "Twitter"
    ],
    "jp_tv_stations": null,
-   "type": "TV",
+   "type": "TV_SHORT",
    "country": "JP",
    "genres": [
     "Comedy"
@@ -35812,7 +35692,7 @@
     "Twitter"
    ],
    "jp_tv_stations": null,
-   "type": "TV",
+   "type": "TV_SHORT",
    "country": "JP",
    "genres": [
     "Comedy"
@@ -39665,7 +39545,7 @@
     "Twitter"
    ],
    "jp_tv_stations": null,
-   "type": "TV",
+   "type": "TV_SHORT",
    "country": "JP",
    "genres": [
     "Comedy"
@@ -43412,7 +43292,7 @@
     "Twitter"
    ],
    "jp_tv_stations": null,
-   "type": "TV",
+   "type": "TV_SHORT",
    "country": "JP",
    "genres": [
     "Comedy"
@@ -47230,7 +47110,7 @@
     "Twitter"
    ],
    "jp_tv_stations": null,
-   "type": "TV",
+   "type": "TV_SHORT",
    "country": "JP",
    "genres": [
     "Comedy"
@@ -50831,7 +50711,7 @@
     "Twitter"
    ],
    "jp_tv_stations": null,
-   "type": "TV",
+   "type": "TV_SHORT",
    "country": "JP",
    "genres": [
     "Comedy"
@@ -54464,7 +54344,7 @@
     "Twitter"
    ],
    "jp_tv_stations": null,
-   "type": "TV",
+   "type": "TV_SHORT",
    "country": "JP",
    "genres": [
     "Comedy"
@@ -57710,7 +57590,7 @@
     "Twitter"
    ],
    "jp_tv_stations": null,
-   "type": "TV",
+   "type": "TV_SHORT",
    "country": "JP",
    "genres": [
     "Comedy"
@@ -58731,5 +58611,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T01:48:25Z"
+ "last_checked_utc": "2026-12-25T02:23:05Z"
 }
