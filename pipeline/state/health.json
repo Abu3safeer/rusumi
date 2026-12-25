@@ -1,28 +1,11 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 457,
+  "secs": 317,
   "episodes": 1633,
   "held": 3,
   "watchlist": 307,
   "sources": {
-   "discovery_anilist": {
-    "ok": true,
-    "shows": 254
-   },
-   "discovery_jikan": {
-    "ok": false,
-    "error": "<urlopen error [Errno 101] Network is unreachable>"
-   },
-   "discovery_kitsu": {
-    "ok": true,
-    "confirmed": 32
-   },
-   "season_catalog": {
-    "ok": true,
-    "shows": 306,
-    "no_schedule": 63
-   },
    "anilist": {
     "ok": true,
     "observations": 38
@@ -32,14 +15,14 @@
     "observations": 891,
     "secs": 0
    },
-   "shikimori": {
-    "ok": true,
-    "observations": 124,
-    "secs": 1
-   },
    "crunchyroll": {
     "ok": true,
     "observations": 50,
+    "secs": 1
+   },
+   "shikimori": {
+    "ok": true,
+    "observations": 124,
     "secs": 1
    },
    "livechart": {
@@ -47,20 +30,20 @@
     "observations": 99,
     "secs": 1
    },
-   "hikka": {
-    "ok": true,
-    "observations": 606,
-    "secs": 6
-   },
-   "syoboi": {
-    "ok": true,
-    "observations": 357,
-    "secs": 7
-   },
    "bangumi": {
     "ok": true,
     "observations": 33,
-    "secs": 10
+    "secs": 3
+   },
+   "hikka": {
+    "ok": true,
+    "observations": 606,
+    "secs": 5
+   },
+   "syoboi": {
+    "ok": true,
+    "observations": 358,
+    "secs": 9
    },
    "animeschedule": {
     "ok": true,
@@ -70,12 +53,12 @@
    "tvmaze": {
     "ok": true,
     "observations": 392,
-    "secs": 51
+    "secs": 45
    },
    "youtube": {
     "ok": true,
     "observations": 0,
-    "secs": 121
+    "secs": 119
    },
    "donghua_platforms": {
     "ok": true,
@@ -90,39 +73,39 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-25T05:44:17Z",
- "run_at_utc": "2026-12-25T05:52:46Z",
+ "tracker_run_utc": "2026-12-25T06:18:20Z",
+ "run_at_utc": "2026-12-25T06:24:40Z",
  "mode": "live",
- "run_secs": 509,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/51734021497",
+ "run_secs": 380,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/51738331922",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 457
+   "secs": 317
   },
   "match": {
    "rc": 0,
-   "secs": 31
+   "secs": 40
   },
   "links": {
    "rc": 0,
-   "secs": 4
+   "secs": 2
   },
   "enrich": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "publish": {
    "rc": 0,
-   "secs": 14
+   "secs": 18
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "telegram": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   }
  },
  "ok": true,
@@ -142,7 +125,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-25T05:52:45Z",
+  "run_utc": "2026-12-25T06:24:40Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -157,8 +140,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-25T05:52:45Z",
-  "site_hash": "7d51d44f68bf2620",
+  "checked_utc": "2026-12-25T06:24:39Z",
+  "site_hash": "e01d642a7b9994ae",
   "result": "throttled",
   "next_allowed_utc": "2026-12-25T08:18:41Z",
   "last_push_utc": "2026-12-25T05:18:41Z"
