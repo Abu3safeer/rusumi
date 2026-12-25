@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T06:34+03:00",
+ "generated_at_riyadh": "2026-12-25T07:06+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -15,32 +15,32 @@
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
   },
   "shikimori": {
    "ok": true,
    "observations": 125,
-   "secs": 1
+   "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 99,
    "secs": 1
   },
-  "hikka": {
-   "ok": true,
-   "observations": 607,
-   "secs": 3
-  },
   "bangumi": {
    "ok": true,
    "observations": 33,
+   "secs": 2
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 607,
    "secs": 5
   },
   "syoboi": {
    "ok": true,
-   "observations": 347,
-   "secs": 9
+   "observations": 351,
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
@@ -50,22 +50,22 @@
   "tvmaze": {
    "ok": true,
    "observations": 392,
-   "secs": 41
+   "secs": 42
   },
   "youtube": {
    "ok": true,
    "observations": 0,
-   "secs": 121
+   "secs": 119
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 20,
+   "new_records": 21,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 278,
+   "shows": 279,
    "with_ar": 139
   }
  },
@@ -8178,8 +8178,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8191,9 +8191,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T03:34:30Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9188,8 +9187,54 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, hikka, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, hikka); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T04:06:20Z"
+  },
+  {
+   "title": "AOTU Shijie Reborn",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 188036,
+   "anidb_id": null,
+   "mal_id": 61214,
+   "episode": 7,
+   "episode_total": null,
+   "air_time_utc": "2026-12-25T04:00:00Z",
+   "platform": [
+    "Bilibili",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2025",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Bilibili",
+     "url": "https://www.bilibili.com/bangumi/play/ep3725635",
+     "episode": 7
+    }
+   },
+   "sources_agreed": [
+    "platform:Bilibili"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 7,
+   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3725635",
+   "notes": "auto: official platform list (Bilibili) latest = 7",
+   "released_at_utc": "2026-12-25T04:06:20Z"
   },
   {
    "title": "Pan Dorobou",
@@ -58568,5 +58613,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T03:34:30Z"
+ "last_checked_utc": "2026-12-25T04:06:20Z"
 }
