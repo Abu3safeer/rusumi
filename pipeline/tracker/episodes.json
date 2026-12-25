@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T13:14+03:00",
+ "generated_at_riyadh": "2026-12-25T13:47+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -25,27 +25,27 @@
   "livechart": {
    "ok": true,
    "observations": 99,
-   "secs": 1
+   "secs": 2
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 145,
+   "secs": 3
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 604,
+   "secs": 4
   },
   "bangumi": {
    "ok": true,
    "observations": 34,
    "secs": 4
   },
-  "hikka": {
-   "ok": true,
-   "observations": 604,
-   "secs": 5
-  },
   "syoboi": {
    "ok": true,
-   "observations": 391,
-   "secs": 7
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 145,
-   "secs": 7
+   "observations": 395,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -55,18 +55,18 @@
   "tvmaze": {
    "ok": true,
    "observations": 393,
-   "secs": 56
+   "secs": 48
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 41,
-   "new_records": 18,
+   "new_records": 19,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
    "shows": 279,
-   "with_ar": 138
+   "with_ar": 139
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -77,43 +77,9 @@
  },
  "episodes": [
   {
-   "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
-   "title_en": null,
-   "title_ar": "شينكانسن هينكي روبو شينكاليون",
-   "anilist_id": 100620,
-   "anidb_id": null,
-   "mal_id": 36531,
-   "episode": 37,
-   "episode_total": 76,
-   "air_time_utc": "2026-12-18T10:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Facebook",
-    "Instagram"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Mecha"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
    "title": "Azur Lane: Bisoku Zenshin! Ni!!",
    "title_en": "Anime AzurLane: Slow Ahead! Season 2",
-   "title_ar": null,
+   "title_ar": "أزور لين: التقدم البطيء!",
    "anilist_id": 169080,
    "anidb_id": null,
    "mal_id": 56613,
@@ -7855,8 +7821,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -7868,9 +7834,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T10:14:53Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8865,8 +8830,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T10:47:00Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -9045,14 +9011,13 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "syoboi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T09:58:46Z"
   },
@@ -9099,7 +9064,6 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 145) — لا يُحتسب",
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E12 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
@@ -9177,7 +9141,7 @@
   {
    "title": "Azur Lane: Bisoku Zenshin! Ni!!",
    "title_en": "Anime AzurLane: Slow Ahead! Season 2",
-   "title_ar": null,
+   "title_ar": "أزور لين: التقدم البطيء!",
    "anilist_id": 169080,
    "anidb_id": null,
    "mal_id": 56613,
@@ -9198,6 +9162,42 @@
    ],
    "is_ecchi": true,
    "season": "صيف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Yami Shibai 16",
+   "title_en": "Theatre of Darkness: Yamishibai 16",
+   "title_ar": "ياميشيباي: قصص الأشباح اليابانية",
+   "anilist_id": 203939,
+   "anidb_id": null,
+   "mal_id": 63087,
+   "episode": 9,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-25T11:24:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube",
+    "Twitter",
+    "TikTok",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Horror",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2026",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -58541,5 +58541,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T10:14:53Z"
+ "last_checked_utc": "2026-12-25T10:47:00Z"
 }
