@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T11:57+03:00",
+ "generated_at_riyadh": "2026-12-25T12:27+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 39
+   "observations": 40
   },
   "simkl": {
    "ok": true,
@@ -15,7 +15,7 @@
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
   },
   "shikimori": {
    "ok": true,
@@ -25,22 +25,22 @@
   "livechart": {
    "ok": true,
    "observations": 99,
-   "secs": 2
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 605,
-   "secs": 2
+   "secs": 1
   },
   "youtube": {
    "ok": true,
    "observations": 145,
-   "secs": 3
+   "secs": 2
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 604,
+   "secs": 5
   },
   "bangumi": {
    "ok": true,
    "observations": 34,
-   "secs": 3
+   "secs": 9
   },
   "syoboi": {
    "ok": true,
@@ -55,7 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 392,
-   "secs": 41
+   "secs": 42
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,38 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Aikatsu!",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 15061,
-   "anidb_id": null,
-   "mal_id": 15061,
-   "episode": 11,
-   "episode_total": 50,
-   "air_time_utc": "2026-12-18T09:25:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Official Site"
-   ],
-   "jp_tv_stations": "テレビ東京",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Music"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Pan Dorobou",
    "title_en": null,
@@ -8118,8 +8086,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8131,8 +8099,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T09:27:41Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8772,8 +8741,8 @@
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
@@ -9111,11 +9080,10 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 0,
+   "confidence": "low",
    "sources_agreed": [
     "anilist",
-    "hikka",
     "platform:Bilibili"
    ],
    "sources_conflicting": [
@@ -9128,9 +9096,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, hikka); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T08:57:38Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -9348,13 +9315,24 @@
    "season": "خريف 2023",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 145) — لا يُحتسب",
+     "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E12 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
+    ]
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)"
   },
   {
    "title": "Demons' Crest",
@@ -58662,5 +58640,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T08:57:38Z"
+ "last_checked_utc": "2026-12-25T09:27:41Z"
 }
