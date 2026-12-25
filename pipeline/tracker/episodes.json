@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T12:27+03:00",
+ "generated_at_riyadh": "2026-12-25T12:58+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,15 +12,15 @@
    "observations": 891,
    "secs": 0
   },
+  "shikimori": {
+   "ok": true,
+   "observations": 124,
+   "secs": 0
+  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
    "secs": 0
-  },
-  "shikimori": {
-   "ok": true,
-   "observations": 124,
-   "secs": 1
   },
   "livechart": {
    "ok": true,
@@ -32,20 +32,20 @@
    "observations": 145,
    "secs": 2
   },
-  "hikka": {
-   "ok": true,
-   "observations": 604,
-   "secs": 5
-  },
   "bangumi": {
    "ok": true,
    "observations": 34,
-   "secs": 9
+   "secs": 4
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 604,
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 382,
-   "secs": 9
+   "observations": 385,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -54,19 +54,19 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 392,
-   "secs": 42
+   "observations": 393,
+   "secs": 46
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 41,
-   "new_records": 21,
+   "new_records": 19,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
    "shows": 279,
-   "with_ar": 139
+   "with_ar": 138
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,92 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Pan Dorobou",
-   "title_en": null,
-   "title_ar": "لصّ الخبز",
-   "anilist_id": 194207,
-   "anidb_id": null,
-   "mal_id": 62039,
-   "episode": 12,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-18T09:40:00Z",
-   "platform": [
-    "Official Site",
-    "Instagram",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-18T10:03:55Z"
-  },
-  {
-   "title": "Pocket Monsters (2023)",
-   "title_en": "Pokémon Horizons: The Series",
-   "title_ar": "بوكيمون آفاق: المسلسل",
-   "anilist_id": 158871,
-   "anidb_id": null,
-   "mal_id": 53876,
-   "episode": 162,
-   "episode_total": 162,
-   "air_time_utc": "2026-12-18T09:55:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Netflix"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-18T10:03:55Z"
-  },
   {
    "title": "Douluo Dalu 2: Jueshi Tangmen",
    "title_en": "Soul Land 2: The Peerless Tang Clan",
@@ -8086,8 +8000,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8099,9 +8013,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T09:27:41Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9096,8 +9009,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T09:58:46Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -9283,7 +9197,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, syoboi)"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T09:58:46Z"
   },
   {
    "title": "BEYBLADE X",
@@ -9333,6 +9249,73 @@
     ]
    },
    "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)"
+  },
+  {
+   "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
+   "title_en": null,
+   "title_ar": "شينكانسن هينكي روبو شينكاليون",
+   "anilist_id": 100620,
+   "anidb_id": null,
+   "mal_id": 36531,
+   "episode": 38,
+   "episode_total": 76,
+   "air_time_utc": "2026-12-25T10:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Facebook",
+    "Instagram"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Mecha"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2018",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Zannen na Ikimono Jiten (2021)",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 130439,
+   "anidb_id": null,
+   "mal_id": 52052,
+   "episode": 21,
+   "episode_total": 5,
+   "air_time_utc": "2026-12-25T10:55:00Z",
+   "platform": [
+    "Official Site"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2021",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Demons' Crest",
@@ -9611,13 +9594,26 @@
    "season": "صيف 2023",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "platform:Tencent Video",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200xf3rir6/m4103yjvugx.html",
+     "episode": 185
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 185",
+   "release_status": "released",
+   "platform_episode": 185,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200xf3rir6/m4103yjvugx.html",
+   "released_at_utc": "2026-12-25T09:58:46Z"
   },
   {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
@@ -9865,13 +9861,27 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "platform:Tencent Video",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/u41030e28mi.html",
+     "episode": 6
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 6",
+   "release_status": "released",
+   "platform_episode": 6,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/u41030e28mi.html",
+   "released_at_utc": "2026-12-25T09:58:46Z"
   },
   {
    "title": "Black Clover 2nd Season",
@@ -58640,5 +58650,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T09:27:41Z"
+ "last_checked_utc": "2026-12-25T09:58:46Z"
 }
