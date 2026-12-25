@@ -1,13 +1,8 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T21:00+03:00",
+ "generated_at_riyadh": "2026-12-25T21:30+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
-  "season_catalog": {
-   "ok": true,
-   "shows": 306,
-   "no_schedule": 63
-  },
   "anilist": {
    "ok": true,
    "observations": 35
@@ -20,7 +15,7 @@
   "shikimori": {
    "ok": true,
    "observations": 121,
-   "secs": 0
+   "secs": 1
   },
   "crunchyroll": {
    "ok": true,
@@ -32,15 +27,20 @@
    "observations": 99,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 29,
+   "secs": 4
+  },
   "hikka": {
    "ok": true,
    "observations": 594,
-   "secs": 4
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 412,
-   "secs": 8
+   "observations": 410,
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
@@ -55,18 +55,13 @@
   "tvmaze": {
    "ok": true,
    "observations": 490,
-   "secs": 24
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 29,
-   "secs": 35
+   "secs": 29
   },
   "donghua_platforms": {
-   "ok": false,
+   "ok": true,
    "shows": 41,
    "new_records": 19,
-   "errors": 1
+   "errors": 0
   },
   "arabic_titles": {
    "ok": true,
@@ -7012,8 +7007,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -7025,9 +7020,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T18:00:00Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7667,8 +7661,8 @@
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
@@ -8021,8 +8015,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T18:30:47Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -57618,5 +57613,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T18:00:00Z"
+ "last_checked_utc": "2026-12-25T18:30:47Z"
 }
