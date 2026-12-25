@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T07:06+03:00",
+ "generated_at_riyadh": "2026-12-25T08:10+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,35 +12,35 @@
    "observations": 886,
    "secs": 0
   },
+  "shikimori": {
+   "ok": true,
+   "observations": 124,
+   "secs": 1
+  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 0
-  },
-  "shikimori": {
-   "ok": true,
-   "observations": 125,
-   "secs": 0
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 99,
-   "secs": 1
+   "secs": 2
   },
   "bangumi": {
    "ok": true,
    "observations": 33,
-   "secs": 2
+   "secs": 5
   },
   "hikka": {
    "ok": true,
-   "observations": 607,
-   "secs": 5
+   "observations": 606,
+   "secs": 7
   },
   "syoboi": {
    "ok": true,
-   "observations": 351,
-   "secs": 10
+   "observations": 353,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -50,17 +50,17 @@
   "tvmaze": {
    "ok": true,
    "observations": 392,
-   "secs": 42
+   "secs": 50
   },
   "youtube": {
    "ok": true,
    "observations": 0,
-   "secs": 119
+   "secs": 127
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 21,
+   "new_records": 20,
    "errors": 0
   },
   "arabic_titles": {
@@ -8178,8 +8178,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8191,8 +8191,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T05:10:46Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9187,9 +9188,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, hikka); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T04:06:20Z"
+   "notes": "auto: 3 sources agree (anilist, hikka, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -10874,7 +10874,7 @@
    "anidb_id": null,
    "mal_id": 63292,
    "episode": 12,
-   "episode_total": null,
+   "episode_total": 12,
    "air_time_utc": "2026-12-27T14:30:00Z",
    "platform": [
     "Official Site",
@@ -58613,5 +58613,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T04:06:20Z"
+ "last_checked_utc": "2026-12-25T05:10:46Z"
 }
