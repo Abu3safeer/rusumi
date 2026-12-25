@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T10:54+03:00",
+ "generated_at_riyadh": "2026-12-25T11:26+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -15,31 +15,36 @@
   "shikimori": {
    "ok": true,
    "observations": 124,
-   "secs": 1
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 99,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 145,
+   "secs": 3
+  },
   "hikka": {
    "ok": true,
-   "observations": 606,
-   "secs": 4
+   "observations": 605,
+   "secs": 5
   },
   "bangumi": {
    "ok": true,
    "observations": 33,
-   "secs": 4
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 371,
+   "observations": 375,
    "secs": 7
   },
   "animeschedule": {
@@ -50,12 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 392,
-   "secs": 59
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 0,
-   "secs": 123
+   "secs": 45
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,38 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Hana no Ko Lunlun",
-   "title_en": "Angel",
-   "title_ar": "سوسن الزهرة الجميلة",
-   "anilist_id": 2230,
-   "anidb_id": null,
-   "mal_id": 2230,
-   "episode": 17,
-   "episode_total": 50,
-   "air_time_utc": "2026-12-18T08:00:00Z",
-   "platform": [
-    "Official Site"
-   ],
-   "jp_tv_stations": "東映チャンネル",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Mahou Shoujo"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Hana no Ko Lunlun",
    "title_en": "Angel",
@@ -6292,13 +6260,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -6439,13 +6408,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -6599,13 +6569,14 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -7542,7 +7513,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -7550,7 +7522,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -8178,8 +8150,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8191,8 +8163,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T08:26:23Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8696,7 +8669,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [
     "syoboi"
@@ -8704,10 +8678,10 @@
    "cross_check": {
     "notes": [
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 2)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:04:34Z"
   },
@@ -9187,9 +9161,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, hikka); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T07:54:28Z"
+   "notes": "auto: 3 sources agree (anilist, hikka, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -9292,6 +9265,39 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 1979",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Aikatsu!",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 15061,
+   "anidb_id": null,
+   "mal_id": 15061,
+   "episode": 12,
+   "episode_total": 50,
+   "air_time_utc": "2026-12-25T09:25:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Official Site"
+   ],
+   "jp_tv_stations": "テレビ東京",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Music"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2012",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -9773,7 +9779,7 @@
    "anidb_id": null,
    "mal_id": 61999,
    "episode": 12,
-   "episode_total": null,
+   "episode_total": 12,
    "air_time_utc": "2026-12-26T08:30:00Z",
    "platform": [
     "Official Site",
@@ -58679,5 +58685,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T07:54:28Z"
+ "last_checked_utc": "2026-12-25T08:26:23Z"
 }
