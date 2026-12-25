@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T05:23+03:00",
+ "generated_at_riyadh": "2026-12-25T06:02+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,34 +12,29 @@
    "observations": 886,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
-  },
   "shikimori": {
    "ok": true,
    "observations": 125,
    "secs": 1
   },
-  "livechart": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 99,
+   "observations": 50,
    "secs": 1
   },
-  "bangumi": {
+  "livechart": {
    "ok": true,
-   "observations": 33,
-   "secs": 6
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 337,
-   "secs": 6
+   "observations": 98,
+   "secs": 1
   },
   "hikka": {
    "ok": true,
    "observations": 607,
+   "secs": 5
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 346,
    "secs": 7
   },
   "animeschedule": {
@@ -47,15 +42,20 @@
    "observations": 201,
    "secs": 10
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 142,
-   "secs": 15
+   "observations": 33,
+   "secs": 14
   },
   "tvmaze": {
    "ok": true,
    "observations": 392,
-   "secs": 51
+   "secs": 60
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 0,
+   "secs": 126
   },
   "donghua_platforms": {
    "ok": false,
@@ -76,51 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Zhen Hun Jie 5",
-   "title_en": "RAKSHASA STREET 5",
-   "title_ar": "شارع راكشاسا - الموسم الخامس",
-   "anilist_id": 202846,
-   "anidb_id": null,
-   "mal_id": 62958,
-   "episode": 2,
-   "episode_total": 30,
-   "air_time_utc": "2026-12-18T03:00:00Z",
-   "platform": [
-    "YouTube",
-    "Bilibili",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
-   "sources_agreed": [
-    "anilist",
-    "platform:Bilibili"
-   ],
-   "sources_conflicting": [
-    "animeschedule",
-    "bangumi",
-    "simkl"
-   ],
-   "cross_check": {
-    "notes": [
-     "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
-    ]
-   },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
   {
    "title": "Hana no Ko Lunlun",
    "title_en": "Angel",
@@ -6337,14 +6292,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -6485,14 +6439,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 6 sources agree (anilist, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -6646,14 +6599,13 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-22T15:23:25Z"
   },
@@ -7590,8 +7542,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -7599,7 +7550,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -8227,8 +8178,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8240,9 +8191,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T02:23:05Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8746,8 +8696,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [
     "syoboi"
@@ -8755,10 +8704,10 @@
    "cross_check": {
     "notes": [
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 2)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:04:34Z"
   },
@@ -8832,8 +8781,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 1 sources agree (anilist)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); released after 12 h without contradicting source",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T03:02:32Z"
   },
   {
    "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
@@ -9220,13 +9170,12 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
     "hikka",
-    "platform:Bilibili",
-    "simkl"
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -9236,17 +9185,10 @@
    "cross_check": {
     "notes": [
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
-    ],
-    "official_platform": {
-     "platform": "Bilibili",
-     "url": "https://www.bilibili.com/bangumi/play/ep8058425",
-     "episode": 3
-    }
+    ]
    },
-   "notes": "auto: official platform list (Bilibili) latest = 3",
+   "notes": "auto: 2 sources agree (anilist, hikka); official platform latest = 4",
    "release_status": "released",
-   "platform_episode": 3,
-   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep8058425",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
   {
@@ -11681,13 +11623,28 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "platform:Bilibili",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Bilibili",
+     "url": "https://www.bilibili.com/bangumi/play/ep8058426",
+     "episode": 4
+    }
+   },
+   "notes": "auto: official platform list (Bilibili) latest = 4",
+   "release_status": "released",
+   "platform_episode": 4,
+   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep8058426",
+   "released_at_utc": "2026-12-25T03:02:32Z"
   },
   {
    "title": "Atashinchi NEXT 3",
@@ -58611,5 +58568,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T02:23:05Z"
+ "last_checked_utc": "2026-12-25T03:02:32Z"
 }
