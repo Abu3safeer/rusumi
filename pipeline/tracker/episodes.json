@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T03:17+03:00",
+ "generated_at_riyadh": "2026-12-25T04:16+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -14,7 +14,7 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 126,
+   "observations": 125,
    "secs": 1
   },
   "crunchyroll": {
@@ -27,9 +27,14 @@
    "observations": 98,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 127,
+   "secs": 3
+  },
   "syoboi": {
    "ok": true,
-   "observations": 334,
+   "observations": 333,
    "secs": 6
   },
   "hikka": {
@@ -37,25 +42,20 @@
    "observations": 607,
    "secs": 7
   },
-  "youtube": {
-   "ok": true,
-   "observations": 127,
-   "secs": 8
-  },
   "animeschedule": {
    "ok": true,
    "observations": 201,
    "secs": 10
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 30,
-   "secs": 12
-  },
   "tvmaze": {
    "ok": true,
    "observations": 392,
-   "secs": 54
+   "secs": 53
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 30,
+   "secs": 92
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 279,
-   "with_ar": 140
+   "shows": 278,
+   "with_ar": 139
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,43 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Mazenchu",
-   "title_en": null,
-   "title_ar": "مازينتشو",
-   "anilist_id": 217577,
-   "anidb_id": null,
-   "mal_id": 65007,
-   "episode": 12,
-   "episode_total": null,
-   "air_time_utc": "2026-12-18T00:50:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Instagram"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 1 sources agree (anilist); released after 12 h without contradicting source",
-   "release_status": "released",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
   {
    "title": "Wu Shang Shen Di 2",
    "title_en": null,
@@ -8388,8 +8351,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8401,8 +8364,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T01:16:56Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -58318,5 +58282,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T00:17:00Z"
+ "last_checked_utc": "2026-12-25T01:16:56Z"
 }
