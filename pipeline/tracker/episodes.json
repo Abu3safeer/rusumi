@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T02:08+03:00",
+ "generated_at_riyadh": "2026-12-26T02:42+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 34
+   "observations": 35
   },
   "simkl": {
    "ok": true,
@@ -20,42 +20,42 @@
   "shikimori": {
    "ok": true,
    "observations": 120,
-   "secs": 0
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 92,
    "secs": 1
   },
   "livechart": {
    "ok": true,
-   "observations": 95,
+   "observations": 94,
    "secs": 1
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 113,
+   "secs": 4
   },
   "hikka": {
    "ok": true,
    "observations": 592,
-   "secs": 4
+   "secs": 6
   },
   "bangumi": {
    "ok": true,
    "observations": 27,
-   "secs": 9
+   "secs": 7
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 355,
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
-   "secs": 10
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 362,
-   "secs": 10
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 568,
-   "secs": 21
+   "secs": 35
   },
   "donghua_platforms": {
    "ok": true,
@@ -6917,8 +6917,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6930,8 +6930,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T23:42:01Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7925,9 +7926,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T23:08:54Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8860,13 +8860,14 @@
     "hikka",
     "livechart",
     "shikimori",
-    "simkl"
+    "simkl",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T23:08:54Z"
   },
@@ -8937,13 +8938,22 @@
    "season": "ربيع 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E14 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
+    ]
+   },
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, shikimori)"
   },
   {
    "title": "Zeri Feisheng",
@@ -12063,46 +12073,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "ONE PIECE",
-   "title_en": "ONE PIECE",
-   "title_ar": "ون بيس",
-   "anilist_id": 21,
-   "anidb_id": null,
-   "mal_id": 21,
-   "episode": 1181,
-   "episode_total": null,
-   "air_time_utc": "2027-01-03T14:16:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Official Site",
-    "Hulu",
-    "Netflix",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1999",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -15620,46 +15590,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "ONE PIECE",
-   "title_en": "ONE PIECE",
-   "title_ar": "ون بيس",
-   "anilist_id": 21,
-   "anidb_id": null,
-   "mal_id": 21,
-   "episode": 1182,
-   "episode_total": null,
-   "air_time_utc": "2027-01-10T14:16:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Official Site",
-    "Hulu",
-    "Netflix",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1999",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -19574,46 +19504,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "ONE PIECE",
-   "title_en": "ONE PIECE",
-   "title_ar": "ون بيس",
-   "anilist_id": 21,
-   "anidb_id": null,
-   "mal_id": 21,
-   "episode": 1183,
-   "episode_total": null,
-   "air_time_utc": "2027-01-17T14:16:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Official Site",
-    "Hulu",
-    "Netflix",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1999",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -23606,46 +23496,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "ONE PIECE",
-   "title_en": "ONE PIECE",
-   "title_ar": "ون بيس",
-   "anilist_id": 21,
-   "anidb_id": null,
-   "mal_id": 21,
-   "episode": 1184,
-   "episode_total": null,
-   "air_time_utc": "2027-01-24T14:16:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Official Site",
-    "Hulu",
-    "Netflix",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1999",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Himekishi-sama no Himo",
    "title_en": "The Kept Man of the Princess Knight",
    "title_ar": null,
@@ -27504,46 +27354,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "ONE PIECE",
-   "title_en": "ONE PIECE",
-   "title_ar": "ون بيس",
-   "anilist_id": 21,
-   "anidb_id": null,
-   "mal_id": 21,
-   "episode": 1185,
-   "episode_total": null,
-   "air_time_utc": "2027-01-31T14:16:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Official Site",
-    "Hulu",
-    "Netflix",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1999",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -31661,46 +31471,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "ONE PIECE",
-   "title_en": "ONE PIECE",
-   "title_ar": "ون بيس",
-   "anilist_id": 21,
-   "anidb_id": null,
-   "mal_id": 21,
-   "episode": 1186,
-   "episode_total": null,
-   "air_time_utc": "2027-02-07T14:16:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Official Site",
-    "Hulu",
-    "Netflix",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1999",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Himekishi-sama no Himo",
    "title_en": "The Kept Man of the Princess Knight",
    "title_ar": null,
@@ -35507,46 +35277,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "ONE PIECE",
-   "title_en": "ONE PIECE",
-   "title_ar": "ون بيس",
-   "anilist_id": 21,
-   "anidb_id": null,
-   "mal_id": 21,
-   "episode": 1187,
-   "episode_total": null,
-   "air_time_utc": "2027-02-14T14:16:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Official Site",
-    "Hulu",
-    "Netflix",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1999",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Himekishi-sama no Himo",
    "title_en": "The Kept Man of the Princess Knight",
    "title_ar": null,
@@ -39322,46 +39052,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "ONE PIECE",
-   "title_en": "ONE PIECE",
-   "title_ar": "ون بيس",
-   "anilist_id": 21,
-   "anidb_id": null,
-   "mal_id": 21,
-   "episode": 1188,
-   "episode_total": null,
-   "air_time_utc": "2027-02-21T14:16:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Official Site",
-    "Hulu",
-    "Netflix",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1999",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Himekishi-sama no Himo",
    "title_en": "The Kept Man of the Princess Knight",
    "title_ar": null,
@@ -43021,46 +42711,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "ONE PIECE",
-   "title_en": "ONE PIECE",
-   "title_ar": "ون بيس",
-   "anilist_id": 21,
-   "anidb_id": null,
-   "mal_id": 21,
-   "episode": 1189,
-   "episode_total": null,
-   "air_time_utc": "2027-02-28T14:16:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Official Site",
-    "Hulu",
-    "Netflix",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1999",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -57603,5 +57253,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T23:08:54Z"
+ "last_checked_utc": "2026-12-25T23:42:01Z"
 }
