@@ -1,15 +1,25 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T13:47+03:00",
+ "generated_at_riyadh": "2026-12-25T14:48+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
+  "season_catalog": {
+   "ok": true,
+   "shows": 306,
+   "no_schedule": 63
+  },
   "anilist": {
    "ok": true,
-   "observations": 40
+   "observations": 41
   },
   "simkl": {
    "ok": true,
-   "observations": 891,
+   "observations": 895,
+   "secs": 0
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 0
   },
   "shikimori": {
@@ -17,20 +27,15 @@
    "observations": 124,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 99,
-   "secs": 2
+   "secs": 1
   },
   "youtube": {
    "ok": true,
    "observations": 145,
-   "secs": 3
+   "secs": 2
   },
   "hikka": {
    "ok": true,
@@ -39,13 +44,13 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 34,
-   "secs": 4
+   "observations": 35,
+   "secs": 8
   },
   "syoboi": {
    "ok": true,
-   "observations": 395,
-   "secs": 8
+   "observations": 397,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -55,7 +60,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 393,
-   "secs": 48
+   "secs": 44
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,74 +81,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Azur Lane: Bisoku Zenshin! Ni!!",
-   "title_en": "Anime AzurLane: Slow Ahead! Season 2",
-   "title_ar": "أزور لين: التقدم البطيء!",
-   "anilist_id": 169080,
-   "anidb_id": null,
-   "mal_id": 56613,
-   "episode": 8,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-18T11:14:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Ecchi",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Yami Shibai 16",
-   "title_en": "Theatre of Darkness: Yamishibai 16",
-   "title_ar": "ياميشيباي: قصص الأشباح اليابانية",
-   "anilist_id": 203939,
-   "anidb_id": null,
-   "mal_id": 63087,
-   "episode": 8,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-18T11:24:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube",
-    "Twitter",
-    "TikTok",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Horror",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Demons' Crest",
    "title_en": "Devils' Crest",
@@ -7821,8 +7758,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -7834,8 +7771,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T11:48:03Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8475,8 +8413,8 @@
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
@@ -8556,7 +8494,6 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl",
     "syoboi",
     "tvmaze"
    ],
@@ -8567,7 +8504,7 @@
      "syoboi: ترقيم تراكمي: 27 = الحلقة 13 داخل الموسم"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:04:34Z"
   },
@@ -8830,9 +8767,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T10:47:00Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -9235,13 +9171,86 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "simkl",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, tvmaze)"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 32,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-25T12:00:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 1972",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 33,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-25T12:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 1972",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Toaru Anbu no ITEM",
@@ -11642,44 +11651,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 147,
-   "episode_total": null,
-   "air_time_utc": "2027-01-01T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -14130,44 +14101,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 148,
-   "episode_total": null,
-   "air_time_utc": "2027-01-08T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -18074,44 +18007,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 149,
-   "episode_total": null,
-   "air_time_utc": "2027-01-15T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -22183,44 +22078,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 150,
-   "episode_total": null,
-   "air_time_utc": "2027-01-22T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Demons' Crest",
    "title_en": "Devils' Crest",
    "title_ar": "شعار الشياطين",
@@ -26188,44 +26045,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 151,
-   "episode_total": null,
-   "air_time_utc": "2027-01-29T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -30417,44 +30236,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 152,
-   "episode_total": null,
-   "air_time_utc": "2027-02-05T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
    "title_en": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
    "title_ar": null,
@@ -34301,44 +34082,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 153,
-   "episode_total": null,
-   "air_time_utc": "2027-02-12T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
    "title_en": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
    "title_ar": null,
@@ -38154,44 +37897,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 154,
-   "episode_total": null,
-   "air_time_utc": "2027-02-19T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
    "title_en": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
    "title_ar": null,
@@ -41925,44 +41630,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 155,
-   "episode_total": null,
-   "air_time_utc": "2027-02-26T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -45754,44 +45421,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 156,
-   "episode_total": null,
-   "air_time_utc": "2027-03-05T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
    "title_en": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
    "title_ar": null,
@@ -49381,44 +49010,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 157,
-   "episode_total": null,
-   "air_time_utc": "2027-03-12T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -53025,44 +52616,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 158,
-   "episode_total": null,
-   "air_time_utc": "2027-03-19T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
    "title_en": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
    "title_ar": null,
@@ -56483,44 +56036,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "BEYBLADE X",
-   "title_en": "BEYBLADE X",
-   "title_ar": "بيبليد إكس",
-   "anilist_id": 165159,
-   "anidb_id": null,
-   "mal_id": 56566,
-   "episode": 159,
-   "episode_total": null,
-   "air_time_utc": "2027-03-26T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Ki ni Natteru Hito ga Otoko ja Nakatta",
    "title_en": "The Guy She Was Interested In Wasn't a Guy At All",
    "title_ar": null,
@@ -58541,5 +58056,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T10:47:00Z"
+ "last_checked_utc": "2026-12-25T11:48:03Z"
 }
