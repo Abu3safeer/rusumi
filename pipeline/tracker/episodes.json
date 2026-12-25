@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T10:22+03:00",
+ "generated_at_riyadh": "2026-12-25T10:54+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -24,17 +24,22 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 98,
+   "observations": 99,
    "secs": 1
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 361,
-   "secs": 6
   },
   "hikka": {
    "ok": true,
    "observations": 606,
+   "secs": 4
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 33,
+   "secs": 4
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 371,
    "secs": 7
   },
   "animeschedule": {
@@ -42,20 +47,15 @@
    "observations": 201,
    "secs": 10
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 33,
-   "secs": 24
-  },
   "tvmaze": {
    "ok": true,
    "observations": 392,
-   "secs": 54
+   "secs": 59
   },
   "youtube": {
    "ok": true,
    "observations": 0,
-   "secs": 126
+   "secs": 123
   },
   "donghua_platforms": {
    "ok": true,
@@ -8178,8 +8178,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -8191,9 +8191,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T07:22:20Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -9188,8 +9187,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, hikka, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, hikka); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T07:54:28Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -9246,6 +9246,39 @@
    "episode": 19,
    "episode_total": 50,
    "air_time_utc": "2026-12-25T08:00:00Z",
+   "platform": [
+    "Official Site"
+   ],
+   "jp_tv_stations": "東映チャンネル",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Mahou Shoujo"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 1979",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Hana no Ko Lunlun",
+   "title_en": "Angel",
+   "title_ar": "سوسن الزهرة الجميلة",
+   "anilist_id": 2230,
+   "anidb_id": null,
+   "mal_id": 2230,
+   "episode": 20,
+   "episode_total": 50,
+   "air_time_utc": "2026-12-25T08:30:00Z",
    "platform": [
     "Official Site"
    ],
@@ -58646,5 +58679,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T07:22:20Z"
+ "last_checked_utc": "2026-12-25T07:54:28Z"
 }
