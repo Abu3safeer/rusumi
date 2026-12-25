@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T22:32+03:00",
+ "generated_at_riyadh": "2026-12-25T23:03+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,56 +12,56 @@
    "observations": 895,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 121,
-   "secs": 0
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 99,
    "secs": 1
   },
+  "hikka": {
+   "ok": true,
+   "observations": 594,
+   "secs": 5
+  },
   "youtube": {
    "ok": true,
    "observations": 98,
-   "secs": 2
+   "secs": 6
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 401,
+   "secs": 8
   },
   "bangumi": {
    "ok": true,
    "observations": 29,
-   "secs": 3
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 594,
-   "secs": 4
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
    "secs": 10
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 405,
-   "secs": 10
-  },
   "tvmaze": {
    "ok": true,
-   "observations": 496,
-   "secs": 20
+   "observations": 502,
+   "secs": 36
   },
   "donghua_platforms": {
-   "ok": true,
+   "ok": false,
    "shows": 41,
    "new_records": 19,
-   "errors": 0
+   "errors": 1
   },
   "arabic_titles": {
    "ok": true,
@@ -2051,52 +2051,6 @@
    "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/j4103mmdeb2.html",
    "notes": "auto: official platform list (Tencent Video) latest = 719",
    "released_at_utc": "2026-12-20T02:15:42Z"
-  },
-  {
-   "title": "Pop Pap Polters",
-   "title_en": null,
-   "title_ar": "بوب باب بولترز",
-   "anilist_id": 217787,
-   "anidb_id": null,
-   "mal_id": 64211,
-   "episode": 12,
-   "episode_total": null,
-   "air_time_utc": "2026-12-20T01:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "TikTok",
-    "Instagram"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "simkl"
-   ],
-   "sources_conflicting": [
-    "bangumi",
-    "livechart",
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 5: YouTube؛ الحلقة 10: アニメLIVE؛ الحلقة 11: テレビ朝日)",
-     "Bangumi يعرض الحلقة [11] في هذا التاريخ، وهو نفس رقم البث التلفزيوني في Syoboi (テレビ朝日) → Bangumi يتبع جدول التلفزيون وليس المنصات",
-     "تنبيه: 3 مصادر مستقلة (bangumi, livechart, syoboi) تعرض الحلقة 11 بدل 12 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
-    ]
-   },
-   "notes": "auto: 2 sources agree (anilist, simkl)",
-   "release_status": "held_low_confidence"
   },
   {
    "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
@@ -7007,8 +6961,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -7020,8 +6974,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T20:03:42Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8015,9 +7970,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T19:32:24Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -9707,6 +9661,40 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Pop Pap Polters",
+   "title_en": null,
+   "title_ar": "بوب باب بولترز",
+   "anilist_id": 217787,
+   "anidb_id": null,
+   "mal_id": 65466,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-27T01:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "TikTok",
+    "Instagram"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -12439,6 +12427,41 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+   "title_ar": null,
+   "anilist_id": 205430,
+   "anidb_id": null,
+   "mal_id": 63256,
+   "episode": 1,
+   "episode_total": null,
+   "air_time_utc": "2027-01-04T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Jueshi Zhan Hun 2",
    "title_en": null,
    "title_ar": "روح المحارب الفريدة - الموسم الثاني",
@@ -13444,41 +13467,6 @@
    "genres": [
     "Comedy",
     "Music"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
-   "title_ar": null,
-   "anilist_id": 205430,
-   "anidb_id": null,
-   "mal_id": 63256,
-   "episode": 1,
-   "episode_total": null,
-   "air_time_utc": "2027-01-07T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -16098,6 +16086,41 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+   "title_ar": null,
+   "anilist_id": 205430,
+   "anidb_id": null,
+   "mal_id": 63256,
+   "episode": 2,
+   "episode_total": null,
+   "air_time_utc": "2027-01-11T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Giant Ojou-sama",
    "title_en": "Giant Ojosama",
    "title_ar": null,
@@ -17364,41 +17387,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
-   "title_ar": null,
-   "anilist_id": 205430,
-   "anidb_id": null,
-   "mal_id": 63256,
-   "episode": 2,
-   "episode_total": null,
-   "air_time_utc": "2027-01-14T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Isekai Douraku ni Akitara",
    "title_en": null,
    "title_ar": null,
@@ -18096,7 +18084,7 @@
   },
   {
    "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-   "title_en": null,
+   "title_en": "Lord of Mysteries Season 2",
    "title_ar": null,
    "anilist_id": 206874,
    "anidb_id": null,
@@ -18135,7 +18123,7 @@
   },
   {
    "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-   "title_en": null,
+   "title_en": "Lord of Mysteries Season 2",
    "title_ar": null,
    "anilist_id": 206874,
    "anidb_id": null,
@@ -20124,6 +20112,41 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+   "title_ar": null,
+   "anilist_id": 205430,
+   "anidb_id": null,
+   "mal_id": 63256,
+   "episode": 3,
+   "episode_total": null,
+   "air_time_utc": "2027-01-18T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Giant Ojou-sama",
    "title_en": "Giant Ojosama",
    "title_ar": null,
@@ -21391,41 +21414,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
-   "title_ar": null,
-   "anilist_id": 205430,
-   "anidb_id": null,
-   "mal_id": 63256,
-   "episode": 3,
-   "episode_total": null,
-   "air_time_utc": "2027-01-21T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Aikatsu Stars!: Hoshiboshi no Progress",
    "title_en": null,
    "title_ar": null,
@@ -22156,7 +22144,7 @@
   },
   {
    "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-   "title_en": null,
+   "title_en": "Lord of Mysteries Season 2",
    "title_ar": null,
    "anilist_id": 206874,
    "anidb_id": null,
@@ -24109,6 +24097,41 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+   "title_ar": null,
+   "anilist_id": 205430,
+   "anidb_id": null,
+   "mal_id": 63256,
+   "episode": 4,
+   "episode_total": null,
+   "air_time_utc": "2027-01-25T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Giant Ojou-sama",
    "title_en": "Giant Ojosama",
    "title_ar": null,
@@ -25368,41 +25391,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
-   "title_ar": null,
-   "anilist_id": 205430,
-   "anidb_id": null,
-   "mal_id": 63256,
-   "episode": 4,
-   "episode_total": null,
-   "air_time_utc": "2027-01-28T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Pole Princess!!: Croix du Nord",
    "title_en": null,
    "title_ar": null,
@@ -26066,7 +26054,7 @@
   },
   {
    "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-   "title_en": null,
+   "title_en": "Lord of Mysteries Season 2",
    "title_ar": null,
    "anilist_id": 206874,
    "anidb_id": null,
@@ -28018,6 +28006,41 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+   "title_ar": null,
+   "anilist_id": 205430,
+   "anidb_id": null,
+   "mal_id": 63256,
+   "episode": 5,
+   "episode_total": null,
+   "air_time_utc": "2027-02-01T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Giant Ojou-sama",
    "title_en": "Giant Ojosama",
    "title_ar": null,
@@ -29549,41 +29572,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
-   "title_ar": null,
-   "anilist_id": 205430,
-   "anidb_id": null,
-   "mal_id": 63256,
-   "episode": 5,
-   "episode_total": null,
-   "air_time_utc": "2027-02-04T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Isekai Douraku ni Akitara",
    "title_en": null,
    "title_ar": null,
@@ -30246,7 +30234,7 @@
   },
   {
    "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-   "title_en": null,
+   "title_en": "Lord of Mysteries Season 2",
    "title_ar": null,
    "anilist_id": 206874,
    "anidb_id": null,
@@ -32164,6 +32152,41 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+   "title_ar": null,
+   "anilist_id": 205430,
+   "anidb_id": null,
+   "mal_id": 63256,
+   "episode": 6,
+   "episode_total": null,
+   "air_time_utc": "2027-02-08T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Giant Ojou-sama",
    "title_en": "Giant Ojosama",
    "title_ar": null,
@@ -33428,41 +33451,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
-   "title_ar": null,
-   "anilist_id": 205430,
-   "anidb_id": null,
-   "mal_id": 63256,
-   "episode": 6,
-   "episode_total": null,
-   "air_time_utc": "2027-02-11T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Isekai Douraku ni Akitara",
    "title_en": null,
    "title_ar": null,
@@ -34092,7 +34080,7 @@
   },
   {
    "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-   "title_en": null,
+   "title_en": "Lord of Mysteries Season 2",
    "title_ar": null,
    "anilist_id": 206874,
    "anidb_id": null,
@@ -35974,6 +35962,41 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+   "title_ar": null,
+   "anilist_id": 205430,
+   "anidb_id": null,
+   "mal_id": 63256,
+   "episode": 7,
+   "episode_total": null,
+   "air_time_utc": "2027-02-15T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Giant Ojou-sama",
    "title_en": "Giant Ojosama",
    "title_ar": null,
@@ -37209,41 +37232,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
-   "title_ar": null,
-   "anilist_id": 205430,
-   "anidb_id": null,
-   "mal_id": 63256,
-   "episode": 7,
-   "episode_total": null,
-   "air_time_utc": "2027-02-18T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Medalist Movie",
    "title_en": null,
    "title_ar": null,
@@ -37907,7 +37895,7 @@
   },
   {
    "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-   "title_en": null,
+   "title_en": "Lord of Mysteries Season 2",
    "title_ar": null,
    "anilist_id": 206874,
    "anidb_id": null,
@@ -39789,6 +39777,41 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+   "title_ar": null,
+   "anilist_id": 205430,
+   "anidb_id": null,
+   "mal_id": 63256,
+   "episode": 8,
+   "episode_total": null,
+   "air_time_utc": "2027-02-22T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Giant Ojou-sama",
    "title_en": "Giant Ojosama",
    "title_ar": null,
@@ -40987,41 +41010,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
-   "title_ar": null,
-   "anilist_id": 205430,
-   "anidb_id": null,
-   "mal_id": 63256,
-   "episode": 8,
-   "episode_total": null,
-   "air_time_utc": "2027-02-25T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Isekai Douraku ni Akitara",
    "title_en": null,
    "title_ar": null,
@@ -41651,7 +41639,7 @@
   },
   {
    "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-   "title_en": null,
+   "title_en": "Lord of Mysteries Season 2",
    "title_ar": null,
    "anilist_id": 206874,
    "anidb_id": null,
@@ -43499,6 +43487,41 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+   "title_ar": null,
+   "anilist_id": 205430,
+   "anidb_id": null,
+   "mal_id": 63256,
+   "episode": 9,
+   "episode_total": null,
+   "air_time_utc": "2027-03-01T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Giant Ojou-sama",
    "title_en": "Giant Ojosama",
    "title_ar": null,
@@ -44698,41 +44721,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
-   "title_ar": null,
-   "anilist_id": 205430,
-   "anidb_id": null,
-   "mal_id": 63256,
-   "episode": 9,
-   "episode_total": null,
-   "air_time_utc": "2027-03-04T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Doraemon: Nobita no Jouki Jikansha",
    "title_en": null,
    "title_ar": null,
@@ -45431,7 +45419,7 @@
   },
   {
    "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-   "title_en": null,
+   "title_en": "Lord of Mysteries Season 2",
    "title_ar": null,
    "anilist_id": 206874,
    "anidb_id": null,
@@ -47205,6 +47193,41 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+   "title_ar": null,
+   "anilist_id": 205430,
+   "anidb_id": null,
+   "mal_id": 63256,
+   "episode": 10,
+   "episode_total": null,
+   "air_time_utc": "2027-03-08T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Giant Ojou-sama",
    "title_en": "Giant Ojosama",
    "title_ar": null,
@@ -48367,41 +48390,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
-   "title_ar": null,
-   "anilist_id": 205430,
-   "anidb_id": null,
-   "mal_id": 63256,
-   "episode": 10,
-   "episode_total": null,
-   "air_time_utc": "2027-03-11T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Isekai Douraku ni Akitara",
    "title_en": null,
    "title_ar": null,
@@ -48994,7 +48982,7 @@
   },
   {
    "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-   "title_en": null,
+   "title_en": "Lord of Mysteries Season 2",
    "title_ar": null,
    "anilist_id": 206874,
    "anidb_id": null,
@@ -50768,6 +50756,41 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+   "title_ar": null,
+   "anilist_id": 205430,
+   "anidb_id": null,
+   "mal_id": 63256,
+   "episode": 11,
+   "episode_total": null,
+   "air_time_utc": "2027-03-15T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Giant Ojou-sama",
    "title_en": "Giant Ojosama",
    "title_ar": null,
@@ -51929,41 +51952,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
-   "title_ar": null,
-   "anilist_id": 205430,
-   "anidb_id": null,
-   "mal_id": 63256,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2027-03-18T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "CHERRY AND VIRGIN",
    "title_en": null,
    "title_ar": null,
@@ -52589,7 +52577,7 @@
   },
   {
    "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-   "title_en": null,
+   "title_en": "Lord of Mysteries Season 2",
    "title_ar": null,
    "anilist_id": 206874,
    "anidb_id": null,
@@ -54363,6 +54351,41 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+   "title_ar": null,
+   "anilist_id": 205430,
+   "anidb_id": null,
+   "mal_id": 63256,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2027-03-22T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Giant Ojou-sama",
    "title_en": "Giant Ojosama",
    "title_ar": null,
@@ -55382,41 +55405,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-   "title_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
-   "title_ar": null,
-   "anilist_id": 205430,
-   "anidb_id": null,
-   "mal_id": 63256,
-   "episode": 12,
-   "episode_total": null,
-   "air_time_utc": "2027-03-25T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Isekai Douraku ni Akitara",
    "title_en": null,
    "title_ar": null,
@@ -55834,7 +55822,7 @@
   },
   {
    "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-   "title_en": null,
+   "title_en": "Lord of Mysteries Season 2",
    "title_ar": null,
    "anilist_id": 206874,
    "anidb_id": null,
@@ -57613,5 +57601,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T19:32:24Z"
+ "last_checked_utc": "2026-12-25T20:03:42Z"
 }
