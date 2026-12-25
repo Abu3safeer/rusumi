@@ -2225,13 +2225,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 7,
+     "from_anilist_episode": 8,
      "mapping": "none; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 7,
+     "from_anilist_episode": 8,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -2956,6 +2956,27 @@
   "188036": {
    "series_romaji": "AOTU Shijie Reborn",
    "anidb_aid": 20037
+  },
+  "208766": {
+   "series_romaji": "Bless",
+   "anidb_aid": 19928,
+   "tvdb_series_id": 475021,
+   "tvdb_slug": "buresu",
+   "tmdb_tv_id": 315880,
+   "numbering": {
+    "tvdb": {
+     "season": 0,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped-date-conflict"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -12856,6 +12877,32 @@
      }
     ]
    }
+  },
+  "208766": {
+   "id": 208766,
+   "title": {
+    "romaji": "Bless",
+    "english": null,
+    "native": "ブレス"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/208766",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 143817,
+       "title": {
+        "romaji": "Bless"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -15984,6 +16031,18 @@
    "airingAt": 1799190000,
    "episode": 54,
    "mediaId": 204656
+  },
+  "208766:1": {
+   "id": 424699,
+   "airingAt": 1799418600,
+   "episode": 1,
+   "mediaId": 208766
+  },
+  "219548:8": {
+   "id": 425184,
+   "airingAt": 1799418600,
+   "episode": 8,
+   "mediaId": 219548
   }
  },
  "episode_lists": {
@@ -269605,13 +269664,13 @@
   },
   "tvdb:484832": {
    "official": {
-    "fetched_at": 1797758307.6980038,
+    "fetched_at": 1798209640.2093499,
     "episodes": [
      {
       "season": 1,
       "episode": 1,
       "id": 12074778,
-      "title": "TBA",
+      "title": "1輪目",
       "date": "2026-12-27",
       "official_season": 1,
       "official_number": 1
@@ -269774,7 +269833,7 @@
   },
   "tmdb:341099": {
    "1": {
-    "fetched_at": 1797758308.2428412,
+    "fetched_at": 1798209640.7123349,
     "episodes": [
      {
       "season": 1,
@@ -295776,7 +295835,1433 @@
      }
     ]
    }
+  },
+  "tvdb:475021": {
+   "official": {
+    "fetched_at": 1798209637.790726,
+    "episodes": [
+     {
+      "season": 0,
+      "episode": 1,
+      "id": 12132053,
+      "title": "はじめての『ブレス』",
+      "date": "2026-12-09",
+      "official_season": 0,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11659623,
+      "title": "Make-up my mind!",
+      "date": "2027-01-08",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 12129464,
+      "title": "TBA",
+      "date": "2027-01-15",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 12129465,
+      "title": "TBA",
+      "date": "2027-01-22",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 12129466,
+      "title": "TBA",
+      "date": "2027-01-29",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 12129467,
+      "title": "TBA",
+      "date": "2027-02-05",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 12129468,
+      "title": "TBA",
+      "date": "2027-02-12",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 12129469,
+      "title": "TBA",
+      "date": "2027-02-19",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 12129470,
+      "title": "TBA",
+      "date": "2027-02-26",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 12129471,
+      "title": "TBA",
+      "date": "2027-03-05",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 12129472,
+      "title": "TBA",
+      "date": "2027-03-12",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 12129473,
+      "title": "TBA",
+      "date": "2027-03-19",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 12129474,
+      "title": "TBA",
+      "date": "2027-03-26",
+      "official_season": 1,
+      "official_number": 12
+     }
+    ]
+   }
+  },
+  "tmdb:82653": {
+   "1": {
+    "fetched_at": 1798209638.4078367,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 1581176,
+      "url": "https://www.themoviedb.org/tv/82653/season/1/episode/1",
+      "title": "Hug N' Bugs",
+      "date": "2019-09-29"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 1940841,
+      "url": "https://www.themoviedb.org/tv/82653/season/1/episode/2",
+      "title": "Can't Get There from Here",
+      "date": "2019-10-06"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 1940842,
+      "url": "https://www.themoviedb.org/tv/82653/season/1/episode/3",
+      "title": "Jenny Unfiltered",
+      "date": "2019-10-13"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 1958983,
+      "url": "https://www.themoviedb.org/tv/82653/season/1/episode/4",
+      "title": "Cremains of the Day",
+      "date": "2019-10-20"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 1958984,
+      "url": "https://www.themoviedb.org/tv/82653/season/1/episode/5",
+      "title": "Trash Twins",
+      "date": "2019-11-03"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 1980236,
+      "url": "https://www.themoviedb.org/tv/82653/season/1/episode/6",
+      "title": "Pig Trouble in Little Greenpoint",
+      "date": "2019-11-10"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 1987869,
+      "url": "https://www.themoviedb.org/tv/82653/season/1/episode/7",
+      "title": "Myrtle Beach Memoirs",
+      "date": "2019-11-17"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 1994293,
+      "url": "https://www.themoviedb.org/tv/82653/season/1/episode/8",
+      "title": "Mega-Lo-Memories",
+      "date": "2019-11-24"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 2016626,
+      "url": "https://www.themoviedb.org/tv/82653/season/1/episode/9",
+      "title": "Miracle on Culpepper Slims Boulevard",
+      "date": "2019-12-15"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 2016627,
+      "url": "https://www.themoviedb.org/tv/82653/season/1/episode/10",
+      "title": "Tying the Not",
+      "date": "2020-01-12"
+     }
+    ]
+   },
+   "2": {
+    "fetched_at": 1798209638.503856,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 2444765,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/1",
+      "title": "Violet's Secret",
+      "date": "2020-09-27"
+     },
+     {
+      "season": 2,
+      "episode": 2,
+      "id": 2444766,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/2",
+      "title": "The Last Supper",
+      "date": "2020-10-04"
+     },
+     {
+      "season": 2,
+      "episode": 3,
+      "id": 2444767,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/3",
+      "title": "My Best Frenda",
+      "date": "2020-10-11"
+     },
+     {
+      "season": 2,
+      "episode": 4,
+      "id": 2444768,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/4",
+      "title": "Dead Mall",
+      "date": "2020-11-01"
+     },
+     {
+      "season": 2,
+      "episode": 5,
+      "id": 2500649,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/5",
+      "title": "Pound Pinchers",
+      "date": "2020-11-08"
+     },
+     {
+      "season": 2,
+      "episode": 6,
+      "id": 2500650,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/6",
+      "title": "The McEntire Truth",
+      "date": "2020-11-15"
+     },
+     {
+      "season": 2,
+      "episode": 7,
+      "id": 2500651,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/7",
+      "title": "Mega Lo Memories: Part Deux",
+      "date": "2020-11-22"
+     },
+     {
+      "season": 2,
+      "episode": 8,
+      "id": 2505391,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/8",
+      "title": "Pumped",
+      "date": "2020-12-06"
+     },
+     {
+      "season": 2,
+      "episode": 9,
+      "id": 2518978,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/9",
+      "title": "Invasion of the Potty Snatcher",
+      "date": "2020-12-13"
+     },
+     {
+      "season": 2,
+      "episode": 10,
+      "id": 2552815,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/10",
+      "title": "Crappy Death Day",
+      "date": "2021-02-21"
+     },
+     {
+      "season": 2,
+      "episode": 11,
+      "id": 2687467,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/11",
+      "title": "Big Pimpin'",
+      "date": "2021-02-28"
+     },
+     {
+      "season": 2,
+      "episode": 12,
+      "id": 2718391,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/12",
+      "title": "The Dogchurian Candidate",
+      "date": "2021-03-07"
+     },
+     {
+      "season": 2,
+      "episode": 13,
+      "id": 2722008,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/13",
+      "title": "Trollin' With the Homies",
+      "date": "2021-03-14"
+     },
+     {
+      "season": 2,
+      "episode": 14,
+      "id": 2760890,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/14",
+      "title": "Nose Bud",
+      "date": "2021-03-21"
+     },
+     {
+      "season": 2,
+      "episode": 15,
+      "id": 2772887,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/15",
+      "title": "Dance Dance Resolution",
+      "date": "2021-03-28"
+     },
+     {
+      "season": 2,
+      "episode": 16,
+      "id": 2789017,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/16",
+      "title": "Easter's 11",
+      "date": "2021-04-04"
+     },
+     {
+      "season": 2,
+      "episode": 17,
+      "id": 2804522,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/17",
+      "title": "Hot Tub-tation",
+      "date": "2021-04-11"
+     },
+     {
+      "season": 2,
+      "episode": 18,
+      "id": 2821453,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/18",
+      "title": "Hoot 'N Haw",
+      "date": "2021-04-18"
+     },
+     {
+      "season": 2,
+      "episode": 19,
+      "id": 2862601,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/19",
+      "title": "The Drincan Temple",
+      "date": "2021-05-02"
+     },
+     {
+      "season": 2,
+      "episode": 20,
+      "id": 2878981,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/20",
+      "title": "When You Lose, You Win",
+      "date": "2021-05-09"
+     },
+     {
+      "season": 2,
+      "episode": 21,
+      "id": 2897597,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/21",
+      "title": "Haul Force One",
+      "date": "2021-05-16"
+     },
+     {
+      "season": 2,
+      "episode": 22,
+      "id": 2916948,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/22",
+      "title": "Toni with an i",
+      "date": "2021-05-23"
+     },
+     {
+      "season": 2,
+      "episode": 23,
+      "id": 2917046,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/23",
+      "title": "Tiny Pies",
+      "date": "2021-06-06"
+     },
+     {
+      "season": 2,
+      "episode": 24,
+      "id": 2964841,
+      "url": "https://www.themoviedb.org/tv/82653/season/2/episode/24",
+      "title": "Betty's Birthday",
+      "date": "2021-06-20"
+     }
+    ]
+   }
+  },
+  "tmdb:198": {
+   "1": {
+    "fetched_at": 1798209638.6949213,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11816,
+      "url": "https://www.themoviedb.org/tv/198/season/1/episode/1",
+      "title": "The Generation Gap",
+      "date": "1971-02-02"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 11817,
+      "url": "https://www.themoviedb.org/tv/198/season/1/episode/2",
+      "title": "Mum's the Word",
+      "date": "1971-02-09"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 11818,
+      "url": "https://www.themoviedb.org/tv/198/season/1/episode/3",
+      "title": "Father's Day",
+      "date": "1971-02-16"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 11819,
+      "url": "https://www.themoviedb.org/tv/198/season/1/episode/4",
+      "title": "Be It Ever So Humble",
+      "date": "1971-02-23"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 11820,
+      "url": "https://www.themoviedb.org/tv/198/season/1/episode/5",
+      "title": "Another Fine Mess",
+      "date": "1971-03-02"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 11821,
+      "url": "https://www.themoviedb.org/tv/198/season/1/episode/6",
+      "title": "For Whom the Bells Toll",
+      "date": "1971-03-09"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 11822,
+      "url": "https://www.themoviedb.org/tv/198/season/1/episode/7",
+      "title": "A Woman's Place",
+      "date": "1971-03-16"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 11823,
+      "url": "https://www.themoviedb.org/tv/198/season/1/episode/8",
+      "title": "The Day of Rest",
+      "date": "1971-03-23"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 11824,
+      "url": "https://www.themoviedb.org/tv/198/season/1/episode/9",
+      "title": "Make Love ... Not War!",
+      "date": "1971-03-30"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 11827,
+      "url": "https://www.themoviedb.org/tv/198/season/1/episode/10",
+      "title": "Charity Begins At Home.",
+      "date": "1971-04-06"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 11825,
+      "url": "https://www.themoviedb.org/tv/198/season/1/episode/11",
+      "title": "If the Dog Collar Fits, Wear It",
+      "date": "1971-04-13"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 11828,
+      "url": "https://www.themoviedb.org/tv/198/season/1/episode/12",
+      "title": "The Morning After the Night Before",
+      "date": "1971-04-20"
+     }
+    ]
+   },
+   "2": {
+    "fetched_at": 1798209638.7882624,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 11832,
+      "url": "https://www.themoviedb.org/tv/198/season/2/episode/1",
+      "title": "Two Heads Are Better Than One.",
+      "date": "1972-02-21"
+     },
+     {
+      "season": 2,
+      "episode": 2,
+      "id": 11833,
+      "url": "https://www.themoviedb.org/tv/198/season/2/episode/2",
+      "title": "Love Me, Love My Tree.",
+      "date": "1972-02-28"
+     },
+     {
+      "season": 2,
+      "episode": 3,
+      "id": 11834,
+      "url": "https://www.themoviedb.org/tv/198/season/2/episode/3",
+      "title": "It's All In The Mind",
+      "date": "1972-03-06"
+     },
+     {
+      "season": 2,
+      "episode": 4,
+      "id": 11835,
+      "url": "https://www.themoviedb.org/tv/198/season/2/episode/4",
+      "title": "Another Lost Weekend",
+      "date": "1972-03-13"
+     },
+     {
+      "season": 2,
+      "episode": 5,
+      "id": 11836,
+      "url": "https://www.themoviedb.org/tv/198/season/2/episode/5",
+      "title": "Parents Should Be Seen And Not Heard",
+      "date": "1972-03-20"
+     },
+     {
+      "season": 2,
+      "episode": 6,
+      "id": 11837,
+      "url": "https://www.themoviedb.org/tv/198/season/2/episode/6",
+      "title": "Strangers In The Night",
+      "date": "1972-03-27"
+     },
+     {
+      "season": 2,
+      "episode": 7,
+      "id": 11838,
+      "url": "https://www.themoviedb.org/tv/198/season/2/episode/7",
+      "title": "Get Me To The Match On Time",
+      "date": "1972-04-10"
+     },
+     {
+      "season": 2,
+      "episode": 8,
+      "id": 11839,
+      "url": "https://www.themoviedb.org/tv/198/season/2/episode/8",
+      "title": "Wives And Lovers",
+      "date": "1972-04-17"
+     },
+     {
+      "season": 2,
+      "episode": 9,
+      "id": 11840,
+      "url": "https://www.themoviedb.org/tv/198/season/2/episode/9",
+      "title": "Never Again On Sunday",
+      "date": "1972-04-24"
+     },
+     {
+      "season": 2,
+      "episode": 10,
+      "id": 11841,
+      "url": "https://www.themoviedb.org/tv/198/season/2/episode/10",
+      "title": "People In Glass Houses...",
+      "date": "1972-05-01"
+     },
+     {
+      "season": 2,
+      "episode": 11,
+      "id": 11842,
+      "url": "https://www.themoviedb.org/tv/198/season/2/episode/11",
+      "title": "A Rolls By Any Other Name",
+      "date": "1972-05-08"
+     },
+     {
+      "season": 2,
+      "episode": 12,
+      "id": 11843,
+      "url": "https://www.themoviedb.org/tv/198/season/2/episode/12",
+      "title": "A Touch Of The Unknown",
+      "date": "1972-05-15"
+     }
+    ]
+   },
+   "3": {
+    "fetched_at": 1798209638.8825054,
+    "episodes": [
+     {
+      "season": 3,
+      "episode": 1,
+      "id": 11844,
+      "url": "https://www.themoviedb.org/tv/198/season/3/episode/1",
+      "title": "It Comes to Us All in the End",
+      "date": "1973-01-22"
+     },
+     {
+      "season": 3,
+      "episode": 2,
+      "id": 11845,
+      "url": "https://www.themoviedb.org/tv/198/season/3/episode/2",
+      "title": "Tea for Two and Four for Tea",
+      "date": "1973-02-05"
+     },
+     {
+      "season": 3,
+      "episode": 3,
+      "id": 11846,
+      "url": "https://www.themoviedb.org/tv/198/season/3/episode/3",
+      "title": "To Tell or Not to Tell",
+      "date": "1973-02-12"
+     },
+     {
+      "season": 3,
+      "episode": 4,
+      "id": 11847,
+      "url": "https://www.themoviedb.org/tv/198/season/3/episode/4",
+      "title": "Blood Is Thicker Than Water",
+      "date": "1973-02-19"
+     },
+     {
+      "season": 3,
+      "episode": 5,
+      "id": 11848,
+      "url": "https://www.themoviedb.org/tv/198/season/3/episode/5",
+      "title": "One Good Turn Deserves a Bother",
+      "date": "1973-02-26"
+     },
+     {
+      "season": 3,
+      "episode": 6,
+      "id": 11849,
+      "url": "https://www.themoviedb.org/tv/198/season/3/episode/6",
+      "title": "The Loneliness of the Short Distance Walker",
+      "date": "1973-03-05"
+     },
+     {
+      "season": 3,
+      "episode": 7,
+      "id": 11850,
+      "url": "https://www.themoviedb.org/tv/198/season/3/episode/7",
+      "title": "Watch the Birdie",
+      "date": "1973-03-12"
+     },
+     {
+      "season": 3,
+      "episode": 8,
+      "id": 11851,
+      "url": "https://www.themoviedb.org/tv/198/season/3/episode/8",
+      "title": "Atishoo! Atishoo! We All Fall Down",
+      "date": "1973-04-30"
+     },
+     {
+      "season": 3,
+      "episode": 9,
+      "id": 11852,
+      "url": "https://www.themoviedb.org/tv/198/season/3/episode/9",
+      "title": "Entente Not So Cordiale",
+      "date": "1973-05-07"
+     },
+     {
+      "season": 3,
+      "episode": 10,
+      "id": 11853,
+      "url": "https://www.themoviedb.org/tv/198/season/3/episode/10",
+      "title": "Will the Real Sid Abbott Please Stand Up?",
+      "date": "1973-05-14"
+     },
+     {
+      "season": 3,
+      "episode": 11,
+      "id": 11854,
+      "url": "https://www.themoviedb.org/tv/198/season/3/episode/11",
+      "title": "I'm Not Jealous, I'll Kill Him",
+      "date": "1973-05-21"
+     },
+     {
+      "season": 3,
+      "episode": 12,
+      "id": 11855,
+      "url": "https://www.themoviedb.org/tv/198/season/3/episode/12",
+      "title": "A Girl's Worst Friend Is Her Father",
+      "date": "1973-05-28"
+     }
+    ]
+   },
+   "4": {
+    "fetched_at": 1798209638.9760993,
+    "episodes": [
+     {
+      "season": 4,
+      "episode": 1,
+      "id": 11856,
+      "url": "https://www.themoviedb.org/tv/198/season/4/episode/1",
+      "title": "Money Is the Root of...",
+      "date": "1974-02-20"
+     },
+     {
+      "season": 4,
+      "episode": 2,
+      "id": 11857,
+      "url": "https://www.themoviedb.org/tv/198/season/4/episode/2",
+      "title": "And They Will Come Home",
+      "date": "1974-02-27"
+     },
+     {
+      "season": 4,
+      "episode": 3,
+      "id": 11858,
+      "url": "https://www.themoviedb.org/tv/198/season/4/episode/3",
+      "title": "Who's Minding the Baby?",
+      "date": "1974-03-20"
+     },
+     {
+      "season": 4,
+      "episode": 4,
+      "id": 11859,
+      "url": "https://www.themoviedb.org/tv/198/season/4/episode/4",
+      "title": "A Beef in His Bonnet",
+      "date": "1974-03-27"
+     },
+     {
+      "season": 4,
+      "episode": 5,
+      "id": 11860,
+      "url": "https://www.themoviedb.org/tv/198/season/4/episode/5",
+      "title": "The Bells Are Ringing",
+      "date": "1974-04-03"
+     },
+     {
+      "season": 4,
+      "episode": 6,
+      "id": 11861,
+      "url": "https://www.themoviedb.org/tv/198/season/4/episode/6",
+      "title": "The First 25 Years Are the Worst",
+      "date": "1974-04-10"
+     },
+     {
+      "season": 4,
+      "episode": 7,
+      "id": 11862,
+      "url": "https://www.themoviedb.org/tv/198/season/4/episode/7",
+      "title": "Episode 7",
+      "date": null
+     }
+    ]
+   },
+   "5": {
+    "fetched_at": 1798209639.072423,
+    "episodes": [
+     {
+      "season": 5,
+      "episode": 1,
+      "id": 11863,
+      "url": "https://www.themoviedb.org/tv/198/season/5/episode/1",
+      "title": "They Don't Write Songs Like That Anymore",
+      "date": "1974-10-14"
+     },
+     {
+      "season": 5,
+      "episode": 2,
+      "id": 11864,
+      "url": "https://www.themoviedb.org/tv/198/season/5/episode/2",
+      "title": "The Gypsy's Warning",
+      "date": "1974-10-21"
+     },
+     {
+      "season": 5,
+      "episode": 3,
+      "id": 953356,
+      "url": "https://www.themoviedb.org/tv/198/season/5/episode/3",
+      "title": "The Biggest Woodworm in the World",
+      "date": "1974-10-28"
+     },
+     {
+      "season": 5,
+      "episode": 4,
+      "id": 953357,
+      "url": "https://www.themoviedb.org/tv/198/season/5/episode/4",
+      "title": "Home Tweet Home",
+      "date": "1974-11-04"
+     },
+     {
+      "season": 5,
+      "episode": 5,
+      "id": 11865,
+      "url": "https://www.themoviedb.org/tv/198/season/5/episode/5",
+      "title": "You're Never Too Old to Be Young",
+      "date": "1974-11-11"
+     },
+     {
+      "season": 5,
+      "episode": 6,
+      "id": 11866,
+      "url": "https://www.themoviedb.org/tv/198/season/5/episode/6",
+      "title": "The Policeman, the Paint and the Pirates",
+      "date": "1974-11-18"
+     },
+     {
+      "season": 5,
+      "episode": 7,
+      "id": 11867,
+      "url": "https://www.themoviedb.org/tv/198/season/5/episode/7",
+      "title": "Happy Birthday Sid",
+      "date": "1974-11-25"
+     },
+     {
+      "season": 5,
+      "episode": 8,
+      "id": 11868,
+      "url": "https://www.themoviedb.org/tv/198/season/5/episode/8",
+      "title": "Freedom Is",
+      "date": "1974-12-02"
+     },
+     {
+      "season": 5,
+      "episode": 9,
+      "id": 11869,
+      "url": "https://www.themoviedb.org/tv/198/season/5/episode/9",
+      "title": "'Mr Chairman...'",
+      "date": "1974-12-09"
+     },
+     {
+      "season": 5,
+      "episode": 10,
+      "id": 11870,
+      "url": "https://www.themoviedb.org/tv/198/season/5/episode/10",
+      "title": "...And Afterwards At...",
+      "date": "1974-12-16"
+     }
+    ]
+   },
+   "6": {
+    "fetched_at": 1798209639.1718154,
+    "episodes": [
+     {
+      "season": 6,
+      "episode": 1,
+      "id": 11871,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/1",
+      "title": "The Frozen Limit",
+      "date": "1976-01-29"
+     },
+     {
+      "season": 6,
+      "episode": 2,
+      "id": 11872,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/2",
+      "title": "Beautiful Dreamer",
+      "date": "1976-02-05"
+     },
+     {
+      "season": 6,
+      "episode": 3,
+      "id": 11873,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/3",
+      "title": "Fish With Everything",
+      "date": "1976-02-12"
+     },
+     {
+      "season": 6,
+      "episode": 4,
+      "id": 11874,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/4",
+      "title": "The Naked Paperhanger",
+      "date": "1976-02-19"
+     },
+     {
+      "season": 6,
+      "episode": 5,
+      "id": 11875,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/5",
+      "title": "Remember Me ?",
+      "date": "1976-02-26"
+     },
+     {
+      "season": 6,
+      "episode": 6,
+      "id": 11876,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/6",
+      "title": "Something Of Value",
+      "date": "1976-03-04"
+     },
+     {
+      "season": 6,
+      "episode": 7,
+      "id": 11877,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/7",
+      "title": "Men Of Consequence",
+      "date": "1976-03-11"
+     },
+     {
+      "season": 6,
+      "episode": 8,
+      "id": 11878,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/8",
+      "title": "Skin Deep",
+      "date": "1976-03-18"
+     },
+     {
+      "season": 6,
+      "episode": 9,
+      "id": 11879,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/9",
+      "title": "Friends And Neighbours",
+      "date": "1976-03-25"
+     },
+     {
+      "season": 6,
+      "episode": 10,
+      "id": 11880,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/10",
+      "title": "Well, Well, Well.",
+      "date": "1976-04-01"
+     },
+     {
+      "season": 6,
+      "episode": 11,
+      "id": 11881,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/11",
+      "title": "The Phantom Pools Winner",
+      "date": "1976-04-08"
+     },
+     {
+      "season": 6,
+      "episode": 12,
+      "id": 11882,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/12",
+      "title": "A Matter Of Principle",
+      "date": "1976-04-15"
+     },
+     {
+      "season": 6,
+      "episode": 13,
+      "id": 11883,
+      "url": "https://www.themoviedb.org/tv/198/season/6/episode/13",
+      "title": "Some Enchanted Evening",
+      "date": "1976-04-22"
+     }
+    ]
+   }
+  },
+  "tmdb:86129": {
+   "1": {
+    "fetched_at": 1798209639.3532786,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 1681870,
+      "url": "https://www.themoviedb.org/tv/86129/season/1/episode/1",
+      "title": "Pilot",
+      "date": "2019-04-16"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 1763326,
+      "url": "https://www.themoviedb.org/tv/86129/season/1/episode/2",
+      "title": "The Chicken and the Goat",
+      "date": "2019-04-23"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 1763327,
+      "url": "https://www.themoviedb.org/tv/86129/season/1/episode/3",
+      "title": "The Return of Short Shorts",
+      "date": "2019-04-30"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 1785304,
+      "url": "https://www.themoviedb.org/tv/86129/season/1/episode/4",
+      "title": "Predators",
+      "date": "2019-05-07"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 1791435,
+      "url": "https://www.themoviedb.org/tv/86129/season/1/episode/5",
+      "title": "In Hot Water",
+      "date": "2019-05-14"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 1795274,
+      "url": "https://www.themoviedb.org/tv/86129/season/1/episode/6",
+      "title": "The Estonian Method",
+      "date": "2019-05-21"
+     }
+    ]
+   },
+   "2": {
+    "fetched_at": 1798209639.5131404,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 1925745,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/1",
+      "title": "459",
+      "date": "2019-09-24"
+     },
+     {
+      "season": 2,
+      "episode": 2,
+      "id": 1943607,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/2",
+      "title": "Phase Two",
+      "date": "2019-10-01"
+     },
+     {
+      "season": 2,
+      "episode": 3,
+      "id": 1948816,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/3",
+      "title": "Omaha",
+      "date": "2019-10-08"
+     },
+     {
+      "season": 2,
+      "episode": 4,
+      "id": 1953592,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/4",
+      "title": "Bang For Your Buck",
+      "date": "2019-10-15"
+     },
+     {
+      "season": 2,
+      "episode": 5,
+      "id": 1970893,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/5",
+      "title": "Scare Night",
+      "date": "2019-10-29"
+     },
+     {
+      "season": 2,
+      "episode": 6,
+      "id": 1982582,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/6",
+      "title": "The Visit",
+      "date": "2019-11-12"
+     },
+     {
+      "season": 2,
+      "episode": 7,
+      "id": 1989842,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/7",
+      "title": "Six Out of Six",
+      "date": "2019-11-19"
+     },
+     {
+      "season": 2,
+      "episode": 8,
+      "id": 1996923,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/8",
+      "title": "The Grisham Gals",
+      "date": "2019-11-26"
+     },
+     {
+      "season": 2,
+      "episode": 9,
+      "id": 2010979,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/9",
+      "title": "Goose Glazing Time",
+      "date": "2019-12-03"
+     },
+     {
+      "season": 2,
+      "episode": 10,
+      "id": 2057379,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/10",
+      "title": "Bad Seed",
+      "date": "2019-12-10"
+     },
+     {
+      "season": 2,
+      "episode": 11,
+      "id": 2064128,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/11",
+      "title": "The Letter of the Law",
+      "date": "2020-01-28"
+     },
+     {
+      "season": 2,
+      "episode": 12,
+      "id": 2160576,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/12",
+      "title": "Bunker Down",
+      "date": "2020-02-11"
+     },
+     {
+      "season": 2,
+      "episode": 13,
+      "id": 2168370,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/13",
+      "title": "Calm Down",
+      "date": "2020-02-18"
+     },
+     {
+      "season": 2,
+      "episode": 14,
+      "id": 2174177,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/14",
+      "title": "Völsung and the Beef Boy",
+      "date": "2020-02-25"
+     },
+     {
+      "season": 2,
+      "episode": 15,
+      "id": 2193850,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/15",
+      "title": "Pastor Paul",
+      "date": "2020-03-17"
+     },
+     {
+      "season": 2,
+      "episode": 16,
+      "id": 2201002,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/16",
+      "title": "Knuckles",
+      "date": "2020-03-24"
+     },
+     {
+      "season": 2,
+      "episode": 17,
+      "id": 2215247,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/17",
+      "title": "After-Prom",
+      "date": "2020-04-07"
+     },
+     {
+      "season": 2,
+      "episode": 18,
+      "id": 2225592,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/18",
+      "title": "The Table",
+      "date": "2020-04-14"
+     },
+     {
+      "season": 2,
+      "episode": 19,
+      "id": 2245041,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/19",
+      "title": "Tornado Season: Part One",
+      "date": "2020-04-28"
+     },
+     {
+      "season": 2,
+      "episode": 20,
+      "id": 2258272,
+      "url": "https://www.themoviedb.org/tv/86129/season/2/episode/20",
+      "title": "Tornado Season: Part Two",
+      "date": "2020-05-04"
+     }
+    ]
+   }
+  },
+  "tmdb:37691": {
+   "1": {
+    "fetched_at": 1798209639.725542,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 850771,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/1",
+      "title": "Pilot",
+      "date": "1995-09-11"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 850772,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/2",
+      "title": "A Woman's Work is Never Done",
+      "date": "1995-09-13"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 850773,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/3",
+      "title": "Company Loves Misery",
+      "date": "1995-09-20"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 850774,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/4",
+      "title": "A Date Which Will Live in Infamy",
+      "date": "1995-09-27"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 850775,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/5",
+      "title": "I Am Not My Sister's Keeper",
+      "date": "1995-10-11"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 850776,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/6",
+      "title": "Where There's Smoke, You're Fired",
+      "date": "1995-10-18"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 850777,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/7",
+      "title": "The Road to Hell is Paved With Good Intentions",
+      "date": "1995-10-25"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 850778,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/8",
+      "title": "A Fight a Day Keeps the Doctor Away",
+      "date": "1995-11-01"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 850779,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/9",
+      "title": "Fish and Guests Stink After Three Days",
+      "date": "1995-11-08"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 850780,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/10",
+      "title": "The Postman Always Moves Twice",
+      "date": "1995-11-15"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 850781,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/11",
+      "title": "Neither a Borrower Nor a Landlord Be",
+      "date": "1995-11-22"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 850782,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/12",
+      "title": "If It Ain't Broke, Break It",
+      "date": "1995-12-13"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 850783,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/13",
+      "title": "Misery on 34th Street",
+      "date": "1995-12-20"
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 850784,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/14",
+      "title": "The Bowling Method",
+      "date": "1996-01-03"
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 850785,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/15",
+      "title": "One Man's Ceiling Is Another Man's Stereo",
+      "date": "1996-01-10"
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 850786,
+      "url": "https://www.themoviedb.org/tv/37691/season/1/episode/16",
+      "title": "Natural Born Parents",
+      "date": "1996-01-17"
+     }
+    ]
+   }
+  },
+  "tmdb:315880": {
+   "1": {
+    "fetched_at": 1798209639.922892,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 7013086,
+      "url": "https://www.themoviedb.org/tv/315880/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-08"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8247102,
+      "url": "https://www.themoviedb.org/tv/315880/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2027-01-15"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 8247103,
+      "url": "https://www.themoviedb.org/tv/315880/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2027-01-22"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 8247104,
+      "url": "https://www.themoviedb.org/tv/315880/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2027-01-29"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 8247106,
+      "url": "https://www.themoviedb.org/tv/315880/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2027-02-05"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 8247107,
+      "url": "https://www.themoviedb.org/tv/315880/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2027-02-12"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 8247108,
+      "url": "https://www.themoviedb.org/tv/315880/season/1/episode/7",
+      "title": "Episode 7",
+      "date": "2027-02-19"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 8247109,
+      "url": "https://www.themoviedb.org/tv/315880/season/1/episode/8",
+      "title": "Episode 8",
+      "date": "2027-02-26"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 8247110,
+      "url": "https://www.themoviedb.org/tv/315880/season/1/episode/9",
+      "title": "Episode 9",
+      "date": "2027-03-05"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 8247111,
+      "url": "https://www.themoviedb.org/tv/315880/season/1/episode/10",
+      "title": "Episode 10",
+      "date": "2027-03-12"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 8247112,
+      "url": "https://www.themoviedb.org/tv/315880/season/1/episode/11",
+      "title": "Episode 11",
+      "date": "2027-03-19"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 8247113,
+      "url": "https://www.themoviedb.org/tv/315880/season/1/episode/12",
+      "title": "Episode 12",
+      "date": "2027-03-26"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-25T17:02:59+03:00"
+ "updated_at_riyadh": "2026-12-25T17:40:40+03:00"
 }

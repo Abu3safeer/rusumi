@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-25T16:53+03:00",
+ "generated_at_riyadh": "2026-12-25T17:29+03:00",
  "window_riyadh": "2026-12-18..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 41
+   "observations": 38
   },
   "simkl": {
    "ok": true,
@@ -15,7 +15,7 @@
   "shikimori": {
    "ok": true,
    "observations": 123,
-   "secs": 1
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
@@ -27,19 +27,19 @@
    "observations": 99,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 145,
-   "secs": 3
-  },
   "hikka": {
    "ok": true,
    "observations": 603,
-   "secs": 5
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
    "observations": 404,
+   "secs": 6
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 134,
    "secs": 7
   },
   "animeschedule": {
@@ -50,12 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 393,
-   "secs": 58
+   "secs": 53
   },
   "bangumi": {
    "ok": true,
-   "observations": 35,
-   "secs": 275
+   "observations": 24,
+   "secs": 438
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 279,
-   "with_ar": 140
+   "shows": 278,
+   "with_ar": 139
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,53 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Kusuriya no Hitorigoto 3rd Season",
-   "title_en": "The Apothecary Diaries Season 3",
-   "title_ar": "يوميات الصيدلانية - الموسم الثالث",
-   "anilist_id": 195516,
-   "anidb_id": null,
-   "mal_id": 61987,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-18T14:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "Netflix",
-    "TikTok"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "syoboi: ترقيم تراكمي: 60 − 48 = الحلقة 12 داخل الجزء/الموسم (حسب Fribb episode_offset)",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
-    ]
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-18T14:04:00Z"
-  },
   {
    "title": "Tougen Anki: Nikko・Kegon no Taki-hen",
    "title_en": "TOUGEN ANKI: Nikko Kegon Falls Arc",
@@ -7494,8 +7447,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -7507,9 +7460,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T13:53:56Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8137,7 +8089,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -8155,7 +8106,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:35:47Z"
   },
@@ -8228,19 +8179,16 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
-    "syoboi",
     "tvmaze"
    ],
-   "sources_conflicting": [],
+   "sources_conflicting": [
+    "syoboi"
+   ],
    "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 27",
-     "syoboi: ترقيم تراكمي: 27 = الحلقة 13 داخل الموسم"
-    ]
+    "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:04:34Z"
   },
@@ -8313,7 +8261,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -8327,7 +8274,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T17:38:54Z"
   },
@@ -8495,16 +8442,16 @@
    ],
    "sources_conflicting": [
     "animeschedule",
-    "bangumi",
     "simkl"
    ],
    "cross_check": {
     "notes": [
-     "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+     "تنبيه: 2 مصادر مستقلة (animeschedule, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-25T14:29:09Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8680,7 +8627,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "hikka",
     "livechart",
     "syoboi"
@@ -8689,7 +8635,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T09:58:46Z"
   },
@@ -8912,7 +8858,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "hikka",
     "livechart",
     "simkl",
@@ -8922,7 +8867,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T12:19:09Z"
   },
@@ -9058,7 +9003,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "shikimori",
     "simkl",
@@ -9073,7 +9017,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: ABEMA特設その他 / AT-X / BS11イレブン / TOKYO MX؛ الحلقة 12: ABEMA特設その他 / AT-X / BS11イレブン / TOKYO MX)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T13:53:56Z"
   },
@@ -9110,7 +9054,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "hikka",
     "livechart",
     "shikimori",
@@ -9127,7 +9070,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Tempal: Item no Chikara",
@@ -9157,6 +9100,40 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Love Hina",
+   "title_en": "Love Hina",
+   "title_ar": null,
+   "anilist_id": 189,
+   "anidb_id": null,
+   "mal_id": 189,
+   "episode": 11,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-25T15:00:00Z",
+   "platform": [
+    "OceanVeil"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "season": "ربيع 2000",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -11455,7 +11432,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "hikka",
     "platform:Bilibili",
     "simkl"
@@ -57901,5 +57877,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-25T13:53:56Z"
+ "last_checked_utc": "2026-12-25T14:29:09Z"
 }
