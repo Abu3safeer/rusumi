@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T07:10+03:00",
+ "generated_at_riyadh": "2026-12-26T07:42+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,50 +12,50 @@
    "observations": 895,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 120,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 119,
+   "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 94,
    "secs": 1
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 363,
-   "secs": 7
-  },
   "hikka": {
    "ok": true,
-   "observations": 608,
-   "secs": 7
+   "observations": 607,
+   "secs": 4
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 27,
+   "secs": 5
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
    "secs": 10
   },
-  "bangumi": {
+  "syoboi": {
    "ok": true,
-   "observations": 27,
-   "secs": 28
+   "observations": 362,
+   "secs": 10
   },
   "tvmaze": {
    "ok": true,
    "observations": 507,
-   "secs": 33
+   "secs": 21
   },
   "youtube": {
    "ok": true,
    "observations": 0,
-   "secs": 116
+   "secs": 110
   },
   "donghua_platforms": {
    "ok": true,
@@ -6558,8 +6558,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6571,8 +6571,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T04:42:42Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7211,8 +7212,8 @@
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
@@ -7565,9 +7566,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T04:10:29Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -57075,5 +57075,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T04:10:29Z"
+ "last_checked_utc": "2026-12-26T04:42:42Z"
 }
