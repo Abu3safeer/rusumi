@@ -3250,6 +3250,27 @@
      "mapping": "default season; resolved by mapped"
     }
    }
+  },
+  "214049": {
+   "series_romaji": "Kizuguchi to Houtai",
+   "anidb_aid": 20193,
+   "tvdb_series_id": 480173,
+   "tvdb_slug": "kizuguchi-to-houtai",
+   "tmdb_tv_id": 328525,
+   "numbering": {
+    "tvdb": {
+     "season": 0,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -13719,6 +13740,32 @@
    "relations": {
     "edges": []
    }
+  },
+  "214049": {
+   "id": 214049,
+   "title": {
+    "romaji": "Kizuguchi to Houtai",
+    "english": "Wound & Bandage",
+    "native": "傷口と包帯"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/214049",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 184330,
+       "title": {
+        "romaji": "Kizuguchi to Houtai"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -16967,6 +17014,12 @@
    "airingAt": 1799512200,
    "episode": 1,
    "mediaId": 185697
+  },
+  "214049:1": {
+   "id": 422575,
+   "airingAt": 1799514000,
+   "episode": 1,
+   "mediaId": 214049
   }
  },
  "episode_lists": {
@@ -278033,7 +278086,7 @@
   },
   "tvdb:445583": {
    "official": {
-    "fetched_at": 1798260536.733808,
+    "fetched_at": 1798305662.132277,
     "episodes": [
      {
       "season": 1,
@@ -278049,7 +278102,7 @@
   },
   "tmdb:245198": {
    "1": {
-    "fetched_at": 1798260536.7722244,
+    "fetched_at": 1798305662.173533,
     "episodes": [
      {
       "season": 1,
@@ -278064,7 +278117,7 @@
   },
   "tvdb:485873": {
    "official": {
-    "fetched_at": 1798262409.3044972,
+    "fetched_at": 1798305662.3783567,
     "episodes": [
      {
       "season": 1,
@@ -278080,7 +278133,7 @@
   },
   "tmdb:337071": {
    "1": {
-    "fetched_at": 1798262409.4976761,
+    "fetched_at": 1798305662.4187574,
     "episodes": [
      {
       "season": 1,
@@ -295799,7 +295852,7 @@
   },
   "tvdb:477377": {
    "official": {
-    "fetched_at": 1798260526.5871768,
+    "fetched_at": 1798305646.4171858,
     "episodes": [
      {
       "season": 1,
@@ -295833,7 +295886,7 @@
   },
   "tmdb:116753": {
    "1": {
-    "fetched_at": 1798260526.6582832,
+    "fetched_at": 1798305646.4888039,
     "episodes": [
      {
       "season": 1,
@@ -296102,7 +296155,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798260526.6816456,
+    "fetched_at": 1798305646.5156312,
     "episodes": [
      {
       "season": 2,
@@ -296275,7 +296328,7 @@
     ]
    },
    "3": {
-    "fetched_at": 1798260526.7011435,
+    "fetched_at": 1798305646.5394435,
     "episodes": [
      {
       "season": 3,
@@ -296648,7 +296701,7 @@
     ]
    },
    "4": {
-    "fetched_at": 1798260526.7215977,
+    "fetched_at": 1798305646.5608451,
     "episodes": [
      {
       "season": 4,
@@ -296821,7 +296874,7 @@
     ]
    },
    "5": {
-    "fetched_at": 1798260526.7418215,
+    "fetched_at": 1798305646.5992367,
     "episodes": [
      {
       "season": 5,
@@ -299832,7 +299885,47 @@
      }
     ]
    }
+  },
+  "tvdb:480173": {
+   "official": {
+    "fetched_at": 1798305663.9658144,
+    "episodes": [
+     {
+      "season": 0,
+      "episode": 1,
+      "id": 12129772,
+      "title": "TVアニメ『傷口と包帯』特別番組",
+      "date": "2027-01-09",
+      "official_season": 0,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11882781,
+      "title": "TBA",
+      "date": "2027-01-09",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:328525": {
+   "1": {
+    "fetched_at": 1798305664.4583902,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 7521871,
+      "url": "https://www.themoviedb.org/tv/328525/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-09"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-26T19:48:58+03:00"
+ "updated_at_riyadh": "2026-12-26T20:21:04+03:00"
 }
