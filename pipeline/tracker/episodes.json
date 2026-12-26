@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T23:34+03:00",
- "window_riyadh": "2026-12-19..2027-04-01",
+ "generated_at_riyadh": "2026-12-27T00:05+03:00",
+ "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 39
+   "observations": 42
   },
   "simkl": {
    "ok": true,
@@ -15,7 +15,7 @@
   "shikimori": {
    "ok": true,
    "observations": 115,
-   "secs": 1
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
@@ -24,43 +24,43 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 92,
+   "observations": 83,
    "secs": 1
   },
   "youtube": {
    "ok": true,
-   "observations": 129,
+   "observations": 144,
    "secs": 3
   },
   "hikka": {
    "ok": true,
-   "observations": 590,
-   "secs": 5
+   "observations": 589,
+   "secs": 3
   },
   "syoboi": {
    "ok": true,
-   "observations": 441,
-   "secs": 8
+   "observations": 434,
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 203,
    "secs": 10
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 30,
-   "secs": 25
-  },
   "tvmaze": {
    "ok": true,
    "observations": 535,
-   "secs": 45
+   "secs": 41
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 31,
+   "secs": 283
   },
   "donghua_platforms": {
    "ok": true,
-   "shows": 36,
-   "new_records": 14,
+   "shows": 40,
+   "new_records": 17,
    "errors": 0
   },
   "arabic_titles": {
@@ -3303,7 +3303,6 @@
    "sources_agreed": [
     "platform:Tencent Video",
     "simkl",
-    "livechart",
     "animeschedule"
    ],
    "new_or_rerun": "new",
@@ -5373,8 +5372,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -5386,8 +5385,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T21:05:33Z"
   },
   {
    "title": "SPY×FAMILY",
@@ -6412,9 +6412,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T20:34:29Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -7031,8 +7030,8 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
@@ -8432,7 +8431,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8444,7 +8442,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T15:12:39Z"
   },
@@ -8607,6 +8605,52 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 54,
+   "episode_total": 52,
+   "air_time_utc": "2026-12-26T21:05:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Youku",
+     "url": "https://v.youku.com/v_show/id_XNjYyOTYxNjA2OA==.html",
+     "episode": 54
+    }
+   },
+   "sources_agreed": [
+    "platform:Youku"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 54,
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjYyOTYxNjA2OA==.html",
+   "notes": "auto: official platform list (Youku) latest = 54",
+   "released_at_utc": "2026-12-26T21:05:33Z"
+  },
+  {
    "title": "Odekake Kozame Season 2",
    "title_en": "Little Shark's Day Out Season 2",
    "title_ar": "رحلات القرش الصغير - الموسم الثاني",
@@ -8633,13 +8677,25 @@
    "season": "ربيع 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 38 = الترقيم التراكمي 98",
+     "syoboi: ترقيم تراكمي: 98 = الحلقة 38 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)"
   },
   {
    "title": "Yuruyuru Zukan",
@@ -8663,13 +8719,19 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "hikka",
+    "livechart",
+    "shikimori"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 4 sources agree (anilist, hikka, livechart, shikimori)"
   },
   {
    "title": "Tanuki to Kitsune (TV)",
@@ -8696,13 +8758,20 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, shikimori)"
   },
   {
    "title": "Koupen-chan",
@@ -8949,42 +9018,6 @@
    "platform_episode": 7,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc002006ukshj8/u4103u02g16.html",
    "released_at_utc": "2026-12-26T10:48:46Z"
-  },
-  {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 28,
-   "episode_total": 52,
-   "air_time_utc": "2026-12-27T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
   },
   {
    "title": "Ao no Hako Season 2",
@@ -11102,42 +11135,6 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 29,
-   "episode_total": 52,
-   "air_time_utc": "2027-01-03T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -14483,42 +14480,6 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 30,
-   "episode_total": 52,
-   "air_time_utc": "2027-01-10T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -18358,42 +18319,6 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 31,
-   "episode_total": 52,
-   "air_time_utc": "2027-01-17T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -22350,42 +22275,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 32,
-   "episode_total": 52,
-   "air_time_utc": "2027-01-24T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Kaketa Tsuki no Mercedes",
    "title_en": "Mercedes and the Waning Moon",
    "title_ar": null,
@@ -26174,42 +26063,6 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 33,
-   "episode_total": 52,
-   "air_time_utc": "2027-01-31T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -30325,42 +30178,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 34,
-   "episode_total": 52,
-   "air_time_utc": "2027-02-07T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Kaketa Tsuki no Mercedes",
    "title_en": "Mercedes and the Waning Moon",
    "title_ar": null,
@@ -34131,42 +33948,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 35,
-   "episode_total": 52,
-   "air_time_utc": "2027-02-14T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Kaketa Tsuki no Mercedes",
    "title_en": "Mercedes and the Waning Moon",
    "title_ar": null,
@@ -37906,42 +37687,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 36,
-   "episode_total": 52,
-   "air_time_utc": "2027-02-21T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Kaketa Tsuki no Mercedes",
    "title_en": "Mercedes and the Waning Moon",
    "title_ar": null,
@@ -41564,42 +41309,6 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 37,
-   "episode_total": 52,
-   "air_time_utc": "2027-02-28T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -45315,42 +45024,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 38,
-   "episode_total": 52,
-   "air_time_utc": "2027-03-07T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Kaketa Tsuki no Mercedes",
    "title_en": "Mercedes and the Waning Moon",
    "title_ar": null,
@@ -48867,42 +48540,6 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 39,
-   "episode_total": 52,
-   "air_time_utc": "2027-03-14T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -52473,42 +52110,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 40,
-   "episode_total": 52,
-   "air_time_utc": "2027-03-21T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Kaketa Tsuki no Mercedes",
    "title_en": "Mercedes and the Waning Moon",
    "title_ar": null,
@@ -55649,42 +55250,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 41,
-   "episode_total": 52,
-   "air_time_utc": "2027-03-28T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Kaketa Tsuki no Mercedes",
    "title_en": "Mercedes and the Waning Moon",
    "title_ar": null,
@@ -56419,5 +55984,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T20:34:29Z"
+ "last_checked_utc": "2026-12-26T21:05:33Z"
 }
