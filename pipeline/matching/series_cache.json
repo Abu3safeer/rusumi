@@ -3182,6 +3182,27 @@
      "mapping": "default season; resolved by mapped"
     }
    }
+  },
+  "177704": {
+   "series_romaji": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+   "anidb_aid": 18653,
+   "tvdb_series_id": 421737,
+   "tvdb_slug": "mashle",
+   "tmdb_tv_id": 204832,
+   "numbering": {
+    "tvdb": {
+     "season": 3,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 24,
+     "from_anilist_episode": 1,
+     "mapping": "default season; TMDB has one combined season -> +24 (TVDB seasons 1-2); resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -13531,6 +13552,45 @@
      }
     ]
    }
+  },
+  "177704": {
+   "id": 177704,
+   "title": {
+    "romaji": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+    "english": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+    "native": "マッシュル-MASHLE- 三魔対争神覚者最終試験編"
+   },
+   "synonyms": [
+    "MASHLE: MAGIC AND MUSCLES Season 3",
+    "MASHLE 3rd Season",
+    "マッシュル-MASHLE- 第3期"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/177704",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 166610,
+       "title": {
+        "romaji": "MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen"
+       }
+      }
+     },
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 114960,
+       "title": {
+        "romaji": "MASHLE"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -16755,6 +16815,12 @@
    "airingAt": 1799505900,
    "episode": 1,
    "mediaId": 196333
+  },
+  "177704:1": {
+   "id": 424651,
+   "airingAt": 1799506800,
+   "episode": 1,
+   "mediaId": 177704
   }
  },
  "episode_lists": {
@@ -298789,7 +298855,590 @@
      }
     ]
    }
+  },
+  "tvdb:421737": {
+   "official": {
+    "fetched_at": 1798298277.21003,
+    "episodes": [
+     {
+      "season": 0,
+      "episode": 1,
+      "id": 9793601,
+      "title": "マッシュ・バーンデッドと不思議な手紙",
+      "date": "2023-05-20",
+      "official_season": 0,
+      "official_number": 1
+     },
+     {
+      "season": 0,
+      "episode": 2,
+      "id": 10305022,
+      "title": "「マッシュ・バーンデッドたちと寮生活」第1話「四大元素？」",
+      "date": "2023-08-13",
+      "official_season": 0,
+      "official_number": 2
+     },
+     {
+      "season": 0,
+      "episode": 3,
+      "id": 11176600,
+      "title": "「マッシュ・バーンデッドたちと寮生活」第2話「正しい呪文」",
+      "date": "2023-08-18",
+      "official_season": 0,
+      "official_number": 3
+     },
+     {
+      "season": 0,
+      "episode": 4,
+      "id": 11176601,
+      "title": "「マッシュ・バーンデッドたちと寮生活」第3話「青春は一度きり」",
+      "date": "2023-08-25",
+      "official_season": 0,
+      "official_number": 4
+     },
+     {
+      "season": 0,
+      "episode": 5,
+      "id": 11176602,
+      "title": "「マッシュ・バーンデッドたちと寮生活」第4話「たいせつなお話」",
+      "date": "2023-09-01",
+      "official_season": 0,
+      "official_number": 5
+     },
+     {
+      "season": 0,
+      "episode": 6,
+      "id": 11176603,
+      "title": "「マッシュ・バーンデッドたちと寮生活」第5話「フクロウさん便」",
+      "date": "2023-09-08",
+      "official_season": 0,
+      "official_number": 6
+     },
+     {
+      "season": 0,
+      "episode": 7,
+      "id": 11176604,
+      "title": "「マッシュ・バーンデッドたちと寮生活」第6話「どの寮がいい？」",
+      "date": "2023-09-15",
+      "official_season": 0,
+      "official_number": 7
+     },
+     {
+      "season": 0,
+      "episode": 8,
+      "id": 11176605,
+      "title": "「マッシュ・バーンデッドたちと寮生活」第7話「プレゼント」",
+      "date": "2023-09-22",
+      "official_season": 0,
+      "official_number": 8
+     },
+     {
+      "season": 0,
+      "episode": 9,
+      "id": 11176606,
+      "title": "「マッシュ・バーンデッドたちと寮生活」第8話「いちばん危険な場所」",
+      "date": "2023-09-29",
+      "official_season": 0,
+      "official_number": 9
+     },
+     {
+      "season": 0,
+      "episode": 10,
+      "id": 11176607,
+      "title": "「マッシュ・バーンデッドたちと寮生活」第9話「問題児」",
+      "date": "2023-10-06",
+      "official_season": 0,
+      "official_number": 10
+     },
+     {
+      "season": 0,
+      "episode": 11,
+      "id": 11176608,
+      "title": "「マッシュ・バーンデッドたちと寮生活」第10話「名前」",
+      "date": "2023-10-13",
+      "official_season": 0,
+      "official_number": 11
+     },
+     {
+      "season": 0,
+      "episode": 12,
+      "id": 11176609,
+      "title": "「マッシュ・バーンデッドたちと寮生活」第11話「バランス」",
+      "date": "2023-10-20",
+      "official_season": 0,
+      "official_number": 12
+     },
+     {
+      "season": 0,
+      "episode": 13,
+      "id": 11176610,
+      "title": "「マッシュ・バーンデッドたちと寮生活」第12話「パーチーの準備」",
+      "date": "2023-10-27",
+      "official_season": 0,
+      "official_number": 13
+     },
+     {
+      "season": 0,
+      "episode": 14,
+      "id": 11176611,
+      "title": "Picture Drama 13",
+      "date": "2023-10-27",
+      "official_season": 0,
+      "official_number": 14
+     },
+     {
+      "season": 0,
+      "episode": 15,
+      "id": 12129580,
+      "title": "バレンタイン・パーチー",
+      "date": "2024-02-10",
+      "official_season": 0,
+      "official_number": 15
+     },
+     {
+      "season": 0,
+      "episode": 16,
+      "id": 12133680,
+      "title": "ニューイヤー・パーチー",
+      "date": "2024-01-06",
+      "official_season": 0,
+      "official_number": 16
+     },
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 9364185,
+      "title": "マッシュ・バーンデッドと鍛えぬかれた筋肉",
+      "date": "2023-04-08",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 9701896,
+      "title": "マッシュ・バーンデッドと不思議な迷路",
+      "date": "2023-04-15",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 9701897,
+      "title": "マッシュ・バーンデッドと怒らせちゃいけない人",
+      "date": "2023-04-22",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 9701898,
+      "title": "マッシュ・バーンデッドと強めの魔法使い",
+      "date": "2023-04-29",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 9701899,
+      "title": "マッシュ・バーンデッドとモテない同級生",
+      "date": "2023-05-06",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 9701900,
+      "title": "マッシュ・バーンデッドと鉄の魔法",
+      "date": "2023-05-13",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 9701901,
+      "title": "マッシュ・バーンデッドと人形の魔法使い",
+      "date": "2023-05-27",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 9701903,
+      "title": "マッシュ・バーンデッドと狼の魔法使いたち",
+      "date": "2023-06-03",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 9701904,
+      "title": "マッシュ・バーンデッドと加速の魔法使い",
+      "date": "2023-06-10",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 9701905,
+      "title": "マッシュ・バーンデッドと神覚者の男",
+      "date": "2023-06-17",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 9701906,
+      "title": "マッシュ・バーンデッドと弱肉強食",
+      "date": "2023-06-24",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 9701907,
+      "title": "マッシュ・バーンデッドと魔法の鏡",
+      "date": "2023-07-01",
+      "official_season": 1,
+      "official_number": 12
+     },
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 10213859,
+      "title": "マッシュ・バーンデッドと神覚者たち",
+      "date": "2024-01-06",
+      "official_season": 2,
+      "official_number": 1
+     },
+     {
+      "season": 2,
+      "episode": 2,
+      "id": 10230209,
+      "title": "マッシュ・バーンデッドと実家",
+      "date": "2024-01-13",
+      "official_season": 2,
+      "official_number": 2
+     },
+     {
+      "season": 2,
+      "episode": 3,
+      "id": 10230210,
+      "title": "レイン・エイムズと神に選ばれた力",
+      "date": "2024-01-20",
+      "official_season": 2,
+      "official_number": 3
+     },
+     {
+      "season": 2,
+      "episode": 4,
+      "id": 10230211,
+      "title": "マッシュ・バーンデッドと強固な風船",
+      "date": "2024-01-27",
+      "official_season": 2,
+      "official_number": 4
+     },
+     {
+      "season": 2,
+      "episode": 5,
+      "id": 10230212,
+      "title": "フィン・エイムズと友達",
+      "date": "2024-02-03",
+      "official_season": 2,
+      "official_number": 5
+     },
+     {
+      "season": 2,
+      "episode": 6,
+      "id": 10230213,
+      "title": "マッシュ・バーンデッドと危ないアッチ向いてホイ",
+      "date": "2024-02-17",
+      "official_season": 2,
+      "official_number": 6
+     },
+     {
+      "season": 2,
+      "episode": 7,
+      "id": 10230214,
+      "title": "マッシュ・バーンデッドと音の魔法使い",
+      "date": "2024-02-24",
+      "official_season": 2,
+      "official_number": 7
+     },
+     {
+      "season": 2,
+      "episode": 8,
+      "id": 10230215,
+      "title": "マッシュ・バーンデッドと大きな塔",
+      "date": "2024-03-02",
+      "official_season": 2,
+      "official_number": 8
+     },
+     {
+      "season": 2,
+      "episode": 9,
+      "id": 10230216,
+      "title": "ウォールバーグ・バイガンと闇の魔法",
+      "date": "2024-03-09",
+      "official_season": 2,
+      "official_number": 9
+     },
+     {
+      "season": 2,
+      "episode": 10,
+      "id": 10230217,
+      "title": "ウォールバーグ・バイガンと最大の危機",
+      "date": "2024-03-16",
+      "official_season": 2,
+      "official_number": 10
+     },
+     {
+      "season": 2,
+      "episode": 11,
+      "id": 10230218,
+      "title": "マッシュ・バーンデッドと最強の魔法使いの始まり",
+      "date": "2024-03-23",
+      "official_season": 2,
+      "official_number": 11
+     },
+     {
+      "season": 2,
+      "episode": 12,
+      "id": 10230219,
+      "title": "マッシュ・バーンデッドと良い友達",
+      "date": "2024-03-30",
+      "official_season": 2,
+      "official_number": 12
+     },
+     {
+      "season": 3,
+      "episode": 1,
+      "id": 11516408,
+      "title": "TBA",
+      "date": "2027-01-10",
+      "official_season": 3,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:204832": {
+   "1": {
+    "fetched_at": 1798298277.8504262,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 3806213,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/1",
+      "title": "Mash Burnedead and the Body of the Gods",
+      "date": "2023-04-08"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 4349469,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/2",
+      "title": "Mash Burnedead and the Mysterious Maze",
+      "date": "2023-04-15"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 4349470,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/3",
+      "title": "Mash Burnedead and the Baleful Bully",
+      "date": "2023-04-22"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 4349471,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/4",
+      "title": "Mash Burnedead and the Challenging Magic User",
+      "date": "2023-04-29"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 4350294,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/5",
+      "title": "Mash Burnedead and the Unpopular Classmate",
+      "date": "2023-05-06"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 4350295,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/6",
+      "title": "Mash Burnedead and the Magic of Iron",
+      "date": "2023-05-13"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 4350297,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/7",
+      "title": "Mash Burnedead and the Puppet Master",
+      "date": "2023-05-27"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 4350298,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/8",
+      "title": "Mash Burnedead and the Wolves of Magic",
+      "date": "2023-06-03"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 4350299,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/9",
+      "title": "Mash Burnedead and the Accelerated Battle",
+      "date": "2023-06-10"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 4350300,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/10",
+      "title": "Mash Burnedead and the Divine Visionary",
+      "date": "2023-06-17"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 4350301,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/11",
+      "title": "Mash Burnedead and the Survival of the Fittest",
+      "date": "2023-06-24"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 4350302,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/12",
+      "title": "Mash Burnedead and the Magic Mirror",
+      "date": "2023-07-01"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 5048199,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/13",
+      "title": "Mash Burnedead and the Divine Visionaries",
+      "date": "2024-01-06"
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 5048220,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/14",
+      "title": "Mash Burnedead and the Home Visit",
+      "date": "2024-01-13"
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 5048223,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/15",
+      "title": "Rayne Ames and God's Gift",
+      "date": "2024-01-20"
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 5048224,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/16",
+      "title": "Mash Burnedead and the Brawny Balloon",
+      "date": "2024-01-27"
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 5048292,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/17",
+      "title": "Finn Ames and the Friend",
+      "date": "2024-02-03"
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 5048354,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/18",
+      "title": "Mash Burnedead and You Look, You Lose Your Life",
+      "date": "2024-02-17"
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 5048369,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/19",
+      "title": "Mash Burnedead and the Magical Maestro",
+      "date": "2024-02-24"
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 5048388,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/20",
+      "title": "Mash Burnedead and the Tall Tower",
+      "date": "2024-03-02"
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 5048404,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/21",
+      "title": "Wahlberg Baigan and the Magic of Darkness",
+      "date": "2024-03-09"
+     },
+     {
+      "season": 1,
+      "episode": 22,
+      "id": 5048423,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/22",
+      "title": "Wahlberg Baigan and the Greatest Danger",
+      "date": "2024-03-16"
+     },
+     {
+      "season": 1,
+      "episode": 23,
+      "id": 5048441,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/23",
+      "title": "Mash Burnedead and the Origin of the Greatest Magic User",
+      "date": "2024-03-23"
+     },
+     {
+      "season": 1,
+      "episode": 24,
+      "id": 5048458,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/24",
+      "title": "Mash Burnedead and His Good Friends",
+      "date": "2024-03-30"
+     },
+     {
+      "season": 1,
+      "episode": 25,
+      "id": 8104688,
+      "url": "https://www.themoviedb.org/tv/204832/season/1/episode/25",
+      "title": "Episode 25",
+      "date": "2027-01-10"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-26T17:46:31+03:00"
+ "updated_at_riyadh": "2026-12-26T18:17:57+03:00"
 }
