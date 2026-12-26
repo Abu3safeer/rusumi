@@ -1,46 +1,51 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T16:28+03:00",
+ "generated_at_riyadh": "2026-12-26T17:01+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 39
+   "observations": 41
   },
   "simkl": {
    "ok": true,
    "observations": 903,
-   "secs": 1
-  },
-  "shikimori": {
-   "ok": true,
-   "observations": 118,
-   "secs": 1
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
    "secs": 1
   },
+  "shikimori": {
+   "ok": true,
+   "observations": 117,
+   "secs": 1
+  },
   "livechart": {
    "ok": true,
    "observations": 92,
-   "secs": 1
+   "secs": 2
   },
   "youtube": {
    "ok": true,
    "observations": 129,
-   "secs": 4
+   "secs": 3
   },
   "hikka": {
    "ok": true,
-   "observations": 601,
-   "secs": 5
+   "observations": 598,
+   "secs": 4
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 32,
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
    "observations": 440,
-   "secs": 8
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -49,13 +54,8 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 529,
-   "secs": 45
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 29,
-   "secs": 156
+   "observations": 535,
+   "secs": 43
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,7 +65,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 272,
+   "shows": 273,
    "with_ar": 132
   }
  },
@@ -76,91 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Grow Up Show: Himawari no Circus-dan",
-   "title_en": "Grow Up Show",
-   "title_ar": null,
-   "anilist_id": 196017,
-   "anidb_id": null,
-   "mal_id": 62051,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-19T13:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Slice of Life",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Black Clover 2nd Season",
-   "title_en": "Black Clover Season 2",
-   "title_ar": "بلاك كلوڤر - الموسم الثاني",
-   "anilist_id": 195604,
-   "anidb_id": null,
-   "mal_id": 61967,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-19T14:00:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Twitter",
-    "Twitter",
-    "Official Site",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 182",
-     "syoboi: ترقيم تراكمي: 182 = الحلقة 12 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-19T14:27:31Z"
-  },
   {
    "title": "#Zombie Sagashitemasu",
    "title_en": "#I'm Looking For a Zombie",
@@ -6045,8 +5960,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6058,8 +5973,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T14:01:48Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6697,8 +6613,6 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
    },
@@ -7050,9 +6964,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T13:28:07Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8437,21 +8350,19 @@
    "season": "ربيع 2005",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
-    "hikka"
+    "animeschedule"
    ],
    "sources_conflicting": [
-    "hikka",
     "livechart"
    ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "notes": "auto: 2 sources agree (anilist, animeschedule)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T08:29:54Z"
   },
@@ -8911,7 +8822,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8924,7 +8834,45 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T14:01:48Z"
+  },
+  {
+   "title": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+   "title_en": "Botan Kamiina Fully Blossoms When Drunk",
+   "title_ar": null,
+   "anilist_id": 187869,
+   "anidb_id": null,
+   "mal_id": 61186,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-26T14:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "Bilibili TV",
+    "iQ"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "#Zombie Sagashitemasu",
@@ -8955,13 +8903,54 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Kidou Senshi V Gundam",
+   "title_en": "Mobile Suit Victory Gundam",
+   "title_ar": null,
+   "anilist_id": 89,
+   "anidb_id": null,
+   "mal_id": 89,
+   "episode": 11,
+   "episode_total": 51,
+   "air_time_utc": "2026-12-26T14:30:00Z",
+   "platform": [],
+   "jp_tv_stations": "サンテレビジョン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 1993",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Kyoufu Collector",
@@ -8990,13 +8979,26 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Seitokai ni mo Ana wa Aru!",
@@ -56863,5 +56865,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T13:28:07Z"
+ "last_checked_utc": "2026-12-26T14:01:48Z"
 }
