@@ -2245,8 +2245,16 @@
      "offset": 0,
      "from_anilist_episode": 1,
      "mapping": "none; resolved by mapped"
+    },
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
     }
-   }
+   },
+   "tvdb_series_id": 486872,
+   "tvdb_slug": "486872"
   },
   "185725": {
    "series_romaji": "Dushi Gu Xian Yi",
@@ -3226,6 +3234,20 @@
      "offset": 0,
      "from_anilist_episode": 1,
      "mapping": "none; resolved by mapped"
+    }
+   }
+  },
+  "185697": {
+   "series_romaji": "ARCANADEA",
+   "anidb_aid": 19064,
+   "tvdb_series_id": 458008,
+   "tvdb_slug": "arcanadea",
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
     }
    }
   }
@@ -13681,6 +13703,22 @@
      }
     ]
    }
+  },
+  "185697": {
+   "id": 185697,
+   "title": {
+    "romaji": "ARCANADEA",
+    "english": "ARCANADEA",
+    "native": "アルカナディア"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/185697",
+   "relations": {
+    "edges": []
+   }
   }
  },
  "anilist_schedule": {
@@ -16923,6 +16961,12 @@
    "airingAt": 1799510100,
    "episode": 1,
    "mediaId": 210199
+  },
+  "185697:1": {
+   "id": 425410,
+   "airingAt": 1799512200,
+   "episode": 1,
+   "mediaId": 185697
   }
  },
  "episode_lists": {
@@ -299711,7 +299755,84 @@
      }
     ]
    }
+  },
+  "tvdb:486872": {
+   "official": {
+    "fetched_at": 1798303717.2686179,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 12153385,
+      "title": "一天",
+      "date": "2026-12-23",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 12153386,
+      "title": "火鸡科学家",
+      "date": "2026-12-23",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 12153387,
+      "title": "弥望塔",
+      "date": "2026-12-30",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 12153388,
+      "title": "猎手",
+      "date": "2027-01-06",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 12153389,
+      "title": "给魏莱的一封信",
+      "date": "2027-01-13",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 12153390,
+      "title": "最后的瓦良格人：魔法之死",
+      "date": "2027-01-20",
+      "official_season": 1,
+      "official_number": 6
+     }
+    ]
+   }
+  },
+  "tvdb:458008": {
+   "official": {
+    "fetched_at": 1798303737.6263998,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11024332,
+      "title": "TBA",
+      "date": "2027-01-10",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-26T19:17:10+03:00"
+ "updated_at_riyadh": "2026-12-26T19:48:58+03:00"
 }
