@@ -3094,6 +3094,27 @@
      "mapping": "default season; resolved by mapped-date-conflict"
     }
    }
+  },
+  "213877": {
+   "series_romaji": "MURCIÉLAGO",
+   "anidb_aid": 20170,
+   "tvdb_series_id": 479947,
+   "tvdb_slug": "murcielago-anime",
+   "tmdb_tv_id": 327489,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -13293,6 +13314,34 @@
      }
     ]
    }
+  },
+  "213877": {
+   "id": 213877,
+   "title": {
+    "romaji": "MURCIÉLAGO",
+    "english": "MURCIÉLAGO",
+    "native": "ムルシエラゴ"
+   },
+   "synonyms": [
+    "MURCIELAGO"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/213877",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 85281,
+       "title": {
+        "romaji": "MURCIÉLAGO"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -16487,6 +16536,12 @@
    "airingAt": 1799499600,
    "episode": 1,
    "mediaId": 207328
+  },
+  "213877:1": {
+   "id": 424975,
+   "airingAt": 1799501400,
+   "episode": 1,
+   "mediaId": 213877
   }
  },
  "episode_lists": {
@@ -298289,7 +298344,38 @@
      }
     ]
    }
+  },
+  "tvdb:479947": {
+   "official": {
+    "fetched_at": 1798292142.516852,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 12123307,
+      "title": "TBA",
+      "date": "2027-01-09",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:327489": {
+   "1": {
+    "fetched_at": 1798292143.221997,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 7468546,
+      "url": "https://www.themoviedb.org/tv/327489/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-09"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-26T16:01:36+03:00"
+ "updated_at_riyadh": "2026-12-26T16:35:43+03:00"
 }
