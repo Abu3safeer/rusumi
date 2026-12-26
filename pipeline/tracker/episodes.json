@@ -1,25 +1,25 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T18:38+03:00",
+ "generated_at_riyadh": "2026-12-26T19:09+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 40
+   "observations": 39
   },
   "simkl": {
    "ok": true,
    "observations": 903,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 116,
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
@@ -30,43 +30,43 @@
   "youtube": {
    "ok": true,
    "observations": 129,
-   "secs": 2
+   "secs": 6
   },
   "hikka": {
    "ok": true,
-   "observations": 595,
-   "secs": 4
+   "observations": 593,
+   "secs": 6
   },
-  "bangumi": {
+  "syoboi": {
    "ok": true,
-   "observations": 31,
-   "secs": 9
+   "observations": 439,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
    "secs": 10
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 440,
-   "secs": 11
-  },
   "tvmaze": {
    "ok": true,
    "observations": 535,
-   "secs": 35
+   "secs": 49
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 30,
+   "secs": 137
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 16,
+   "new_records": 15,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 271,
-   "with_ar": 130
+   "shows": 270,
+   "with_ar": 129
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,55 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Ranma 1/2 (2024) 3rd Season",
-   "title_en": "Ranma1/2 (2024) Season 3",
-   "title_ar": "رانما ½ (2024) - الموسم الثالث",
-   "anilist_id": 209872,
-   "anidb_id": null,
-   "mal_id": 63801,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-19T15:55:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "TikTok"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 36",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 12 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-19T16:03:25Z"
-  },
   {
    "title": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
    "title_en": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
@@ -5579,8 +5530,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -5592,8 +5543,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T16:09:33Z"
   },
   {
    "title": "SPY×FAMILY",
@@ -6431,7 +6383,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6443,7 +6394,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T17:38:54Z"
   },
@@ -6619,9 +6570,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T15:38:19Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8239,7 +8189,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "platform:Tencent Video",
     "simkl",
@@ -8483,8 +8432,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
@@ -8642,7 +8591,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8653,7 +8601,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T15:12:39Z"
   },
@@ -9119,7 +9067,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "hikka",
     "platform:Youku",
     "simkl"
    ],
@@ -56569,5 +56516,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T15:38:19Z"
+ "last_checked_utc": "2026-12-26T16:09:33Z"
 }

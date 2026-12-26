@@ -3203,6 +3203,31 @@
      "mapping": "default season; TMDB has one combined season -> +24 (TVDB seasons 1-2); resolved by mapped"
     }
    }
+  },
+  "210199": {
+   "series_romaji": "The Fable 2nd Season",
+   "anidb_aid": 19990
+  },
+  "211070": {
+   "series_romaji": "Pen to Wappa to Jijitsukon",
+   "anidb_aid": 20018,
+   "tvdb_series_id": 476890,
+   "tvdb_slug": "pentowappa-anime",
+   "tmdb_tv_id": 342820,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -13591,6 +13616,71 @@
      }
     ]
    }
+  },
+  "210199": {
+   "id": 210199,
+   "title": {
+    "romaji": "The Fable 2nd Season",
+    "english": "The Fable Season 2",
+    "native": "ザ・ファブル 第2期"
+   },
+   "synonyms": [
+    "The Fable Season 2"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/210199",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 166910,
+       "title": {
+        "romaji": "The Fable"
+       }
+      }
+     },
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 94490,
+       "title": {
+        "romaji": "The Fable"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "211070": {
+   "id": 211070,
+   "title": {
+    "romaji": "Pen to Wappa to Jijitsukon",
+    "english": null,
+    "native": "ペンと手錠と事実婚"
+   },
+   "synonyms": [
+    "A Pen, Handcuffs, and a Common-Law Marriage"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/211070",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 163467,
+       "title": {
+        "romaji": "Pen to Wappa to Jijitsukon"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -16821,6 +16911,18 @@
    "airingAt": 1799506800,
    "episode": 1,
    "mediaId": 177704
+  },
+  "211070:1": {
+   "id": 424424,
+   "airingAt": 1799510400,
+   "episode": 1,
+   "mediaId": 211070
+  },
+  "210199:1": {
+   "id": 424747,
+   "airingAt": 1799510100,
+   "episode": 1,
+   "mediaId": 210199
   }
  },
  "episode_lists": {
@@ -277737,7 +277839,7 @@
   },
   "tvdb:479650": {
    "official": {
-    "fetched_at": 1798256639.8963616,
+    "fetched_at": 1798301825.7722394,
     "episodes": [
      {
       "season": 1,
@@ -277753,7 +277855,7 @@
   },
   "tmdb:337733": {
    "1": {
-    "fetched_at": 1798256639.9358628,
+    "fetched_at": 1798301826.0281916,
     "episodes": [
      {
       "season": 1,
@@ -293392,7 +293494,7 @@
   },
   "tvdb:471062": {
    "official": {
-    "fetched_at": 1798258604.475567,
+    "fetched_at": 1798301826.2354386,
     "episodes": [
      {
       "season": 0,
@@ -294371,7 +294473,7 @@
   },
   "tmdb:270896": {
    "1": {
-    "fetched_at": 1798258604.628461,
+    "fetched_at": 1798301826.3308856,
     "episodes": [
      {
       "season": 1,
@@ -294968,7 +295070,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798258604.719527,
+    "fetched_at": 1798301826.4733582,
     "episodes": [
      {
       "season": 2,
@@ -295239,7 +295341,7 @@
   },
   "tmdb:55585": {
    "1": {
-    "fetched_at": 1798258604.8201842,
+    "fetched_at": 1798301826.6231763,
     "episodes": [
      {
       "season": 1,
@@ -295270,7 +295372,7 @@
   },
   "tmdb:322633": {
    "1": {
-    "fetched_at": 1798258604.9343977,
+    "fetched_at": 1798301826.7176201,
     "episodes": [
      {
       "season": 1,
@@ -295293,7 +295395,7 @@
   },
   "tmdb:210953": {
    "1": {
-    "fetched_at": 1798258605.0364242,
+    "fetched_at": 1798301826.839701,
     "episodes": [
      {
       "season": 1,
@@ -295380,7 +295482,7 @@
   },
   "tmdb:72162": {
    "1": {
-    "fetched_at": 1798258605.1344776,
+    "fetched_at": 1798301826.932134,
     "episodes": [
      {
       "season": 1,
@@ -295395,7 +295497,7 @@
   },
   "tmdb:342826": {
    "1": {
-    "fetched_at": 1798258605.2282515,
+    "fetched_at": 1798301827.0292218,
     "episodes": [
      {
       "season": 1,
@@ -299438,7 +299540,178 @@
      }
     ]
    }
+  },
+  "tmdb:200881": {
+   "1": {
+    "fetched_at": 1798301829.238489,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 3693618,
+      "url": "https://www.themoviedb.org/tv/200881/season/1/episode/1",
+      "title": "The Dead Star",
+      "date": "2022-12-02"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 4059531,
+      "url": "https://www.themoviedb.org/tv/200881/season/1/episode/2",
+      "title": "Vivek Takes Charge",
+      "date": "2022-12-02"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 4059532,
+      "url": "https://www.themoviedb.org/tv/200881/season/1/episode/3",
+      "title": "Brothers in Crime",
+      "date": "2022-12-02"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 4059533,
+      "url": "https://www.themoviedb.org/tv/200881/season/1/episode/4",
+      "title": "Closed, but Unresolved",
+      "date": "2022-12-02"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 4059534,
+      "url": "https://www.themoviedb.org/tv/200881/season/1/episode/5",
+      "title": "An Intellectual Killer",
+      "date": "2022-12-02"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 4059535,
+      "url": "https://www.themoviedb.org/tv/200881/season/1/episode/6",
+      "title": "From Bad to Worse",
+      "date": "2022-12-02"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 4059536,
+      "url": "https://www.themoviedb.org/tv/200881/season/1/episode/7",
+      "title": "A Fictitious Fact",
+      "date": "2022-12-02"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 4059537,
+      "url": "https://www.themoviedb.org/tv/200881/season/1/episode/8",
+      "title": "The Vadhandhi Continues",
+      "date": "2022-12-02"
+     }
+    ]
+   },
+   "2": {
+    "fetched_at": 1798301829.3333364,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 7604013,
+      "url": "https://www.themoviedb.org/tv/200881/season/2/episode/1",
+      "title": "Buried Along the Highway",
+      "date": "2026-08-07"
+     },
+     {
+      "season": 2,
+      "episode": 2,
+      "id": 7651047,
+      "url": "https://www.themoviedb.org/tv/200881/season/2/episode/2",
+      "title": "The Rustic Charm",
+      "date": "2026-08-07"
+     },
+     {
+      "season": 2,
+      "episode": 3,
+      "id": 7651052,
+      "url": "https://www.themoviedb.org/tv/200881/season/2/episode/3",
+      "title": "Hidden in Plain Sight",
+      "date": "2026-08-07"
+     },
+     {
+      "season": 2,
+      "episode": 4,
+      "id": 7651055,
+      "url": "https://www.themoviedb.org/tv/200881/season/2/episode/4",
+      "title": "The Love That Kills",
+      "date": "2026-08-07"
+     },
+     {
+      "season": 2,
+      "episode": 5,
+      "id": 7651059,
+      "url": "https://www.themoviedb.org/tv/200881/season/2/episode/5",
+      "title": "A Severed Hand Points South",
+      "date": "2026-08-07"
+     },
+     {
+      "season": 2,
+      "episode": 6,
+      "id": 7651062,
+      "url": "https://www.themoviedb.org/tv/200881/season/2/episode/6",
+      "title": "The Deceiving DNA",
+      "date": "2026-08-07"
+     },
+     {
+      "season": 2,
+      "episode": 7,
+      "id": 7651064,
+      "url": "https://www.themoviedb.org/tv/200881/season/2/episode/7",
+      "title": "Under the Veil",
+      "date": "2026-08-07"
+     },
+     {
+      "season": 2,
+      "episode": 8,
+      "id": 7651068,
+      "url": "https://www.themoviedb.org/tv/200881/season/2/episode/8",
+      "title": "Boon?... Or a Bane?",
+      "date": "2026-08-07"
+     }
+    ]
+   }
+  },
+  "tvdb:476890": {
+   "official": {
+    "fetched_at": 1798301829.5758734,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11745142,
+      "title": "TBA",
+      "date": "2027-01-10",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:342820": {
+   "1": {
+    "fetched_at": 1798301830.2289,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 8154265,
+      "url": "https://www.themoviedb.org/tv/342820/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-10"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-26T18:43:16+03:00"
+ "updated_at_riyadh": "2026-12-26T19:17:10+03:00"
 }
