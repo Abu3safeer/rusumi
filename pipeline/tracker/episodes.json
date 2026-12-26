@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T01:50+03:00",
+ "generated_at_riyadh": "2026-12-27T02:21+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,50 +12,50 @@
    "observations": 903,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 51,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 114,
-   "secs": 0
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 83,
    "secs": 1
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 159,
-   "secs": 2
+   "observations": 31,
+   "secs": 4
   },
   "hikka": {
    "ok": true,
    "observations": 589,
-   "secs": 3
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 32,
    "secs": 5
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 415,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 203,
    "secs": 10
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 419,
+   "observations": 144,
    "secs": 11
   },
   "tvmaze": {
    "ok": true,
-   "observations": 535,
-   "secs": 36
+   "observations": 559,
+   "secs": 54
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,49 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Koupen-chan",
-   "title_en": null,
-   "title_ar": "كوبين-تشان",
-   "anilist_id": 185646,
-   "anidb_id": null,
-   "mal_id": 60534,
-   "episode": 89,
-   "episode_total": null,
-   "air_time_utc": "2026-12-19T23:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-19T23:00:28Z"
-  },
   {
    "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
    "title_en": null,
@@ -5249,8 +5206,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -5262,8 +5219,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T23:21:01Z"
   },
   {
    "title": "SPY×FAMILY",
@@ -6288,9 +6246,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T22:50:06Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -6907,8 +6864,8 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
@@ -8150,8 +8107,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8603,14 +8560,13 @@
    "sources_agreed": [
     "anilist",
     "hikka",
-    "livechart",
-    "shikimori"
+    "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, hikka, livechart, shikimori)",
+   "notes": "auto: 3 sources agree (anilist, hikka, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T22:16:00Z"
   },
@@ -8645,14 +8601,13 @@
     "anilist",
     "animeschedule",
     "hikka",
-    "livechart",
-    "shikimori"
+    "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, shikimori)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, hikka, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T22:16:00Z"
   },
@@ -8696,7 +8651,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T23:21:01Z"
   },
   {
    "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
@@ -8833,13 +8790,23 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 7) — لا يُحتسب"
+    ]
+   },
+   "notes": "auto: 6 sources agree (anilist, bangumi, hikka, livechart, simkl, syoboi)"
   },
   {
    "title": "Onegai AiPri",
@@ -55952,5 +55919,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T22:50:06Z"
+ "last_checked_utc": "2026-12-26T23:21:01Z"
 }
