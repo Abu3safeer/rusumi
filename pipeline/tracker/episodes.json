@@ -1,20 +1,15 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T03:44+03:00",
+ "generated_at_riyadh": "2026-12-26T04:15+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 36
+   "observations": 37
   },
   "simkl": {
    "ok": true,
    "observations": 895,
-   "secs": 0
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
    "secs": 0
   },
   "shikimori": {
@@ -22,9 +17,9 @@
    "observations": 120,
    "secs": 0
   },
-  "youtube": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 113,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
@@ -32,20 +27,25 @@
    "observations": 94,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 128,
+   "secs": 2
+  },
   "bangumi": {
    "ok": true,
-   "observations": 28,
-   "secs": 2
+   "observations": 29,
+   "secs": 3
   },
   "hikka": {
    "ok": true,
    "observations": 609,
-   "secs": 5
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 355,
-   "secs": 8
+   "observations": 352,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -55,12 +55,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 507,
-   "secs": 21
+   "secs": 28
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 41,
-   "new_records": 19,
+   "new_records": 18,
    "errors": 0
   },
   "arabic_titles": {
@@ -76,95 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Lian Qi Shiwan Nian",
-   "title_en": null,
-   "title_ar": "مئة ألف عام من تكرير التشي",
-   "anilist_id": 165524,
-   "anidb_id": null,
-   "mal_id": 54437,
-   "episode": 404,
-   "episode_total": 420,
-   "air_time_utc": "2026-12-19T01:00:00Z",
-   "platform": [
-    "WeTV",
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc002006n62s11/k4103wsrhnt.html",
-     "episode": 404
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 404,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006n62s11/k4103wsrhnt.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 404",
-   "released_at_utc": "2026-12-19T02:05:08Z"
-  },
-  {
-   "title": "Zeri Feisheng",
-   "title_en": "A Good Day to Ascend",
-   "title_ar": "يوم مناسب للصعود",
-   "anilist_id": 214260,
-   "anidb_id": null,
-   "mal_id": 61619,
-   "episode": 25,
-   "episode_total": 30,
-   "air_time_utc": "2026-12-19T01:00:00Z",
-   "platform": [
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "iQIYI",
-     "url": "https://www.iq.com/album/a-good-day-to-ascend-2026-czj8cu7hzx",
-     "episode": 25
-    }
-   },
-   "sources_agreed": [
-    "platform:iQIYI",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 25,
-   "platform_episode_url": "https://www.iq.com/album/a-good-day-to-ascend-2026-czj8cu7hzx",
-   "notes": "auto: official platform list (iQIYI) latest = 25",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
   {
    "title": "Himitsu no AiPri",
    "title_en": null,
@@ -6782,8 +6693,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6795,9 +6706,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T00:44:31Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7791,8 +7701,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T01:15:50Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8852,13 +8763,25 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka"
+    "hikka",
+    "platform:iQIYI",
+    "simkl",
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "iQIYI",
+     "url": "https://www.iq.com/album/a-good-day-to-ascend-2026-czj8cu7hzx",
+     "episode": 26
+    }
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, hikka)"
+   "notes": "auto: official platform list (iQIYI) latest = 26",
+   "release_status": "released",
+   "platform_episode": 26,
+   "platform_episode_url": "https://www.iq.com/album/a-good-day-to-ascend-2026-czj8cu7hzx",
+   "released_at_utc": "2026-12-26T01:15:50Z"
   },
   {
    "title": "Himitsu no AiPri",
@@ -8931,10 +8854,14 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "platform:Tencent Video",
-    "simkl"
+    "simkl",
+    "tvmaze"
    ],
+   "sources_conflicting": [],
    "cross_check": {
+    "notes": [],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc00200xf3rir6/m4103yjvugx.html",
@@ -57162,5 +57089,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T00:44:31Z"
+ "last_checked_utc": "2026-12-26T01:15:50Z"
 }
