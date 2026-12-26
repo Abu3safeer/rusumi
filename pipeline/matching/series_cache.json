@@ -3119,6 +3119,69 @@
   "204747": {
    "series_romaji": "One Punch Man 3 Part 2",
    "anidb_aid": 19799
+  },
+  "213052": {
+   "series_romaji": "Dengeki Daisy",
+   "anidb_aid": 20086,
+   "tvdb_series_id": 479020,
+   "tvdb_slug": "dengeki-daisy",
+   "tmdb_tv_id": 325101,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    }
+   }
+  },
+  "213360": {
+   "series_romaji": "Akane-banashi 2nd Season",
+   "anidb_aid": 20117,
+   "tvdb_series_id": 466488,
+   "tvdb_slug": "akane-banashi",
+   "tmdb_tv_id": 297438,
+   "numbering": {
+    "tvdb": {
+     "season": 2,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 2,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    }
+   }
+  },
+  "196333": {
+   "series_romaji": "Hirayasumi",
+   "anidb_aid": 19491,
+   "tvdb_series_id": 470384,
+   "tvdb_slug": "hirayasumi-470384",
+   "tmdb_tv_id": 296551,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -13381,6 +13444,93 @@
      }
     ]
    }
+  },
+  "196333": {
+   "id": 196333,
+   "title": {
+    "romaji": "Hirayasumi",
+    "english": "Hirayasumi",
+    "native": "ひらやすみ"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/196333",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 132288,
+       "title": {
+        "romaji": "Hirayasumi"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "213052": {
+   "id": 213052,
+   "title": {
+    "romaji": "Dengeki Daisy",
+    "english": null,
+    "native": "電撃デイジー"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/213052",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 35255,
+       "title": {
+        "romaji": "Dengeki Daisy"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "213360": {
+   "id": 213360,
+   "title": {
+    "romaji": "Akane-banashi 2nd Season",
+    "english": "Akane-banashi Season 2",
+    "native": "あかね噺 第2期"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/213360",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 196935,
+       "title": {
+        "romaji": "Akane-banashi"
+       }
+      }
+     },
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 144866,
+       "title": {
+        "romaji": "Akane-banashi"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -16587,6 +16737,24 @@
    "airingAt": 1799503200,
    "episode": 1,
    "mediaId": 204747
+  },
+  "213360:1": {
+   "id": 424372,
+   "airingAt": 1799505000,
+   "episode": 1,
+   "mediaId": 213360
+  },
+  "213052:1": {
+   "id": 424563,
+   "airingAt": 1799505000,
+   "episode": 1,
+   "mediaId": 213052
+  },
+  "196333:1": {
+   "id": 425824,
+   "airingAt": 1799505900,
+   "episode": 1,
+   "mediaId": 196333
   }
  },
  "episode_lists": {
@@ -277622,7 +277790,7 @@
   },
   "tvdb:473974": {
    "official": {
-    "fetched_at": 1798251934.8040228,
+    "fetched_at": 1798296387.8122208,
     "episodes": [
      {
       "season": 1,
@@ -277638,7 +277806,7 @@
   },
   "tmdb:336994": {
    "1": {
-    "fetched_at": 1798251935.0231776,
+    "fetched_at": 1798296388.1113436,
     "episodes": [
      {
       "season": 1,
@@ -298420,7 +298588,208 @@
      }
     ]
    }
+  },
+  "tvdb:479020": {
+   "official": {
+    "fetched_at": 1798296389.371004,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11836305,
+      "title": "TBA",
+      "date": "2027-01-09",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:325101": {
+   "1": {
+    "fetched_at": 1798296389.7609606,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 7370405,
+      "url": "https://www.themoviedb.org/tv/325101/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-09"
+     }
+    ]
+   }
+  },
+  "tvdb:466488": {
+   "official": {
+    "fetched_at": 1798296390.1593094,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11271911,
+      "title": "あの日",
+      "date": "2026-04-04",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 11697317,
+      "title": "初高座",
+      "date": "2026-04-11",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 11697318,
+      "title": "兄弟子",
+      "date": "2026-04-18",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 11697319,
+      "title": "喜びの先",
+      "date": "2026-04-25",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 11697320,
+      "title": "進む道",
+      "date": "2026-05-02",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 11697321,
+      "title": "寺子屋",
+      "date": "2026-05-09",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 11697322,
+      "title": "可楽杯",
+      "date": "2026-05-16",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 11697323,
+      "title": "ニーズ",
+      "date": "2026-05-23",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 11697324,
+      "title": "表現者",
+      "date": "2026-05-30",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 11697325,
+      "title": "寿限無",
+      "date": "2026-06-06",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 11697326,
+      "title": "答え",
+      "date": "2026-06-13",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 11697327,
+      "title": "卒業",
+      "date": "2026-06-20",
+      "official_season": 1,
+      "official_number": 12
+     },
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 11854055,
+      "title": "TBA",
+      "date": "2027-01-09",
+      "official_season": 2,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:297438": {
+   "2": {
+    "fetched_at": 1798296390.5210717,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 8165133,
+      "url": "https://www.themoviedb.org/tv/297438/season/2/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-09"
+     }
+    ]
+   }
+  },
+  "tvdb:470384": {
+   "official": {
+    "fetched_at": 1798296390.8701146,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11681356,
+      "title": "ひらやのふたり／ヒロトとなつみ",
+      "date": "2027-01-09",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:296551": {
+   "1": {
+    "fetched_at": 1798296391.1876802,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 6399316,
+      "url": "https://www.themoviedb.org/tv/296551/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-09"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-26T17:07:07+03:00"
+ "updated_at_riyadh": "2026-12-26T17:46:31+03:00"
 }
