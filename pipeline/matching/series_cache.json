@@ -3073,6 +3073,27 @@
   "217011": {
    "series_romaji": "Neko to Ryuu 2nd Season",
    "anidb_aid": 20404
+  },
+  "207328": {
+   "series_romaji": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "anidb_aid": 19880,
+   "tvdb_series_id": 473648,
+   "tvdb_slug": "yuukyuu-no-gusha-asley-no-kenja-no-susume-to-pochi-no-daibouken",
+   "tmdb_tv_id": 313394,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped-date-conflict"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -13237,6 +13258,41 @@
      }
     ]
    }
+  },
+  "207328": {
+   "id": 207328,
+   "title": {
+    "romaji": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+    "english": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+    "native": "悠久の愚者アズリーの、賢者のすゝめ"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/207328",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 95939,
+       "title": {
+        "romaji": "Yuukyuu no Gusha Asley no, Kenja no Susume"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 101516,
+       "title": {
+        "romaji": "Yuukyuu no Gusha Asley no, Kenja no Susume: to, Pochi no Daibouken"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -16425,6 +16481,12 @@
    "airingAt": 1799496000,
    "episode": 1,
    "mediaId": 217011
+  },
+  "207328:1": {
+   "id": 424784,
+   "airingAt": 1799499600,
+   "episode": 1,
+   "mediaId": 207328
   }
  },
  "episode_lists": {
@@ -298196,7 +298258,38 @@
      }
     ]
    }
+  },
+  "tvdb:473648": {
+   "official": {
+    "fetched_at": 1798290096.2009287,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11599229,
+      "title": "TBA",
+      "date": "2027-01-09",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:313394": {
+   "1": {
+    "fetched_at": 1798290096.7320666,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 6922488,
+      "url": "https://www.themoviedb.org/tv/313394/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-01"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-26T15:30:13+03:00"
+ "updated_at_riyadh": "2026-12-26T16:01:36+03:00"
 }
