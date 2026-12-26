@@ -1,45 +1,45 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T09:20+03:00",
+ "generated_at_riyadh": "2026-12-26T09:52+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
-  "season_catalog": {
-   "ok": true,
-   "shows": 305,
-   "no_schedule": 62
-  },
   "anilist": {
    "ok": true,
-   "observations": 36
+   "observations": 37
   },
   "simkl": {
    "ok": true,
    "observations": 898,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 119,
-   "secs": 0
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 0
+   "secs": 1
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 119,
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 94,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 28,
+   "secs": 3
+  },
   "hikka": {
    "ok": true,
-   "observations": 604,
+   "observations": 602,
    "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 374,
+   "observations": 379,
    "secs": 8
   },
   "animeschedule": {
@@ -47,15 +47,10 @@
    "observations": 201,
    "secs": 10
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 28,
-   "secs": 11
-  },
   "tvmaze": {
    "ok": true,
    "observations": 507,
-   "secs": 25
+   "secs": 35
   },
   "youtube": {
    "ok": true,
@@ -6563,8 +6558,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6576,8 +6571,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T06:52:35Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7216,8 +7212,8 @@
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
@@ -7570,9 +7566,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T06:20:26Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8587,7 +8582,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart"
    ],
    "sources_conflicting": [],
@@ -8596,7 +8590,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E14 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T00:44:31Z"
   },
@@ -8912,13 +8906,18 @@
    "season": "ربيع 1992",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "livechart"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, livechart)"
   },
   {
    "title": "Doraemon (2005)",
@@ -57080,5 +57079,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T06:20:26Z"
+ "last_checked_utc": "2026-12-26T06:52:35Z"
 }
