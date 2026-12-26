@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T09:52+03:00",
+ "generated_at_riyadh": "2026-12-26T10:24+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 37
+   "observations": 38
   },
   "simkl": {
    "ok": true,
@@ -15,42 +15,42 @@
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
   },
   "shikimori": {
    "ok": true,
    "observations": 119,
-   "secs": 1
+   "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 94,
    "secs": 1
   },
+  "hikka": {
+   "ok": true,
+   "observations": 601,
+   "secs": 5
+  },
   "bangumi": {
    "ok": true,
    "observations": 28,
-   "secs": 3
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 602,
-   "secs": 4
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 379,
-   "secs": 8
+   "secs": 5
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 387,
+   "secs": 10
+  },
   "tvmaze": {
    "ok": true,
    "observations": 507,
-   "secs": 35
+   "secs": 32
   },
   "youtube": {
    "ok": true,
@@ -6558,8 +6558,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6571,9 +6571,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T06:52:35Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7566,8 +7565,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T07:24:52Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8671,7 +8671,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "platform:iQIYI",
     "simkl",
     "tvmaze"
@@ -8949,13 +8948,21 @@
    "season": "ربيع 2005",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "hikka",
+    "livechart"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
   },
   {
    "title": "Shuiro no Kamen",
@@ -57079,5 +57086,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T06:52:35Z"
+ "last_checked_utc": "2026-12-26T07:24:52Z"
 }
