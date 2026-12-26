@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T20:47+03:00",
+ "generated_at_riyadh": "2026-12-26T21:19+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,14 +12,14 @@
    "observations": 903,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 115,
+   "secs": 0
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
@@ -27,24 +27,24 @@
    "observations": 92,
    "secs": 1
   },
-  "bangumi": {
+  "hikka": {
    "ok": true,
-   "observations": 30,
-   "secs": 4
+   "observations": 593,
+   "secs": 6
   },
   "youtube": {
    "ok": true,
    "observations": 129,
-   "secs": 6
+   "secs": 7
   },
-  "hikka": {
+  "bangumi": {
    "ok": true,
-   "observations": 593,
+   "observations": 30,
    "secs": 7
   },
   "syoboi": {
    "ok": true,
-   "observations": 454,
+   "observations": 453,
    "secs": 8
   },
   "animeschedule": {
@@ -5409,8 +5409,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -5422,8 +5422,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T18:19:46Z"
   },
   {
    "title": "SPY×FAMILY",
@@ -6448,9 +6449,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T17:47:07Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -56432,5 +56432,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T17:47:07Z"
+ "last_checked_utc": "2026-12-26T18:19:46Z"
 }
