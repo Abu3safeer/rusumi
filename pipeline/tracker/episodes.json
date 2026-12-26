@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T11:29+03:00",
+ "generated_at_riyadh": "2026-12-26T12:00+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 41
+   "observations": 42
   },
   "simkl": {
    "ok": true,
@@ -35,12 +35,12 @@
   "hikka": {
    "ok": true,
    "observations": 601,
-   "secs": 6
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 419,
-   "secs": 8
+   "observations": 426,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -50,12 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 507,
-   "secs": 51
+   "secs": 43
   },
   "bangumi": {
    "ok": true,
-   "observations": 30,
-   "secs": 420
+   "observations": 31,
+   "secs": 202
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,104 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Shuiro no Kamen",
-   "title_en": "The Vermilion Mask",
-   "title_ar": "القناع القرمزي",
-   "anilist_id": 195571,
-   "anidb_id": null,
-   "mal_id": 61999,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-19T08:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Drama",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-19T08:30:16Z"
-  },
-  {
-   "title": "Meitantei Conan",
-   "title_en": "Detective Conan",
-   "title_ar": "المحقق كونان",
-   "anilist_id": 235,
-   "anidb_id": null,
-   "mal_id": 235,
-   "episode": 1224,
-   "episode_total": null,
-   "air_time_utc": "2026-12-19T09:00:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Netflix",
-    "Official Site",
-    "Twitter",
-    "Official Site",
-    "Crackle"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Mystery",
-    "Psychological"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": [
-     "tvmaze: TVmaze يستخدم ترقيم المواسم: S2026E38 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 1222: ABEMA特設その他؛ الحلقة 1224: 中京テレビ / 日本テレビ). التفسير المرجّح: القنوات (ABEMA特設その他) تبث الحلقة 1222 بينما القنوات (中京テレビ / 日本テレビ) تبث الحلقة 1224 في نفس اليوم (فرق 2 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl) تعرض الحلقة 1224"
-    ]
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-19T09:00:18Z"
-  },
   {
    "title": "Norimono Man: Mobile Land no Car-kun",
    "title_en": null,
@@ -6432,8 +6334,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6445,8 +6347,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T09:00:31Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7440,9 +7343,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T08:29:54Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8059,8 +7961,8 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
@@ -8889,7 +8791,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T09:00:31Z"
   },
   {
    "title": "Meitantei Conan",
@@ -8941,7 +8845,9 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 1223: ABEMA特設その他؛ الحلقة 1225: 中京テレビ / 日本テレビ). التفسير المرجّح: القنوات (ABEMA特設その他) تبث الحلقة 1223 بينما القنوات (中京テレビ / 日本テレビ) تبث الحلقة 1225 في نفس اليوم (فرق 2 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl) تعرض الحلقة 1225"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T09:00:31Z"
   },
   {
    "title": "Norimono Man: Mobile Land no Car-kun",
@@ -9056,11 +8962,16 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "hikka",
+    "livechart",
     "platform:Tencent Video",
-    "simkl"
+    "simkl",
+    "tvmaze"
    ],
+   "sources_conflicting": [],
    "cross_check": {
+    "notes": [],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/u41030e28mi.html",
@@ -9072,6 +8983,42 @@
    "platform_episode": 6,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/u41030e28mi.html",
    "released_at_utc": "2026-12-25T09:58:46Z"
+  },
+  {
+   "title": "Kidou Senshi Gundam Unicorn RE: 0096",
+   "title_en": "MOBILE SUIT GUNDAM UNICORN RE:0096",
+   "title_ar": "كاندام يونيكورن آر إي 0096",
+   "anilist_id": 21658,
+   "anidb_id": null,
+   "mal_id": 32792,
+   "episode": 16,
+   "episode_total": 22,
+   "air_time_utc": "2026-12-26T10:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2016",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Black Clover 2nd Season",
@@ -57034,5 +56981,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T08:29:54Z"
+ "last_checked_utc": "2026-12-26T09:00:31Z"
 }
