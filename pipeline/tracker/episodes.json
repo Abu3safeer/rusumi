@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T05:35+03:00",
+ "generated_at_riyadh": "2026-12-26T06:06+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
@@ -15,7 +15,7 @@
   "shikimori": {
    "ok": true,
    "observations": 120,
-   "secs": 0
+   "secs": 1
   },
   "crunchyroll": {
    "ok": true,
@@ -27,25 +27,25 @@
    "observations": 94,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 141,
+   "secs": 3
+  },
   "bangumi": {
    "ok": true,
    "observations": 27,
-   "secs": 4
+   "secs": 3
   },
   "hikka": {
    "ok": true,
    "observations": 608,
-   "secs": 5
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 359,
-   "secs": 7
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 141,
-   "secs": 9
+   "observations": 360,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -55,12 +55,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 507,
-   "secs": 33
+   "secs": 27
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 18,
+   "new_records": 17,
    "errors": 0
   },
   "arabic_titles": {
@@ -76,51 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
-   "title_en": null,
-   "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
-   "anilist_id": 202851,
-   "anidb_id": null,
-   "mal_id": 63240,
-   "episode": 29,
-   "episode_total": 52,
-   "air_time_utc": "2026-12-19T03:00:00Z",
-   "platform": [
-    "Bilibili",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Bilibili",
-     "url": "https://www.bilibili.com/bangumi/play/ep3854829",
-     "episode": 205
-    }
-   },
-   "sources_agreed": [
-    "platform:Bilibili",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 205,
-   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3854829",
-   "notes": "auto: official platform list (Bilibili) latest = 205 (offset 176)",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
   {
    "title": "Zhe Tian",
    "title_en": "Shrouding the Heavens",
@@ -6648,8 +6603,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6661,9 +6616,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T02:35:57Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7657,8 +7611,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T03:06:50Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8275,8 +8230,8 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
@@ -8952,15 +8907,25 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "platform:Bilibili",
     "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 30 = الترقيم التراكمي 206"
-    ]
+    ],
+    "official_platform": {
+     "platform": "Bilibili",
+     "url": "https://www.bilibili.com/bangumi/play/ep3854830",
+     "episode": 206
+    }
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, simkl)"
+   "notes": "auto: official platform list (Bilibili) latest = 206 (offset 176)",
+   "release_status": "released",
+   "platform_episode": 206,
+   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3854830",
+   "released_at_utc": "2026-12-26T03:06:50Z"
   },
   {
    "title": "Crayon Shin-chan",
@@ -57157,5 +57122,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T02:35:57Z"
+ "last_checked_utc": "2026-12-26T03:06:50Z"
 }
