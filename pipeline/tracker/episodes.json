@@ -1,46 +1,46 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T10:57+03:00",
+ "generated_at_riyadh": "2026-12-26T11:29+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 39
+   "observations": 41
   },
   "simkl": {
    "ok": true,
    "observations": 898,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 119,
-   "secs": 0
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 94,
    "secs": 1
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 29,
+   "observations": 141,
    "secs": 3
   },
   "hikka": {
    "ok": true,
    "observations": 601,
-   "secs": 3
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 404,
-   "secs": 10
+   "observations": 419,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -50,12 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 507,
-   "secs": 36
+   "secs": 51
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 0,
-   "secs": 109
+   "observations": 30,
+   "secs": 420
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,51 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Doraemon (2005)",
-   "title_en": null,
-   "title_ar": "دورايمون (2005)",
-   "anilist_id": 8687,
-   "anidb_id": null,
-   "mal_id": 8687,
-   "episode": 946,
-   "episode_total": null,
-   "air_time_utc": "2026-12-19T08:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Instagram",
-    "YouTube",
-    "Facebook",
-    "Instagram"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule"
-   ],
-   "sources_conflicting": [
-    "livechart"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 2 sources agree (anilist, animeschedule)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-19T08:08:28Z"
-  },
   {
    "title": "Shuiro no Kamen",
    "title_en": "The Vermilion Mask",
@@ -5844,7 +5799,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -5852,7 +5808,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -6476,8 +6432,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6489,9 +6445,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T07:57:21Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6995,7 +6950,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [
     "syoboi"
@@ -7003,10 +6959,10 @@
    "cross_check": {
     "notes": [
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 2)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:04:34Z"
   },
@@ -7484,8 +7440,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T08:29:54Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8416,13 +8373,14 @@
     "anilist",
     "animeschedule",
     "livechart",
-    "simkl"
+    "simkl",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, simkl)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T23:08:54Z"
   },
@@ -8882,7 +8840,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T08:29:54Z"
   },
   {
    "title": "Shuiro no Kamen",
@@ -8962,13 +8922,58 @@
    "season": "شتاء 1996",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi"
+   ],
+   "sources_conflicting": [
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": [
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 1223: ABEMA特設その他؛ الحلقة 1225: 中京テレビ / 日本テレビ). التفسير المرجّح: القنوات (ABEMA特設その他) تبث الحلقة 1223 بينما القنوات (中京テレビ / 日本テレビ) تبث الحلقة 1225 في نفس اليوم (فرق 2 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl) تعرض الحلقة 1225"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 91,
+   "episode_total": 104,
+   "air_time_utc": "2026-12-26T09:20:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Marronnier Oukoku no Shichinin no Kishi",
@@ -8997,13 +9002,25 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 13) — لا يُحتسب"
+    ]
+   },
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Huo Wang",
@@ -57017,5 +57034,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T07:57:21Z"
+ "last_checked_utc": "2026-12-26T08:29:54Z"
 }

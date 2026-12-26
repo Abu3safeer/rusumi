@@ -77,7 +77,7 @@
     "tmdb": {
      "season": 1,
      "offset": 608,
-     "from_anilist_episode": 946,
+     "from_anilist_episode": 947,
      "mapping": "absolute -> cumulative TMDB season counts; resolved by air-date"
     }
    }
@@ -3065,6 +3065,10 @@
   "214537": {
    "series_romaji": "Cardfight!! Vanguard Veil Lift",
    "anidb_aid": 20003
+  },
+  "199337": {
+   "series_romaji": "Shin Samurai-den YAIBA 2",
+   "anidb_aid": 19616
   }
  },
  "anilist_media": {
@@ -13150,6 +13154,41 @@
      }
     ]
    }
+  },
+  "199337": {
+   "id": 199337,
+   "title": {
+    "romaji": "Shin Samurai-den YAIBA 2",
+    "english": null,
+    "native": "真•侍伝 YAIBA 第二期"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/199337",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 177476,
+       "title": {
+        "romaji": "Shin Samurai-den YAIBA"
+       }
+      }
+     },
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 31631,
+       "title": {
+        "romaji": "YAIBA"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -16326,6 +16365,12 @@
    "airingAt": 1799449200,
    "episode": 1,
    "mediaId": 214537
+  },
+  "199337:1": {
+   "id": 420323,
+   "airingAt": 1799483400,
+   "episode": 1,
+   "mediaId": 199337
   }
  },
  "episode_lists": {
@@ -74055,7 +74100,7 @@
   },
   "tvdb:482144": {
    "official": {
-    "fetched_at": 1798231201.7162414,
+    "fetched_at": 1798274497.0327988,
     "episodes": [
      {
       "season": 1,
@@ -74197,7 +74242,7 @@
   },
   "tmdb:334103": {
    "1": {
-    "fetched_at": 1798231201.8078892,
+    "fetched_at": 1798274497.1649926,
     "episodes": [
      {
       "season": 1,
@@ -137526,7 +137571,7 @@
   },
   "tvdb:474655": {
    "official": {
-    "fetched_at": 1798231199.9251776,
+    "fetched_at": 1798274504.2489097,
     "episodes": [
      {
       "season": 1,
@@ -137884,7 +137929,7 @@
   },
   "tmdb:312123": {
    "1": {
-    "fetched_at": 1798231200.0196476,
+    "fetched_at": 1798274504.346168,
     "episodes": [
      {
       "season": 1,
@@ -138195,7 +138240,7 @@
   },
   "tvdb:483316": {
    "official": {
-    "fetched_at": 1798229342.9977338,
+    "fetched_at": 1798274504.5220857,
     "episodes": [
      {
       "season": 1,
@@ -138238,7 +138283,7 @@
   },
   "tmdb:315682": {
    "1": {
-    "fetched_at": 1798229343.3380818,
+    "fetched_at": 1798274504.705778,
     "episodes": [
      {
       "season": 1,
@@ -269466,7 +269511,7 @@
   },
   "tmdb:297921": {
    "1": {
-    "fetched_at": 1798231195.747685,
+    "fetched_at": 1798274498.3904893,
     "episodes": [
      {
       "season": 1,
@@ -269713,7 +269758,7 @@
   },
   "tmdb:230246": {
    "1": {
-    "fetched_at": 1798229337.5887423,
+    "fetched_at": 1798274506.966497,
     "episodes": [
      {
       "season": 1,
@@ -269846,7 +269891,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798229337.6839163,
+    "fetched_at": 1798274507.058542,
     "episodes": [
      {
       "season": 2,
@@ -270301,7 +270346,7 @@
   },
   "tvdb:486528": {
    "official": {
-    "fetched_at": 1798229337.8783042,
+    "fetched_at": 1798274498.287976,
     "episodes": [
      {
       "season": 1,
@@ -270578,7 +270623,7 @@
   },
   "tmdb:337091": {
    "1": {
-    "fetched_at": 1798229342.7666676,
+    "fetched_at": 1798274503.962232,
     "episodes": [
      {
       "season": 1,
@@ -297900,5 +297945,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-26T11:03:46+03:00"
+ "updated_at_riyadh": "2026-12-26T11:41:54+03:00"
 }
