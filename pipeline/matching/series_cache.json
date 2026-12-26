@@ -3271,6 +3271,27 @@
      "mapping": "none; resolved by mapped"
     }
    }
+  },
+  "209224": {
+   "series_romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru",
+   "anidb_aid": 19943,
+   "tvdb_series_id": 475305,
+   "tvdb_slug": "game-sekai-tensei-dankatsu",
+   "tmdb_tv_id": 346378,
+   "numbering": {
+    "tvdb": {
+     "season": 0,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped-date-conflict"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -13766,6 +13787,45 @@
      }
     ]
    }
+  },
+  "209224": {
+   "id": 209224,
+   "title": {
+    "romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru",
+    "english": "REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF \"ADVICES TO PROGRESS THROUGH THE DUNGEONS\"",
+    "native": "ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～"
+   },
+   "synonyms": [
+    "Reincarnation in the Game World Dan-Katsu: Game Addict Plays \"Encouragement for Job Hunting in Dungeons\" From a \"New Game\"",
+    "ダン活",
+    "Dankatsu"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/209224",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 196653,
+       "title": {
+        "romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 188875,
+       "title": {
+        "romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru @COMIC"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -17020,6 +17080,12 @@
    "airingAt": 1799514000,
    "episode": 1,
    "mediaId": 214049
+  },
+  "209224:1": {
+   "id": 424639,
+   "airingAt": 1799515800,
+   "episode": 1,
+   "mediaId": 209224
   }
  },
  "episode_lists": {
@@ -299925,7 +299991,135 @@
      }
     ]
    }
+  },
+  "tvdb:475305": {
+   "official": {
+    "fetched_at": 1798307535.1024299,
+    "episodes": [
+     {
+      "season": 0,
+      "episode": 1,
+      "id": 12136141,
+      "title": "TBA",
+      "date": "2027-01-07",
+      "official_season": 0,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 12129636,
+      "title": "TBA",
+      "date": "2027-01-10",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:346378": {
+   "1": {
+    "fetched_at": 1798307535.607287,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 8303548,
+      "url": "https://www.themoviedb.org/tv/346378/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-10"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8303553,
+      "url": "https://www.themoviedb.org/tv/346378/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2027-01-17"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 8303554,
+      "url": "https://www.themoviedb.org/tv/346378/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2027-01-24"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 8303555,
+      "url": "https://www.themoviedb.org/tv/346378/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2027-01-31"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 8303556,
+      "url": "https://www.themoviedb.org/tv/346378/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2027-02-07"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 8303559,
+      "url": "https://www.themoviedb.org/tv/346378/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2027-02-14"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 8303561,
+      "url": "https://www.themoviedb.org/tv/346378/season/1/episode/7",
+      "title": "Episode 7",
+      "date": "2027-02-21"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 8303564,
+      "url": "https://www.themoviedb.org/tv/346378/season/1/episode/8",
+      "title": "Episode 8",
+      "date": "2027-02-28"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 8303565,
+      "url": "https://www.themoviedb.org/tv/346378/season/1/episode/9",
+      "title": "Episode 9",
+      "date": "2027-03-07"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 8303566,
+      "url": "https://www.themoviedb.org/tv/346378/season/1/episode/10",
+      "title": "Episode 10",
+      "date": "2027-03-14"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 8303567,
+      "url": "https://www.themoviedb.org/tv/346378/season/1/episode/11",
+      "title": "Episode 11",
+      "date": "2027-03-21"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 8303568,
+      "url": "https://www.themoviedb.org/tv/346378/season/1/episode/12",
+      "title": "Episode 12",
+      "date": "2027-03-28"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-26T20:21:04+03:00"
+ "updated_at_riyadh": "2026-12-26T20:52:15+03:00"
 }
