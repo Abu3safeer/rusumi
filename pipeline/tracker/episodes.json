@@ -1,23 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T04:46+03:00",
+ "generated_at_riyadh": "2026-12-26T05:20+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
-  "discovery_anilist": {
-   "ok": true,
-   "shows": 250
-  },
-  "discovery_jikan": {
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  "discovery_kitsu": {
-   "ok": true,
-   "confirmed": 28
-  },
   "anilist": {
    "ok": true,
-   "observations": 37
+   "observations": 36
   },
   "simkl": {
    "ok": true,
@@ -39,10 +27,10 @@
    "observations": 94,
    "secs": 1
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 128,
-   "secs": 2
+   "observations": 27,
+   "secs": 5
   },
   "hikka": {
    "ok": true,
@@ -51,23 +39,23 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 353,
-   "secs": 8
+   "observations": 358,
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
    "secs": 10
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 29,
-   "secs": 12
+   "observations": 141,
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 507,
-   "secs": 28
+   "secs": 33
   },
   "donghua_platforms": {
    "ok": true,
@@ -4517,6 +4505,53 @@
    "released_at_utc": "2026-12-22T10:09:27Z"
   },
   {
+   "title": "Yi Nian Yongheng 4",
+   "title_en": null,
+   "title_ar": "أبدية في لحظة - الموسم الرابع",
+   "anilist_id": 199409,
+   "anidb_id": null,
+   "mal_id": 62248,
+   "episode": 25,
+   "episode_total": 46,
+   "air_time_utc": "2026-12-22T10:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/v4103ujty5i.html",
+     "episode": 25
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "livechart",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 25,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/v4103ujty5i.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 25",
+   "released_at_utc": "2026-12-22T10:09:27Z"
+  },
+  {
    "title": "Dokonjou Gaeru",
    "title_en": "The Gutsy Frog",
    "title_ar": null,
@@ -5440,60 +5475,6 @@
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
   {
-   "title": "Yi Nian Yongheng 4",
-   "title_en": null,
-   "title_ar": "أبدية في لحظة - الموسم الرابع",
-   "anilist_id": 199409,
-   "anidb_id": null,
-   "mal_id": 62248,
-   "episode": 25,
-   "episode_total": 46,
-   "air_time_utc": "2026-12-23T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "platform:Tencent Video",
-    "simkl",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 25 = الترقيم التراكمي 190"
-    ],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/v4103ujty5i.html",
-     "episode": 25
-    }
-   },
-   "notes": "auto: official platform list (Tencent Video) latest = 25",
-   "release_status": "released",
-   "platform_episode": 25,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/v4103ujty5i.html",
-   "released_at_utc": "2026-12-22T10:09:27Z"
-  },
-  {
    "title": "Da Xia Shou Mu Ren",
    "title_en": "The Guardian of Daxia",
    "title_ar": "حارس مقابر داشيا",
@@ -6319,7 +6300,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6329,11 +6309,10 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 24",
-     "crunchyroll: ترقيم تراكمي: 24 = الحلقة 12 داخل الموسم",
      "syoboi: ترقيم تراكمي: 24 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T18:00:00Z"
   },
@@ -6669,8 +6648,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6682,9 +6661,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T01:46:40Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7619,7 +7597,7 @@
    "cross_check": {
     "official_platform": {
      "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjYxOTQzMzkyMA==.html",
+     "url": "https://v.youku.com/v_show/id_XNjUyOTc3MDQ2MA==.html",
      "episode": 109
     }
    },
@@ -7632,7 +7610,7 @@
    "confidence": "medium",
    "verification_level": 1,
    "platform_episode": 109,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjYxOTQzMzkyMA==.html",
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjUyOTc3MDQ2MA==.html",
    "notes": "auto: official platform list (Youku) latest = 109",
    "released_at_utc": "2026-12-25T02:23:05Z"
   },
@@ -7678,8 +7656,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T02:20:47Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8694,6 +8673,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "crunchyroll",
     "hikka",
     "livechart"
    ],
@@ -8703,7 +8683,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E14 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, hikka, livechart)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T00:44:31Z"
   },
@@ -8966,13 +8946,21 @@
    "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 30 = الترقيم التراكمي 206"
+    ]
+   },
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, simkl)"
   },
   {
    "title": "Crayon Shin-chan",
@@ -9714,13 +9702,27 @@
    "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "platform:Youku",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Youku",
+     "url": "https://v.youku.com/v_show/id_XNjYyOTYxNjA2OA==.html",
+     "episode": 54
+    }
+   },
+   "notes": "auto: official platform list (Youku) latest = 54 (offset 26)",
+   "release_status": "released",
+   "platform_episode": 54,
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjYyOTYxNjA2OA==.html",
+   "released_at_utc": "2026-12-26T02:20:47Z"
   },
   {
    "title": "Ao no Hako Season 2",
@@ -57155,5 +57157,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T01:46:40Z"
+ "last_checked_utc": "2026-12-26T02:20:47Z"
 }
