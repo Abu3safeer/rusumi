@@ -1,8 +1,13 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T14:53+03:00",
+ "generated_at_riyadh": "2026-12-26T15:25+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
+  "season_catalog": {
+   "ok": true,
+   "shows": 305,
+   "no_schedule": 62
+  },
   "anilist": {
    "ok": true,
    "observations": 42
@@ -12,15 +17,15 @@
    "observations": 903,
    "secs": 0
   },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 0
+  },
   "shikimori": {
    "ok": true,
    "observations": 118,
    "secs": 0
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
   },
   "livechart": {
    "ok": true,
@@ -30,36 +35,32 @@
   "youtube": {
    "ok": true,
    "observations": 141,
-   "secs": 3
+   "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 601,
    "secs": 5
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 32,
-   "secs": 8
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 436,
-   "secs": 8
-  },
   "animeschedule": {
    "ok": true,
    "observations": 201,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 438,
+   "secs": 11
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 32,
+   "secs": 12
+  },
   "tvmaze": {
    "ok": true,
    "observations": 507,
-   "secs": 56
-  },
-  "donghua_automap": {
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "secs": 36
   },
   "donghua_platforms": {
    "ok": true,
@@ -70,7 +71,7 @@
   "arabic_titles": {
    "ok": true,
    "shows": 272,
-   "with_ar": 134
+   "with_ar": 133
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -80,52 +81,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
-   "title_en": "Romelia War Chronicle",
-   "title_ar": "سجلات حرب روميليا",
-   "anilist_id": 180894,
-   "anidb_id": null,
-   "mal_id": 59787,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-19T12:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl",
-    "tvmaze"
-   ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-19T12:26:55Z"
-  },
   {
    "title": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
    "title_en": "A Tale of the Secret Saint",
@@ -6149,8 +6104,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6162,9 +6117,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T11:53:14Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7155,8 +7109,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T12:25:09Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8862,6 +8817,43 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2004",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Chiikawa",
+   "title_en": "Chiikawa",
+   "title_ar": null,
+   "anilist_id": 140842,
+   "anidb_id": null,
+   "mal_id": 50250,
+   "episode": 194,
+   "episode_total": null,
+   "air_time_utc": "2026-12-26T12:57:00Z",
+   "platform": [
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "HIDIVE",
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "Abemaアニメ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2022",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -56846,5 +56838,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T11:53:14Z"
+ "last_checked_utc": "2026-12-26T12:25:09Z"
 }

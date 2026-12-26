@@ -3069,6 +3069,10 @@
   "199337": {
    "series_romaji": "Shin Samurai-den YAIBA 2",
    "anidb_aid": 19616
+  },
+  "217011": {
+   "series_romaji": "Neko to Ryuu 2nd Season",
+   "anidb_aid": 20404
   }
  },
  "anilist_media": {
@@ -13189,6 +13193,50 @@
      }
     ]
    }
+  },
+  "217011": {
+   "id": 217011,
+   "title": {
+    "romaji": "Neko to Ryuu 2nd Season",
+    "english": "The Cat and the Dragon Season 2",
+    "native": "猫と竜 第2期"
+   },
+   "synonyms": [],
+   "format": "ONA",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/217011",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 186863,
+       "title": {
+        "romaji": "Neko to Ryuu"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 117942,
+       "title": {
+        "romaji": "Neko to Ryuu"
+       }
+      }
+     },
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 125875,
+       "title": {
+        "romaji": "Neko to Ryuu"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -16371,6 +16419,12 @@
    "airingAt": 1799483400,
    "episode": 1,
    "mediaId": 199337
+  },
+  "217011:1": {
+   "id": 425299,
+   "airingAt": 1799496000,
+   "episode": 1,
+   "mediaId": 217011
   }
  },
  "episode_lists": {
@@ -298144,5 +298198,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-26T14:59:16+03:00"
+ "updated_at_riyadh": "2026-12-26T15:30:13+03:00"
 }
