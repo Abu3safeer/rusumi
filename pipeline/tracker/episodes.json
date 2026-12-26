@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T12:00+03:00",
+ "generated_at_riyadh": "2026-12-26T12:35+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
@@ -19,7 +19,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50,
+   "observations": 51,
    "secs": 1
   },
   "livechart": {
@@ -27,20 +27,20 @@
    "observations": 94,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 141,
-   "secs": 3
-  },
   "hikka": {
    "ok": true,
    "observations": 601,
-   "secs": 4
+   "secs": 6
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 141,
+   "secs": 8
   },
   "syoboi": {
    "ok": true,
    "observations": 426,
-   "secs": 9
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -50,12 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 507,
-   "secs": 43
+   "secs": 52
   },
   "bangumi": {
    "ok": true,
-   "observations": 31,
-   "secs": 202
+   "observations": 14,
+   "secs": 424
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,81 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Norimono Man: Mobile Land no Car-kun",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 116258,
-   "anidb_id": null,
-   "mal_id": 41384,
-   "episode": 90,
-   "episode_total": 104,
-   "air_time_utc": "2026-12-19T09:20:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": "NHK Eテレ",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Marronnier Oukoku no Shichinin no Kishi",
-   "title_en": "The Seven Knights of the Marronnier Kingdom",
-   "title_ar": "فرسان مملكة مارونييه السبعة",
-   "anilist_id": 212799,
-   "anidb_id": 20074,
-   "mal_id": 64326,
-   "episode": 11,
-   "episode_total": 20,
-   "air_time_utc": "2026-12-19T09:25:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Amazon Prime Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released"
-  },
   {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
@@ -6334,8 +6259,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6347,9 +6272,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T09:00:31Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6977,7 +6901,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -6989,13 +6912,12 @@
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 17)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 20)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 19)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 23)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 24)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:35:47Z"
   },
@@ -7068,19 +6990,16 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
-    "syoboi",
     "tvmaze"
    ],
-   "sources_conflicting": [],
+   "sources_conflicting": [
+    "syoboi"
+   ],
    "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 27",
-     "syoboi: ترقيم تراكمي: 27 = الحلقة 13 داخل الموسم"
-    ]
+    "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, tvmaze)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:04:34Z"
   },
@@ -7153,7 +7072,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -7167,7 +7085,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T17:38:54Z"
   },
@@ -7335,16 +7253,16 @@
    ],
    "sources_conflicting": [
     "animeschedule",
-    "bangumi",
     "simkl"
    ],
    "cross_check": {
     "notes": [
-     "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+     "تنبيه: 2 مصادر مستقلة (animeschedule, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T09:35:23Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -7520,7 +7438,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "syoboi"
    ],
@@ -7528,7 +7445,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T09:58:46Z"
   },
@@ -7567,7 +7484,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "simkl",
     "syoboi"
@@ -7578,7 +7494,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S4E12 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T10:14:53Z"
   },
@@ -7751,7 +7667,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "simkl",
     "tvmaze"
@@ -7760,7 +7675,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T12:19:09Z"
   },
@@ -7896,7 +7811,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -7911,7 +7825,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: ABEMA特設その他 / AT-X / BS11イレブン / TOKYO MX؛ الحلقة 12: ABEMA特設その他 / AT-X / BS11イレブン / TOKYO MX)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T13:53:56Z"
   },
@@ -7948,7 +7862,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -7967,7 +7880,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T15:06:44Z"
   },
@@ -8189,7 +8102,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
     "simkl",
     "syoboi"
@@ -8197,11 +8109,10 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 63",
-     "syoboi: ترقيم تراكمي: 63 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 63 − 50 = الحلقة 13 داخل الجزء/الموسم (حسب Fribb episode_offset)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T17:00:00Z"
   },
@@ -8358,7 +8269,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart"
    ],
@@ -8368,7 +8278,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E14 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, crunchyroll, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T00:44:31Z"
   },
@@ -8448,7 +8358,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "platform:iQIYI",
     "simkl",
     "tvmaze"
@@ -8539,7 +8448,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "platform:Tencent Video",
     "simkl",
     "tvmaze"
@@ -8635,15 +8543,12 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "platform:Bilibili",
     "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 30 = الترقيم التراكمي 206"
-    ],
+    "notes": [],
     "official_platform": {
      "platform": "Bilibili",
      "url": "https://www.bilibili.com/bangumi/play/ep3854830",
@@ -8779,19 +8684,21 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)"
+    ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T09:00:31Z"
   },
@@ -8913,7 +8820,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "hikka",
     "livechart",
     "simkl",
@@ -8926,7 +8832,9 @@
      "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 13) — لا يُحتسب"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T09:35:23Z"
   },
   {
    "title": "Huo Wang",
@@ -8962,7 +8870,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "hikka",
     "livechart",
     "platform:Tencent Video",
@@ -9010,6 +8917,42 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 2016",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Kidou Senshi Gundam SEED DESTINY",
+   "title_en": "Mobile Suit Gundam Seed Destiny",
+   "title_ar": "البدلة المتنقلة جاندام سيد ديستني",
+   "anilist_id": 94,
+   "anidb_id": null,
+   "mal_id": 94,
+   "episode": 29,
+   "episode_total": 50,
+   "air_time_utc": "2026-12-26T10:30:00Z",
+   "platform": [
+    "Crunchyroll",
+    "Netflix"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2004",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -10895,7 +10838,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "hikka",
     "platform:Bilibili",
     "simkl"
@@ -56981,5 +56923,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T09:00:31Z"
+ "last_checked_utc": "2026-12-26T09:35:23Z"
 }
