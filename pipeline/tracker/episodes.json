@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T22:53+03:00",
+ "generated_at_riyadh": "2026-12-26T23:03+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
@@ -14,7 +14,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50,
+   "observations": 51,
    "secs": 0
   },
   "shikimori": {
@@ -32,14 +32,14 @@
    "observations": 129,
    "secs": 2
   },
-  "hikka": {
-   "ok": true,
-   "observations": 593,
-   "secs": 4
-  },
   "bangumi": {
    "ok": true,
    "observations": 30,
+   "secs": 3
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 593,
    "secs": 5
   },
   "animeschedule": {
@@ -49,18 +49,18 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 446,
-   "secs": 12
+   "observations": 444,
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 535,
-   "secs": 35
+   "secs": 34
   },
   "donghua_platforms": {
    "ok": true,
-   "shows": 40,
-   "new_records": 16,
+   "shows": 36,
+   "new_records": 14,
    "errors": 0
   },
   "arabic_titles": {
@@ -5373,8 +5373,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -5386,8 +5386,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T20:03:36Z"
   },
   {
    "title": "SPY×FAMILY",
@@ -6412,9 +6413,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T19:53:13Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -7858,8 +7858,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)"
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
@@ -8979,26 +8979,13 @@
    "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 0,
+   "confidence": "scheduled",
    "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "platform:Youku",
-    "simkl"
+    "anilist"
    ],
-   "cross_check": {
-    "official_platform": {
-     "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjYyOTYxNjA2OA==.html",
-     "episode": 54
-    }
-   },
-   "notes": "auto: official platform list (Youku) latest = 54 (offset 26)",
-   "release_status": "released",
-   "platform_episode": 54,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjYyOTYxNjA2OA==.html",
-   "released_at_utc": "2026-12-26T02:20:47Z"
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   },
   {
    "title": "Ao no Hako Season 2",
@@ -56433,5 +56420,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T19:53:13Z"
+ "last_checked_utc": "2026-12-26T20:03:36Z"
 }
