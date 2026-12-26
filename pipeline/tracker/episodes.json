@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T14:20+03:00",
+ "generated_at_riyadh": "2026-12-26T14:53+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
   "anilist": {
@@ -15,7 +15,7 @@
   "shikimori": {
    "ok": true,
    "observations": 118,
-   "secs": 1
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
@@ -24,28 +24,28 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 94,
+   "observations": 92,
    "secs": 1
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 32,
+   "observations": 141,
    "secs": 3
   },
   "hikka": {
    "ok": true,
    "observations": 601,
-   "secs": 6
+   "secs": 5
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 141,
-   "secs": 7
+   "observations": 32,
+   "secs": 8
   },
   "syoboi": {
    "ok": true,
-   "observations": 435,
-   "secs": 9
+   "observations": 436,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -55,7 +55,11 @@
   "tvmaze": {
    "ok": true,
    "observations": 507,
-   "secs": 51
+   "secs": 56
+  },
+  "donghua_automap": {
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "donghua_platforms": {
    "ok": true,
@@ -6145,8 +6149,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6158,8 +6162,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T11:53:14Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7150,9 +7155,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T11:20:20Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -56842,5 +56846,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T11:20:20Z"
+ "last_checked_utc": "2026-12-26T11:53:14Z"
 }
