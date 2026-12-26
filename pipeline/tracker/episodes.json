@@ -1,8 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-26T04:15+03:00",
+ "generated_at_riyadh": "2026-12-26T04:46+03:00",
  "window_riyadh": "2026-12-19..2027-04-01",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 250
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 28
+  },
   "anilist": {
    "ok": true,
    "observations": 37
@@ -15,7 +27,7 @@
   "shikimori": {
    "ok": true,
    "observations": 120,
-   "secs": 0
+   "secs": 1
   },
   "crunchyroll": {
    "ok": true,
@@ -32,25 +44,25 @@
    "observations": 128,
    "secs": 2
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 29,
-   "secs": 3
-  },
   "hikka": {
    "ok": true,
    "observations": 609,
-   "secs": 4
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 352,
-   "secs": 9
+   "observations": 353,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 201,
    "secs": 10
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 29,
+   "secs": 12
   },
   "tvmaze": {
    "ok": true,
@@ -59,7 +71,7 @@
   },
   "donghua_platforms": {
    "ok": true,
-   "shows": 41,
+   "shows": 40,
    "new_records": 18,
    "errors": 0
   },
@@ -76,42 +88,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Himitsu no AiPri",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 171080,
-   "anidb_id": null,
-   "mal_id": 57946,
-   "episode": 41,
-   "episode_total": 51,
-   "air_time_utc": "2026-12-19T01:30:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube",
-    "Twitter",
-    "Instagram",
-    "TikTok",
-    "Twitter"
-   ],
-   "jp_tv_stations": "三重テレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
    "title_en": null,
@@ -6693,8 +6669,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -6706,8 +6682,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-26T01:46:40Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7701,9 +7678,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T01:15:50Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8719,8 +8695,7 @@
     "anilist",
     "animeschedule",
     "hikka",
-    "livechart",
-    "shikimori"
+    "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -8728,9 +8703,55 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E14 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, shikimori)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, hikka, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T00:44:31Z"
+  },
+  {
+   "title": "Lian Qi Shiwan Nian",
+   "title_en": null,
+   "title_ar": "مئة ألف عام من تكرير التشي",
+   "anilist_id": 165524,
+   "anidb_id": null,
+   "mal_id": 54437,
+   "episode": 406,
+   "episode_total": 420,
+   "air_time_utc": "2026-12-26T01:00:00Z",
+   "platform": [
+    "WeTV",
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2023",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002006n62s11/y4103ig771a.html",
+     "episode": 406
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 406,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006n62s11/y4103ig771a.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 406",
+   "released_at_utc": "2026-12-26T01:46:40Z"
   },
   {
    "title": "Zeri Feisheng",
@@ -8873,6 +8894,51 @@
    "platform_episode": 185,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200xf3rir6/m4103yjvugx.html",
    "released_at_utc": "2026-12-25T09:58:46Z"
+  },
+  {
+   "title": "Wan Jie Du Zun 3",
+   "title_en": null,
+   "title_ar": "سيّد العوالم العشرة آلاف - الموسم الثالث",
+   "anilist_id": 185720,
+   "anidb_id": null,
+   "mal_id": 60418,
+   "episode": 238,
+   "episode_total": 280,
+   "air_time_utc": "2026-12-26T02:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2028",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/o4103jd4ee6.html",
+     "episode": 512
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 512,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/o4103jd4ee6.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 512 (offset 274)",
+   "released_at_utc": "2026-12-26T01:46:40Z"
   },
   {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
@@ -57089,5 +57155,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T01:15:50Z"
+ "last_checked_utc": "2026-12-26T01:46:40Z"
 }
