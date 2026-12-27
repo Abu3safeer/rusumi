@@ -1,61 +1,61 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T17:55+03:00",
+ "generated_at_riyadh": "2026-12-27T18:27+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 61
+   "observations": 52
   },
   "simkl": {
    "ok": true,
    "observations": 915,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 110,
-   "secs": 0
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 106,
+   "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 82,
    "secs": 1
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 90,
+   "observations": 143,
    "secs": 3
   },
   "hikka": {
    "ok": true,
-   "observations": 595,
-   "secs": 3
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 184,
+   "observations": 585,
    "secs": 4
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 454,
-   "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 197,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 455,
+   "secs": 11
+  },
   "tvmaze": {
    "ok": true,
    "observations": 492,
-   "secs": 64
+   "secs": 50
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 87,
+   "secs": 184
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,91 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
-   "title_en": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
-   "title_ar": "حصلت على مهارة غش في عالم آخر، وأصبحت لا مثيل لي في العالم الحقيقي أيضًا.",
-   "anilist_id": 153845,
-   "anidb_id": null,
-   "mal_id": 52830,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-20T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "Bilibili TV",
-    "YouTube",
-    "Netflix"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Kanata Kara",
-   "title_en": "From Far Away",
-   "title_ar": "من بعيد",
-   "anilist_id": 209463,
-   "anidb_id": null,
-   "mal_id": 63753,
-   "episode": 12,
-   "episode_total": null,
-   "air_time_utc": "2026-12-20T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "crunchyroll",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-20T15:03:04Z"
-  },
   {
    "title": "Kanojo no Tomodachi",
    "title_en": "My Girlfriend's Friend",
@@ -4384,44 +4299,6 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
-   "title": "BanG Dream! Yume∞Mita",
-   "title_en": "BanG Dream! YUME∞MITA",
-   "title_ar": null,
-   "anilist_id": 198376,
-   "anidb_id": null,
-   "mal_id": 62430,
-   "episode": 13,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-24T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
    "title": "Tetsuryou! meet with Tetsudou Musume",
    "title_en": "TETSURYO! Meet With Tetsudou Musume",
    "title_ar": "تيتسوريو! لقاء مع فتيات السكك الحديدية",
@@ -4938,8 +4815,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T15:27:50Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -5950,7 +5828,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl"
    ],
@@ -5960,7 +5837,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E14 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T00:44:31Z"
   },
@@ -6717,6 +6594,44 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "BanG Dream! Yume∞Mita",
+   "title_en": "BanG Dream! YUME∞MITA",
+   "title_ar": null,
+   "anilist_id": 198376,
+   "anidb_id": null,
+   "mal_id": 62430,
+   "episode": 13,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-26T13:30:00Z",
+   "platform": [
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "BanG Dream! Morfonication",
    "title_en": "Morfonication",
    "title_ar": null,
@@ -6794,8 +6709,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8143,21 +8058,19 @@
    "season": "ربيع 2019",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "animeschedule",
-    "hikka"
+    "animeschedule"
    ],
    "sources_conflicting": [
-    "hikka",
     "livechart"
    ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "notes": "auto: 2 sources agree (anilist, animeschedule)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T09:21:51Z"
   },
@@ -8197,7 +8110,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8206,14 +8118,13 @@
    "sources_conflicting": [
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "tvmaze"
    ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T09:21:51Z"
   },
@@ -8253,14 +8164,12 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "tvmaze"
    ],
    "sources_conflicting": [
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8271,7 +8180,7 @@
      "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -8310,14 +8219,12 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "tvmaze"
    ],
    "sources_conflicting": [
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8328,7 +8235,7 @@
      "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -8367,14 +8274,12 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "tvmaze"
    ],
    "sources_conflicting": [
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8385,7 +8290,7 @@
      "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -8424,14 +8329,12 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "tvmaze"
    ],
    "sources_conflicting": [
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8442,7 +8345,7 @@
      "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 5 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -8481,14 +8384,12 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "tvmaze"
    ],
    "sources_conflicting": [
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8499,7 +8400,7 @@
      "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 6 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -8538,14 +8439,12 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "tvmaze"
    ],
    "sources_conflicting": [
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8556,7 +8455,7 @@
      "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 7 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -8769,7 +8668,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8778,7 +8676,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T14:22:37Z"
   },
@@ -8851,7 +8749,6 @@
     "crunchyroll",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8863,7 +8760,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T14:55:38Z"
   },
@@ -8902,7 +8799,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8914,7 +8810,7 @@
      "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T14:55:38Z"
   },
@@ -55327,5 +55223,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T14:55:38Z"
+ "last_checked_utc": "2026-12-27T15:27:50Z"
 }
