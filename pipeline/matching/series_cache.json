@@ -1612,13 +1612,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 49,
+     "from_anilist_episode": 48,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 49,
+     "from_anilist_episode": 48,
      "mapping": "default season; resolved by mapped"
     }
    }
@@ -3315,6 +3315,27 @@
    "tvdb_slug": "486276",
    "numbering": {
     "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
+  },
+  "220004": {
+   "series_romaji": "Josemaru",
+   "anidb_aid": 20403,
+   "tvdb_series_id": 486277,
+   "tvdb_slug": "486277",
+   "tmdb_tv_id": 337997,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
      "season": 1,
      "offset": 0,
      "from_anilist_episode": 1,
@@ -13930,6 +13951,22 @@
    "relations": {
     "edges": []
    }
+  },
+  "220004": {
+   "id": 220004,
+   "title": {
+    "romaji": "Josemaru",
+    "english": null,
+    "native": "じょせまる"
+   },
+   "synonyms": [],
+   "format": "TV_SHORT",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/220004",
+   "relations": {
+    "edges": []
+   }
   }
  },
  "anilist_schedule": {
@@ -17256,6 +17293,12 @@
    "airingAt": 1799540160,
    "episode": 15,
    "mediaId": 216860
+  },
+  "220004:1": {
+   "id": 423632,
+   "airingAt": 1799542800,
+   "episode": 1,
+   "mediaId": 220004
   }
  },
  "episode_lists": {
@@ -300561,7 +300604,38 @@
      }
     ]
    }
+  },
+  "tvdb:486277": {
+   "official": {
+    "fetched_at": 1798334270.5758564,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 12129790,
+      "title": "TBA",
+      "date": "2027-01-10",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:337997": {
+   "1": {
+    "fetched_at": 1798334271.1501377,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 7929436,
+      "url": "https://www.themoviedb.org/tv/337997/season/1/episode/1",
+      "title": "Episode 1",
+      "date": null
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-27T03:46:29+03:00"
+ "updated_at_riyadh": "2026-12-27T04:17:51+03:00"
 }

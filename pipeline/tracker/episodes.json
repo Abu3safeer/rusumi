@@ -1,15 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T03:41+03:00",
+ "generated_at_riyadh": "2026-12-27T04:12+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 46
+   "observations": 49
   },
   "simkl": {
    "ok": true,
    "observations": 903,
+   "secs": 0
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 0
   },
   "shikimori": {
@@ -17,25 +22,20 @@
    "observations": 114,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 83,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 159,
+   "secs": 2
+  },
   "hikka": {
    "ok": true,
    "observations": 606,
-   "secs": 3
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 411,
-   "secs": 10
+   "secs": 5
   },
   "animeschedule": {
    "ok": true,
@@ -44,18 +44,18 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 33,
-   "secs": 12
+   "observations": 35,
+   "secs": 10
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 144,
-   "secs": 14
+   "observations": 411,
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 485,
-   "secs": 54
+   "secs": 46
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 268,
-   "with_ar": 127
+   "shows": 267,
+   "with_ar": 126
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,50 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Wushen Zhuzai",
-   "title_en": "The God of War Dominates",
-   "title_ar": "إله الحرب المسيطر",
-   "anilist_id": 117168,
-   "anidb_id": null,
-   "mal_id": 41409,
-   "episode": 719,
-   "episode_total": 272,
-   "air_time_utc": "2026-12-20T01:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/j4103mmdeb2.html",
-     "episode": 719
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 719,
-   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/j4103mmdeb2.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 719",
-   "released_at_utc": "2026-12-20T02:15:42Z"
-  },
   {
    "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
    "title_en": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
@@ -4978,8 +4934,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -4991,8 +4947,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T01:12:32Z"
   },
   {
    "title": "SPY×FAMILY",
@@ -6017,9 +5974,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-27T00:41:12Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -6636,8 +6592,8 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
@@ -7879,8 +7835,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8707,7 +8663,9 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: アニメLIVE؛ الحلقة 12: テレビ朝日). التفسير المرجّح: القنوات (アニメLIVE) تبث الحلقة 11 بينما القنوات (テレビ朝日) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (livechart) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, bangumi, livechart, syoboi)"
+   "notes": "auto: 4 sources agree (anilist, bangumi, livechart, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T01:12:32Z"
   },
   {
    "title": "Wushen Zhuzai: Da Wei Pian",
@@ -8733,15 +8691,18 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
    "verification_level": 0,
-   "confidence": "scheduled",
+   "confidence": "low",
    "sources_agreed": [
     "anilist"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 1 sources agree (anilist)"
   },
   {
    "title": "Wu Dong Qiankun 7",
@@ -8773,10 +8734,14 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "platform:Tencent Video",
-    "simkl"
+    "simkl",
+    "tvmaze"
    ],
+   "sources_conflicting": [],
    "cross_check": {
+    "notes": [],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc002006ukshj8/u4103u02g16.html",
@@ -10739,41 +10704,6 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 2025",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Meitantei Precure!",
-   "title_en": "Star Detective Precure!",
-   "title_ar": "بريكيور المحققة النجمة!",
-   "anilist_id": 202957,
-   "anidb_id": null,
-   "mal_id": 63042,
-   "episode": 48,
-   "episode_total": 51,
-   "air_time_utc": "2027-01-02T23:30:00Z",
-   "platform": [
-    "Official Site",
-    "Crunchyroll",
-    "YouTube",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mahou Shoujo",
-    "Mystery"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -14066,7 +13996,7 @@
    "anilist_id": 202957,
    "anidb_id": null,
    "mal_id": 63042,
-   "episode": 49,
+   "episode": 48,
    "episode_total": 51,
    "air_time_utc": "2027-01-09T23:30:00Z",
    "platform": [
@@ -17905,7 +17835,7 @@
    "anilist_id": 202957,
    "anidb_id": null,
    "mal_id": 63042,
-   "episode": 50,
+   "episode": 49,
    "episode_total": 51,
    "air_time_utc": "2027-01-16T23:30:00Z",
    "platform": [
@@ -21850,7 +21780,7 @@
    "anilist_id": 202957,
    "anidb_id": null,
    "mal_id": 63042,
-   "episode": 51,
+   "episode": 50,
    "episode_total": 51,
    "air_time_utc": "2027-01-23T23:30:00Z",
    "platform": [
@@ -25667,6 +25597,41 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 2025",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Meitantei Precure!",
+   "title_en": "Star Detective Precure!",
+   "title_ar": "بريكيور المحققة النجمة!",
+   "anilist_id": 202957,
+   "anidb_id": null,
+   "mal_id": 63042,
+   "episode": 51,
+   "episode_total": 51,
+   "air_time_utc": "2027-01-30T23:30:00Z",
+   "platform": [
+    "Official Site",
+    "Crunchyroll",
+    "YouTube",
+    "Twitter"
+   ],
+   "jp_tv_stations": null,
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mahou Shoujo",
+    "Mystery"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -55754,5 +55719,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T00:41:12Z"
+ "last_checked_utc": "2026-12-27T01:12:32Z"
 }
