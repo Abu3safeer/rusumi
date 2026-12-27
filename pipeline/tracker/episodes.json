@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T04:43+03:00",
+ "generated_at_riyadh": "2026-12-27T05:16+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 49
+   "observations": 47
   },
   "simkl": {
    "ok": true,
@@ -25,42 +25,42 @@
   "livechart": {
    "ok": true,
    "observations": 83,
-   "secs": 1
+   "secs": 2
   },
   "youtube": {
    "ok": true,
    "observations": 159,
-   "secs": 3
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 35,
-   "secs": 4
+   "secs": 6
   },
   "hikka": {
    "ok": true,
    "observations": 606,
    "secs": 6
   },
-  "syoboi": {
+  "bangumi": {
    "ok": true,
-   "observations": 413,
-   "secs": 8
+   "observations": 32,
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
    "observations": 198,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 415,
+   "secs": 10
+  },
   "tvmaze": {
    "ok": true,
    "observations": 485,
-   "secs": 58
+   "secs": 55
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 17,
+   "new_records": 20,
    "errors": 0
   },
   "arabic_titles": {
@@ -76,172 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "PUI PUI Molcar: DRIVING SCHOOL",
-   "title_en": "Pui Pui Molcar Driving School",
-   "title_ar": "بوي بوي مولكار",
-   "anilist_id": 150188,
-   "anidb_id": null,
-   "mal_id": 51986,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-20T01:56:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube",
-    "Instagram",
-    "Twitter",
-    "Netflix",
-    "TikTok"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 436,
-   "episode_total": 506,
-   "air_time_utc": "2026-12-20T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
-   "sources_agreed": [
-    "anilist",
-    "platform:Tencent Video"
-   ],
-   "sources_conflicting": [
-    "animeschedule"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 2 sources agree (anilist, platform:Tencent Video)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-20T02:48:02Z"
-  },
-  {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 27,
-   "episode_total": 52,
-   "air_time_utc": "2026-12-20T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjUzMDk4OTU3Ng==.html",
-     "episode": 53
-    }
-   },
-   "sources_agreed": [
-    "platform:Youku",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 53,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjUzMDk4OTU3Ng==.html",
-   "notes": "auto: official platform list (Youku) latest = 53 (offset 26)",
-   "released_at_utc": "2026-12-23T19:54:16Z"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 719,
-   "episode_total": 506,
-   "air_time_utc": "2026-12-20T02:15:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/j4103mmdeb2.html",
-     "episode": 719
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 719,
-   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/j4103mmdeb2.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 719",
-   "released_at_utc": "2026-12-20T02:15:42Z"
-  },
   {
    "title": "Mu Shen Ji 5",
    "title_en": null,
@@ -3920,6 +3754,53 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Xue Zhong Han Dao Xíng",
+   "title_en": "Warriors Brisk in Snow",
+   "title_ar": null,
+   "anilist_id": 122510,
+   "anidb_id": null,
+   "mal_id": 62740,
+   "episode": 5,
+   "episode_total": 30,
+   "air_time_utc": "2026-12-23T09:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo",
+    "WeTV",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200a7a7znw/k4103cxec18.html",
+     "episode": 5
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 5,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200a7a7znw/k4103cxec18.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 5",
+   "released_at_utc": "2026-12-23T16:22:58Z"
+  },
+  {
    "title": "Ojamajo Doremi Sharp",
    "title_en": null,
    "title_ar": "دروبي مع دوريمي",
@@ -4725,57 +4606,6 @@
    "released_at_utc": "2026-12-25T01:48:25Z"
   },
   {
-   "title": "Xue Zhong Han Dao Xíng",
-   "title_en": "Warriors Brisk in Snow",
-   "title_ar": null,
-   "anilist_id": 122510,
-   "anidb_id": null,
-   "mal_id": 62740,
-   "episode": 5,
-   "episode_total": 30,
-   "air_time_utc": "2026-12-24T02:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo",
-    "WeTV",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200a7a7znw/k4103cxec18.html",
-     "episode": 5
-    }
-   },
-   "notes": "auto: official platform list (Tencent Video) latest = 5",
-   "release_status": "released",
-   "platform_episode": 5,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200a7a7znw/k4103cxec18.html",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
-  {
    "title": "Dongda Gao Wu Xueyuan",
    "title_en": "Oriental Martial Academy",
    "title_ar": null,
@@ -4842,30 +4672,26 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "hikka",
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "sources_conflicting": [],
    "cross_check": {
-    "notes": [],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc00200kums5rm/d410334opv6.html",
      "episode": 28
     }
    },
-   "notes": "auto: official platform list (Tencent Video) latest = 28",
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "hikka"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
    "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
    "platform_episode": 28,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/d410334opv6.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 28",
    "released_at_utc": "2026-12-24T02:25:45Z"
   },
   {
@@ -4899,8 +4725,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -4912,8 +4738,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T02:16:42Z"
   },
   {
    "title": "SPY×FAMILY",
@@ -5938,9 +5765,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-27T01:43:58Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -6557,8 +6383,8 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
@@ -7799,8 +7625,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8159,7 +7985,7 @@
    "cross_check": {
     "official_platform": {
      "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjYyOTYxNjA2OA==.html",
+     "url": "https://v.youku.com/v_show/id_XNjUzMDk4Nzk2OA==.html",
      "episode": 54
     }
    },
@@ -8172,7 +7998,7 @@
    "confidence": "medium",
    "verification_level": 1,
    "platform_episode": 54,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjYyOTYxNjA2OA==.html",
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjUzMDk4Nzk2OA==.html",
    "notes": "auto: official platform list (Youku) latest = 54",
    "released_at_utc": "2026-12-26T21:05:33Z"
   },
@@ -8584,6 +8410,51 @@
    "released_at_utc": "2026-12-27T00:41:12Z"
   },
   {
+   "title": "Wushen Zhuzai",
+   "title_en": "The God of War Dominates",
+   "title_ar": "إله الحرب المسيطر",
+   "anilist_id": 117168,
+   "anidb_id": null,
+   "mal_id": 41409,
+   "episode": 721,
+   "episode_total": 272,
+   "air_time_utc": "2026-12-27T01:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/h4103d9yt4o.html",
+     "episode": 721
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 721,
+   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/h4103d9yt4o.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 721",
+   "released_at_utc": "2026-12-27T02:16:42Z"
+  },
+  {
    "title": "Pop Pap Polters",
    "title_en": null,
    "title_ar": "بوب باب بولترز",
@@ -8709,7 +8580,8 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 1 sources agree (anilist)"
+   "notes": "auto: 1 sources agree (anilist)",
+   "release_status": "held_no_platform_listing"
   },
   {
    "title": "Wu Dong Qiankun 7",
@@ -8760,6 +8632,52 @@
    "platform_episode": 7,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc002006ukshj8/u4103u02g16.html",
    "released_at_utc": "2026-12-26T10:48:46Z"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 28,
+   "episode_total": 52,
+   "air_time_utc": "2026-12-27T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 2,
+   "confidence": "high",
+   "sources_agreed": [
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "platform:Youku"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 54"
+    ]
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi); official platform latest = 54",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T02:16:42Z"
   },
   {
    "title": "Ao no Hako Season 2",
@@ -55726,5 +55644,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T01:43:58Z"
+ "last_checked_utc": "2026-12-27T02:16:42Z"
 }
