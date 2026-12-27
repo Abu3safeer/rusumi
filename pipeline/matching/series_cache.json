@@ -3388,6 +3388,27 @@
      "mapping": "none; resolved by mapped"
     }
    }
+  },
+  "210157": {
+   "series_romaji": "Love Live! Hasunosora Jogakuin School Idol Club",
+   "anidb_aid": 19989,
+   "tvdb_series_id": 457640,
+   "tvdb_slug": "link-like-raburaibu-lian-nokong-nu-xue-yuan-sukuruaidorukurabu",
+   "tmdb_tv_id": 318311,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -14121,6 +14142,32 @@
      }
     ]
    }
+  },
+  "210157": {
+   "id": 210157,
+   "title": {
+    "romaji": "Love Live! Hasunosora Jogakuin School Idol Club",
+    "english": null,
+    "native": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": 7,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/210157",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 194167,
+       "title": {
+        "romaji": "Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -17489,6 +17536,12 @@
    "airingAt": 1799586000,
    "episode": 1,
    "mediaId": 188546
+  },
+  "210157:1": {
+   "id": 422684,
+   "airingAt": 1799587800,
+   "episode": 1,
+   "mediaId": 210157
   }
  },
  "episode_lists": {
@@ -271969,7 +272022,7 @@
   },
   "tvdb:449642": {
    "official": {
-    "fetched_at": 1798336208.4227057,
+    "fetched_at": 1798379789.4786153,
     "episodes": [
      {
       "season": 1,
@@ -274136,7 +274189,7 @@
   },
   "tmdb:273263": {
    "1": {
-    "fetched_at": 1798336209.163299,
+    "fetched_at": 1798379789.7172797,
     "episodes": [
      {
       "season": 1,
@@ -276221,7 +276274,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798336209.3033392,
+    "fetched_at": 1798379789.7838817,
     "episodes": [
      {
       "season": 2,
@@ -301459,7 +301512,140 @@
      }
     ]
    }
+  },
+  "tvdb:457640": {
+   "official": {
+    "fetched_at": 1798379800.1775055,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 12059744,
+      "title": "TBA",
+      "date": "2027-01-10",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 12129568,
+      "title": "TBA",
+      "date": null,
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 12129569,
+      "title": "TBA",
+      "date": null,
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 12129570,
+      "title": "TBA",
+      "date": null,
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 12129571,
+      "title": "TBA",
+      "date": null,
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 12129572,
+      "title": "TBA",
+      "date": null,
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 12129573,
+      "title": "TBA",
+      "date": null,
+      "official_season": 1,
+      "official_number": 7
+     }
+    ]
+   }
+  },
+  "tmdb:318311": {
+   "1": {
+    "fetched_at": 1798379800.8243778,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 7100457,
+      "url": "https://www.themoviedb.org/tv/318311/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-10"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 7978307,
+      "url": "https://www.themoviedb.org/tv/318311/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2027-01-17"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 7978308,
+      "url": "https://www.themoviedb.org/tv/318311/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2027-01-24"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 7978309,
+      "url": "https://www.themoviedb.org/tv/318311/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2027-01-31"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 7978311,
+      "url": "https://www.themoviedb.org/tv/318311/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2027-02-07"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 7978312,
+      "url": "https://www.themoviedb.org/tv/318311/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2027-02-14"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 7978313,
+      "url": "https://www.themoviedb.org/tv/318311/season/1/episode/7",
+      "title": "Episode 7",
+      "date": "2027-02-21"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-27T16:24:38+03:00"
+ "updated_at_riyadh": "2026-12-27T16:56:40+03:00"
 }
