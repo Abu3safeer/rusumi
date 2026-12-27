@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T05:49+03:00",
+ "generated_at_riyadh": "2026-12-27T06:56+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 47
+   "observations": 46
   },
   "simkl": {
    "ok": true,
@@ -27,24 +27,19 @@
    "observations": 83,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 32,
-   "secs": 4
-  },
   "hikka": {
    "ok": true,
    "observations": 606,
-   "secs": 5
+   "secs": 6
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 31,
+   "secs": 8
   },
   "syoboi": {
    "ok": true,
-   "observations": 414,
-   "secs": 9
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 159,
+   "observations": 415,
    "secs": 9
   },
   "animeschedule": {
@@ -55,7 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 485,
-   "secs": 60
+   "secs": 58
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 0,
+   "secs": 112
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,51 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Mu Shen Ji 5",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 220171,
-   "anidb_id": null,
-   "mal_id": 59953,
-   "episode": 114,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-20T03:00:00Z",
-   "platform": [
-    "YouTube",
-    "Bilibili",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Bilibili",
-     "url": "https://www.bilibili.com/bangumi/play/ep6613860",
-     "episode": 114
-    }
-   },
-   "sources_agreed": [
-    "platform:Bilibili"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 114,
-   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep6613860",
-   "notes": "auto: official platform list (Bilibili) latest = 114",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
   {
    "title": "Ao no Hako Season 2",
    "title_en": "Blue Box Season 2",
@@ -5282,8 +5237,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [
     "syoboi"
@@ -5291,10 +5245,10 @@
    "cross_check": {
     "notes": [
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 2)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:04:34Z"
   },
@@ -5764,9 +5718,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-27T02:49:21Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -6383,8 +6336,8 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
@@ -6698,14 +6651,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl",
-    "youtube"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T23:08:54Z"
   },
@@ -8680,6 +8632,51 @@
    "released_at_utc": "2026-12-27T02:16:42Z"
   },
   {
+   "title": "Mu Shen Ji 5",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 220171,
+   "anidb_id": null,
+   "mal_id": 59953,
+   "episode": 115,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-27T03:00:00Z",
+   "platform": [
+    "YouTube",
+    "Bilibili",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Bilibili",
+     "url": "https://www.bilibili.com/bangumi/play/ep6613861",
+     "episode": 115
+    }
+   },
+   "sources_agreed": [
+    "platform:Bilibili"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 115,
+   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep6613861",
+   "notes": "auto: official platform list (Bilibili) latest = 115",
+   "released_at_utc": "2026-12-27T03:56:16Z"
+  },
+  {
    "title": "Ao no Hako Season 2",
    "title_en": "Blue Box Season 2",
    "title_ar": "الصندوق الأزرق - الموسم الثاني",
@@ -9837,7 +9834,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "platform:Bilibili",
     "simkl"
    ],
@@ -55644,5 +55640,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T02:49:21Z"
+ "last_checked_utc": "2026-12-27T03:56:16Z"
 }
