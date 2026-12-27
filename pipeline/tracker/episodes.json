@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T05:16+03:00",
+ "generated_at_riyadh": "2026-12-27T05:49+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
@@ -25,37 +25,37 @@
   "livechart": {
    "ok": true,
    "observations": 83,
-   "secs": 2
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 159,
-   "secs": 6
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 606,
-   "secs": 6
+   "secs": 1
   },
   "bangumi": {
    "ok": true,
    "observations": 32,
-   "secs": 7
+   "secs": 4
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 606,
+   "secs": 5
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 414,
+   "secs": 9
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 159,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
    "observations": 198,
    "secs": 10
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 415,
-   "secs": 10
-  },
   "tvmaze": {
    "ok": true,
    "observations": 485,
-   "secs": 55
+   "secs": 60
   },
   "donghua_platforms": {
    "ok": true,
@@ -4725,8 +4725,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "platform:Bilibili",
-    "tvmaze"
+    "tvmaze",
+    "platform:Bilibili"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -4738,9 +4738,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
-   "release_status": "released",
-   "released_at_utc": "2026-12-27T02:16:42Z"
+   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "SPY×FAMILY",
@@ -5765,8 +5764,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T02:49:21Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -7625,8 +7625,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -55644,5 +55644,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T02:16:42Z"
+ "last_checked_utc": "2026-12-27T02:49:21Z"
 }
