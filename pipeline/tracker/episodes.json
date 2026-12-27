@@ -1,36 +1,31 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T02:34+03:00",
+ "generated_at_riyadh": "2026-12-27T03:07+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 45
+   "observations": 46
   },
   "simkl": {
    "ok": true,
    "observations": 903,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 51,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 114,
-   "secs": 0
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 51,
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 83,
    "secs": 1
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 144,
-   "secs": 2
   },
   "hikka": {
    "ok": true,
@@ -39,13 +34,18 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 32,
-   "secs": 8
+   "observations": 33,
+   "secs": 5
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 144,
+   "secs": 7
   },
   "syoboi": {
    "ok": true,
-   "observations": 413,
-   "secs": 9
+   "observations": 408,
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
@@ -54,8 +54,8 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 559,
-   "secs": 55
+   "observations": 485,
+   "secs": 67
   },
   "donghua_platforms": {
    "ok": true,
@@ -5097,8 +5097,8 @@
    "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "tvmaze",
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "tvmaze"
    ],
    "sources_conflicting": [
     "animeschedule",
@@ -5110,8 +5110,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 3 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, tvmaze, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, tvmaze); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T00:07:49Z"
   },
   {
    "title": "SPY×FAMILY",
@@ -6136,9 +6137,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T23:34:57Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8534,7 +8534,6 @@
     "animeschedule",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi"
    ],
@@ -8542,7 +8541,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T23:21:01Z"
   },
@@ -8808,13 +8807,23 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "livechart",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": [
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: アニメLIVE؛ الحلقة 12: テレビ朝日). التفسير المرجّح: القنوات (アニメLIVE) تبث الحلقة 11 بينما القنوات (テレビ朝日) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (livechart) تعرض الحلقة 12"
+    ]
+   },
+   "notes": "auto: 4 sources agree (anilist, bangumi, livechart, syoboi)"
   },
   {
    "title": "Wushen Zhuzai: Da Wei Pian",
@@ -55861,5 +55870,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-26T23:34:57Z"
+ "last_checked_utc": "2026-12-27T00:07:49Z"
 }
