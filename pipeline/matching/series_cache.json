@@ -3367,6 +3367,27 @@
   "185699": {
    "series_romaji": "Ramen Aka Neko: Sono ni",
    "anidb_aid": 19066
+  },
+  "188546": {
+   "series_romaji": "Ore to Yuu-nii!",
+   "anidb_aid": 19949,
+   "tvdb_series_id": 473179,
+   "tvdb_slug": "an-toyou-xiong",
+   "tmdb_tv_id": 336542,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -14070,6 +14091,36 @@
      }
     ]
    }
+  },
+  "188546": {
+   "id": 188546,
+   "title": {
+    "romaji": "Ore to Yuu-nii!",
+    "english": null,
+    "native": "俺と悠兄！"
+   },
+   "synonyms": [
+    "Shota Oni",
+    "ショタおに",
+    "Me and Older Brother Yu"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/188546",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 135251,
+       "title": {
+        "romaji": "Shota Oni"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -17432,6 +17483,12 @@
    "airingAt": 1799582400,
    "episode": 15,
    "mediaId": 215835
+  },
+  "188546:1": {
+   "id": 425267,
+   "airingAt": 1799586000,
+   "episode": 1,
+   "mediaId": 188546
   }
  },
  "episode_lists": {
@@ -301371,7 +301428,38 @@
      }
     ]
    }
+  },
+  "tvdb:473179": {
+   "official": {
+    "fetched_at": 1798377877.500029,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11676861,
+      "title": "俺が責任とるから",
+      "date": "2027-01-10",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:336542": {
+   "1": {
+    "fetched_at": 1798377878.2085326,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 7860530,
+      "url": "https://www.themoviedb.org/tv/336542/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-10"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-27T15:48:38+03:00"
+ "updated_at_riyadh": "2026-12-27T16:24:38+03:00"
 }
