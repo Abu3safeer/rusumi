@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T12:21+03:00",
+ "generated_at_riyadh": "2026-12-27T12:54+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 58
+   "observations": 57
   },
   "simkl": {
    "ok": true,
@@ -14,8 +14,8 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 109,
-   "secs": 1
+   "observations": 110,
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
@@ -27,35 +27,35 @@
    "observations": 76,
    "secs": 1
   },
-  "hikka": {
-   "ok": true,
-   "observations": 598,
-   "secs": 3
-  },
   "youtube": {
    "ok": true,
    "observations": 159,
-   "secs": 5
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 450,
-   "secs": 9
+   "secs": 2
   },
   "bangumi": {
    "ok": true,
    "observations": 82,
-   "secs": 9
+   "secs": 3
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 598,
+   "secs": 4
   },
   "animeschedule": {
    "ok": true,
    "observations": 198,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 451,
+   "secs": 12
+  },
   "tvmaze": {
    "ok": true,
-   "observations": 489,
-   "secs": 58
+   "observations": 490,
+   "secs": 49
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,46 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Sazae-san",
-   "title_en": null,
-   "title_ar": "سازاي-سان",
-   "anilist_id": 2406,
-   "anidb_id": null,
-   "mal_id": 2406,
-   "episode": 2863,
-   "episode_total": null,
-   "air_time_utc": "2026-12-20T09:30:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "sources_conflicting": [
-    "animeschedule",
-    "livechart"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 1 sources agree (anilist)",
-   "release_status": "held_low_confidence"
-  },
   {
    "title": "Umayuru: Full Gate!",
    "title_en": null,
@@ -5483,9 +5443,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-27T09:21:51Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -7342,8 +7301,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -9063,7 +9022,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, hikka)"
+   "notes": "auto: 2 sources agree (anilist, hikka)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T09:54:01Z"
   },
   {
    "title": "Umayuru: Full Gate!",
@@ -9269,13 +9230,28 @@
    "season": "خريف 2023",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "platform:Tencent Video",
+    "simkl",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200aaogpgh/w41035a29b9.html",
+     "episode": 173
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 173",
+   "release_status": "released",
+   "platform_episode": 173,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200aaogpgh/w41035a29b9.html",
+   "released_at_utc": "2026-12-27T09:54:01Z"
   },
   {
    "title": "Hotaru no Yomeiri: Choitashi",
@@ -55596,5 +55572,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T09:21:51Z"
+ "last_checked_utc": "2026-12-27T09:54:01Z"
 }
