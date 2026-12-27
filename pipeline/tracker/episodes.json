@@ -1,46 +1,46 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T09:10+03:00",
+ "generated_at_riyadh": "2026-12-27T09:43+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 46
+   "observations": 47
   },
   "simkl": {
    "ok": true,
    "observations": 910,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 112,
-   "secs": 0
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 112,
    "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 83,
-   "secs": 1
+   "secs": 2
   },
   "hikka": {
    "ok": true,
-   "observations": 600,
-   "secs": 4
+   "observations": 598,
+   "secs": 6
   },
   "bangumi": {
    "ok": true,
-   "observations": 31,
-   "secs": 4
+   "observations": 32,
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 424,
-   "secs": 10
+   "observations": 427,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -50,12 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 486,
-   "secs": 54
+   "secs": 63
   },
   "youtube": {
    "ok": true,
    "observations": 0,
-   "secs": 111
+   "secs": 112
   },
   "donghua_platforms": {
    "ok": true,
@@ -5718,8 +5718,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T06:43:26Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8262,7 +8263,6 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8271,7 +8271,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, bangumi, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T00:41:12Z"
   },
@@ -8344,7 +8344,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi"
@@ -8353,7 +8352,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T00:41:12Z"
   },
@@ -8701,13 +8700,27 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 37",
+     "syoboi: ترقيم تراكمي: 37 = الحلقة 12 داخل الموسم"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
@@ -55636,5 +55649,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T06:10:41Z"
+ "last_checked_utc": "2026-12-27T06:43:26Z"
 }
