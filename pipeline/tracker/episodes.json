@@ -1,61 +1,61 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T14:08+03:00",
+ "generated_at_riyadh": "2026-12-27T14:40+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 58
+   "observations": 59
   },
   "simkl": {
    "ok": true,
-   "observations": 910,
+   "observations": 915,
+   "secs": 0
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 0
   },
   "shikimori": {
    "ok": true,
    "observations": 111,
-   "secs": 1
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
+   "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 76,
    "secs": 1
   },
-  "hikka": {
-   "ok": true,
-   "observations": 598,
-   "secs": 6
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 86,
-   "secs": 7
-  },
   "youtube": {
    "ok": true,
    "observations": 171,
-   "secs": 8
+   "secs": 2
   },
-  "syoboi": {
+  "hikka": {
    "ok": true,
-   "observations": 454,
-   "secs": 8
+   "observations": 598,
+   "secs": 4
   },
   "animeschedule": {
    "ok": true,
    "observations": 198,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 454,
+   "secs": 11
+  },
   "tvmaze": {
    "ok": true,
    "observations": 490,
-   "secs": 69
+   "secs": 51
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 87,
+   "secs": 52
   },
   "donghua_platforms": {
    "ok": true,
@@ -5443,9 +5443,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-27T11:08:01Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -6459,7 +6458,8 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "livechart"
+    "livechart",
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -6467,7 +6467,7 @@
      "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E14 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T00:44:31Z"
   },
@@ -6886,8 +6886,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)"
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
@@ -7302,8 +7302,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -9140,13 +9140,24 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Dragon Ball Super: Beerus",
@@ -55624,5 +55635,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T11:08:01Z"
+ "last_checked_utc": "2026-12-27T11:40:18Z"
 }

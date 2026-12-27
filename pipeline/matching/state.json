@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T14:14:05+03:00",
- "source_generated_at": "2026-12-27T14:08+03:00",
+ "generated_at_riyadh": "2026-12-27T14:45:19+03:00",
+ "source_generated_at": "2026-12-27T14:40+03:00",
  "counts": {
-  "total": 258,
+  "total": 257,
   "full": 140,
-  "partial": 107,
+  "partial": 106,
   "unmatched": 11
  },
  "matches": [
@@ -5698,56 +5698,6 @@
    "notes": [
     "episode not found in AniList airingSchedule; using episodes.json time"
    ],
-   "status": "partial",
-   "matched_in": [
-    "anidb"
-   ],
-   "matched_at_riyadh": "2026-12-27T14:13:52+03:00"
-  },
-  {
-   "key": "202846:3",
-   "anilist_id": 202846,
-   "episode": 3,
-   "series": {
-    "romaji": "Zhen Hun Jie 5",
-    "english": "RAKSHASA STREET 5",
-    "native": "镇魂街 第五季"
-   },
-   "anilist": {
-    "url": "https://anilist.co/anime/202846",
-    "format": "ONA",
-    "episodes_total": 30,
-    "air_time_utc": "2026-12-25T03:00:00Z",
-    "air_time_riyadh": "2026-12-25T06:00:00+03:00",
-    "air_date_jst": "2026-12-25",
-    "airing_schedule_id": 421422,
-    "confirmed_by_airingSchedule": true,
-    "source_air_time_utc": "2026-12-25T03:00:00Z"
-   },
-   "mal_id": 62958,
-   "anidb": {
-    "series_id": 20604,
-    "reason": "no registered AniDB API client; eid not in the public mirrors (AniDB anime not in the animap mirror), so url is the AniDB series page; episode_no assumed equal to AniList",
-    "match_confidence": null,
-    "id_source": "anime-data-mirrors",
-    "episode_number": 3,
-    "mirror_status": "anidb_anime_not_in_animap"
-   },
-   "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
-   },
-   "tmdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
-   },
-   "numbering": {
-    "anilist": "E3",
-    "anidb": "E3"
-   },
-   "notes": [],
    "status": "partial",
    "matched_in": [
     "anidb"
