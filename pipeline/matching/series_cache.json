@@ -1891,7 +1891,7 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 13,
+     "from_anilist_episode": 14,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -2478,7 +2478,7 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 1,
+     "from_anilist_episode": 2,
      "mapping": "default season; resolved by mapped"
     }
    }
@@ -3430,6 +3430,31 @@
      "mapping": "none; resolved by mapped"
     }
    }
+  },
+  "198728": {
+   "series_romaji": "Kaze wo Tsugumono",
+   "anidb_aid": 19574,
+   "tvdb_series_id": 468077,
+   "tvdb_slug": "kaze-o-tsugu-mono",
+   "tmdb_tv_id": 300700,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    }
+   }
+  },
+  "217070": {
+   "series_romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+   "anidb_aid": 20407
   }
  },
  "anilist_media": {
@@ -14226,6 +14251,71 @@
      }
     ]
    }
+  },
+  "198728": {
+   "id": 198728,
+   "title": {
+    "romaji": "Kaze wo Tsugumono",
+    "english": "Inherit the Winds",
+    "native": "風を継ぐもの"
+   },
+   "synonyms": [
+    "かぜつぐ",
+    "KazeTsugu"
+   ],
+   "format": "TV",
+   "episodes": 13,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/198728",
+   "relations": {
+    "edges": []
+   }
+  },
+  "217070": {
+   "id": 217070,
+   "title": {
+    "romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+    "english": "Though I Am an Inept Villainess Cour 2",
+    "native": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕"
+   },
+   "synonyms": [
+    "Though I Am an Inept Villainess Part 2"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/217070",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 126674,
+       "title": {
+        "romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den"
+       }
+      }
+     },
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 188139,
+       "title": {
+        "romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 128807,
+       "title": {
+        "romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -17606,6 +17696,30 @@
    "airingAt": 1799589600,
    "episode": 1,
    "mediaId": 214461
+  },
+  "186741:2": {
+   "id": 424385,
+   "airingAt": 1799591400,
+   "episode": 2,
+   "mediaId": 186741
+  },
+  "198728:1": {
+   "id": 424771,
+   "airingAt": 1799591400,
+   "episode": 1,
+   "mediaId": 198728
+  },
+  "217070:1": {
+   "id": 425230,
+   "airingAt": 1799592300,
+   "episode": 1,
+   "mediaId": 217070
+  },
+  "209463:14": {
+   "id": 425801,
+   "airingAt": 1799593200,
+   "episode": 14,
+   "mediaId": 209463
   }
  },
  "episode_lists": {
@@ -225327,7 +225441,7 @@
   },
   "tvdb:475628": {
    "official": {
-    "fetched_at": 1798043402.3940208,
+    "fetched_at": 1798383705.3120615,
     "episodes": [
      {
       "season": 1,
@@ -225451,7 +225565,7 @@
   },
   "tmdb:329096": {
    "1": {
-    "fetched_at": 1798043402.7593482,
+    "fetched_at": 1798383705.4761221,
     "episodes": [
      {
       "season": 1,
@@ -278665,7 +278779,7 @@
   },
   "tvdb:473974": {
    "official": {
-    "fetched_at": 1798340379.2521808,
+    "fetched_at": 1798383699.767292,
     "episodes": [
      {
       "season": 1,
@@ -278681,7 +278795,7 @@
   },
   "tmdb:336994": {
    "1": {
-    "fetched_at": 1798340379.2524326,
+    "fetched_at": 1798383700.0119991,
     "episodes": [
      {
       "season": 1,
@@ -292420,7 +292534,7 @@
   },
   "tvdb:460310": {
    "official": {
-    "fetched_at": 1798043401.6761115,
+    "fetched_at": 1798383702.9784908,
     "episodes": [
      {
       "season": 1,
@@ -292436,7 +292550,7 @@
   },
   "tmdb:284563": {
    "1": {
-    "fetched_at": 1798043402.0297847,
+    "fetched_at": 1798383703.1134036,
     "episodes": [
      {
       "season": 1,
@@ -292445,6 +292559,102 @@
       "url": "https://www.themoviedb.org/tv/284563/season/1/episode/1",
       "title": "Episode 1",
       "date": "2027-01-03"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8323150,
+      "url": "https://www.themoviedb.org/tv/284563/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2027-01-10"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 8323152,
+      "url": "https://www.themoviedb.org/tv/284563/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2027-01-17"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 8323153,
+      "url": "https://www.themoviedb.org/tv/284563/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2027-01-24"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 8323155,
+      "url": "https://www.themoviedb.org/tv/284563/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2027-01-31"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 8323156,
+      "url": "https://www.themoviedb.org/tv/284563/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2027-02-07"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 8323158,
+      "url": "https://www.themoviedb.org/tv/284563/season/1/episode/7",
+      "title": "Episode 7",
+      "date": "2027-02-14"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 8323159,
+      "url": "https://www.themoviedb.org/tv/284563/season/1/episode/8",
+      "title": "Episode 8",
+      "date": "2027-02-21"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 8323160,
+      "url": "https://www.themoviedb.org/tv/284563/season/1/episode/9",
+      "title": "Episode 9",
+      "date": "2027-02-28"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 8323161,
+      "url": "https://www.themoviedb.org/tv/284563/season/1/episode/10",
+      "title": "Episode 10",
+      "date": "2027-03-07"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 8323162,
+      "url": "https://www.themoviedb.org/tv/284563/season/1/episode/11",
+      "title": "Episode 11",
+      "date": "2027-03-14"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 8323164,
+      "url": "https://www.themoviedb.org/tv/284563/season/1/episode/12",
+      "title": "Episode 12",
+      "date": "2027-03-21"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 8323165,
+      "url": "https://www.themoviedb.org/tv/284563/season/1/episode/13",
+      "title": "Episode 13",
+      "date": "2027-03-28"
      }
     ]
    }
@@ -301748,7 +301958,354 @@
      }
     ]
    }
+  },
+  "tvdb:468077": {
+   "official": {
+    "fetched_at": 1798383703.5131812,
+    "episodes": [
+     {
+      "season": 0,
+      "episode": 1,
+      "id": 12139671,
+      "title": "「風を継ぐもの」魅力大放出スペシャル～新感覚アニメーションの全貌～",
+      "date": "2026-12-21",
+      "official_season": 0,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11334965,
+      "title": "TBA",
+      "date": "2027-01-10",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 12111972,
+      "title": "TBA",
+      "date": "2027-01-17",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 12111973,
+      "title": "TBA",
+      "date": "2027-01-24",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 12111974,
+      "title": "TBA",
+      "date": "2027-01-31",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 12111975,
+      "title": "TBA",
+      "date": "2027-02-07",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 12111976,
+      "title": "TBA",
+      "date": "2027-02-14",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 12111977,
+      "title": "TBA",
+      "date": "2027-02-21",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 12111978,
+      "title": "TBA",
+      "date": "2027-02-28",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 12111979,
+      "title": "TBA",
+      "date": "2027-03-07",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 12111980,
+      "title": "TBA",
+      "date": "2027-03-14",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 12111981,
+      "title": "TBA",
+      "date": "2027-03-21",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 12111982,
+      "title": "TBA",
+      "date": "2027-03-28",
+      "official_season": 1,
+      "official_number": 12
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 12111983,
+      "title": "TBA",
+      "date": "2027-04-03",
+      "official_season": 1,
+      "official_number": 13
+     }
+    ]
+   }
+  },
+  "tmdb:300700": {
+   "1": {
+    "fetched_at": 1798383703.8350356,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 6530399,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-10"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8181851,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2027-01-17"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 8181852,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2027-01-24"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 8181855,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2027-01-31"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 8181856,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2027-02-07"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 8181857,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2027-02-14"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 8181858,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/7",
+      "title": "Episode 7",
+      "date": "2027-02-21"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 8181859,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/8",
+      "title": "Episode 8",
+      "date": "2027-02-28"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 8181860,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/9",
+      "title": "Episode 9",
+      "date": "2027-03-07"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 8181861,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/10",
+      "title": "Episode 10",
+      "date": "2027-03-14"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 8181862,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/11",
+      "title": "Episode 11",
+      "date": "2027-03-21"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 8181863,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/12",
+      "title": "Episode 12",
+      "date": "2027-03-28"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 8181864,
+      "url": "https://www.themoviedb.org/tv/300700/season/1/episode/13",
+      "title": "Episode 13",
+      "date": "2027-04-04"
+     }
+    ]
+   }
+  },
+  "tmdb:286345": {
+   "1": {
+    "fetched_at": 1798383704.678345,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 6045180,
+      "url": "https://www.themoviedb.org/tv/286345/season/1/episode/1",
+      "title": "Though I Am an Inept Villainess",
+      "date": "2026-07-12"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 7451714,
+      "url": "https://www.themoviedb.org/tv/286345/season/1/episode/2",
+      "title": "Will I Be Living Here?",
+      "date": "2026-07-19"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 7509832,
+      "url": "https://www.themoviedb.org/tv/286345/season/1/episode/3",
+      "title": "Shoulders Back, Look Forward",
+      "date": "2026-07-26"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 7509833,
+      "url": "https://www.themoviedb.org/tv/286345/season/1/episode/4",
+      "title": "My Miracle Comet",
+      "date": "2026-08-02"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 7509834,
+      "url": "https://www.themoviedb.org/tv/286345/season/1/episode/5",
+      "title": "Who Is That Girl?",
+      "date": "2026-08-09"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 7509836,
+      "url": "https://www.themoviedb.org/tv/286345/season/1/episode/6",
+      "title": "I Won't Let You Die",
+      "date": "2026-08-16"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 7509837,
+      "url": "https://www.themoviedb.org/tv/286345/season/1/episode/7",
+      "title": "Meaning of Entrusting a Weapon",
+      "date": "2026-08-23"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 7509838,
+      "url": "https://www.themoviedb.org/tv/286345/season/1/episode/8",
+      "title": "Like a Villainess, Like a Villainess",
+      "date": "2026-08-30"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 7509842,
+      "url": "https://www.themoviedb.org/tv/286345/season/1/episode/9",
+      "title": "I Will Make Sure to Save You",
+      "date": "2026-09-06"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 7509843,
+      "url": "https://www.themoviedb.org/tv/286345/season/1/episode/10",
+      "title": "Split Curses, Too",
+      "date": "2026-09-13"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 7509844,
+      "url": "https://www.themoviedb.org/tv/286345/season/1/episode/11",
+      "title": "Quite the Villainess",
+      "date": "2026-09-20"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 8241451,
+      "url": "https://www.themoviedb.org/tv/286345/season/1/episode/12",
+      "title": "Episode 12",
+      "date": "2027-01-10"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-27T17:29:26+03:00"
+ "updated_at_riyadh": "2026-12-27T18:01:45+03:00"
 }
