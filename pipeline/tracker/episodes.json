@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T08:39+03:00",
+ "generated_at_riyadh": "2026-12-27T09:10+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,34 +12,34 @@
    "observations": 910,
    "secs": 0
   },
+  "shikimori": {
+   "ok": true,
+   "observations": 112,
+   "secs": 0
+  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 0
-  },
-  "shikimori": {
-   "ok": true,
-   "observations": 113,
-   "secs": 0
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 83,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 31,
-   "secs": 3
-  },
   "hikka": {
    "ok": true,
    "observations": 600,
    "secs": 4
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 31,
+   "secs": 4
+  },
   "syoboi": {
    "ok": true,
-   "observations": 419,
+   "observations": 424,
    "secs": 10
   },
   "animeschedule": {
@@ -47,15 +47,15 @@
    "observations": 198,
    "secs": 10
   },
-  "youtube": {
-   "ok": true,
-   "observations": 159,
-   "secs": 21
-  },
   "tvmaze": {
    "ok": true,
    "observations": 486,
-   "secs": 45
+   "secs": 54
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 0,
+   "secs": 111
   },
   "donghua_platforms": {
    "ok": true,
@@ -5237,8 +5237,7 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [
     "syoboi"
@@ -5246,10 +5245,10 @@
    "cross_check": {
     "notes": [
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 2)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:04:34Z"
   },
@@ -5719,9 +5718,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-27T05:39:33Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -6653,14 +6651,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl",
-    "youtube"
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T23:08:54Z"
   },
@@ -7946,14 +7943,13 @@
     }
    },
    "sources_agreed": [
-    "platform:Youku",
-    "youtube"
+    "platform:Youku"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
    "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
+   "confidence": "medium",
+   "verification_level": 1,
    "platform_episode": 54,
    "platform_episode_url": "https://v.youku.com/v_show/id_XNjUzMDk4Nzk2OA==.html",
    "notes": "auto: official platform list (Youku) latest = 54",
@@ -8619,17 +8615,15 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "platform:Youku",
-    "youtube"
+    "platform:Youku"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 54",
-     "youtube: ترقيم تراكمي: 54 = الحلقة 28 داخل الموسم"
+     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 54"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, youtube); official platform latest = 54",
+   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi); official platform latest = 54",
    "release_status": "released",
    "released_at_utc": "2026-12-27T02:16:42Z"
   },
@@ -55642,5 +55636,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T05:39:33Z"
+ "last_checked_utc": "2026-12-27T06:10:41Z"
 }
