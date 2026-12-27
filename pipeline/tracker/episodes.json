@@ -1,8 +1,25 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T20:58+03:00",
+ "generated_at_riyadh": "2026-12-27T21:30+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 240
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 20
+  },
+  "season_catalog": {
+   "ok": true,
+   "shows": 305,
+   "no_schedule": 64
+  },
   "anilist": {
    "ok": true,
    "observations": 50
@@ -12,14 +29,19 @@
    "observations": 914,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 105,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 105,
+   "secs": 0
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 85,
    "secs": 1
   },
   "livechart": {
@@ -27,35 +49,30 @@
    "observations": 82,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 85,
-   "secs": 2
-  },
   "youtube": {
    "ok": true,
    "observations": 143,
-   "secs": 5
+   "secs": 2
   },
   "hikka": {
    "ok": true,
-   "observations": 583,
-   "secs": 6
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 447,
-   "secs": 8
+   "observations": 581,
+   "secs": 4
   },
   "animeschedule": {
    "ok": true,
    "observations": 197,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 449,
+   "secs": 10
+  },
   "tvmaze": {
    "ok": true,
    "observations": 492,
-   "secs": 69
+   "secs": 49
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +82,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 259,
-   "with_ar": 118
+   "shows": 258,
+   "with_ar": 117
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,84 +93,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "JK Dark Summoner to Deki......Teinai!?",
-   "title_en": "I’m Dating a Dark Summoner Omake Shorts",
-   "title_ar": "أواعد مستحضر أرواح مظلمًا: حلقات قصيرة إضافية",
-   "anilist_id": 218217,
-   "anidb_id": null,
-   "mal_id": 65169,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-20T18:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": true,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "livechart"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-20T18:10:59Z"
-  },
-  {
-   "title": "Yami Shibai 15",
-   "title_en": "Theatre of Darkness: Yamishibai 15",
-   "title_ar": "ياميشيباي: قصص الأشباح اليابانية",
-   "anilist_id": 194088,
-   "anidb_id": null,
-   "mal_id": 61793,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-20T18:20:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube",
-    "TikTok",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "テレビ東京",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Horror",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2025",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "NG Kishi Ramune & 40",
    "title_en": "NG Knight Lamune & 40",
@@ -4566,8 +4505,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T18:30:33Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -6458,8 +6398,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8278,7 +8218,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "syoboi",
     "youtube"
@@ -8287,7 +8226,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi, youtube)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T12:11:07Z"
   },
@@ -8328,7 +8267,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8338,7 +8276,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T12:42:42Z"
   },
@@ -54625,5 +54563,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T17:58:27Z"
+ "last_checked_utc": "2026-12-27T18:30:33Z"
 }
