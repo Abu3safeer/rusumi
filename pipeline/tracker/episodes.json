@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T12:54+03:00",
+ "generated_at_riyadh": "2026-12-27T13:02+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,35 +12,35 @@
    "observations": 910,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 110,
-   "secs": 0
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
    "secs": 1
   },
+  "shikimori": {
+   "ok": true,
+   "observations": 110,
+   "secs": 1
+  },
   "livechart": {
    "ok": true,
    "observations": 76,
-   "secs": 1
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 159,
    "secs": 2
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 82,
-   "secs": 3
   },
   "hikka": {
    "ok": true,
    "observations": 598,
-   "secs": 4
+   "secs": 2
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 159,
+   "secs": 3
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 84,
+   "secs": 6
   },
   "animeschedule": {
    "ok": true,
@@ -50,12 +50,12 @@
   "syoboi": {
    "ok": true,
    "observations": 451,
-   "secs": 12
+   "secs": 13
   },
   "tvmaze": {
    "ok": true,
    "observations": 490,
-   "secs": 49
+   "secs": 50
   },
   "donghua_platforms": {
    "ok": true,
@@ -5443,8 +5443,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T10:02:55Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -7749,17 +7750,18 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
+    "bangumi",
     "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, livechart)",
+   "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T22:16:00Z"
   },
@@ -7793,13 +7795,14 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, livechart)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T22:16:00Z"
   },
@@ -55572,5 +55575,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T09:54:01Z"
+ "last_checked_utc": "2026-12-27T10:02:55Z"
 }
