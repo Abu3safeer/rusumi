@@ -374,9 +374,9 @@
    "numbering": {
     "tmdb": {
      "season": 1,
-     "offset": 0,
-     "from_anilist_episode": 14,
-     "mapping": "none; resolved by mapped"
+     "offset": -1,
+     "from_anilist_episode": 15,
+     "mapping": "none; resolved by air-date"
     }
    }
   },
@@ -1576,7 +1576,7 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 12,
+     "from_anilist_episode": 13,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -3395,6 +3395,27 @@
    "tvdb_series_id": 457640,
    "tvdb_slug": "link-like-raburaibu-lian-nokong-nu-xue-yuan-sukuruaidorukurabu",
    "tmdb_tv_id": 318311,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
+  },
+  "214461": {
+   "series_romaji": "Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu",
+   "anidb_aid": 20209,
+   "tvdb_series_id": 480598,
+   "tvdb_slug": "shinnoseijo-anime",
+   "tmdb_tv_id": 329848,
    "numbering": {
     "tvdb": {
      "season": 1,
@@ -14168,6 +14189,43 @@
      }
     ]
    }
+  },
+  "214461": {
+   "id": 214461,
+   "title": {
+    "romaji": "Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu",
+    "english": "Because I, the True Saint, was Banished, that Country is Done For!",
+    "native": "真の聖女である私は追放されました。だからこの国はもう終わりです"
+   },
+   "synonyms": [
+    "Shinnoseijo"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/214461",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 129101,
+       "title": {
+        "romaji": "Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 184563,
+       "title": {
+        "romaji": "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -17542,12 +17600,18 @@
    "airingAt": 1799587800,
    "episode": 1,
    "mediaId": 210157
+  },
+  "214461:1": {
+   "id": 425158,
+   "airingAt": 1799589600,
+   "episode": 1,
+   "mediaId": 214461
   }
  },
  "episode_lists": {
   "tvdb:472641": {
    "official": {
-    "fetched_at": 1798338134.96298,
+    "fetched_at": 1798381751.495844,
     "episodes": [
      {
       "season": 0,
@@ -17770,7 +17834,7 @@
   },
   "tvdb:431162": {
    "official": {
-    "fetched_at": 1798338135.4087393,
+    "fetched_at": 1798381751.9261029,
     "episodes": [
      {
       "season": 0,
@@ -18992,7 +19056,7 @@
   },
   "tmdb:220542": {
    "0": {
-    "fetched_at": 1798338135.490836,
+    "fetched_at": 1798381752.0031376,
     "episodes": [
      {
       "season": 0,
@@ -19988,7 +20052,7 @@
   },
   "tvdb:461531": {
    "official": {
-    "fetched_at": 1798338132.8042357,
+    "fetched_at": 1798381748.911312,
     "episodes": [
      {
       "season": 0,
@@ -20121,7 +20185,7 @@
   },
   "tvdb:281405": {
    "official": {
-    "fetched_at": 1798338143.6753595,
+    "fetched_at": 1798381756.0316741,
     "episodes": [
      {
       "season": 0,
@@ -28766,7 +28830,7 @@
     ]
    },
    "absolute": {
-    "fetched_at": 1798338144.0185254,
+    "fetched_at": 1798381756.3465312,
     "episodes": [
      {
       "season": 1,
@@ -37233,7 +37297,7 @@
   },
   "tmdb:65733": {
    "1": {
-    "fetched_at": 1798338144.2623494,
+    "fetched_at": 1798381756.6771748,
     "episodes": [
      {
       "season": 1,
@@ -71493,7 +71557,7 @@
   },
   "tmdb:306565": {
    "1": {
-    "fetched_at": 1798338134.5868866,
+    "fetched_at": 1798381750.9103577,
     "episodes": [
      {
       "season": 1,
@@ -71588,7 +71652,7 @@
   },
   "tmdb:308934": {
    "1": {
-    "fetched_at": 1798338133.2325966,
+    "fetched_at": 1798381749.3851821,
     "episodes": [
      {
       "season": 1,
@@ -87060,7 +87124,7 @@
   },
   "tmdb:106449": {
    "1": {
-    "fetched_at": 1798338132.158459,
+    "fetched_at": 1798381747.9102871,
     "episodes": [
      {
       "season": 1,
@@ -88771,7 +88835,7 @@
   },
   "tmdb:282348": {
    "1": {
-    "fetched_at": 1798338132.3239713,
+    "fetched_at": 1798381748.0571344,
     "episodes": [
      {
       "season": 1,
@@ -88794,7 +88858,7 @@
   },
   "tvdb:79654": {
    "official": {
-    "fetched_at": 1798338131.1098518,
+    "fetched_at": 1798381746.912527,
     "episodes": [
      {
       "season": 0,
@@ -102218,7 +102282,7 @@
     ]
    },
    "absolute": {
-    "fetched_at": 1798338131.5919073,
+    "fetched_at": 1798381747.197291,
     "episodes": [
      {
       "season": 1,
@@ -111720,7 +111784,7 @@
   },
   "tmdb:30623": {
    "1": {
-    "fetched_at": 1798338131.9040873,
+    "fetched_at": 1798381747.6537967,
     "episodes": [
      {
       "season": 1,
@@ -138639,7 +138703,7 @@
   },
   "tmdb:337299": {
    "1": {
-    "fetched_at": 1798338129.9066057,
+    "fetched_at": 1798381745.8713994,
     "episodes": [
      {
       "season": 1,
@@ -138751,7 +138815,7 @@
       "id": 8342072,
       "url": "https://www.themoviedb.org/tv/337299/season/1/episode/14",
       "title": "Episode 14",
-      "date": "2027-01-03"
+      "date": "2027-01-10"
      }
     ]
    }
@@ -139573,7 +139637,7 @@
   },
   "tvdb:400547": {
    "official": {
-    "fetched_at": 1798338139.182,
+    "fetched_at": 1798381742.0472462,
     "episodes": [
      {
       "season": 0,
@@ -143279,7 +143343,7 @@
   },
   "tmdb:122522": {
    "1": {
-    "fetched_at": 1798338139.3781676,
+    "fetched_at": 1798381742.2741034,
     "episodes": [
      {
       "season": 1,
@@ -146062,7 +146126,7 @@
   },
   "tmdb:3127": {
    "1": {
-    "fetched_at": 1798338139.6432583,
+    "fetched_at": 1798381742.5113044,
     "episodes": [
      {
       "season": 1,
@@ -146187,7 +146251,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798338139.7189703,
+    "fetched_at": 1798381742.587765,
     "episodes": [
      {
       "season": 2,
@@ -146360,7 +146424,7 @@
     ]
    },
    "3": {
-    "fetched_at": 1798338139.801486,
+    "fetched_at": 1798381742.6654444,
     "episodes": [
      {
       "season": 3,
@@ -146679,7 +146743,7 @@
   },
   "tmdb:96160": {
    "1": {
-    "fetched_at": 1798338139.9783602,
+    "fetched_at": 1798381742.8197324,
     "episodes": [
      {
       "season": 1,
@@ -146782,7 +146846,7 @@
   },
   "tmdb:271333": {
    "1": {
-    "fetched_at": 1798338140.2036552,
+    "fetched_at": 1798381742.9810128,
     "episodes": [
      {
       "season": 1,
@@ -146853,7 +146917,7 @@
   },
   "tmdb:338586": {
    "1": {
-    "fetched_at": 1798338140.4048283,
+    "fetched_at": 1798381743.138272,
     "episodes": [
      {
       "season": 1,
@@ -146908,7 +146972,7 @@
   },
   "tvdb:359424": {
    "official": {
-    "fetched_at": 1798338140.779406,
+    "fetched_at": 1798381741.0326471,
     "episodes": [
      {
       "season": 1,
@@ -147842,7 +147906,7 @@
   },
   "tmdb:153485": {
    "1": {
-    "fetched_at": 1798338141.038855,
+    "fetched_at": 1798381741.4491234,
     "episodes": [
      {
       "season": 1,
@@ -169049,7 +169113,7 @@
   },
   "tmdb:46293": {
    "1": {
-    "fetched_at": 1798338141.2476194,
+    "fetched_at": 1798381741.6022387,
     "episodes": [
      {
       "season": 1,
@@ -169070,15 +169134,15 @@
     ]
    },
    "2": {
-    "fetched_at": 1798338141.3358212,
+    "fetched_at": 1798381741.6802924,
     "episodes": []
    },
    "3": {
-    "fetched_at": 1798338141.47157,
+    "fetched_at": 1798381741.7648878,
     "episodes": []
    },
    "4": {
-    "fetched_at": 1798338141.5595136,
+    "fetched_at": 1798381741.8411603,
     "episodes": []
    }
   },
@@ -174535,7 +174599,7 @@
   },
   "tvdb:477658": {
    "official": {
-    "fetched_at": 1798338136.3395302,
+    "fetched_at": 1798381752.8927655,
     "episodes": [
      {
       "season": 0,
@@ -174758,7 +174822,7 @@
   },
   "tmdb:336654": {
    "0": {
-    "fetched_at": 1798338136.4266348,
+    "fetched_at": 1798381752.9710531,
     "episodes": [
      {
       "season": 0,
@@ -174874,7 +174938,7 @@
   },
   "tvdb:474294": {
    "official": {
-    "fetched_at": 1798338135.873247,
+    "fetched_at": 1798381752.4700003,
     "episodes": [
      {
       "season": 0,
@@ -175097,7 +175161,7 @@
   },
   "tmdb:335790": {
    "0": {
-    "fetched_at": 1798338136.0077615,
+    "fetched_at": 1798381752.5456085,
     "episodes": [
      {
       "season": 0,
@@ -203275,7 +203339,7 @@
     ]
    },
    "0": {
-    "fetched_at": 1798338135.0476933,
+    "fetched_at": 1798381751.5714035,
     "episodes": [
      {
       "season": 0,
@@ -216092,7 +216156,7 @@
   },
   "tvdb:434467": {
    "official": {
-    "fetched_at": 1798338130.1787388,
+    "fetched_at": 1798381746.1462812,
     "episodes": [
      {
       "season": 1,
@@ -216261,7 +216325,7 @@
   },
   "tmdb:337290": {
    "1": {
-    "fetched_at": 1798338130.3684738,
+    "fetched_at": 1798381746.295617,
     "episodes": [
      {
       "season": 1,
@@ -216358,6 +216422,14 @@
       "url": "https://www.themoviedb.org/tv/337290/season/1/episode/12",
       "title": "Episode 12",
       "date": "2026-12-20"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 8345696,
+      "url": "https://www.themoviedb.org/tv/337290/season/1/episode/13",
+      "title": "Episode 13",
+      "date": "2026-12-27"
      }
     ]
    }
@@ -232651,7 +232723,7 @@
   },
   "tvdb:379070": {
    "official": {
-    "fetched_at": 1798338126.9779766,
+    "fetched_at": 1798381744.1061964,
     "episodes": [
      {
       "season": 1,
@@ -239183,7 +239255,7 @@
   },
   "tmdb:228725": {
    "1": {
-    "fetched_at": 1798338128.0713828,
+    "fetched_at": 1798381744.267377,
     "episodes": [
      {
       "season": 1,
@@ -239198,7 +239270,7 @@
   },
   "tmdb:110181": {
    "1": {
-    "fetched_at": 1798338128.3818936,
+    "fetched_at": 1798381744.4976487,
     "episodes": [
      {
       "season": 1,
@@ -263752,7 +263824,7 @@
   },
   "tvdb:344220": {
    "official": {
-    "fetched_at": 1798338138.8938012,
+    "fetched_at": 1798381740.1351454,
     "episodes": [
      {
       "season": 0,
@@ -264209,7 +264281,7 @@
   },
   "tmdb:77694": {
    "0": {
-    "fetched_at": 1798338138.9764836,
+    "fetched_at": 1798381740.2312145,
     "episodes": [
      {
       "season": 0,
@@ -293994,7 +294066,7 @@
   },
   "tvdb:486204": {
    "official": {
-    "fetched_at": 1798338146.7517397,
+    "fetched_at": 1798381760.4850445,
     "episodes": [
      {
       "season": 1,
@@ -300889,7 +300961,7 @@
   },
   "tmdb:228707": {
    "1": {
-    "fetched_at": 1798338128.636345,
+    "fetched_at": 1798381744.6625493,
     "episodes": [
      {
       "season": 1,
@@ -301136,7 +301208,7 @@
   },
   "tmdb:109862": {
    "1": {
-    "fetched_at": 1798338128.8938663,
+    "fetched_at": 1798381744.8170264,
     "episodes": [
      {
       "season": 1,
@@ -301303,7 +301375,7 @@
   },
   "tmdb:87852": {
    "1": {
-    "fetched_at": 1798338129.0708845,
+    "fetched_at": 1798381744.966412,
     "episodes": [
      {
       "season": 1,
@@ -301350,7 +301422,7 @@
   },
   "tmdb:194718": {
    "1": {
-    "fetched_at": 1798338129.2578907,
+    "fetched_at": 1798381745.1365266,
     "episodes": [
      {
       "season": 1,
@@ -301645,7 +301717,38 @@
      }
     ]
    }
+  },
+  "tvdb:480598": {
+   "official": {
+    "fetched_at": 1798381765.7392776,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11894668,
+      "title": "TBA",
+      "date": "2027-01-10",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:329848": {
+   "1": {
+    "fetched_at": 1798381766.144844,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 7597092,
+      "url": "https://www.themoviedb.org/tv/329848/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-10"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-27T16:56:40+03:00"
+ "updated_at_riyadh": "2026-12-27T17:29:26+03:00"
 }

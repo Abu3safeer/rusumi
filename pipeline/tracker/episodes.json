@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T16:50+03:00",
+ "generated_at_riyadh": "2026-12-27T17:22+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,14 +12,14 @@
    "observations": 915,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 110,
-   "secs": 0
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 110,
    "secs": 1
   },
   "livechart": {
@@ -27,19 +27,24 @@
    "observations": 82,
    "secs": 1
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 184,
-   "secs": 3
+   "observations": 90,
+   "secs": 4
   },
   "hikka": {
    "ok": true,
-   "observations": 597,
-   "secs": 3
+   "observations": 596,
+   "secs": 6
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 184,
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 458,
+   "observations": 456,
    "secs": 9
   },
   "animeschedule": {
@@ -47,15 +52,10 @@
    "observations": 198,
    "secs": 10
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 90,
-   "secs": 36
-  },
   "tvmaze": {
    "ok": true,
    "observations": 492,
-   "secs": 63
+   "secs": 73
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 265,
-   "with_ar": 124
+   "shows": 264,
+   "with_ar": 123
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,101 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "TANK CHAIR: Sensha Isu",
-   "title_en": "TANK CHAIR",
-   "title_ar": "الكرسي الدبابة",
-   "anilist_id": 209499,
-   "anidb_id": null,
-   "mal_id": 63751,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-20T14:00:00Z",
-   "platform": [
-    "TikTok",
-    "Official Site",
-    "Instagram",
-    "Twitter",
-    "Official Site",
-    "Prime Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-20T14:02:16Z"
-  },
-  {
-   "title": "Dragon Ball Super: Beerus",
-   "title_en": "Dragon Ball Super: Beerus",
-   "title_ar": "دراغون بول سوبر: بيروس",
-   "anilist_id": 206814,
-   "anidb_id": null,
-   "mal_id": 63367,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-20T14:15:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Twitter",
-    "Netflix",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "crunchyroll",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-20T14:33:04Z"
-  },
   {
    "title": "MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen",
    "title_en": "MASHLE: MAGIC AND MUSCLES Season 2",
@@ -4518,44 +4423,6 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
-   "title": "BanG Dream! Yume∞Mita",
-   "title_en": "BanG Dream! YUME∞MITA",
-   "title_ar": null,
-   "anilist_id": 198376,
-   "anidb_id": null,
-   "mal_id": 62430,
-   "episode": 13,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-24T14:00:00Z",
-   "platform": [
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
    "title": "Golden Kamuy 4th Season",
    "title_en": "Golden Kamuy Season 4",
    "title_ar": "غولدن كاموي",
@@ -4691,6 +4558,44 @@
    ],
    "is_ecchi": true,
    "season": "ربيع 2000",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "BanG Dream! Yume∞Mita",
+   "title_en": "BanG Dream! YUME∞MITA",
+   "title_ar": null,
+   "anilist_id": 198376,
+   "anidb_id": null,
+   "mal_id": 62430,
+   "episode": 13,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-24T15:00:00Z",
+   "platform": [
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "Crunchyroll",
+    "YouTube"
+   ],
+   "jp_tv_stations": "BS日テレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -5218,8 +5123,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T14:22:37Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -5834,7 +5740,6 @@
    ],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
@@ -8338,7 +8243,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl",
     "syoboi",
@@ -8352,7 +8256,7 @@
      "tvmaze: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الجزء/الموسم (حسب Fribb episode_offset)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T09:21:51Z"
   },
@@ -8967,6 +8871,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -8977,7 +8882,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T12:42:42Z"
   },
@@ -9062,7 +8967,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T14:22:37Z"
   },
   {
    "title": "BAKI-DOU",
@@ -9193,6 +9100,45 @@
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
+   "title_en": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
+   "title_ar": "حصلت على مهارة غش في عالم آخر، وأصبحت لا مثيل لي في العالم الحقيقي أيضًا.",
+   "anilist_id": 153845,
+   "anidb_id": null,
+   "mal_id": 52830,
+   "episode": 13,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-27T15:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "Bilibili TV",
+    "YouTube",
+    "Netflix"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2023",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Xian Ni",
@@ -55564,5 +55510,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T13:50:37Z"
+ "last_checked_utc": "2026-12-27T14:22:37Z"
 }
