@@ -3342,6 +3342,27 @@
      "mapping": "none; resolved by mapped"
     }
    }
+  },
+  "197095": {
+   "series_romaji": "Kaketa Tsuki no Mercedes",
+   "anidb_aid": 19521,
+   "tvdb_series_id": 466600,
+   "tvdb_slug": "kaketa-tsuki-no-mercedes",
+   "tmdb_tv_id": 329098,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -13967,6 +13988,45 @@
    "relations": {
     "edges": []
    }
+  },
+  "197095": {
+   "id": 197095,
+   "title": {
+    "romaji": "Kaketa Tsuki no Mercedes",
+    "english": "Mercedes and the Waning Moon",
+    "native": "欠けた月のメルセデス"
+   },
+   "synonyms": [
+    "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat",
+    "欠けた月のメルセデス～吸血鬼の貴族に転生したけど捨てられそうなのでダンジョンを制覇する",
+    "Kaketa Tsuki no Mercedes: Kyuuketsuki no Kizoku ni Tensei Shitakedo Sute Rare Sounanode Dungeon wo Seiha Suru"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/197095",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 138237,
+       "title": {
+        "romaji": "Kaketa Tsuki no Mercedes: Kyuuketsuki no Kizoku ni Tensei Shita kedo Suteraresou nanode Dungeon wo Seiha Suru @COMIC"
+       }
+      }
+     },
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 173855,
+       "title": {
+        "romaji": "Kaketa Tsuki no Mercedes: Kyuuketsuki no Kizoku ni Tensei Shita kedo Suteraresou nanode Dungeon wo Seiha Suru"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -17305,6 +17365,12 @@
    "airingAt": 1799546400,
    "episode": 9,
    "mediaId": 206215
+  },
+  "197095:1": {
+   "id": 424759,
+   "airingAt": 1799566200,
+   "episode": 1,
+   "mediaId": 197095
   }
  },
  "episode_lists": {
@@ -301213,7 +301279,38 @@
      }
     ]
    }
+  },
+  "tvdb:466600": {
+   "official": {
+    "fetched_at": 1798358037.1500275,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 11884772,
+      "title": "TBA",
+      "date": "2027-01-10",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:329098": {
+   "1": {
+    "fetched_at": 1798358037.7766879,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 7558310,
+      "url": "https://www.themoviedb.org/tv/329098/season/1/episode/1",
+      "title": "Episode 1",
+      "date": null
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-27T10:23:11+03:00"
+ "updated_at_riyadh": "2026-12-27T10:53:57+03:00"
 }
