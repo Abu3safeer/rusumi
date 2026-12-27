@@ -400,7 +400,7 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 38,
+     "from_anilist_episode": 39,
      "mapping": "default season; resolved by mapped"
     }
    }
@@ -1759,14 +1759,14 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 12,
+     "from_anilist_episode": 13,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 12,
-     "mapping": "default season; resolved by mapped"
+     "from_anilist_episode": 13,
+     "mapping": "default season; resolved by mapped-date-conflict"
     }
    }
   },
@@ -16227,7 +16227,7 @@
    "mediaId": 209499
   },
   "206814:11": {
-   "id": 424309,
+   "id": 426803,
    "airingAt": 1797776100,
    "episode": 11,
    "mediaId": 206814
@@ -16815,7 +16815,7 @@
    "mediaId": 205896
   },
   "206814:12": {
-   "id": 424310,
+   "id": 426804,
    "airingAt": 1798380900,
    "episode": 12,
    "mediaId": 206814
@@ -17803,6 +17803,12 @@
    "airingAt": 1799571600,
    "episode": 400,
    "mediaId": 118123
+  },
+  "206814:13": {
+   "id": 426805,
+   "airingAt": 1799590500,
+   "episode": 13,
+   "mediaId": 206814
   }
  },
  "episode_lists": {
@@ -75532,7 +75538,7 @@
   },
   "tvdb:482144": {
    "official": {
-    "fetched_at": 1798363657.0658565,
+    "fetched_at": 1798410508.5411499,
     "episodes": [
      {
       "season": 1,
@@ -75674,7 +75680,7 @@
   },
   "tmdb:334103": {
    "1": {
-    "fetched_at": 1798363657.1398623,
+    "fetched_at": 1798410508.6908746,
     "episodes": [
      {
       "season": 1,
@@ -139019,7 +139025,7 @@
   },
   "tvdb:474655": {
    "official": {
-    "fetched_at": 1798363655.8598797,
+    "fetched_at": 1798410507.4802024,
     "episodes": [
      {
       "season": 1,
@@ -139377,7 +139383,7 @@
   },
   "tmdb:312123": {
    "1": {
-    "fetched_at": 1798363655.9373605,
+    "fetched_at": 1798410507.6204913,
     "episodes": [
      {
       "season": 1,
@@ -139682,13 +139688,21 @@
       "url": "https://www.themoviedb.org/tv/312123/season/1/episode/38",
       "title": "Episode 38",
       "date": "2026-12-20"
+     },
+     {
+      "season": 1,
+      "episode": 39,
+      "id": 8346720,
+      "url": "https://www.themoviedb.org/tv/312123/season/1/episode/39",
+      "title": "Episode 39",
+      "date": "2026-12-27"
      }
     ]
    }
   },
   "tvdb:483316": {
    "official": {
-    "fetched_at": 1798363655.4448848,
+    "fetched_at": 1798410506.936096,
     "episodes": [
      {
       "season": 1,
@@ -139731,7 +139745,7 @@
   },
   "tmdb:315682": {
    "1": {
-    "fetched_at": 1798363655.6209898,
+    "fetched_at": 1798410507.1754818,
     "episodes": [
      {
       "season": 1,
@@ -223850,7 +223864,7 @@
   },
   "tvdb:473154": {
    "official": {
-    "fetched_at": 1797777419.9800198,
+    "fetched_at": 1798410519.9446356,
     "episodes": [
      {
       "season": 1,
@@ -223955,7 +223969,7 @@
       "season": 1,
       "episode": 12,
       "id": 12091800,
-      "title": "TBA",
+      "title": "第六宇宙の破壊神",
       "date": "2026-12-27",
       "official_season": 1,
       "official_number": 12
@@ -223964,7 +223978,7 @@
       "season": 1,
       "episode": 13,
       "id": 12124684,
-      "title": "TBA",
+      "title": "第七宇宙の戦士達",
       "date": "2027-01-10",
       "official_season": 1,
       "official_number": 13
@@ -224028,7 +224042,7 @@
   },
   "tmdb:312359": {
    "1": {
-    "fetched_at": 1797777420.3803768,
+    "fetched_at": 1798410520.6332319,
     "episodes": [
      {
       "season": 1,
@@ -224123,7 +224137,7 @@
       "episode": 12,
       "id": 7890528,
       "url": "https://www.themoviedb.org/tv/312359/season/1/episode/12",
-      "title": "Episode 12",
+      "title": "Universe 6's God of Destruction",
       "date": "2026-12-27"
      },
      {
@@ -224131,7 +224145,7 @@
       "episode": 13,
       "id": 7904527,
       "url": "https://www.themoviedb.org/tv/312359/season/1/episode/13",
-      "title": "Episode 13",
+      "title": "Universe 7's Warriors",
       "date": "2027-01-03"
      },
      {
@@ -270967,7 +270981,7 @@
   },
   "tmdb:297921": {
    "1": {
-    "fetched_at": 1798363658.2167606,
+    "fetched_at": 1798410509.8496175,
     "episodes": [
      {
       "season": 1,
@@ -271214,7 +271228,7 @@
   },
   "tmdb:230246": {
    "1": {
-    "fetched_at": 1798363661.8528194,
+    "fetched_at": 1798410512.240259,
     "episodes": [
      {
       "season": 1,
@@ -271347,7 +271361,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798363661.9127922,
+    "fetched_at": 1798410512.3173597,
     "episodes": [
      {
       "season": 2,
@@ -271802,7 +271816,7 @@
   },
   "tvdb:486528": {
    "official": {
-    "fetched_at": 1798363658.1444547,
+    "fetched_at": 1798410509.7091823,
     "episodes": [
      {
       "season": 1,
@@ -272079,7 +272093,7 @@
   },
   "tmdb:337091": {
    "1": {
-    "fetched_at": 1798363656.5864458,
+    "fetched_at": 1798410518.335552,
     "episodes": [
      {
       "season": 1,
@@ -302714,5 +302728,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-28T00:27:55+03:00"
+ "updated_at_riyadh": "2026-12-28T01:28:41+03:00"
 }
