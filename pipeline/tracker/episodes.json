@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T13:36+03:00",
+ "generated_at_riyadh": "2026-12-27T14:08+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
-  "season_catalog": {
-   "ok": true,
-   "shows": 306,
-   "no_schedule": 63
-  },
   "anilist": {
    "ok": true,
-   "observations": 57
+   "observations": 58
   },
   "simkl": {
    "ok": true,
    "observations": 910,
    "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 111,
+   "secs": 1
   },
   "crunchyroll": {
    "ok": true,
@@ -30,27 +30,22 @@
   "hikka": {
    "ok": true,
    "observations": 598,
-   "secs": 4
+   "secs": 6
   },
   "bangumi": {
    "ok": true,
-   "observations": 85,
-   "secs": 4
-  },
-  "shikimori": {
-   "ok": true,
-   "observations": 111,
-   "secs": 5
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 452,
-   "secs": 8
+   "observations": 86,
+   "secs": 7
   },
   "youtube": {
    "ok": true,
-   "observations": 159,
-   "secs": 9
+   "observations": 171,
+   "secs": 8
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 454,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -60,7 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 490,
-   "secs": 68
+   "secs": 69
   },
   "donghua_platforms": {
    "ok": true,
@@ -70,7 +65,7 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 265,
+   "shows": 266,
    "with_ar": 125
   }
  },
@@ -5448,8 +5443,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T11:08:01Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -6890,8 +6886,8 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)"
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
@@ -7553,6 +7549,45 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 1982",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "LUPIN the Third: Mine Fujiko to Iu Onna",
+   "title_en": "Lupin the Third: The Woman Called Fujiko Mine",
+   "title_ar": null,
+   "anilist_id": 13203,
+   "anidb_id": null,
+   "mal_id": 13203,
+   "episode": 1,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-26T16:25:00Z",
+   "platform": [
+    "Crunchyroll",
+    "Crackle",
+    "HIDIVE"
+   ],
+   "jp_tv_stations": "日本テレビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Ecchi",
+    "Psychological",
+    "Thriller"
+   ],
+   "is_ecchi": true,
+   "season": "ربيع 2012",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -9059,13 +9094,21 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, syoboi)"
   },
   {
    "title": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
@@ -55581,5 +55624,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T10:36:00Z"
+ "last_checked_utc": "2026-12-27T11:08:01Z"
 }
