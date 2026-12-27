@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T00:09+03:00",
+ "generated_at_riyadh": "2026-12-28T00:22+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
@@ -22,11 +22,6 @@
    "observations": 50,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 85,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 78,
@@ -37,15 +32,20 @@
    "observations": 577,
    "secs": 6
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 431,
-   "secs": 10
-  },
   "youtube": {
    "ok": true,
    "observations": 143,
-   "secs": 11
+   "secs": 7
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 430,
+   "secs": 8
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 85,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -54,8 +54,8 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 492,
-   "secs": 62
+   "observations": 500,
+   "secs": 68
   },
   "donghua_platforms": {
    "ok": true,
@@ -4488,9 +4488,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-27T21:09:44Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8475,8 +8474,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -10054,6 +10053,39 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 399,
+   "episode_total": null,
+   "air_time_utc": "2027-01-03T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -13436,6 +13468,39 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 400,
+   "episode_total": null,
+   "air_time_utc": "2027-01-10T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -17281,6 +17346,39 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 401,
+   "episode_total": null,
+   "air_time_utc": "2027-01-17T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -21204,6 +21302,39 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 402,
+   "episode_total": null,
+   "air_time_utc": "2027-01-24T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Sazae-san",
    "title_en": null,
    "title_ar": "سازاي-سان",
@@ -25028,6 +25159,39 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 403,
+   "episode_total": null,
+   "air_time_utc": "2027-01-31T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -29076,6 +29240,39 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 404,
+   "episode_total": null,
+   "air_time_utc": "2027-02-07T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Sazae-san",
    "title_en": null,
    "title_ar": "سازاي-سان",
@@ -32813,6 +33010,39 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 405,
+   "episode_total": null,
+   "air_time_utc": "2027-02-14T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Sazae-san",
    "title_en": null,
    "title_ar": "سازاي-سان",
@@ -36519,6 +36749,39 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 406,
+   "episode_total": null,
+   "air_time_utc": "2027-02-21T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Sazae-san",
    "title_en": null,
    "title_ar": "سازاي-سان",
@@ -40188,6 +40451,39 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 407,
+   "episode_total": null,
+   "air_time_utc": "2027-02-28T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Sazae-san",
    "title_en": null,
    "title_ar": "سازاي-سان",
@@ -43825,6 +44121,39 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 408,
+   "episode_total": null,
+   "air_time_utc": "2027-03-07T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Sazae-san",
    "title_en": null,
    "title_ar": "سازاي-سان",
@@ -47308,6 +47637,39 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 409,
+   "episode_total": null,
+   "air_time_utc": "2027-03-14T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -50845,6 +51207,39 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 410,
+   "episode_total": null,
+   "air_time_utc": "2027-03-21T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Sazae-san",
    "title_en": null,
    "title_ar": "سازاي-سان",
@@ -53952,6 +54347,39 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Holo no Graffiti",
+   "title_en": null,
+   "title_ar": "رسومات هولو",
+   "anilist_id": 118123,
+   "anidb_id": null,
+   "mal_id": 44042,
+   "episode": 411,
+   "episode_total": null,
+   "air_time_utc": "2027-03-28T09:00:00Z",
+   "platform": [
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2019",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Sazae-san",
    "title_en": null,
    "title_ar": "سازاي-سان",
@@ -54544,5 +54972,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T21:09:44Z"
+ "last_checked_utc": "2026-12-27T21:22:36Z"
 }
