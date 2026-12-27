@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-27T10:16+03:00",
+ "generated_at_riyadh": "2026-12-27T12:21+03:00",
  "window_riyadh": "2026-12-20..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 48
+   "observations": 58
   },
   "simkl": {
    "ok": true,
@@ -14,7 +14,7 @@
   },
   "shikimori": {
    "ok": true,
-   "observations": 112,
+   "observations": 109,
    "secs": 1
   },
   "crunchyroll": {
@@ -24,38 +24,38 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 83,
+   "observations": 76,
    "secs": 1
   },
   "hikka": {
    "ok": true,
    "observations": 598,
-   "secs": 4
+   "secs": 3
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 159,
+   "secs": 5
   },
   "syoboi": {
    "ok": true,
-   "observations": 431,
-   "secs": 8
+   "observations": 450,
+   "secs": 9
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 82,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
    "observations": 198,
    "secs": 10
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 33,
-   "secs": 16
-  },
   "tvmaze": {
    "ok": true,
-   "observations": 486,
-   "secs": 57
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 0,
-   "secs": 112
+   "observations": 489,
+   "secs": 58
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 266,
-   "with_ar": 126
+   "shows": 265,
+   "with_ar": 125
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,242 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Ao no Hako Season 2",
-   "title_en": "Blue Box Season 2",
-   "title_ar": "الصندوق الأزرق - الموسم الثاني",
-   "anilist_id": 189123,
-   "anidb_id": null,
-   "mal_id": 61323,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-20T07:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Netflix",
-    "TikTok",
-    "Instagram"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Romance",
-    "Slice of Life",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 36",
-     "syoboi: ترقيم تراكمي: 36 = الحلقة 11 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-20T07:39:40Z"
-  },
-  {
-   "title": "Aoashi 2nd Season",
-   "title_en": "Aoashi Season 2",
-   "title_ar": "آوأشي - الموسم الثاني",
-   "anilist_id": 191788,
-   "anidb_id": null,
-   "mal_id": 61603,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-20T08:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "crunchyroll",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
-    ]
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-20T08:11:16Z"
-  },
-  {
-   "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
-   "title_en": "Mission: Yozakura Family Season 2 Part 2",
-   "title_ar": "مهمة: عائلة يوزاكورا - الموسم الثاني الجزء الثاني",
-   "anilist_id": 213657,
-   "anidb_id": null,
-   "mal_id": 64503,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-20T08:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "TikTok",
-    "Hulu",
-    "Disney Plus"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 50",
-     "syoboi: ترقيم تراكمي: 50 = الحلقة 11 داخل الموسم",
-     "tvmaze: ترقيم تراكمي: 23 − 12 = الحلقة 11 داخل الجزء/الموسم (حسب Fribb episode_offset)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-20T08:11:16Z"
-  },
-  {
-   "title": "Diamond no Ace act II: Second Season Part 2",
-   "title_en": "Ace of the Diamond act II -Second Season-",
-   "title_ar": "آيس أوف ذا دايموند Act II - الموسم الثاني الجزء الثاني",
-   "anilist_id": 213658,
-   "anidb_id": null,
-   "mal_id": 64505,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2026-12-20T08:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "crunchyroll",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "crunchyroll: ترقيم تراكمي: 24 − 13 = الحلقة 11 داخل الجزء/الموسم (حسب Fribb episode_offset)",
-     "syoboi: ترقيم تراكمي: 24 − 13 = الحلقة 11 داخل الجزء/الموسم (حسب Fribb episode_offset)"
-    ]
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-20T08:43:01Z"
-  },
-  {
-   "title": "Holo no Graffiti",
-   "title_en": null,
-   "title_ar": "رسومات هولو",
-   "anilist_id": 118123,
-   "anidb_id": null,
-   "mal_id": 44042,
-   "episode": 397,
-   "episode_total": null,
-   "air_time_utc": "2026-12-20T09:00:00Z",
-   "platform": [
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule"
-   ],
-   "sources_conflicting": [
-    "livechart"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 2 sources agree (anilist, animeschedule)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-20T09:14:23Z"
-  },
   {
    "title": "Sazae-san",
    "title_en": null,
@@ -5237,7 +5001,8 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [
     "syoboi"
@@ -5245,10 +5010,10 @@
    "cross_check": {
     "notes": [
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 2)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-24T15:04:34Z"
   },
@@ -5718,8 +5483,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T09:21:51Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -6272,7 +6038,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -6286,7 +6051,7 @@
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: ABEMA特設その他 / AT-X / BS11イレブン / TOKYO MX؛ الحلقة 12: ABEMA特設その他 / AT-X / BS11イレブン / TOKYO MX)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T13:53:56Z"
   },
@@ -6336,8 +6101,6 @@
    "cross_check": {
     "notes": [
      "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 9)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 5)",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 6)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
      "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, crunchyroll, livechart, simkl, tvmaze) تعرض الحلقة 12"
     ]
@@ -6651,13 +6414,14 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl"
+    "simkl",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T23:08:54Z"
   },
@@ -7943,13 +7707,14 @@
     }
    },
    "sources_agreed": [
-    "platform:Youku"
+    "platform:Youku",
+    "youtube"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
    "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
+   "confidence": "high",
+   "verification_level": 2,
    "platform_episode": 54,
    "platform_episode_url": "https://v.youku.com/v_show/id_XNjUzMDk4Nzk2OA==.html",
    "notes": "auto: official platform list (Youku) latest = 54",
@@ -8613,15 +8378,17 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "platform:Youku"
+    "youtube",
+    "platform:YouTube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 54"
+     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 54",
+     "youtube: ترقيم تراكمي: 54 = الحلقة 28 داخل الموسم"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, animeschedule, bangumi); official platform latest = 54",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, youtube, platform:YouTube)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T02:16:42Z"
   },
@@ -8707,7 +8474,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8719,7 +8485,9 @@
      "syoboi: ترقيم تراكمي: 37 = الحلقة 12 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T09:21:51Z"
   },
   {
    "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
@@ -8758,7 +8526,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8771,7 +8538,9 @@
      "tvmaze: ترقيم تراكمي: 24 − 12 = الحلقة 12 داخل الجزء/الموسم (حسب Fribb episode_offset)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T09:21:51Z"
   },
   {
    "title": "Diamond no Ace act II: Second Season Part 2",
@@ -8798,13 +8567,27 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "crunchyroll",
+    "hikka",
+    "livechart",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "crunchyroll: ترقيم تراكمي: 25 − 13 = الحلقة 12 داخل الجزء/الموسم (حسب Fribb episode_offset)",
+     "syoboi: ترقيم تراكمي: 25 − 13 = الحلقة 12 داخل الجزء/الموسم (حسب Fribb episode_offset)"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T09:21:51Z"
   },
   {
    "title": "Holo no Graffiti",
@@ -8831,13 +8614,23 @@
    "season": "ربيع 2019",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "hikka",
+    "livechart"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T09:21:51Z"
   },
   {
    "title": "Spirit Circle",
@@ -8868,13 +8661,31 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "livechart",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "tvmaze"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T09:21:51Z"
   },
   {
    "title": "Spirit Circle",
@@ -8905,13 +8716,32 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "livechart",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "cross_check": {
+    "notes": [
+     "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, tvmaze)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Spirit Circle",
@@ -8942,13 +8772,32 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "livechart",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "cross_check": {
+    "notes": [
+     "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, tvmaze)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Spirit Circle",
@@ -8979,13 +8828,32 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "livechart",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "cross_check": {
+    "notes": [
+     "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, tvmaze)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Spirit Circle",
@@ -9016,13 +8884,32 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "livechart",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "cross_check": {
+    "notes": [
+     "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 5 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, tvmaze)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Spirit Circle",
@@ -9053,13 +8940,32 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "livechart",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "cross_check": {
+    "notes": [
+     "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 6 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, tvmaze)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Spirit Circle",
@@ -9090,13 +8996,32 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "livechart",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "bangumi",
+    "crunchyroll",
+    "hikka",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "cross_check": {
+    "notes": [
+     "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 7 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ]
+   },
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, tvmaze)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Sazae-san",
@@ -9124,13 +9049,21 @@
    "season": "خريف 1969",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "animeschedule",
+    "hikka",
+    "livechart"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 2 sources agree (anilist, hikka)"
   },
   {
    "title": "Umayuru: Full Gate!",
@@ -55663,5 +55596,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T07:16:19Z"
+ "last_checked_utc": "2026-12-27T09:21:51Z"
 }
