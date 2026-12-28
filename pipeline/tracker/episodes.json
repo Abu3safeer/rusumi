@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T02:26+03:00",
+ "generated_at_riyadh": "2026-12-28T02:59+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,25 +12,20 @@
    "observations": 913,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
-  },
   "shikimori": {
    "ok": true,
    "observations": 106,
+   "secs": 0
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 78,
    "secs": 1
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 143,
-   "secs": 2
   },
   "hikka": {
    "ok": true,
@@ -39,23 +34,28 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 411,
-   "secs": 10
+   "observations": 406,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
    "secs": 11
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 85,
-   "secs": 45
+   "observations": 143,
+   "secs": 21
   },
   "tvmaze": {
    "ok": true,
    "observations": 532,
-   "secs": 58
+   "secs": 59
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 85,
+   "secs": 237
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,38 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Chickip Dancers 2nd Season",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 170659,
-   "anidb_id": null,
-   "mal_id": 53320,
-   "episode": 13,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-20T23:45:00Z",
-   "platform": [
-    "Official Site"
-   ],
-   "jp_tv_stations": "NHK Eテレ",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Wu Shang Shen Di 2",
    "title_en": null,
@@ -4451,9 +4419,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-27T23:26:53Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -8437,8 +8404,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -55448,5 +55415,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T23:26:53Z"
+ "last_checked_utc": "2026-12-27T23:59:49Z"
 }
