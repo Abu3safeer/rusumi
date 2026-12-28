@@ -1,50 +1,45 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T14:33+03:00",
+ "generated_at_riyadh": "2026-12-28T15:05+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 49
+   "observations": 48
   },
   "simkl": {
    "ok": true,
    "observations": 978,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 107,
-   "secs": 0
+   "secs": 1
   },
-  "bangumi": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 84,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 77,
-   "secs": 1
+   "secs": 2
   },
   "youtube": {
    "ok": true,
    "observations": 147,
-   "secs": 2
+   "secs": 3
   },
   "hikka": {
    "ok": true,
    "observations": 604,
-   "secs": 5
+   "secs": 3
   },
   "syoboi": {
    "ok": true,
-   "observations": 438,
+   "observations": 439,
    "secs": 10
   },
   "animeschedule": {
@@ -55,7 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 444,
-   "secs": 49
+   "secs": 57
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 83,
+   "secs": 75
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,71 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Mahou no Princess Minky Momo",
-   "title_en": "Fairy Princess Minky Momo",
-   "title_ar": "مغامرات حنين",
-   "anilist_id": 518,
-   "anidb_id": null,
-   "mal_id": 518,
-   "episode": 12,
-   "episode_total": 63,
-   "air_time_utc": "2026-12-21T11:57:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Instagram",
-    "Twitter"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mahou Shoujo"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 1982",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Dokonjou Gaeru",
-   "title_en": "The Gutsy Frog",
-   "title_ar": null,
-   "anilist_id": 5618,
-   "anidb_id": null,
-   "mal_id": 5618,
-   "episode": 24,
-   "episode_total": 103,
-   "air_time_utc": "2026-12-21T12:00:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "J:COM BS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1972",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Basilisk: Kouga Ninpouchou",
    "title_en": "Basilisk",
@@ -55386,5 +55321,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T11:33:50Z"
+ "last_checked_utc": "2026-12-28T12:05:42Z"
 }
