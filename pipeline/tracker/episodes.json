@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T12:57+03:00",
+ "generated_at_riyadh": "2026-12-28T13:29+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 50
+   "observations": 49
   },
   "simkl": {
    "ok": true,
@@ -22,6 +22,11 @@
    "observations": 107,
    "secs": 0
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 84,
+   "secs": 1
+  },
   "livechart": {
    "ok": true,
    "observations": 77,
@@ -29,33 +34,28 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 148,
-   "secs": 3
+   "observations": 147,
+   "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 604,
-   "secs": 3
+   "secs": 4
   },
-  "bangumi": {
+  "syoboi": {
    "ok": true,
-   "observations": 85,
-   "secs": 9
+   "observations": 439,
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
    "secs": 10
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 434,
-   "secs": 12
-  },
   "tvmaze": {
    "ok": true,
    "observations": 444,
-   "secs": 50
+   "secs": 49
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,50 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Tunshi Xingkong 4",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 166219,
-   "anidb_id": null,
-   "mal_id": 56524,
-   "episode": 255,
-   "episode_total": 175,
-   "air_time_utc": "2026-12-21T10:17:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/324olz7ilvo2j5f/w4103hjqavl.html",
-     "episode": 255
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 255,
-   "platform_episode_url": "https://v.qq.com/x/cover/324olz7ilvo2j5f/w4103hjqavl.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 255",
-   "released_at_utc": "2026-12-21T10:17:40Z"
-  },
   {
    "title": "UFO Robo Grendizer",
    "title_en": "UFO Robo Grendizer",
@@ -6011,8 +5967,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -55323,5 +55279,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T09:57:47Z"
+ "last_checked_utc": "2026-12-28T10:29:08Z"
 }
