@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T06:54+03:00",
+ "generated_at_riyadh": "2026-12-28T07:26+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
@@ -15,7 +15,7 @@
   "shikimori": {
    "ok": true,
    "observations": 107,
-   "secs": 0
+   "secs": 1
   },
   "crunchyroll": {
    "ok": true,
@@ -24,38 +24,38 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 78,
+   "observations": 77,
    "secs": 1
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 142,
+   "secs": 4
   },
   "hikka": {
    "ok": true,
    "observations": 605,
-   "secs": 7
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
    "observations": 407,
-   "secs": 8
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
    "secs": 11
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 85,
-   "secs": 37
-  },
   "tvmaze": {
    "ok": true,
    "observations": 441,
-   "secs": 68
+   "secs": 63
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 54,
-   "secs": 82
+   "observations": 30,
+   "secs": 424
   },
   "donghua_platforms": {
    "ok": true,
@@ -5087,13 +5087,14 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "simkl"
+    "simkl",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-25T23:08:54Z"
   },
@@ -7450,7 +7451,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -7458,7 +7458,6 @@
     "tvmaze"
    ],
    "sources_conflicting": [
-    "bangumi",
     "crunchyroll",
     "livechart",
     "tvmaze"
@@ -7466,7 +7465,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T09:21:51Z"
   },
@@ -7504,13 +7503,11 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "tvmaze"
    ],
    "sources_conflicting": [
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -7522,7 +7519,7 @@
      "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, crunchyroll, livechart, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -7559,13 +7556,11 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "tvmaze"
    ],
    "sources_conflicting": [
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -7577,7 +7572,7 @@
      "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, crunchyroll, livechart, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -7614,13 +7609,11 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "tvmaze"
    ],
    "sources_conflicting": [
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -7632,7 +7625,7 @@
      "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, crunchyroll, livechart, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -7669,13 +7662,11 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "tvmaze"
    ],
    "sources_conflicting": [
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -7687,7 +7678,7 @@
      "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 5 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, crunchyroll, livechart, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -7724,13 +7715,11 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "tvmaze"
    ],
    "sources_conflicting": [
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -7742,7 +7731,7 @@
      "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 6 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, crunchyroll, livechart, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -7779,13 +7768,11 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "tvmaze"
    ],
    "sources_conflicting": [
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -7797,7 +7784,7 @@
      "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 7 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, crunchyroll, livechart, tvmaze)",
    "release_status": "held_low_confidence"
   },
   {
@@ -7870,15 +7857,15 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "livechart",
-    "syoboi"
+    "syoboi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, syoboi, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T12:11:07Z"
   },
@@ -7917,7 +7904,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -7928,7 +7914,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T12:42:42Z"
   },
@@ -8001,7 +7987,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -8012,7 +7997,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T14:22:37Z"
   },
@@ -8081,7 +8066,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
@@ -8095,7 +8079,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T14:55:38Z"
   },
@@ -8131,25 +8115,22 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "crunchyroll",
     "livechart",
     "simkl",
+    "tvmaze"
+   ],
+   "sources_conflicting": [
     "syoboi",
-    "tvmaze",
     "youtube"
    ],
-   "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "تنبيه: 2 مصادر مستقلة (syoboi, youtube) تعرض الحلقة 26 بدل 13 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-27T14:55:38Z"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, tvmaze)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
@@ -8450,7 +8431,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "bangumi",
     "hikka",
     "simkl",
     "tvmaze",
@@ -8458,11 +8438,9 @@
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": [
-     "bangumi: ترقيم داخل الموسم: 45 = التراكمي 173"
-    ]
+    "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, simkl, tvmaze, platform:Tencent Video)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, simkl, tvmaze, platform:Tencent Video)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T09:54:01Z"
   },
@@ -55283,5 +55261,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T03:54:00Z"
+ "last_checked_utc": "2026-12-28T04:26:14Z"
 }
