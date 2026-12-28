@@ -74,26 +74,26 @@
   }
  },
  "tracker_run_utc": "2026-12-28T13:40:42Z",
- "run_at_utc": "2026-12-28T13:46:41Z",
+ "run_at_utc": "2026-12-28T14:16:13Z",
  "mode": "live",
- "run_secs": 359,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/52306968470",
+ "run_secs": 241,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/52312378349",
  "steps": {
   "tracker": {
-   "rc": 0,
-   "secs": 299
+   "rc": 1,
+   "secs": 177
   },
   "match": {
    "rc": 0,
-   "secs": 41
+   "secs": 42
   },
   "links": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "enrich": {
    "rc": 0,
-   "secs": 2
+   "secs": 0
   },
   "publish": {
    "rc": 0,
@@ -101,36 +101,36 @@
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
-   "secs": 0
+   "secs": 5
   }
  },
- "ok": true,
+ "ok": false,
  "gaps": {
-  "episodes_with_gaps": 93,
+  "episodes_with_gaps": 94,
   "missing": {
-   "anidb_eid": 88,
+   "anidb_eid": 89,
    "tvdb": 29,
    "tmdb": 24,
-   "episode_link": 22,
+   "episode_link": 23,
    "cover": 0
   },
   "due": {
    "match": 1,
-   "links": 0,
+   "links": 1,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-28T13:46:41Z",
-  "sent": 0,
+  "run_utc": "2026-12-28T14:16:08Z",
+  "sent": 1,
   "queue_left": 0,
   "ok": true,
   "error": null,
-  "posted_total": 424,
+  "posted_total": 425,
   "reformatted": 0,
   "buttons_fixed": 0,
   "format_version": 2,
@@ -140,8 +140,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-28T13:46:40Z",
-  "site_hash": "454a5a918407ad99",
+  "checked_utc": "2026-12-28T14:16:08Z",
+  "site_hash": "2ccd317fca304a14",
   "result": "throttled",
   "next_allowed_utc": "2026-12-28T14:39:37Z",
   "last_push_utc": "2026-12-28T11:39:37Z"
