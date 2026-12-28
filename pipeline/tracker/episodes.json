@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T19:17+03:00",
+ "generated_at_riyadh": "2026-12-28T19:49+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 47
+   "observations": 46
   },
   "simkl": {
    "ok": true,
@@ -22,40 +22,40 @@
    "observations": 50,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 82,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 77,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 81,
+   "secs": 1
+  },
   "hikka": {
    "ok": true,
    "observations": 604,
-   "secs": 7
+   "secs": 4
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 147,
+   "secs": 5
   },
   "syoboi": {
    "ok": true,
-   "observations": 429,
-   "secs": 10
+   "observations": 427,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
    "secs": 11
   },
-  "youtube": {
-   "ok": true,
-   "observations": 147,
-   "secs": 17
-  },
   "tvmaze": {
    "ok": true,
-   "observations": 445,
-   "secs": 59
+   "observations": 454,
+   "secs": 71
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 252,
-   "with_ar": 114
+   "shows": 251,
+   "with_ar": 113
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,45 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "One Punch Man 3",
-   "title_en": "One-Punch Man Season 3",
-   "title_ar": "ون بنش مان 3",
-   "anilist_id": 153800,
-   "anidb_id": null,
-   "mal_id": 52807,
-   "episode": 35,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-21T16:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Instagram",
-    "Hulu",
-    "Netflix",
-    "Disney Plus"
-   ],
-   "jp_tv_stations": "テレビ東京",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Sci-Fi",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2025",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Captain Tsubasa (2018)",
    "title_en": "Captain Tsubasa (2018)",
@@ -2120,41 +2081,6 @@
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
-  },
-  {
-   "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai 2",
-   "title_en": "Love Live! Nijigasaki High School Idol Club Season 2",
-   "title_ar": null,
-   "anilist_id": 133891,
-   "anidb_id": null,
-   "mal_id": 48916,
-   "episode": 13,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-23T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2022",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Love Hina",
@@ -7593,8 +7519,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -8434,6 +8360,41 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 2018",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai 2",
+   "title_en": "Love Live! Nijigasaki High School Idol Club Season 2",
+   "title_ar": null,
+   "anilist_id": 133891,
+   "anidb_id": null,
+   "mal_id": 48916,
+   "episode": 13,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-28T17:29:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": "HBC北海道放送",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Music",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2022",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -55103,5 +55064,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T16:17:37Z"
+ "last_checked_utc": "2026-12-28T16:49:33Z"
 }

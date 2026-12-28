@@ -3476,6 +3476,27 @@
      "mapping": "none; resolved by mapped-date-conflict"
     }
    }
+  },
+  "187303": {
+   "series_romaji": "Giant Ojou-sama",
+   "anidb_aid": 19192,
+   "tvdb_series_id": 460935,
+   "tvdb_slug": "giant-ojou-sama",
+   "tmdb_tv_id": 285623,
+   "numbering": {
+    "tvdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "default season; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -14363,6 +14384,32 @@
      }
     ]
    }
+  },
+  "187303": {
+   "id": 187303,
+   "title": {
+    "romaji": "Giant Ojou-sama",
+    "english": "Giant Ojosama",
+    "native": "ジャイアントお嬢様"
+   },
+   "synonyms": [],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/187303",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 140569,
+       "title": {
+        "romaji": "Giant Ojou-sama"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -17839,6 +17886,12 @@
    "airingAt": 1799679600,
    "episode": 2,
    "mediaId": 205430
+  },
+  "187303:1": {
+   "id": 424871,
+   "airingAt": 1799685000,
+   "episode": 1,
+   "mediaId": 187303
   }
  },
  "episode_lists": {
@@ -292835,7 +292888,7 @@
   },
   "tvdb:472832": {
    "official": {
-    "fetched_at": 1798432700.7653792,
+    "fetched_at": 1798476942.7418125,
     "episodes": [
      {
       "season": 1,
@@ -292851,7 +292904,7 @@
   },
   "tmdb:312047": {
    "1": {
-    "fetched_at": 1798432700.9617639,
+    "fetched_at": 1798476942.939047,
     "episodes": [
      {
       "season": 1,
@@ -302466,7 +302519,7 @@
   },
   "tmdb:295536": {
    "1": {
-    "fetched_at": 1798432700.30075,
+    "fetched_at": 1798476942.1871336,
     "episodes": [
      {
       "season": 1,
@@ -302713,7 +302766,7 @@
   },
   "tmdb:302189": {
    "1": {
-    "fetched_at": 1798432700.5041065,
+    "fetched_at": 1798476942.6496181,
     "episodes": [
      {
       "season": 1,
@@ -303585,7 +303638,38 @@
      }
     ]
    }
+  },
+  "tvdb:460935": {
+   "official": {
+    "fetched_at": 1798476943.4228985,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 10999178,
+      "title": "襲来！巨大侵略者ですわ／成長！膨らむ夢と侵略者ですわ",
+      "date": "2027-01-12",
+      "official_season": 1,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:285623": {
+   "1": {
+    "fetched_at": 1798476943.7172961,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 6019733,
+      "url": "https://www.themoviedb.org/tv/285623/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-12"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-28T19:23:15+03:00"
+ "updated_at_riyadh": "2026-12-28T19:55:43+03:00"
 }
