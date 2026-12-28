@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T04:36+03:00",
+ "generated_at_riyadh": "2026-12-28T05:07+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
@@ -20,48 +20,48 @@
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 0
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 78,
-   "secs": 1
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 143,
    "secs": 2
   },
   "bangumi": {
    "ok": true,
    "observations": 86,
-   "secs": 6
+   "secs": 2
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 143,
+   "secs": 3
   },
   "hikka": {
    "ok": true,
    "observations": 605,
-   "secs": 6
+   "secs": 3
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 407,
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 11
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 398,
-   "secs": 13
+   "secs": 10
   },
   "tvmaze": {
    "ok": true,
    "observations": 441,
-   "secs": 50
+   "secs": 51
   },
   "donghua_platforms": {
-   "ok": true,
+   "ok": false,
    "shows": 40,
    "new_records": 20,
-   "errors": 0
+   "errors": 1
   },
   "arabic_titles": {
    "ok": true,
@@ -76,226 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Wu Shang Shen Di 2",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 134107,
-   "anidb_id": null,
-   "mal_id": 48956,
-   "episode": 668,
-   "episode_total": 620,
-   "air_time_utc": "2026-12-21T01:51:00Z",
-   "platform": [
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2021",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200ilydv1a/e4103uq9yo6.html",
-     "episode": 668
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 668,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200ilydv1a/e4103uq9yo6.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 668",
-   "released_at_utc": "2026-12-21T01:51:47Z"
-  },
-  {
-   "title": "Ni Tian Zhizun",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 136862,
-   "anidb_id": null,
-   "mal_id": 49448,
-   "episode": 577,
-   "episode_total": 580,
-   "air_time_utc": "2026-12-21T02:00:00Z",
-   "platform": [
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2021",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200azkttu2/i4103ztmte0.html",
-     "episode": 577
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 577,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200azkttu2/i4103ztmte0.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 577",
-   "released_at_utc": "2026-12-21T01:51:47Z"
-  },
-  {
-   "title": "Xian Ni",
-   "title_en": "Renegade Immortal",
-   "title_ar": "الخالد المتمرّد",
-   "anilist_id": 137653,
-   "anidb_id": null,
-   "mal_id": 55809,
-   "episode": 172,
-   "episode_total": 180,
-   "air_time_utc": "2026-12-21T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2023",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "simkl",
-    "tvmaze",
-    "platform:Tencent Video"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "bangumi: ترقيم داخل الموسم: 44 = التراكمي 172"
-    ]
-   },
-   "notes": "auto: 5 sources agree (anilist, bangumi, simkl, tvmaze, platform:Tencent Video)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-20T10:14:29Z"
-  },
-  {
-   "title": "Yi Zhan Cangqiong",
-   "title_en": "GuAn",
-   "title_ar": "ضربة تشقّ السماء",
-   "anilist_id": 206273,
-   "anidb_id": null,
-   "mal_id": 62789,
-   "episode": 23,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-21T02:00:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjU1MDAwNzc0MA==.html",
-     "episode": 23
-    }
-   },
-   "sources_agreed": [
-    "platform:Youku",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 23,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjU1MDAwNzc0MA==.html",
-   "notes": "auto: official platform list (Youku) latest = 23",
-   "released_at_utc": "2026-12-21T01:51:47Z"
-  },
-  {
-   "title": "Yuusanchi! from Yuuhachi",
-   "title_en": "YU-SANCHi! from YU-HACHi",
-   "title_ar": "يوسانتشي! من يوهاتشي",
-   "anilist_id": 214593,
-   "anidb_id": null,
-   "mal_id": 64717,
-   "episode": 23,
-   "episode_total": null,
-   "air_time_utc": "2026-12-21T02:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 5 sources agree (anilist, bangumi, livechart, simkl, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-21T02:28:23Z"
-  },
   {
    "title": "Maomao no Hitorigoto 3rd Season",
    "title_en": null,
@@ -4419,9 +4199,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-28T01:36:04Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -6312,8 +6091,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -7254,7 +7033,7 @@
    ],
    "cross_check": {
     "notes": [
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: アニメLIVE؛ الحلقة 12: テレビ朝日). التفسير المرجّح: القنوات (アニメLIVE) تبث الحلقة 11 بينما القنوات (テレビ朝日) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (livechart) تعرض الحلقة 12"
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: アニメLIVE؛ الحلقة 12: YouTube / テレビ朝日). التفسير المرجّح: القنوات (アニメLIVE) تبث الحلقة 11 بينما القنوات (YouTube / テレビ朝日) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (livechart) تعرض الحلقة 12"
     ]
    },
    "notes": "auto: 4 sources agree (anilist, bangumi, livechart, syoboi)",
@@ -7531,7 +7310,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 37",
-     "syoboi: ترقيم تراكمي: 37 = الحلقة 12 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 37 = الحلقة 12 داخل الموسم",
+     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 3: YouTube؛ الحلقة 37: Abemaアニメ / CBCテレビ / HBC北海道放送 / MBS毎日放送 / TBS)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8636,6 +8416,50 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Ni Tian Zhizun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 136862,
+   "anidb_id": null,
+   "mal_id": 49448,
+   "episode": 579,
+   "episode_total": 580,
+   "air_time_utc": "2026-12-28T02:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2021",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200azkttu2/c4103z3uzs8.html",
+     "episode": 579
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 579,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200azkttu2/c4103z3uzs8.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 579",
+   "released_at_utc": "2026-12-28T02:07:44Z"
+  },
+  {
    "title": "Xian Ni",
    "title_en": "Renegade Immortal",
    "title_ar": "الخالد المتمرّد",
@@ -8678,18 +8502,99 @@
    "cross_check": {
     "notes": [
      "bangumi: ترقيم داخل الموسم: 45 = التراكمي 173"
-    ],
+    ]
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, simkl, tvmaze); official platform latest = 173",
+   "release_status": "released",
+   "released_at_utc": "2026-12-27T09:54:01Z"
+  },
+  {
+   "title": "Yi Zhan Cangqiong",
+   "title_en": "GuAn",
+   "title_ar": "ضربة تشقّ السماء",
+   "anilist_id": 206273,
+   "anidb_id": null,
+   "mal_id": 62789,
+   "episode": 24,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-28T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "cross_check": {
     "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200aaogpgh/w41035a29b9.html",
-     "episode": 173
+     "platform": "Youku",
+     "url": "https://v.youku.com/v_show/id_XNjYyOTg5MDQzNg==.html",
+     "episode": 24
     }
    },
-   "notes": "auto: official platform list (Tencent Video) latest = 173",
+   "sources_agreed": [
+    "platform:Youku",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
    "release_status": "released",
-   "platform_episode": 173,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200aaogpgh/w41035a29b9.html",
-   "released_at_utc": "2026-12-27T09:54:01Z"
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 24,
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjYyOTg5MDQzNg==.html",
+   "notes": "auto: official platform list (Youku) latest = 24",
+   "released_at_utc": "2026-12-28T02:07:44Z"
+  },
+  {
+   "title": "Wu Shang Shen Di 2",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 134107,
+   "anidb_id": null,
+   "mal_id": 48956,
+   "episode": 670,
+   "episode_total": 620,
+   "air_time_utc": "2026-12-28T02:07:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2021",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200ilydv1a/g4103kqyzah.html",
+     "episode": 670
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 670,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200ilydv1a/g4103kqyzah.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 670",
+   "released_at_utc": "2026-12-28T02:07:44Z"
   },
   {
    "title": "Hotaru no Yomeiri: Choitashi",
@@ -55421,5 +55326,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T01:36:04Z"
+ "last_checked_utc": "2026-12-28T02:07:44Z"
 }
