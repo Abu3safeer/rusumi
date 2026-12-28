@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T05:07+03:00",
+ "generated_at_riyadh": "2026-12-28T05:41+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,56 +12,56 @@
    "observations": 913,
    "secs": 0
   },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 0
+  },
   "shikimori": {
    "ok": true,
    "observations": 107,
    "secs": 0
   },
-  "crunchyroll": {
+  "bangumi": {
    "ok": true,
-   "observations": 50,
+   "observations": 86,
    "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 78,
-   "secs": 2
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 86,
-   "secs": 2
+   "secs": 1
   },
   "youtube": {
    "ok": true,
    "observations": 143,
-   "secs": 3
+   "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 605,
-   "secs": 3
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 407,
-   "secs": 10
+   "secs": 4
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 10
+   "secs": 11
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 405,
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 441,
-   "secs": 51
+   "secs": 50
   },
   "donghua_platforms": {
-   "ok": false,
+   "ok": true,
    "shows": 40,
    "new_records": 20,
-   "errors": 1
+   "errors": 0
   },
   "arabic_titles": {
    "ok": true,
@@ -4199,8 +4199,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-28T02:41:06Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -6091,8 +6092,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8494,9 +8495,9 @@
     "animeschedule",
     "bangumi",
     "hikka",
-    "platform:Tencent Video",
     "simkl",
-    "tvmaze"
+    "tvmaze",
+    "platform:Tencent Video"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -8504,7 +8505,7 @@
      "bangumi: ترقيم داخل الموسم: 45 = التراكمي 173"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, simkl, tvmaze); official platform latest = 173",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, simkl, tvmaze, platform:Tencent Video)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T09:54:01Z"
   },
@@ -55326,5 +55327,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T02:07:44Z"
+ "last_checked_utc": "2026-12-28T02:41:06Z"
 }
