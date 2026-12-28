@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T00:56+03:00",
+ "generated_at_riyadh": "2026-12-29T01:45+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,14 +12,14 @@
    "observations": 978,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 105,
+   "secs": 0
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
@@ -27,35 +27,35 @@
    "observations": 74,
    "secs": 1
   },
-  "bangumi": {
+  "hikka": {
    "ok": true,
-   "observations": 81,
-   "secs": 2
+   "observations": 603,
+   "secs": 6
   },
   "youtube": {
    "ok": true,
    "observations": 147,
-   "secs": 2
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 603,
-   "secs": 4
+   "secs": 8
   },
   "syoboi": {
    "ok": true,
-   "observations": 401,
-   "secs": 10
+   "observations": 390,
+   "secs": 8
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 81,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 10
+   "secs": 12
   },
   "tvmaze": {
    "ok": true,
    "observations": 483,
-   "secs": 51
+   "secs": 63
   },
   "donghua_platforms": {
    "ok": true,
@@ -8206,6 +8206,36 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 2022",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Ganbare! Lulu Lolo 2nd Season",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 20864,
+   "anidb_id": null,
+   "mal_id": 26163,
+   "episode": 7,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-28T23:45:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [],
+   "is_ecchi": false,
+   "season": "خريف 2014",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -54875,5 +54905,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T21:56:43Z"
+ "last_checked_utc": "2026-12-28T22:45:23Z"
 }
