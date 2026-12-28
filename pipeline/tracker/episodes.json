@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T16:09+03:00",
+ "generated_at_riyadh": "2026-12-28T16:40+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
-  "season_catalog": {
-   "ok": true,
-   "shows": 305,
-   "no_schedule": 64
-  },
   "anilist": {
    "ok": true,
-   "observations": 49
+   "observations": 48
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 0
   },
   "simkl": {
    "ok": true,
@@ -20,11 +20,6 @@
   "shikimori": {
    "ok": true,
    "observations": 107,
-   "secs": 0
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
    "secs": 1
   },
   "livechart": {
@@ -32,35 +27,35 @@
    "observations": 77,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 147,
+   "secs": 2
+  },
   "bangumi": {
    "ok": true,
-   "observations": 84,
-   "secs": 2
+   "observations": 83,
+   "secs": 4
   },
   "hikka": {
    "ok": true,
    "observations": 604,
-   "secs": 6
+   "secs": 5
   },
   "syoboi": {
    "ok": true,
-   "observations": 439,
-   "secs": 8
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 147,
-   "secs": 8
+   "observations": 440,
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 12
+   "secs": 10
   },
   "tvmaze": {
    "ok": true,
    "observations": 444,
-   "secs": 67
+   "secs": 49
   },
   "donghua_platforms": {
    "ok": true,
@@ -7794,8 +7789,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -8499,6 +8494,44 @@
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Tempal: Item no Chikara",
+   "title_en": "Overgeared",
+   "title_ar": "أوفرغيرد: قوة العتاد",
+   "anilist_id": 212888,
+   "anidb_id": null,
+   "mal_id": 64340,
+   "episode": 1,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-28T14:30:00Z",
+   "platform": [
+    "Official Site",
+    "Crunchyroll",
+    "Twitter",
+    "Instagram",
+    "TikTok"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Battle Spirits [Re] Zekkai no Kuu",
@@ -55159,5 +55192,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T13:09:07Z"
+ "last_checked_utc": "2026-12-28T13:40:42Z"
 }
