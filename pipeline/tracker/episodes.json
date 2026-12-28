@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T02:17+03:00",
+ "generated_at_riyadh": "2026-12-29T02:47+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,15 +12,15 @@
    "observations": 978,
    "secs": 0
   },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 0
+  },
   "shikimori": {
    "ok": true,
    "observations": 105,
    "secs": 0
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
   },
   "bangumi": {
    "ok": true,
@@ -40,22 +40,22 @@
   "hikka": {
    "ok": true,
    "observations": 603,
-   "secs": 4
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 389,
-   "secs": 9
+   "secs": 5
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 384,
+   "secs": 11
+  },
   "tvmaze": {
    "ok": true,
    "observations": 524,
-   "secs": 51
+   "secs": 47
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,36 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Ganbare! Lulu Lolo 2nd Season",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 20864,
-   "anidb_id": null,
-   "mal_id": 26163,
-   "episode": 5,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-21T23:45:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": "NHK Eテレ",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [],
-   "is_ecchi": false,
-   "season": "خريف 2014",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Lian Qi Shiwan Nian",
    "title_en": null,
@@ -5199,8 +5169,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -54905,5 +54875,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T23:17:25Z"
+ "last_checked_utc": "2026-12-28T23:47:58Z"
 }
