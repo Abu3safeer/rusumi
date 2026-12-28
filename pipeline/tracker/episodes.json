@@ -1,16 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T13:29+03:00",
+ "generated_at_riyadh": "2026-12-28T14:00+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 49
-  },
-  "simkl": {
-   "ok": true,
-   "observations": 921,
-   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
@@ -27,6 +22,11 @@
    "observations": 84,
    "secs": 1
   },
+  "simkl": {
+   "ok": true,
+   "observations": 921,
+   "secs": 1
+  },
   "livechart": {
    "ok": true,
    "observations": 77,
@@ -35,7 +35,7 @@
   "youtube": {
    "ok": true,
    "observations": 147,
-   "secs": 2
+   "secs": 4
   },
   "hikka": {
    "ok": true,
@@ -44,18 +44,18 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 439,
-   "secs": 10
+   "observations": 438,
+   "secs": 11
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 10
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 444,
-   "secs": 49
+   "secs": 50
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,35 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "UFO Robo Grendizer",
-   "title_en": "UFO Robo Grendizer",
-   "title_ar": "مغامرات الفضاء - جريندايزر",
-   "anilist_id": 1985,
-   "anidb_id": null,
-   "mal_id": 1985,
-   "episode": 51,
-   "episode_total": 74,
-   "air_time_utc": "2026-12-21T10:30:00Z",
-   "platform": [],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mecha"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1975",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Mahou no Princess Minky Momo",
    "title_en": "Fairy Princess Minky Momo",
@@ -8573,6 +8544,71 @@
    ],
    "is_ecchi": false,
    "season": "خريف 1975",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Mahou no Princess Minky Momo",
+   "title_en": "Fairy Princess Minky Momo",
+   "title_ar": "مغامرات حنين",
+   "anilist_id": 518,
+   "anidb_id": null,
+   "mal_id": 518,
+   "episode": 13,
+   "episode_total": 63,
+   "air_time_utc": "2026-12-28T11:57:00Z",
+   "platform": [
+    "Crunchyroll",
+    "Instagram",
+    "Twitter"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mahou Shoujo"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 1982",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 34,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-28T12:00:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 1972",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -55279,5 +55315,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T10:29:08Z"
+ "last_checked_utc": "2026-12-28T11:00:55Z"
 }
