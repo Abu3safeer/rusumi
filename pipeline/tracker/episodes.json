@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T20:21+03:00",
+ "generated_at_riyadh": "2026-12-28T20:54+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
@@ -15,22 +15,22 @@
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 0
+   "secs": 1
   },
   "shikimori": {
    "ok": true,
    "observations": 106,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 81,
+   "secs": 1
+  },
   "livechart": {
    "ok": true,
    "observations": 77,
    "secs": 1
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 81,
-   "secs": 2
   },
   "youtube": {
    "ok": true,
@@ -44,8 +44,8 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 426,
-   "secs": 10
+   "observations": 424,
+   "secs": 11
   },
   "animeschedule": {
    "ok": true,
@@ -55,7 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 454,
-   "secs": 47
+   "secs": 52
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,41 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai 2",
-   "title_en": "Love Live! Nijigasaki High School Idol Club Season 2",
-   "title_ar": null,
-   "anilist_id": 133891,
-   "anidb_id": null,
-   "mal_id": 48916,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-21T17:29:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": "HBC北海道放送",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2022",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Hotel Inhumans",
    "title_en": "HOTEL INHUMANS",
@@ -54946,5 +54911,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T17:21:40Z"
+ "last_checked_utc": "2026-12-28T17:54:11Z"
 }
