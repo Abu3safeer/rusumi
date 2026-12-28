@@ -1,11 +1,16 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T14:00+03:00",
+ "generated_at_riyadh": "2026-12-28T14:33+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 49
+  },
+  "simkl": {
+   "ok": true,
+   "observations": 978,
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
@@ -22,11 +27,6 @@
    "observations": 84,
    "secs": 1
   },
-  "simkl": {
-   "ok": true,
-   "observations": 921,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 77,
@@ -35,17 +35,17 @@
   "youtube": {
    "ok": true,
    "observations": 147,
-   "secs": 4
+   "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 604,
-   "secs": 4
+   "secs": 5
   },
   "syoboi": {
    "ok": true,
    "observations": 438,
-   "secs": 11
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
@@ -55,7 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 444,
-   "secs": 50
+   "secs": 49
   },
   "donghua_platforms": {
    "ok": true,
@@ -2029,13 +2029,14 @@
     }
    },
    "sources_agreed": [
-    "platform:Bilibili"
+    "platform:Bilibili",
+    "simkl"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
    "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
+   "confidence": "high",
+   "verification_level": 2,
    "platform_episode": 2,
    "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep8835754",
    "notes": "auto: official platform list (Bilibili) latest = 2",
@@ -6468,13 +6469,14 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "livechart"
+    "livechart",
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
+   "notes": "auto: 4 sources agree (anilist, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T22:16:00Z"
   },
@@ -7349,6 +7351,7 @@
     "bangumi",
     "crunchyroll",
     "livechart",
+    "simkl",
     "tvmaze"
    ],
    "cross_check": {
@@ -7395,6 +7398,7 @@
     "bangumi",
     "crunchyroll",
     "livechart",
+    "simkl",
     "tvmaze"
    ],
    "sources_conflicting": [
@@ -7406,12 +7410,11 @@
     "tvmaze"
    ],
    "cross_check": {
-    "notes": [
-     "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
-    ]
+    "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-28T11:33:50Z"
   },
   {
    "title": "Spirit Circle",
@@ -7450,6 +7453,7 @@
     "bangumi",
     "crunchyroll",
     "livechart",
+    "simkl",
     "tvmaze"
    ],
    "sources_conflicting": [
@@ -7461,12 +7465,11 @@
     "tvmaze"
    ],
    "cross_check": {
-    "notes": [
-     "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
-    ]
+    "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-28T11:33:50Z"
   },
   {
    "title": "Spirit Circle",
@@ -7505,6 +7508,7 @@
     "bangumi",
     "crunchyroll",
     "livechart",
+    "simkl",
     "tvmaze"
    ],
    "sources_conflicting": [
@@ -7516,12 +7520,11 @@
     "tvmaze"
    ],
    "cross_check": {
-    "notes": [
-     "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
-    ]
+    "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-28T11:33:50Z"
   },
   {
    "title": "Spirit Circle",
@@ -7560,6 +7563,7 @@
     "bangumi",
     "crunchyroll",
     "livechart",
+    "simkl",
     "tvmaze"
    ],
    "sources_conflicting": [
@@ -7571,12 +7575,11 @@
     "tvmaze"
    ],
    "cross_check": {
-    "notes": [
-     "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 5 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
-    ]
+    "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-28T11:33:50Z"
   },
   {
    "title": "Spirit Circle",
@@ -7615,6 +7618,7 @@
     "bangumi",
     "crunchyroll",
     "livechart",
+    "simkl",
     "tvmaze"
    ],
    "sources_conflicting": [
@@ -7626,12 +7630,11 @@
     "tvmaze"
    ],
    "cross_check": {
-    "notes": [
-     "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 6 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
-    ]
+    "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-28T11:33:50Z"
   },
   {
    "title": "Spirit Circle",
@@ -7670,6 +7673,7 @@
     "bangumi",
     "crunchyroll",
     "livechart",
+    "simkl",
     "tvmaze"
    ],
    "sources_conflicting": [
@@ -7681,12 +7685,11 @@
     "tvmaze"
    ],
    "cross_check": {
-    "notes": [
-     "تنبيه: 2 مصادر مستقلة (simkl, syoboi) تعرض الحلقة 1 بدل 7 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
-    ]
+    "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, tvmaze)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-28T11:33:50Z"
   },
   {
    "title": "Sazae-san",
@@ -8023,7 +8026,6 @@
     "bangumi",
     "crunchyroll",
     "livechart",
-    "simkl",
     "syoboi",
     "tvmaze",
     "youtube"
@@ -8036,7 +8038,7 @@
      "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-28T05:43:49Z"
   },
@@ -8597,6 +8599,75 @@
    "episode": 34,
    "episode_total": 103,
    "air_time_utc": "2026-12-28T12:00:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 1972",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Basilisk: Kouga Ninpouchou",
+   "title_en": "Basilisk",
+   "title_ar": "باسيليسك",
+   "anilist_id": 67,
+   "anidb_id": null,
+   "mal_id": 67,
+   "episode": 12,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-28T12:25:00Z",
+   "platform": [
+    "Hulu",
+    "Crunchyroll",
+    "Twitter",
+    "Official Site"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2005",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 35,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-28T12:30:00Z",
    "platform": [
     "Official Site",
     "YouTube"
@@ -55315,5 +55386,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T11:00:55Z"
+ "last_checked_utc": "2026-12-28T11:33:50Z"
 }
