@@ -1,20 +1,32 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T16:40+03:00",
+ "generated_at_riyadh": "2026-12-28T17:41+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 237
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 18
+  },
   "anilist": {
    "ok": true,
-   "observations": 48
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
+   "observations": 47
   },
   "simkl": {
    "ok": true,
    "observations": 978,
+   "secs": 0
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 0
   },
   "shikimori": {
@@ -34,18 +46,18 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 83,
+   "observations": 82,
    "secs": 4
   },
   "hikka": {
    "ok": true,
    "observations": 604,
-   "secs": 5
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 440,
-   "secs": 10
+   "observations": 437,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -55,7 +67,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 444,
-   "secs": 49
+   "secs": 53
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,58 +88,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "PSYЯEN",
-   "title_en": "PSYREN",
-   "title_ar": "سايرن",
-   "anilist_id": 204011,
-   "anidb_id": null,
-   "mal_id": 63098,
-   "episode": 9,
-   "episode_total": 10,
-   "air_time_utc": "2026-12-21T14:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "crunchyroll",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 7)"
-    ]
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-21T15:16:19Z"
-  },
   {
    "title": "Dogul Wang",
    "title_en": "Tomb Raider King",
@@ -5413,7 +5373,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "platform:Tencent Video",
     "simkl",
@@ -5773,7 +5732,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -5783,7 +5741,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-26T14:33:22Z"
   },
@@ -8480,6 +8438,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "shikimori",
@@ -8490,10 +8449,13 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 7)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 8)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 10 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-28T14:41:49Z"
   },
   {
    "title": "Tempal: Item no Chikara",
@@ -8523,6 +8485,76 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Love Hina",
+   "title_en": "Love Hina",
+   "title_ar": null,
+   "anilist_id": 189,
+   "anidb_id": null,
+   "mal_id": 189,
+   "episode": 12,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-28T15:00:00Z",
+   "platform": [
+    "OceanVeil"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "season": "ربيع 2000",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Giant Gorg",
+   "title_en": "Giant Gorg",
+   "title_ar": "العملاق غورغ",
+   "anilist_id": 3327,
+   "anidb_id": null,
+   "mal_id": 3327,
+   "episode": 4,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-28T15:30:00Z",
+   "platform": [
+    "Tubi TV",
+    "Crunchyroll",
+    "Amazon Prime Video",
+    "RetroCrush"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 1984",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -55192,5 +55224,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T13:40:42Z"
+ "last_checked_utc": "2026-12-28T14:41:49Z"
 }
