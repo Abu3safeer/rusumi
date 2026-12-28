@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T20:54+03:00",
+ "generated_at_riyadh": "2026-12-28T21:25+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,25 +12,25 @@
    "observations": 978,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
-  },
   "shikimori": {
    "ok": true,
    "observations": 106,
-   "secs": 1
+   "secs": 0
   },
-  "bangumi": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 81,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 77,
    "secs": 1
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 81,
+   "secs": 2
   },
   "youtube": {
    "ok": true,
@@ -40,12 +40,12 @@
   "hikka": {
    "ok": true,
    "observations": 604,
-   "secs": 5
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
    "observations": 424,
-   "secs": 11
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
@@ -55,7 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 454,
-   "secs": 52
+   "secs": 54
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 250,
-   "with_ar": 112
+   "shows": 249,
+   "with_ar": 111
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,41 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Hotel Inhumans",
-   "title_en": "HOTEL INHUMANS",
-   "title_ar": "فندق اللاإنسانيين",
-   "anilist_id": 184034,
-   "anidb_id": null,
-   "mal_id": 60260,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-21T18:20:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "テレビ東京",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2025",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Ganbare! Lulu Lolo 2nd Season",
    "title_en": null,
@@ -54911,5 +54876,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T17:54:11Z"
+ "last_checked_utc": "2026-12-28T18:25:12Z"
 }
