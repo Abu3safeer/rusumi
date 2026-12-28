@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T06:12+03:00",
+ "generated_at_riyadh": "2026-12-28T06:54+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
@@ -15,7 +15,7 @@
   "shikimori": {
    "ok": true,
    "observations": 107,
-   "secs": 1
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
@@ -30,11 +30,11 @@
   "hikka": {
    "ok": true,
    "observations": 605,
-   "secs": 5
+   "secs": 7
   },
   "syoboi": {
    "ok": true,
-   "observations": 406,
+   "observations": 407,
    "secs": 8
   },
   "animeschedule": {
@@ -42,20 +42,20 @@
    "observations": 338,
    "secs": 11
   },
-  "tvmaze": {
-   "ok": true,
-   "observations": 441,
-   "secs": 71
-  },
   "bangumi": {
    "ok": true,
    "observations": 85,
-   "secs": 86
+   "secs": 37
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 441,
+   "secs": 68
   },
   "youtube": {
    "ok": true,
-   "observations": 0,
-   "secs": 118
+   "observations": 54,
+   "secs": 82
   },
   "donghua_platforms": {
    "ok": true,
@@ -6491,13 +6491,14 @@
     }
    },
    "sources_agreed": [
-    "platform:Youku"
+    "platform:Youku",
+    "youtube"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
    "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
+   "confidence": "high",
+   "verification_level": 2,
    "platform_episode": 54,
    "platform_episode_url": "https://v.youku.com/v_show/id_XNjUzMDk4Nzk2OA==.html",
    "notes": "auto: official platform list (Youku) latest = 54",
@@ -7165,15 +7166,17 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "youtube",
     "platform:YouTube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 54"
+     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 54",
+     "youtube: ترقيم تراكمي: 54 = الحلقة 28 داخل الموسم"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, platform:YouTube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, youtube, platform:YouTube)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T02:16:42Z"
   },
@@ -8133,16 +8136,18 @@
     "livechart",
     "simkl",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T14:55:38Z"
   },
@@ -55278,5 +55283,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T03:12:46Z"
+ "last_checked_utc": "2026-12-28T03:54:00Z"
 }

@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T06:27:21+03:00",
- "source_generated_at": "2026-12-28T06:12+03:00",
+ "generated_at_riyadh": "2026-12-28T07:00:15+03:00",
+ "source_generated_at": "2026-12-28T06:54+03:00",
  "counts": {
   "total": 253,
   "full": 134,
-  "partial": 103,
-  "unmatched": 16
+  "partial": 107,
+  "unmatched": 12
  },
  "matches": [
   {
@@ -261,7 +261,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:22+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:01+03:00"
   },
   {
    "key": "218938:11",
@@ -295,7 +295,7 @@
     "series_name": "Firefly Wedding",
     "season_number": 0,
     "episode_number": 11,
-    "episode_title": "上手くいきますように",
+    "episode_title": "Extra 11: Hope it Goes Well",
     "episode_title_original": "上手くいきますように",
     "episode_id": 12151620,
     "episode_url": "https://thetvdb.com/series/hotaru-no-yomeiri/episodes/12151620",
@@ -324,15 +324,14 @@
    },
    "notes": [
     "companion short: TVDB lists it under the parent series as Special S0E11",
-    "companion short: TMDB lists it under the parent series as Special S0E11",
-    "TVDB and TMDB titles differ for the same S0E11 ('上手くいきますように' vs 'Extra 11: Hope it Goes Well'); check manually"
+    "companion short: TMDB lists it under the parent series as Special S0E11"
    ],
    "status": "partial",
    "matched_in": [
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:08+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:04+03:00"
   },
   {
    "key": "166219:255",
@@ -920,7 +919,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:20+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:04+03:00"
   },
   {
    "key": "213188:29",
@@ -1693,7 +1692,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:20+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:04+03:00"
   },
   {
    "key": "207329:12",
@@ -1861,7 +1860,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:20+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:04+03:00"
   },
   {
    "key": "218008:20",
@@ -1920,7 +1919,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:07+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:04+03:00"
   },
   {
    "key": "204656:51",
@@ -1990,7 +1989,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:07+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:04+03:00"
   },
   {
    "key": "185725:240",
@@ -2138,7 +2137,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:20+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:04+03:00"
   },
   {
    "key": "214974:27",
@@ -2254,9 +2253,22 @@
     "mirror_status": "no_anidb_mapping"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486872,
+    "id_source": "TVDB v4 search 'Three-Body Animated Anthology: Parallel Realms' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486872",
+    "series_name": "The Three-Body Problem: Parallel Realms",
+    "series_name_original": "三体短篇集：平行之境",
+    "season_number": 1,
+    "episode_number": 1,
+    "episode_title": "一天",
+    "episode_title_original": "一天",
+    "episode_title_ar": null,
+    "episode_id": 12153385,
+    "episode_url": "https://thetvdb.com/series/486872/episodes/12153385",
+    "air_date": "2026-12-23",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": 346619,
@@ -2274,17 +2286,20 @@
    },
    "numbering": {
     "anilist": "E1",
+    "tvdb": "S1E1",
     "tmdb": "S1E1"
    },
    "notes": [
     "episode not found in AniList airingSchedule; using episodes.json time",
+    "TVDB has no English episode title; episode_title is TVDB's original-language title",
     "TMDB title is a placeholder ('Episode 1')"
    ],
    "status": "partial",
    "matched_in": [
+    "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:07+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:03+03:00"
   },
   {
    "key": "220211:2",
@@ -2314,9 +2329,22 @@
     "mirror_status": "no_anidb_mapping"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486872,
+    "id_source": "TVDB v4 search 'Three-Body Animated Anthology: Parallel Realms' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486872",
+    "series_name": "The Three-Body Problem: Parallel Realms",
+    "series_name_original": "三体短篇集：平行之境",
+    "season_number": 1,
+    "episode_number": 2,
+    "episode_title": "火鸡科学家",
+    "episode_title_original": "火鸡科学家",
+    "episode_title_ar": null,
+    "episode_id": 12153386,
+    "episode_url": "https://thetvdb.com/series/486872/episodes/12153386",
+    "air_date": "2026-12-23",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": 346619,
@@ -2334,17 +2362,20 @@
    },
    "numbering": {
     "anilist": "E2",
+    "tvdb": "S1E2",
     "tmdb": "S1E2"
    },
    "notes": [
     "episode not found in AniList airingSchedule; using episodes.json time",
+    "TVDB has no English episode title; episode_title is TVDB's original-language title",
     "TMDB title is a placeholder ('Episode 2')"
    ],
    "status": "partial",
    "matched_in": [
+    "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:06+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:03+03:00"
   },
   {
    "key": "152677:12",
@@ -2482,7 +2513,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:06+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:03+03:00"
   },
   {
    "key": "176314:12",
@@ -3078,7 +3109,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:06+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:03+03:00"
   },
   {
    "key": "122510:5",
@@ -3108,9 +3139,22 @@
     "mirror_status": "no_anidb_mapping"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486528,
+    "id_source": "TVDB v4 search 'Xue Zhong Han Dao Xíng' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486528-2026",
+    "series_name": "Warriors Brisk in Snow",
+    "series_name_original": "雪中悍刀行 (2026)",
+    "season_number": 1,
+    "episode_number": 5,
+    "episode_title": "Sabre in the Snow",
+    "episode_title_original": "雪中刀",
+    "episode_title_ar": null,
+    "episode_id": 12143551,
+    "episode_url": "https://thetvdb.com/series/486528-2026/episodes/12143551",
+    "air_date": "2026-12-24",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": 297921,
@@ -3128,6 +3172,7 @@
    },
    "numbering": {
     "anilist": "E5",
+    "tvdb": "S1E5",
     "tmdb": "S1E5"
    },
    "notes": [
@@ -3136,9 +3181,10 @@
    ],
    "status": "partial",
    "matched_in": [
+    "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:06+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:03+03:00"
   },
   {
    "key": "212969:24",
@@ -3357,7 +3403,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:22:06+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:03+03:00"
   },
   {
    "key": "188034:12",
@@ -3397,9 +3443,22 @@
     "mirror_status": "episode_not_listed_in_anidb_yet"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 461531,
+    "id_source": "TVDB v4 search 'ガールズ＆パンツァー もっとらぶらぶ作戦です！' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/news-girls-and-panzer-motto-love-love-sakusen-desu",
+    "series_name": "Girls und Panzer - Operation: More Love Love!",
+    "series_name_original": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
+    "season_number": 1,
+    "episode_number": 12,
+    "episode_title": "Girls & Panzer - Operation: More Love Love!: Act 4, Part 3",
+    "episode_title_original": "ガールズ＆パンツァー もっとらぶらぶ作戦です: Act 4, Part 3",
+    "episode_title_ar": null,
+    "episode_id": 11842087,
+    "episode_url": "https://thetvdb.com/series/news-girls-and-panzer-motto-love-love-sakusen-desu/episodes/11842087",
+    "air_date": "2026-04-09",
+    "air_date_matches": false,
+    "mapping": "none; resolved by mapped-date-conflict",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -3409,14 +3468,18 @@
    },
    "numbering": {
     "anilist": "E12",
-    "anidb": "E12"
+    "anidb": "E12",
+    "tvdb": "S1E12"
    },
-   "notes": [],
+   "notes": [
+    "TVDB: mapped episode has air date 2026-04-09, AniList JST date 2026-12-24"
+   ],
    "status": "partial",
    "matched_in": [
-    "anidb"
+    "anidb",
+    "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:05+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:02+03:00"
   },
   {
    "key": "213805:13",
@@ -3913,7 +3976,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:05+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:02+03:00"
   },
   {
    "key": "136862:578",
@@ -4060,7 +4123,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:05+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:02+03:00"
   },
   {
    "key": "202846:3",
@@ -4110,7 +4173,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:05+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:02+03:00"
   },
   {
    "key": "188036:7",
@@ -4170,7 +4233,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:05+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:02+03:00"
   },
   {
    "key": "194207:13",
@@ -4729,9 +4792,22 @@
     "mirror_status": "episode_not_listed_in_anidb_yet"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 482144,
+    "id_source": "TVDB v4 search 'Ghost Meets Gal!' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/482144",
+    "series_name": "Ghost Meets Gal!",
+    "series_name_original": "ごーすと・みーつ・ぎゃる！",
+    "season_number": 1,
+    "episode_number": 14,
+    "episode_title": "Ghost meets Gal!",
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12151040,
+    "episode_url": "https://thetvdb.com/series/482144/episodes/12151040",
+    "air_date": "2026-12-26",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -4740,14 +4816,16 @@
    },
    "numbering": {
     "anilist": "E14",
-    "anidb": "E14"
+    "anidb": "E14",
+    "tvdb": "S1E14"
    },
    "notes": [],
    "status": "partial",
    "matched_in": [
-    "anidb"
+    "anidb",
+    "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:05+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:02+03:00"
   },
   {
    "key": "183231:38",
@@ -5242,7 +5320,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:05+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:02+03:00"
   },
   {
    "key": "202851:30",
@@ -5300,7 +5378,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:05+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:02+03:00"
   },
   {
    "key": "966:1367",
@@ -5342,8 +5420,9 @@
    "tvdb": {
     "series_id": 79654,
     "id_source": "Anime-Lists/Fribb mapping",
-    "series_name": null,
-    "series_name_original": null,
+    "series_url": "https://thetvdb.com/series/crayon-shin-chan",
+    "series_name": "Shin Chan",
+    "series_name_original": "クレヨンしんちゃん",
     "season_number": null,
     "episode_number": null,
     "episode_title": null,
@@ -5376,7 +5455,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:22:05+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:02+03:00"
   },
   {
    "key": "195571:12",
@@ -6046,7 +6125,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:22+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:02+03:00"
   },
   {
    "key": "204269:38",
@@ -6096,7 +6175,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:22+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:01+03:00"
   },
   {
    "key": "213298:13",
@@ -6167,7 +6246,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:22+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:01+03:00"
   },
   {
    "key": "218011:13",
@@ -6239,7 +6318,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:22+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:01+03:00"
   },
   {
    "key": "185646:90",
@@ -6470,7 +6549,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:22+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:01+03:00"
   },
   {
    "key": "206523:39",
@@ -6597,9 +6676,22 @@
     "mirror_status": "episode_not_listed_in_anidb_yet"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 379070,
+    "id_source": "TVDB v4 search 'The God of War Dominates' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/martial-master",
+    "series_name": "Martial Master",
+    "series_name_original": "武神主宰",
+    "season_number": 1,
+    "episode_number": 721,
+    "episode_title": "Episode 721",
+    "episode_title_original": "第721集",
+    "episode_title_ar": null,
+    "episode_id": 12045008,
+    "episode_url": "https://thetvdb.com/series/martial-master/episodes/12045008",
+    "air_date": "2026-12-27",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -6608,16 +6700,18 @@
    },
    "numbering": {
     "anilist": "E721",
-    "anidb": "E721"
+    "anidb": "E721",
+    "tvdb": "S1E721"
    },
    "notes": [
     "episode not found in AniList airingSchedule; using episodes.json time"
    ],
    "status": "partial",
    "matched_in": [
-    "anidb"
+    "anidb",
+    "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:22+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:01+03:00"
   },
   {
    "key": "185725:241",
@@ -6689,7 +6783,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:21+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:01+03:00"
   },
   {
    "key": "206215:7",
@@ -6734,7 +6828,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:21:21+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:01+03:00"
   },
   {
    "key": "213356:28",
@@ -6792,7 +6886,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:21+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:01+03:00"
   },
   {
    "key": "220171:115",
@@ -6844,7 +6938,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:21+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:00+03:00"
   },
   {
    "key": "189123:12",
@@ -7148,9 +7242,22 @@
     "mirror_status": "episode_not_listed_in_anidb_yet"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 400547,
+    "id_source": "TVDB v4 search 'Holo no Graffiti' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/holo-no-graffiti",
+    "series_name": "Holo no Graffiti",
+    "series_name_original": "ホロのぐらふぃてぃ",
+    "season_number": 1,
+    "episode_number": 398,
+    "episode_title": null,
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12007823,
+    "episode_url": "https://thetvdb.com/series/holo-no-graffiti/episodes/12007823",
+    "air_date": "2026-12-27",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -7159,14 +7266,18 @@
    },
    "numbering": {
     "anilist": "E398",
-    "anidb": "E398"
+    "anidb": "E398",
+    "tvdb": "S1E398"
    },
-   "notes": [],
+   "notes": [
+    "TVDB episode title is 'TBA' (not set yet)"
+   ],
    "status": "partial",
    "matched_in": [
-    "anidb"
+    "anidb",
+    "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:21+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:00+03:00"
   },
   {
    "key": "219548:1",
@@ -7311,7 +7422,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:21+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:00+03:00"
   },
   {
    "key": "186541:13",
@@ -7981,7 +8092,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:21:21+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:00+03:00"
   },
   {
    "key": "218938:12",
@@ -8026,7 +8137,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:23:08+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:05+03:00"
   },
   {
    "key": "204011:10",
@@ -8447,7 +8558,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:08+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:05+03:00"
   },
   {
    "key": "204656:53",
@@ -8505,7 +8616,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:08+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:05+03:00"
   },
   {
    "key": "199409:26",
@@ -8563,7 +8674,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:08+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:05+03:00"
   },
   {
    "key": "214974:29",
@@ -8854,9 +8965,22 @@
     "mirror_status": "no_anidb_mapping"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486528,
+    "id_source": "TVDB v4 search 'Xue Zhong Han Dao Xíng' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486528-2026",
+    "series_name": "Warriors Brisk in Snow",
+    "series_name_original": "雪中悍刀行 (2026)",
+    "season_number": 1,
+    "episode_number": 6,
+    "episode_title": null,
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12143552,
+    "episode_url": "https://thetvdb.com/series/486528-2026/episodes/12143552",
+    "air_date": "2026-12-31",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": 297921,
@@ -8874,16 +8998,19 @@
    },
    "numbering": {
     "anilist": "E6",
+    "tvdb": "S1E6",
     "tmdb": "S1E6"
    },
    "notes": [
+    "TVDB episode title is 'TBA' (not set yet)",
     "TMDB title is a placeholder ('Episode 6')"
    ],
    "status": "partial",
    "matched_in": [
+    "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:08+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:05+03:00"
   },
   {
    "key": "168102:1",
@@ -8942,7 +9069,7 @@
    "matched_in": [
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:08+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:05+03:00"
   },
   {
    "key": "214974:30",
@@ -9100,7 +9227,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:05+03:00"
   },
   {
    "key": "206283:3",
@@ -9158,7 +9285,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:05+03:00"
   },
   {
    "key": "217624:14",
@@ -9203,7 +9330,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:23:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:05+03:00"
   },
   {
    "key": "195448:1",
@@ -9261,7 +9388,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:06+03:00"
   },
   {
    "key": "213497:1",
@@ -9395,7 +9522,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:23:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:06+03:00"
   },
   {
    "key": "202846:4",
@@ -9445,7 +9572,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:06+03:00"
   },
   {
    "key": "219924:1",
@@ -9495,7 +9622,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:06+03:00"
   },
   {
    "key": "203275:10",
@@ -9926,7 +10053,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:24+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:06+03:00"
   },
   {
    "key": "214260:27",
@@ -10157,7 +10284,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:24+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:06+03:00"
   },
   {
    "key": "966:1368",
@@ -10199,8 +10326,9 @@
    "tvdb": {
     "series_id": 79654,
     "id_source": "Anime-Lists/Fribb mapping",
-    "series_name": null,
-    "series_name_original": null,
+    "series_url": "https://thetvdb.com/series/crayon-shin-chan",
+    "series_name": "Shin Chan",
+    "series_name_original": "クレヨンしんちゃん",
     "season_number": null,
     "episode_number": null,
     "episode_title": null,
@@ -10233,7 +10361,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:32+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:06+03:00"
   },
   {
    "key": "8687:948",
@@ -10310,7 +10438,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:34+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:06+03:00"
   },
   {
    "key": "235:1226",
@@ -10389,7 +10517,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:36+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:07+03:00"
   },
   {
    "key": "212799:13",
@@ -10614,7 +10742,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:36+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:07+03:00"
   },
   {
    "key": "213298:14",
@@ -10686,7 +10814,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:23:36+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:07+03:00"
   },
   {
    "key": "185646:91",
@@ -10770,7 +10898,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:24:16+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:07+03:00"
   },
   {
    "key": "202957:48",
@@ -10917,7 +11045,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:24:16+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:07+03:00"
   },
   {
    "key": "206523:40",
@@ -10995,7 +11123,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:01+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:07+03:00"
   },
   {
    "key": "155723:438",
@@ -11040,7 +11168,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:25:01+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:07+03:00"
   },
   {
    "key": "206215:8",
@@ -11085,7 +11213,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:25:01+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:07+03:00"
   },
   {
    "key": "118123:399",
@@ -11125,9 +11253,22 @@
     "mirror_status": "episode_not_listed_in_anidb_yet"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 400547,
+    "id_source": "TVDB v4 search 'Holo no Graffiti' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/holo-no-graffiti",
+    "series_name": "Holo no Graffiti",
+    "series_name_original": "ホロのぐらふぃてぃ",
+    "season_number": 1,
+    "episode_number": 399,
+    "episode_title": null,
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12007824,
+    "episode_url": "https://thetvdb.com/series/holo-no-graffiti/episodes/12007824",
+    "air_date": "2027-01-03",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -11136,14 +11277,18 @@
    },
    "numbering": {
     "anilist": "E399",
-    "anidb": "E399"
+    "anidb": "E399",
+    "tvdb": "S1E399"
    },
-   "notes": [],
+   "notes": [
+    "TVDB episode title is 'TBA' (not set yet)"
+   ],
    "status": "partial",
    "matched_in": [
-    "anidb"
+    "anidb",
+    "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:01+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:08+03:00"
   },
   {
    "key": "2406:2865",
@@ -11201,7 +11346,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:01+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:08+03:00"
   },
   {
    "key": "215835:14",
@@ -11259,7 +11404,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:01+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:08+03:00"
   },
   {
    "key": "214969:1",
@@ -11552,9 +11697,22 @@
     "mirror_status": "no_anidb_mapping"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486032,
+    "id_source": "TVDB v4 search 'Karada ni Ii Otoko' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486032",
+    "series_name": "He Does a Body Good",
+    "series_name_original": "カラダにイイ男",
+    "season_number": 1,
+    "episode_number": 1,
+    "episode_title": "A MAN",
+    "episode_title_original": "Episode 1",
+    "episode_title_ar": null,
+    "episode_id": 12121024,
+    "episode_url": "https://thetvdb.com/series/486032/episodes/12121024",
+    "air_date": "2027-01-04",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": 345446,
@@ -11572,14 +11730,16 @@
    },
    "numbering": {
     "anilist": "E1",
+    "tvdb": "S1E1",
     "tmdb": "S1E1"
    },
    "notes": [],
    "status": "partial",
    "matched_in": [
+    "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:01+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:08+03:00"
   },
   {
    "key": "206798:1",
@@ -11706,9 +11866,22 @@
     "mirror_status": "anidb_anime_not_in_animap"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486031,
+    "id_source": "TVDB v4 search 'Hagure Idol: Jigoku-hen' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486031",
+    "series_name": "Booty Royale: Never Go Down Without a Fight!",
+    "series_name_original": "はぐれアイドル地獄変",
+    "season_number": 1,
+    "episode_number": 1,
+    "episode_title": "Episode 1",
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12120947,
+    "episode_url": "https://thetvdb.com/series/486031/episodes/12120947",
+    "air_date": "2027-01-04",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -11717,14 +11890,16 @@
    },
    "numbering": {
     "anilist": "E1",
-    "anidb": "E1"
+    "anidb": "E1",
+    "tvdb": "S1E1"
    },
    "notes": [],
    "status": "partial",
    "matched_in": [
-    "anidb"
+    "anidb",
+    "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:02+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:08+03:00"
   },
   {
    "key": "137653:174",
@@ -11937,9 +12112,22 @@
     "mirror_status": "episode_not_listed_in_anidb_yet"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486273,
+    "id_source": "TVDB v4 search 'ハルとゲン ～70歳、はじめての子育て～' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486273-70",
+    "series_name": "ハルとゲン ～70歳、はじめての子育て～",
+    "series_name_original": "ハルとゲン ～70歳、はじめての子育て～",
+    "season_number": 1,
+    "episode_number": 1,
+    "episode_title": null,
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12129784,
+    "episode_url": "https://thetvdb.com/series/486273-70/episodes/12129784",
+    "air_date": "2027-01-04",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -11948,14 +12136,18 @@
    },
    "numbering": {
     "anilist": "E1",
-    "anidb": "E1"
+    "anidb": "E1",
+    "tvdb": "S1E1"
    },
-   "notes": [],
+   "notes": [
+    "TVDB episode title is 'TBA' (not set yet)"
+   ],
    "status": "partial",
    "matched_in": [
-    "anidb"
+    "anidb",
+    "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:02+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:08+03:00"
   },
   {
    "key": "207251:1",
@@ -12082,9 +12274,22 @@
     "mirror_status": "episode_not_listed_in_anidb_yet"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486194,
+    "id_source": "TVDB v4 search 'Mera×Death: Shinigami to Boku no Ijou na Koi' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486194",
+    "series_name": "Mera × Death: The Strange Love Between Me and the Reaper",
+    "series_name_original": "メラ×デス 死神と僕の異常な恋",
+    "season_number": 1,
+    "episode_number": 1,
+    "episode_title": null,
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12127486,
+    "episode_url": "https://thetvdb.com/series/486194/episodes/12127486",
+    "air_date": "2027-01-05",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -12093,14 +12298,18 @@
    },
    "numbering": {
     "anilist": "E1",
-    "anidb": "E1"
+    "anidb": "E1",
+    "tvdb": "S1E1"
    },
-   "notes": [],
+   "notes": [
+    "TVDB episode title is 'TBA' (not set yet)"
+   ],
    "status": "partial",
    "matched_in": [
-    "anidb"
+    "anidb",
+    "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:02+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:08+03:00"
   },
   {
    "key": "199590:1",
@@ -12244,7 +12453,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:02+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:08+03:00"
   },
   {
    "key": "188892:1",
@@ -12315,7 +12524,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:02+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:08+03:00"
   },
   {
    "key": "202282:3",
@@ -12386,7 +12595,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:02+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:09+03:00"
   },
   {
    "key": "218008:21",
@@ -12445,7 +12654,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:02+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:09+03:00"
   },
   {
    "key": "204656:54",
@@ -12503,7 +12712,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:02+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:09+03:00"
   },
   {
    "key": "173334:1",
@@ -12533,9 +12742,22 @@
     "mirror_status": "no_anidb_mapping"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486274,
+    "id_source": "TVDB v4 search 'わんぱく！刀剣乱舞' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486274",
+    "series_name": "わんぱく！刀剣乱舞",
+    "series_name_original": "わんぱく！刀剣乱舞",
+    "season_number": 1,
+    "episode_number": 1,
+    "episode_title": null,
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12129787,
+    "episode_url": "https://thetvdb.com/series/486274/episodes/12129787",
+    "air_date": "2027-01-06",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -12543,12 +12765,17 @@
     "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
    },
    "numbering": {
-    "anilist": "E1"
+    "anilist": "E1",
+    "tvdb": "S1E1"
    },
-   "notes": [],
-   "status": "unmatched",
-   "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:25:03+03:00"
+   "notes": [
+    "TVDB episode title is 'TBA' (not set yet)"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "tvdb"
+   ],
+   "matched_at_riyadh": "2026-12-28T07:00:09+03:00"
   },
   {
    "key": "199409:27",
@@ -12606,7 +12833,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:03+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:09+03:00"
   },
   {
    "key": "214974:31",
@@ -13161,9 +13388,22 @@
     "mirror_status": "no_anidb_mapping"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486528,
+    "id_source": "TVDB v4 search 'Xue Zhong Han Dao Xíng' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486528-2026",
+    "series_name": "Warriors Brisk in Snow",
+    "series_name_original": "雪中悍刀行 (2026)",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode_title": null,
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12143553,
+    "episode_url": "https://thetvdb.com/series/486528-2026/episodes/12143553",
+    "air_date": "2027-01-07",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": 297921,
@@ -13181,16 +13421,19 @@
    },
    "numbering": {
     "anilist": "E7",
+    "tvdb": "S1E7",
     "tmdb": "S1E7"
    },
    "notes": [
+    "TVDB episode title is 'TBA' (not set yet)",
     "TMDB title is a placeholder ('Episode 7')"
    ],
    "status": "partial",
    "matched_in": [
+    "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:03+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:09+03:00"
   },
   {
    "key": "214974:32",
@@ -13334,7 +13577,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:03+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:09+03:00"
   },
   {
    "key": "217624:15",
@@ -13379,7 +13622,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:25:03+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:10+03:00"
   },
   {
    "key": "194030:1",
@@ -13583,9 +13826,22 @@
     "mirror_status": "no_anidb_mapping"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486204,
+    "id_source": "TVDB v4 search 'モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486204",
+    "series_name": "Mob-Faced Lady: Why Did This Happen, Even though I Was Reincarnated as the Villainess in the Otome Game World?",
+    "series_name_original": "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～",
+    "season_number": 1,
+    "episode_number": 1,
+    "episode_title": null,
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12127715,
+    "episode_url": "https://thetvdb.com/series/486204/episodes/12127715",
+    "air_date": "2027-01-07",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -13593,12 +13849,17 @@
     "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
    },
    "numbering": {
-    "anilist": "E1"
+    "anilist": "E1",
+    "tvdb": "S1E1"
    },
-   "notes": [],
-   "status": "unmatched",
-   "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:25:03+03:00"
+   "notes": [
+    "TVDB episode title is 'TBA' (not set yet)"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "tvdb"
+   ],
+   "matched_at_riyadh": "2026-12-28T07:00:10+03:00"
   },
   {
    "key": "213497:2",
@@ -13670,7 +13931,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:03+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:10+03:00"
   },
   {
    "key": "214055:1",
@@ -13828,7 +14089,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:04+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:10+03:00"
   },
   {
    "key": "205430:1",
@@ -14207,9 +14468,22 @@
     "mirror_status": "no_anidb_mapping"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486197,
+    "id_source": "TVDB v4 search 'Aoharu Once More' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486197",
+    "series_name": "Aoharu Once More",
+    "series_name_original": "アオハル・ワンスモア",
+    "season_number": 1,
+    "episode_number": 1,
+    "episode_title": null,
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12127629,
+    "episode_url": "https://thetvdb.com/series/486197/episodes/12127629",
+    "air_date": "2027-01-08",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": 333670,
@@ -14227,16 +14501,19 @@
    },
    "numbering": {
     "anilist": "E1",
+    "tvdb": "S1E1",
     "tmdb": "S1E1"
    },
    "notes": [
+    "TVDB episode title is 'TBA' (not set yet)",
     "TMDB title is a placeholder ('Episode 1')"
    ],
    "status": "partial",
    "matched_in": [
+    "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:04+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:10+03:00"
   },
   {
    "key": "202846:5",
@@ -14286,7 +14563,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:04+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:11+03:00"
   },
   {
    "key": "203275:11",
@@ -14363,7 +14640,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:05+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:11+03:00"
   },
   {
    "key": "207782:2",
@@ -14415,7 +14692,7 @@
     "episode_url": null,
     "mapping": "default season",
     "match_confidence": "low",
-    "reason": "episode not (yet) listed in TVDB; season/episode shown are the predicted mapping; TVDB episode list empty/unavailable"
+    "reason": "episode not (yet) listed in TVDB; season/episode shown are the predicted mapping"
    },
    "tmdb": {
     "series_id": 336994,
@@ -14440,7 +14717,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:41+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:11+03:00"
   },
   {
    "key": "208766:1",
@@ -14934,7 +15211,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:42+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:11+03:00"
   },
   {
    "key": "205130:1",
@@ -15166,7 +15443,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:42+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:11+03:00"
   },
   {
    "key": "214537:1",
@@ -15224,7 +15501,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:42+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:11+03:00"
   },
   {
    "key": "183231:40",
@@ -15302,7 +15579,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:42+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:11+03:00"
   },
   {
    "key": "214260:28",
@@ -15533,7 +15810,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:42+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:11+03:00"
   },
   {
    "key": "966:1369",
@@ -15575,8 +15852,9 @@
    "tvdb": {
     "series_id": 79654,
     "id_source": "Anime-Lists/Fribb mapping",
-    "series_name": null,
-    "series_name_original": null,
+    "series_url": "https://thetvdb.com/series/crayon-shin-chan",
+    "series_name": "Shin Chan",
+    "series_name_original": "クレヨンしんちゃん",
     "season_number": null,
     "episode_number": null,
     "episode_title": null,
@@ -15609,7 +15887,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:49+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:11+03:00"
   },
   {
    "key": "8687:949",
@@ -15686,7 +15964,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:49+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:11+03:00"
   },
   {
    "key": "199337:1",
@@ -15744,7 +16022,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:49+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:11+03:00"
   },
   {
    "key": "235:1227",
@@ -15791,8 +16069,8 @@
     "series_name_original": "名探偵コナン",
     "season_number": 35,
     "episode_number": 1,
-    "episode_title": "The Masked Author and the Fortune Teller (Part 1)",
-    "episode_title_original": "覆面作家と占い師（前編）",
+    "episode_title": "覆面作家と占い師（前編）",
+    "episode_title_original": "覆面作家と占い師 （前編）",
     "episode_title_ar": null,
     "episode_id": 12132126,
     "episode_url": "https://thetvdb.com/series/detective-conan/episodes/12132126",
@@ -15821,14 +16099,15 @@
    },
    "notes": [
     "numbering differs from AniList/AniDB E1227: TVDB S35E1",
-    "TVDB: mapping predicted S34E41 but the episode airing 2027-01-09 is S35E1 (used air date)"
+    "TVDB: mapping predicted S34E41 but the episode airing 2027-01-09 is S35E1 (used air date)",
+    "TVDB has no English episode title; episode_title is TVDB's original-language title"
    ],
    "status": "partial",
    "matched_in": [
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:55+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:12+03:00"
   },
   {
    "key": "205907:8",
@@ -15973,7 +16252,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:55+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:12+03:00"
   },
   {
    "key": "207328:1",
@@ -16206,7 +16485,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:55+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:12+03:00"
   },
   {
    "key": "213052:1",
@@ -16614,7 +16893,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:25:55+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:12+03:00"
   },
   {
    "key": "211070:1",
@@ -16776,7 +17055,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:03+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:12+03:00"
   },
   {
    "key": "214049:1",
@@ -17001,7 +17280,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:03+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:12+03:00"
   },
   {
    "key": "213298:15",
@@ -17073,7 +17352,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:03+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:12+03:00"
   },
   {
    "key": "214973:1",
@@ -17118,7 +17397,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:26:03+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:12+03:00"
   },
   {
    "key": "215695:1",
@@ -17148,9 +17427,22 @@
     "mirror_status": "no_anidb_mapping"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486275,
+    "id_source": "TVDB v4 search 'こまどり モフモフパレード' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486275",
+    "series_name": "こまどり モフモフパレード",
+    "series_name_original": "こまどり モフモフパレード",
+    "season_number": 1,
+    "episode_number": 1,
+    "episode_title": null,
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12129788,
+    "episode_url": "https://thetvdb.com/series/486275/episodes/12129788",
+    "air_date": "2027-01-10",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -17158,12 +17450,17 @@
     "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
    },
    "numbering": {
-    "anilist": "E1"
+    "anilist": "E1",
+    "tvdb": "S1E1"
    },
-   "notes": [],
-   "status": "unmatched",
-   "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:26:04+03:00"
+   "notes": [
+    "TVDB episode title is 'TBA' (not set yet)"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "tvdb"
+   ],
+   "matched_at_riyadh": "2026-12-28T07:00:13+03:00"
   },
   {
    "key": "218011:14",
@@ -17222,7 +17519,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:04+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:13+03:00"
   },
   {
    "key": "219505:1",
@@ -17252,9 +17549,22 @@
     "mirror_status": "no_anidb_mapping"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486276,
+    "id_source": "TVDB v4 search 'ペロペロ★スパ～クルズ' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486276",
+    "series_name": "ペロペロ★スパ〜クルズ",
+    "series_name_original": "ペロペロ★スパ〜クルズ",
+    "season_number": 1,
+    "episode_number": 1,
+    "episode_title": "イケイケ★しおあじ",
+    "episode_title_original": "イケイケ★しおあじ",
+    "episode_title_ar": null,
+    "episode_id": 12129789,
+    "episode_url": "https://thetvdb.com/series/486276/episodes/12129789",
+    "air_date": "2027-01-10",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -17262,12 +17572,17 @@
     "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
    },
    "numbering": {
-    "anilist": "E1"
+    "anilist": "E1",
+    "tvdb": "S1E1"
    },
-   "notes": [],
-   "status": "unmatched",
-   "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:26:04+03:00"
+   "notes": [
+    "TVDB has no English episode title; episode_title is TVDB's original-language title"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "tvdb"
+   ],
+   "matched_at_riyadh": "2026-12-28T07:00:13+03:00"
   },
   {
    "key": "185646:92",
@@ -17351,7 +17666,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:08+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:13+03:00"
   },
   {
    "key": "216860:15",
@@ -17409,7 +17724,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:08+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:13+03:00"
   },
   {
    "key": "206523:41",
@@ -17487,7 +17802,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:08+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:13+03:00"
   },
   {
    "key": "220004:1",
@@ -17619,7 +17934,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:26:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:14+03:00"
   },
   {
    "key": "206215:9",
@@ -17664,7 +17979,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:26:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:14+03:00"
   },
   {
    "key": "197095:1",
@@ -17809,7 +18124,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:14+03:00"
   },
   {
    "key": "118123:400",
@@ -17849,9 +18164,22 @@
     "mirror_status": "episode_not_listed_in_anidb_yet"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 400547,
+    "id_source": "TVDB v4 search 'Holo no Graffiti' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/holo-no-graffiti",
+    "series_name": "Holo no Graffiti",
+    "series_name_original": "ホロのぐらふぃてぃ",
+    "season_number": 1,
+    "episode_number": 400,
+    "episode_title": null,
+    "episode_title_original": "TBA",
+    "episode_title_ar": null,
+    "episode_id": 12007825,
+    "episode_url": "https://thetvdb.com/series/holo-no-graffiti/episodes/12007825",
+    "air_date": "2027-01-10",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -17860,14 +18188,18 @@
    },
    "numbering": {
     "anilist": "E400",
-    "anidb": "E400"
+    "anidb": "E400",
+    "tvdb": "S1E400"
    },
-   "notes": [],
+   "notes": [
+    "TVDB episode title is 'TBA' (not set yet)"
+   ],
    "status": "partial",
    "matched_in": [
-    "anidb"
+    "anidb",
+    "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:14+03:00"
   },
   {
    "key": "2406:2866",
@@ -17925,7 +18257,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:14+03:00"
   },
   {
    "key": "215835:15",
@@ -17983,7 +18315,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:09+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:14+03:00"
   },
   {
    "key": "188546:1",
@@ -18372,8 +18704,9 @@
    "tvdb": {
     "series_id": 460310,
     "id_source": "Anime-Lists/Fribb mapping",
-    "series_name": null,
-    "series_name_original": null,
+    "series_url": "https://thetvdb.com/series/hime-kishi-sama-no-himo",
+    "series_name": "The Kept Man of the Princess Knight",
+    "series_name_original": "姫騎士様のヒモ",
     "season_number": 1,
     "episode_number": 2,
     "episode_title": null,
@@ -18381,7 +18714,7 @@
     "episode_url": null,
     "mapping": "default season",
     "match_confidence": "low",
-    "reason": "episode not (yet) listed in TVDB; season/episode shown are the predicted mapping; TVDB episode list empty/unavailable"
+    "reason": "episode not (yet) listed in TVDB; season/episode shown are the predicted mapping"
    },
    "tmdb": {
     "series_id": 284563,
@@ -18411,7 +18744,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:46+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:14+03:00"
   },
   {
    "key": "198728:1",
@@ -18548,7 +18881,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:26:47+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:14+03:00"
   },
   {
    "key": "209463:14",
@@ -18600,7 +18933,7 @@
     "episode_url": null,
     "mapping": "default season",
     "match_confidence": "low",
-    "reason": "episode not (yet) listed in TVDB; season/episode shown are the predicted mapping; TVDB episode list empty/unavailable"
+    "reason": "episode not (yet) listed in TVDB; season/episode shown are the predicted mapping"
    },
    "tmdb": {
     "series_id": 329096,
@@ -18630,7 +18963,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:27:19+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:15+03:00"
   },
   {
    "key": "219618:2",
@@ -18675,7 +19008,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2026-12-28T06:27:20+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:15+03:00"
   },
   {
    "key": "206798:2",
@@ -18753,7 +19086,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:27:21+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:15+03:00"
   },
   {
    "key": "219621:2",
@@ -18793,9 +19126,22 @@
     "mirror_status": "anidb_anime_not_in_animap"
    },
    "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+    "series_id": 486031,
+    "id_source": "TVDB v4 search 'Hagure Idol: Jigoku-hen' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/486031",
+    "series_name": "Booty Royale: Never Go Down Without a Fight!",
+    "series_name_original": "はぐれアイドル地獄変",
+    "season_number": 1,
+    "episode_number": 2,
+    "episode_title": null,
+    "episode_title_original": "Episode 2",
+    "episode_title_ar": null,
+    "episode_id": 12151483,
+    "episode_url": "https://thetvdb.com/series/486031/episodes/12151483",
+    "air_date": "2027-01-11",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
    },
    "tmdb": {
     "series_id": null,
@@ -18804,14 +19150,18 @@
    },
    "numbering": {
     "anilist": "E2",
-    "anidb": "E2"
+    "anidb": "E2",
+    "tvdb": "S1E2"
    },
-   "notes": [],
+   "notes": [
+    "TVDB episode title is 'TBA' (not set yet)"
+   ],
    "status": "partial",
    "matched_in": [
-    "anidb"
+    "anidb",
+    "tvdb"
    ],
-   "matched_at_riyadh": "2026-12-28T06:27:21+03:00"
+   "matched_at_riyadh": "2026-12-28T07:00:15+03:00"
   },
   {
    "key": "213498:1",
