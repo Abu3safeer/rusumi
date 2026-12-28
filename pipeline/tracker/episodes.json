@@ -1,26 +1,26 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T12:25+03:00",
+ "generated_at_riyadh": "2026-12-28T12:57+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 51
+   "observations": 50
   },
   "simkl": {
    "ok": true,
    "observations": 921,
    "secs": 0
   },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 0
+  },
   "shikimori": {
    "ok": true,
    "observations": 107,
    "secs": 0
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
   },
   "livechart": {
    "ok": true,
@@ -30,32 +30,32 @@
   "youtube": {
    "ok": true,
    "observations": 148,
-   "secs": 2
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 86,
-   "secs": 2
+   "secs": 3
   },
   "hikka": {
    "ok": true,
    "observations": 604,
-   "secs": 5
+   "secs": 3
   },
-  "syoboi": {
+  "bangumi": {
    "ok": true,
-   "observations": 434,
-   "secs": 10
+   "observations": 85,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 434,
+   "secs": 12
+  },
   "tvmaze": {
    "ok": true,
    "observations": 444,
-   "secs": 55
+   "secs": 50
   },
   "donghua_platforms": {
    "ok": true,
@@ -6011,8 +6011,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -7993,7 +7993,7 @@
     "Official Site",
     "Netflix"
    ],
-   "jp_tv_stations": "TOKYO MX",
+   "jp_tv_stations": "BS日テレ",
    "type": "ONA",
    "country": "JP",
    "genres": [
@@ -8553,6 +8553,79 @@
    "notes": "auto: 2 sources agree (anilist, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-28T09:25:16Z"
+  },
+  {
+   "title": "Tunshi Xingkong 4",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 166219,
+   "anidb_id": null,
+   "mal_id": 56524,
+   "episode": 256,
+   "episode_total": 175,
+   "air_time_utc": "2026-12-28T09:57:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2023",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/324olz7ilvo2j5f/v4103l369zl.html",
+     "episode": 256
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 256,
+   "platform_episode_url": "https://v.qq.com/x/cover/324olz7ilvo2j5f/v4103l369zl.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 256",
+   "released_at_utc": "2026-12-28T09:57:47Z"
+  },
+  {
+   "title": "UFO Robo Grendizer",
+   "title_en": "UFO Robo Grendizer",
+   "title_ar": "مغامرات الفضاء - جريندايزر",
+   "anilist_id": 1985,
+   "anidb_id": null,
+   "mal_id": 1985,
+   "episode": 52,
+   "episode_total": 74,
+   "air_time_utc": "2026-12-28T10:30:00Z",
+   "platform": [],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mecha"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 1975",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "PSYЯEN",
@@ -55250,5 +55323,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T09:25:16Z"
+ "last_checked_utc": "2026-12-28T09:57:47Z"
 }
