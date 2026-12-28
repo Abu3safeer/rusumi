@@ -1,8 +1,13 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-28T02:59+03:00",
+ "generated_at_riyadh": "2026-12-28T03:33+03:00",
  "window_riyadh": "2026-12-21..2027-04-01",
  "sources": {
+  "season_catalog": {
+   "ok": true,
+   "shows": 305,
+   "no_schedule": 64
+  },
   "anilist": {
    "ok": true,
    "observations": 50
@@ -12,50 +17,50 @@
    "observations": 913,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 106,
-   "secs": 0
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 107,
+   "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 78,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 143,
+   "secs": 2
+  },
   "hikka": {
    "ok": true,
-   "observations": 576,
-   "secs": 3
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 406,
-   "secs": 9
+   "observations": 605,
+   "secs": 5
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
    "secs": 11
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 143,
-   "secs": 21
+   "observations": 400,
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
-   "observations": 532,
-   "secs": 59
+   "observations": 441,
+   "secs": 49
   },
   "bangumi": {
    "ok": true,
    "observations": 85,
-   "secs": 237
+   "secs": 152
   },
   "donghua_platforms": {
    "ok": true,
@@ -4419,8 +4424,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-28T00:33:56Z"
   },
   {
    "title": "AOTU Shijie Reborn",
@@ -6311,8 +6317,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8404,8 +8410,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
@@ -55415,5 +55421,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-27T23:59:49Z"
+ "last_checked_utc": "2026-12-28T00:33:56Z"
 }
