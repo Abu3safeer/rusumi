@@ -1,61 +1,66 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T10:43+03:00",
+ "generated_at_riyadh": "2026-12-29T11:14+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
+  "season_catalog": {
+   "ok": true,
+   "shows": 302,
+   "no_schedule": 64
+  },
   "anilist": {
    "ok": true,
-   "observations": 40
+   "observations": 39
   },
   "simkl": {
    "ok": true,
    "observations": 992,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 105,
-   "secs": 0
+   "secs": 1
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 76,
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 74,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 75,
+   "secs": 4
+  },
   "hikka": {
    "ok": true,
-   "observations": 603,
+   "observations": 602,
    "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 394,
-   "secs": 10
+   "observations": 400,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 10
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 76,
-   "secs": 13
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 439,
-   "secs": 35
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 43,
-   "secs": 45
+   "secs": 53
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +70,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 248,
-   "with_ar": 110
+   "shows": 247,
+   "with_ar": 109
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,44 +81,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Digimon Adventure",
-   "title_en": "Digimon: Digital Monsters",
-   "title_ar": "أبطال الديجيتال",
-   "anilist_id": 552,
-   "anidb_id": null,
-   "mal_id": 552,
-   "episode": 49,
-   "episode_total": 54,
-   "air_time_utc": "2026-12-22T08:00:00Z",
-   "platform": [
-    "Hulu",
-    "iQ",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "チバテレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 1999",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Zhe Tian",
    "title_en": "Shrouding the Heavens",
@@ -6891,13 +6858,14 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "syoboi"
+    "syoboi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T12:11:07Z"
   },
@@ -7161,8 +7129,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -54871,5 +54839,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T07:43:09Z"
+ "last_checked_utc": "2026-12-29T08:14:48Z"
 }

@@ -1,64 +1,69 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 269,
-  "episodes": 1532,
+  "secs": 309,
+  "episodes": 1531,
   "held": 3,
   "watchlist": 309,
   "sources": {
+   "season_catalog": {
+    "ok": true,
+    "shows": 302,
+    "no_schedule": 64
+   },
    "anilist": {
     "ok": true,
-    "observations": 40
+    "observations": 39
    },
    "simkl": {
     "ok": true,
     "observations": 992,
     "secs": 0
    },
-   "crunchyroll": {
-    "ok": true,
-    "observations": 50,
-    "secs": 0
-   },
    "shikimori": {
     "ok": true,
     "observations": 105,
-    "secs": 0
+    "secs": 1
+   },
+   "bangumi": {
+    "ok": true,
+    "observations": 76,
+    "secs": 1
+   },
+   "crunchyroll": {
+    "ok": true,
+    "observations": 50,
+    "secs": 1
    },
    "livechart": {
     "ok": true,
     "observations": 74,
     "secs": 1
    },
+   "youtube": {
+    "ok": true,
+    "observations": 75,
+    "secs": 4
+   },
    "hikka": {
     "ok": true,
-    "observations": 603,
+    "observations": 602,
     "secs": 4
    },
    "syoboi": {
     "ok": true,
-    "observations": 394,
-    "secs": 10
+    "observations": 400,
+    "secs": 8
    },
    "animeschedule": {
     "ok": true,
     "observations": 338,
-    "secs": 10
-   },
-   "bangumi": {
-    "ok": true,
-    "observations": 76,
-    "secs": 13
+    "secs": 11
    },
    "tvmaze": {
     "ok": true,
     "observations": 439,
-    "secs": 35
-   },
-   "youtube": {
-    "ok": true,
-    "observations": 43,
-    "secs": 45
+    "secs": 53
    },
    "donghua_platforms": {
     "ok": true,
@@ -68,36 +73,36 @@
    },
    "arabic_titles": {
     "ok": true,
-    "shows": 248,
-    "with_ar": 110
+    "shows": 247,
+    "with_ar": 109
    }
   }
  },
- "tracker_run_utc": "2026-12-29T07:43:09Z",
- "run_at_utc": "2026-12-29T07:48:58Z",
+ "tracker_run_utc": "2026-12-29T08:14:48Z",
+ "run_at_utc": "2026-12-29T08:21:10Z",
  "mode": "live",
- "run_secs": 349,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/52475093269",
+ "run_secs": 383,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/52479660377",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 269
+   "secs": 310
   },
   "match": {
    "rc": 0,
-   "secs": 52
+   "secs": 43
   },
   "links": {
    "rc": 0,
-   "secs": 0
+   "secs": 5
   },
   "enrich": {
    "rc": 0,
-   "secs": 1
+   "secs": 4
   },
   "publish": {
    "rc": 0,
-   "secs": 23
+   "secs": 17
   },
   "gitlab-mirror": {
    "rc": 0,
@@ -105,7 +110,7 @@
   },
   "telegram": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   }
  },
  "ok": true,
@@ -120,12 +125,12 @@
   },
   "due": {
    "match": 1,
-   "links": 0,
+   "links": 1,
    "enrich": 0
   }
  },
  "telegram": {
-  "run_utc": "2026-12-29T07:48:57Z",
+  "run_utc": "2026-12-29T08:21:10Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -140,8 +145,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-29T07:48:57Z",
-  "site_hash": "25a6130778c1366d",
+  "checked_utc": "2026-12-29T08:21:10Z",
+  "site_hash": "2fdc72b9d8c3dbe4",
   "result": "throttled",
   "next_allowed_utc": "2026-12-29T09:45:09Z",
   "last_push_utc": "2026-12-29T06:45:09Z"
