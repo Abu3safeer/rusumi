@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T16:52+03:00",
+ "generated_at_riyadh": "2026-12-29T17:22+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,19 +12,14 @@
    "observations": 992,
    "secs": 0
   },
+  "shikimori": {
+   "ok": true,
+   "observations": 104,
+   "secs": 1
+  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 0
-  },
-  "shikimori": {
-   "ok": true,
-   "observations": 105,
-   "secs": 0
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 86,
    "secs": 1
   },
   "livechart": {
@@ -32,41 +27,46 @@
    "observations": 74,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 86,
+   "secs": 2
+  },
   "hikka": {
    "ok": true,
    "observations": 602,
    "secs": 4
   },
-  "bangumi": {
+  "syoboi": {
    "ok": true,
-   "observations": 74,
-   "secs": 4
+   "observations": 412,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 10
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 412,
    "secs": 11
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 74,
+   "secs": 37
   },
   "tvmaze": {
    "ok": true,
-   "observations": 441,
-   "secs": 31
+   "observations": 442,
+   "secs": 37
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 23,
+   "new_records": 22,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 246,
-   "with_ar": 108
+   "shows": 243,
+   "with_ar": 106
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,188 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Ponkotsu Quest: Maou to Haken no Mamono-tachi",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 121961,
-   "anidb_id": null,
-   "mal_id": 31667,
-   "episode": 93,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-22T13:54:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2013",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Battle Spirits [Re] Zekkai no Kuu",
-   "title_en": "Battle Spirits [Re] Zekkai No Ku",
-   "title_ar": null,
-   "anilist_id": 187990,
-   "anidb_id": null,
-   "mal_id": 63818,
-   "episode": 11,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-22T14:00:00Z",
-   "platform": [
-    "Twitter",
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "crunchyroll",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-22T15:23:25Z"
-  },
-  {
-   "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
-   "title_en": "Chitose Is in the Ramune Bottle 2nd Cour",
-   "title_ar": "تشيتوسي في زجاجة الرامونه - الجزء الثاني",
-   "anilist_id": 198727,
-   "anidb_id": null,
-   "mal_id": 62484,
-   "episode": 11,
-   "episode_total": 11,
-   "air_time_utc": "2026-12-22T14:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "crunchyroll",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 11 = الترقيم التراكمي 24",
-     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 18)",
-     "crunchyroll: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم",
-     "tvmaze: ترقيم تراكمي: 24 = الحلقة 11 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-22T15:23:25Z"
-  },
-  {
-   "title": "Choujun! Choujou Senpai",
-   "title_en": "Super Psychic Policeman Chojo",
-   "title_ar": "الشرطي الخارق تشوجو",
-   "anilist_id": 200294,
-   "anidb_id": null,
-   "mal_id": 62696,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-22T14:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "crunchyroll",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-22T15:23:25Z"
-  },
   {
    "title": "Gensou Suikoden",
    "title_en": "Suikoden",
@@ -8108,7 +7926,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -8117,7 +7934,79 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-29T14:22:49Z"
+  },
+  {
+   "title": "Love Hina",
+   "title_en": "Love Hina",
+   "title_ar": null,
+   "anilist_id": 189,
+   "anidb_id": null,
+   "mal_id": 189,
+   "episode": 13,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-29T15:00:00Z",
+   "platform": [
+    "OceanVeil"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "season": "ربيع 2000",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Future Card Buddyfight",
+   "title_en": "Future Card Buddyfight",
+   "title_ar": null,
+   "anilist_id": 19067,
+   "anidb_id": null,
+   "mal_id": 19067,
+   "episode": 13,
+   "episode_total": 64,
+   "air_time_utc": "2026-12-29T15:00:00Z",
+   "platform": [
+    "Official Site",
+    "Crunchyroll",
+    "Hulu",
+    "Twitter",
+    "Tubi TV"
+   ],
+   "jp_tv_stations": "BS日テレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2014",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
@@ -8143,13 +8032,18 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)"
   },
   {
    "title": "mofusand",
@@ -54757,5 +54651,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T13:52:23Z"
+ "last_checked_utc": "2026-12-29T14:22:49Z"
 }
