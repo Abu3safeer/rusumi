@@ -1,25 +1,35 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T12:49+03:00",
+ "generated_at_riyadh": "2026-12-29T13:20+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 36
+   "observations": 35
   },
   "simkl": {
    "ok": true,
    "observations": 992,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 105,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 105,
+   "secs": 0
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 73,
+   "secs": 1
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 75,
    "secs": 1
   },
   "livechart": {
@@ -27,35 +37,25 @@
    "observations": 74,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 74,
-   "secs": 2
-  },
   "hikka": {
    "ok": true,
    "observations": 602,
-   "secs": 5
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 75,
-   "secs": 6
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 406,
-   "secs": 8
+   "secs": 4
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 13
+   "secs": 10
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 408,
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 439,
-   "secs": 40
+   "secs": 30
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,52 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Yi Nian Yongheng 4",
-   "title_en": null,
-   "title_ar": "أبدية في لحظة - الموسم الرابع",
-   "anilist_id": 199409,
-   "anidb_id": null,
-   "mal_id": 62248,
-   "episode": 25,
-   "episode_total": 46,
-   "air_time_utc": "2026-12-22T10:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/v4103ujty5i.html",
-     "episode": 25
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 25,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/v4103ujty5i.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 25",
-   "released_at_utc": "2026-12-22T10:09:27Z"
-  },
   {
    "title": "Dokonjou Gaeru",
    "title_en": "The Gutsy Frog",
@@ -3391,6 +3345,55 @@
    "released_at_utc": "2026-12-25T10:14:53Z"
   },
   {
+   "title": "Huo Wang",
+   "title_en": "Huo Wang",
+   "title_ar": "هوو وانغ",
+   "anilist_id": 205907,
+   "anidb_id": null,
+   "mal_id": 59637,
+   "episode": 6,
+   "episode_total": 18,
+   "air_time_utc": "2026-12-25T10:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Horror",
+    "Psychological",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/u41030e28mi.html",
+     "episode": 6
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 6,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/u41030e28mi.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 6",
+   "released_at_utc": "2026-12-25T09:58:46Z"
+  },
+  {
    "title": "Shinkansen Henkei Robo Shinkalion THE ANIMATION",
    "title_en": null,
    "title_ar": "شينكانسن هينكي روبو شينكاليون",
@@ -4622,61 +4625,6 @@
    "released_at_utc": "2026-12-26T09:35:23Z"
   },
   {
-   "title": "Huo Wang",
-   "title_en": "Huo Wang",
-   "title_ar": "هوو وانغ",
-   "anilist_id": 205907,
-   "anidb_id": null,
-   "mal_id": 59637,
-   "episode": 6,
-   "episode_total": 18,
-   "air_time_utc": "2026-12-26T10:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Horror",
-    "Psychological",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "platform:Tencent Video",
-    "simkl",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/u41030e28mi.html",
-     "episode": 6
-    }
-   },
-   "notes": "auto: official platform list (Tencent Video) latest = 6",
-   "release_status": "released",
-   "platform_episode": 6,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/u41030e28mi.html",
-   "released_at_utc": "2026-12-25T09:58:46Z"
-  },
-  {
    "title": "Kidou Senshi Gundam Unicorn RE: 0096",
    "title_en": "MOBILE SUIT GUNDAM UNICORN RE:0096",
    "title_ar": "كاندام يونيكورن آر إي 0096",
@@ -4936,8 +4884,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8135,6 +8083,53 @@
    "anilist_id": 137671,
    "anidb_id": null,
    "mal_id": 51289,
+   "episode": 196,
+   "episode_total": 208,
+   "air_time_utc": "2026-12-29T09:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2023",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200n53vkqc/v4103k8t02z.html",
+     "episode": 196
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 196,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200n53vkqc/v4103k8t02z.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 196",
+   "released_at_utc": "2026-12-29T10:20:52Z"
+  },
+  {
+   "title": "Zhe Tian",
+   "title_en": "Shrouding the Heavens",
+   "title_ar": null,
+   "anilist_id": 137671,
+   "anidb_id": null,
+   "mal_id": 51289,
    "episode": 105,
    "episode_total": 208,
    "air_time_utc": "2026-12-29T09:49:00Z",
@@ -8302,13 +8297,28 @@
    "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "platform:Tencent Video",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/d4103k78ntl.html",
+     "episode": 26
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 26",
+   "release_status": "released",
+   "platform_episode": 26,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/d4103k78ntl.html",
+   "released_at_utc": "2026-12-29T10:20:52Z"
   },
   {
    "title": "Da Xia Shou Mu Ren",
@@ -54832,5 +54842,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T09:49:03Z"
+ "last_checked_utc": "2026-12-29T10:20:52Z"
 }
