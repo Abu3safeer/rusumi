@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T03:19+03:00",
+ "generated_at_riyadh": "2026-12-29T03:50+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 45
+   "observations": 44
   },
   "simkl": {
    "ok": true,
@@ -15,16 +15,11 @@
   "shikimori": {
    "ok": true,
    "observations": 105,
-   "secs": 0
+   "secs": 1
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 80,
    "secs": 1
   },
   "livechart": {
@@ -32,19 +27,19 @@
    "observations": 74,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 123,
-   "secs": 1
-  },
   "hikka": {
    "ok": true,
    "observations": 603,
-   "secs": 4
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
    "observations": 382,
+   "secs": 8
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 103,
    "secs": 9
   },
   "animeschedule": {
@@ -52,10 +47,15 @@
    "observations": 338,
    "secs": 11
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 79,
+   "secs": 34
+  },
   "tvmaze": {
    "ok": true,
    "observations": 440,
-   "secs": 50
+   "secs": 58
   },
   "donghua_platforms": {
    "ok": true,
@@ -7301,8 +7301,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -54875,5 +54875,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T00:19:49Z"
+ "last_checked_utc": "2026-12-29T00:50:22Z"
 }
