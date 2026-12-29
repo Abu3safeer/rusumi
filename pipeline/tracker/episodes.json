@@ -1,25 +1,35 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T01:51+03:00",
+ "generated_at_riyadh": "2026-12-30T02:22+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
+  "season_catalog": {
+   "ok": true,
+   "shows": 303,
+   "no_schedule": 65
+  },
   "anilist": {
    "ok": true,
-   "observations": 31
+   "observations": 30
   },
   "simkl": {
    "ok": true,
    "observations": 992,
    "secs": 0
   },
+  "shikimori": {
+   "ok": true,
+   "observations": 104,
+   "secs": 1
+  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
    "secs": 1
   },
-  "shikimori": {
+  "bangumi": {
    "ok": true,
-   "observations": 104,
+   "observations": 66,
    "secs": 1
   },
   "livechart": {
@@ -27,15 +37,10 @@
    "observations": 64,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 67,
-   "secs": 1
-  },
   "youtube": {
    "ok": true,
-   "observations": 86,
-   "secs": 4
+   "observations": 71,
+   "secs": 5
   },
   "hikka": {
    "ok": true,
@@ -44,7 +49,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 346,
+   "observations": 342,
    "secs": 7
   },
   "animeschedule": {
@@ -54,8 +59,8 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 457,
-   "secs": 39
+   "observations": 496,
+   "secs": 38
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,50 +81,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "mofusand",
-   "title_en": null,
-   "title_ar": "موفوساند",
-   "anilist_id": 204656,
-   "anidb_id": null,
-   "mal_id": 63151,
-   "episode": 51,
-   "episode_total": null,
-   "air_time_utc": "2026-12-22T23:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "TikTok",
-    "Instagram",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-22T15:23:25Z"
-  },
   {
    "title": "Dushi Gu Xian Yi",
    "title_en": null,
@@ -7753,7 +7714,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, hikka, livechart)"
+   "notes": "auto: 3 sources agree (anilist, hikka, livechart)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-29T23:22:39Z"
   },
   {
    "title": "Yi Nian Yongheng 4",
@@ -53884,5 +53847,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T22:51:23Z"
+ "last_checked_utc": "2026-12-29T23:22:39Z"
 }
