@@ -1,8 +1,13 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T04:21+03:00",
+ "generated_at_riyadh": "2026-12-29T04:53+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
+  "season_catalog": {
+   "ok": true,
+   "shows": 302,
+   "no_schedule": 64
+  },
   "anilist": {
    "ok": true,
    "observations": 43
@@ -22,6 +27,11 @@
    "observations": 105,
    "secs": 0
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 78,
+   "secs": 1
+  },
   "livechart": {
    "ok": true,
    "observations": 74,
@@ -30,32 +40,27 @@
   "youtube": {
    "ok": true,
    "observations": 103,
-   "secs": 2
+   "secs": 1
   },
   "hikka": {
    "ok": true,
    "observations": 603,
-   "secs": 5
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 78,
-   "secs": 9
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 381,
+   "observations": 382,
    "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 10
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 440,
-   "secs": 45
+   "secs": 48
   },
   "donghua_platforms": {
    "ok": true,
@@ -6174,19 +6179,28 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2022",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 0,
-   "confidence": "low",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "platform:Tencent Video"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m41030516yh.html",
+     "episode": 722
+    }
    },
-   "notes": "auto: 1 sources agree (anilist)",
-   "release_status": "held_no_platform_listing"
+   "notes": "auto: official platform list (Tencent Video) latest = 722 (offset 285)",
+   "release_status": "released",
+   "platform_episode": 722,
+   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m41030516yh.html",
+   "released_at_utc": "2026-12-29T01:53:06Z"
   },
   {
    "title": "Wu Dong Qiankun 7",
@@ -7598,7 +7612,7 @@
    "cross_check": {
     "official_platform": {
      "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjYyOTg5MDQzNg==.html",
+     "url": "https://v.youku.com/v_show/id_XNjU1MDAxMjM0NA==.html",
      "episode": 24
     }
    },
@@ -7613,7 +7627,7 @@
    "confidence": "high",
    "verification_level": 2,
    "platform_episode": 24,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjYyOTg5MDQzNg==.html",
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjU1MDAxMjM0NA==.html",
    "notes": "auto: official platform list (Youku) latest = 24",
    "released_at_utc": "2026-12-28T02:07:44Z"
   },
@@ -8164,6 +8178,142 @@
    ],
    "cross_check": {},
    "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Wushen Zhuzai",
+   "title_en": "The God of War Dominates",
+   "title_ar": "إله الحرب المسيطر",
+   "anilist_id": 117168,
+   "anidb_id": null,
+   "mal_id": 41409,
+   "episode": 722,
+   "episode_total": 272,
+   "air_time_utc": "2026-12-29T01:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m41030516yh.html",
+     "episode": 722
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 722,
+   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m41030516yh.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 722",
+   "released_at_utc": "2026-12-29T01:53:06Z"
+  },
+  {
+   "title": "Lian Qi Shiwan Nian",
+   "title_en": null,
+   "title_ar": "مئة ألف عام من تكرير التشي",
+   "anilist_id": 165524,
+   "anidb_id": null,
+   "mal_id": 54437,
+   "episode": 407,
+   "episode_total": 420,
+   "air_time_utc": "2026-12-29T01:00:00Z",
+   "platform": [
+    "WeTV",
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2023",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002006n62s11/g41037by9yl.html",
+     "episode": 407
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 407,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006n62s11/g41037by9yl.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 407",
+   "released_at_utc": "2026-12-29T01:53:06Z"
+  },
+  {
+   "title": "Wan Jie Du Zun 3",
+   "title_en": null,
+   "title_ar": "سيّد العوالم العشرة آلاف - الموسم الثالث",
+   "anilist_id": 185720,
+   "anidb_id": null,
+   "mal_id": 60418,
+   "episode": 239,
+   "episode_total": 280,
+   "air_time_utc": "2026-12-29T02:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2028",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/a41038kru73.html",
+     "episode": 513
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 513,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/a41038kru73.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 513 (offset 274)",
+   "released_at_utc": "2026-12-29T01:53:06Z"
   },
   {
    "title": "Battle Spirits [Re] Zekkai no Kuu",
@@ -54824,5 +54974,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T01:21:49Z"
+ "last_checked_utc": "2026-12-29T01:53:06Z"
 }
