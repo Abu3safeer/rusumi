@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T14:48+03:00",
+ "generated_at_riyadh": "2026-12-29T15:19+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,19 +12,14 @@
    "observations": 992,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 105,
    "secs": 0
   },
-  "bangumi": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 73,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
@@ -35,27 +30,32 @@
   "youtube": {
    "ok": true,
    "observations": 75,
-   "secs": 1
+   "secs": 4
   },
   "hikka": {
    "ok": true,
    "observations": 602,
-   "secs": 4
+   "secs": 6
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 73,
+   "secs": 6
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 415,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 10
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 413,
    "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 439,
-   "secs": 31
+   "secs": 43
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,38 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Dokonjou Gaeru",
-   "title_en": "The Gutsy Frog",
-   "title_ar": null,
-   "anilist_id": 5618,
-   "anidb_id": null,
-   "mal_id": 5618,
-   "episode": 26,
-   "episode_total": 103,
-   "air_time_utc": "2026-12-22T12:00:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "J:COM BS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1972",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Kyouran Reijou Nia Liston",
    "title_en": "Nia Liston: The Merciless Maiden",
@@ -4884,8 +4852,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -54906,5 +54874,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T11:48:03Z"
+ "last_checked_utc": "2026-12-29T12:19:21Z"
 }
