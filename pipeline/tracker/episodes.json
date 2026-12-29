@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T02:47+03:00",
+ "generated_at_riyadh": "2026-12-29T03:19+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,15 +12,15 @@
    "observations": 978,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 105,
    "secs": 0
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 1
   },
   "bangumi": {
    "ok": true,
@@ -35,27 +35,27 @@
   "youtube": {
    "ok": true,
    "observations": 123,
-   "secs": 2
+   "secs": 1
   },
   "hikka": {
    "ok": true,
    "observations": 603,
-   "secs": 5
+   "secs": 4
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 382,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 10
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 384,
    "secs": 11
   },
   "tvmaze": {
    "ok": true,
-   "observations": 524,
-   "secs": 47
+   "observations": 440,
+   "secs": 50
   },
   "donghua_platforms": {
    "ok": true,
@@ -5169,8 +5169,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -54875,5 +54875,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-28T23:47:58Z"
+ "last_checked_utc": "2026-12-29T00:19:49Z"
 }
