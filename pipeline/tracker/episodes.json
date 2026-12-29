@@ -1,30 +1,35 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T15:51+03:00",
+ "generated_at_riyadh": "2026-12-29T16:21+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 35
+   "observations": 36
   },
   "simkl": {
    "ok": true,
    "observations": 992,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 105,
-   "secs": 1
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 73,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 105,
+   "secs": 0
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 74,
+   "secs": 1
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 86,
    "secs": 1
   },
   "livechart": {
@@ -37,25 +42,20 @@
    "observations": 602,
    "secs": 4
   },
-  "youtube": {
-   "ok": true,
-   "observations": 75,
-   "secs": 4
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 415,
-   "secs": 8
-  },
   "animeschedule": {
    "ok": true,
    "observations": 338,
    "secs": 11
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 416,
+   "secs": 11
+  },
   "tvmaze": {
    "ok": true,
    "observations": 439,
-   "secs": 47
+   "secs": 31
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 247,
-   "with_ar": 109
+   "shows": 246,
+   "with_ar": 108
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,55 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
-   "title_en": "The Cold Sato-san is Only Sweet to Me",
-   "title_ar": "ساتو الباردة لطيفة معي وحدي",
-   "anilist_id": 209502,
-   "anidb_id": null,
-   "mal_id": 63754,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-22T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "TikTok",
-    "Instagram",
-    "Official Site",
-    "Crunchyroll",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "crunchyroll",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-22T15:23:25Z"
-  },
   {
    "title": "Kidou Senshi Gundam: Suisei no Majo Season 2",
    "title_en": "Mobile Suit Gundam: The Witch from Mercury Season 2",
@@ -4773,8 +4724,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -8188,13 +8139,24 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
   },
   {
    "title": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
@@ -54834,5 +54796,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T12:51:19Z"
+ "last_checked_utc": "2026-12-29T13:21:52Z"
 }
