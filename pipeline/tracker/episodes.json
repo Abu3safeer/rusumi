@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T07:01+03:00",
+ "generated_at_riyadh": "2026-12-29T08:02+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
@@ -20,7 +20,12 @@
   "shikimori": {
    "ok": true,
    "observations": 105,
-   "secs": 0
+   "secs": 1
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 76,
+   "secs": 1
   },
   "livechart": {
    "ok": true,
@@ -30,32 +35,27 @@
   "hikka": {
    "ok": true,
    "observations": 603,
-   "secs": 4
+   "secs": 7
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 392,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 10
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 390,
    "secs": 11
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 60,
+   "secs": 22
   },
   "tvmaze": {
    "ok": true,
    "observations": 440,
-   "secs": 45
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 0,
-   "secs": 64
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 76,
-   "secs": 68
+   "secs": 61
   },
   "donghua_platforms": {
    "ok": true,
@@ -5021,8 +5021,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -5499,13 +5499,14 @@
     }
    },
    "sources_agreed": [
-    "platform:Youku"
+    "platform:Youku",
+    "youtube"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
    "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
+   "confidence": "high",
+   "verification_level": 2,
    "platform_episode": 54,
    "platform_episode_url": "https://v.youku.com/v_show/id_XNjUzMDk4Nzk2OA==.html",
    "notes": "auto: official platform list (Youku) latest = 54",
@@ -6183,15 +6184,17 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "youtube",
     "platform:YouTube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 54"
+     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 54",
+     "youtube: ترقيم تراكمي: 54 = الحلقة 28 داخل الموسم"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, platform:YouTube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, youtube, platform:YouTube)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T02:16:42Z"
   },
@@ -6888,13 +6891,14 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "syoboi"
+    "syoboi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T12:11:07Z"
   },
@@ -7151,16 +7155,18 @@
     "crunchyroll",
     "livechart",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-28T05:43:49Z"
   },
@@ -7574,7 +7580,7 @@
    "anidb_id": null,
    "mal_id": 65184,
    "episode": 12,
-   "episode_total": null,
+   "episode_total": 12,
    "air_time_utc": "2026-12-28T09:00:00Z",
    "platform": [
     "YouTube",
@@ -54866,5 +54872,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T04:01:43Z"
+ "last_checked_utc": "2026-12-29T05:02:38Z"
 }
