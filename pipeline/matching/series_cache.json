@@ -633,14 +633,14 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 13,
-     "mapping": "default season; resolved by mapped-date-conflict"
+     "from_anilist_episode": 14,
+     "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 13,
-     "mapping": "default season; resolved by mapped-date-conflict"
+     "from_anilist_episode": 14,
+     "mapping": "default season; resolved by mapped"
     }
    }
   },
@@ -17892,6 +17892,12 @@
    "airingAt": 1799685000,
    "episode": 1,
    "mediaId": 187303
+  },
+  "206949:14": {
+   "id": 425947,
+   "airingAt": 1799756700,
+   "episode": 14,
+   "mediaId": 206949
   }
  },
  "episode_lists": {
@@ -180600,7 +180606,7 @@
   },
   "tvdb:473266": {
    "official": {
-    "fetched_at": 1798043409.8333492,
+    "fetched_at": 1798548951.5577152,
     "episodes": [
      {
       "season": 0,
@@ -180745,6 +180751,24 @@
       "date": "2026-12-16",
       "official_season": 0,
       "official_number": 16
+     },
+     {
+      "season": 0,
+      "episode": 17,
+      "id": 12151493,
+      "title": "リノキスは見た 第12話 お嬢様にキスされたい",
+      "date": "2026-12-23",
+      "official_season": 0,
+      "official_number": 17
+     },
+     {
+      "season": 0,
+      "episode": 18,
+      "id": 12168268,
+      "title": "ミニアニメ第6話『シャロト――ク！』",
+      "date": "2026-12-24",
+      "official_season": 0,
+      "official_number": 18
      },
      {
       "season": 1,
@@ -180976,7 +181000,7 @@
   },
   "tmdb:312850": {
    "1": {
-    "fetched_at": 1798043409.9617996,
+    "fetched_at": 1798548951.8288493,
     "episodes": [
      {
       "season": 1,
@@ -303784,5 +303808,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-29T14:53:15+03:00"
+ "updated_at_riyadh": "2026-12-29T15:55:52+03:00"
 }
