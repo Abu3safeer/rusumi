@@ -133,14 +133,14 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 13,
-     "mapping": "default season; resolved by mapped-date-conflict"
+     "from_anilist_episode": 14,
+     "mapping": "default season; resolved by mapped"
     },
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 13,
-     "mapping": "default season; resolved by mapped-date-conflict"
+     "from_anilist_episode": 14,
+     "mapping": "default season; resolved by mapped"
     }
    },
    "tvdb_slug": "gensou-suikoden"
@@ -2266,7 +2266,7 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 240,
+     "from_anilist_episode": 241,
      "mapping": "none; resolved by mapped"
     },
     "tmdb": {
@@ -16406,7 +16406,7 @@
    "mediaId": 187990
   },
   "187316:12": {
-   "id": 422451,
+   "id": 425969,
    "airingAt": 1797949800,
    "episode": 12,
    "mediaId": 187316
@@ -16898,8 +16898,8 @@
    "mediaId": 218011
   },
   "187316:13": {
-   "id": 422452,
-   "airingAt": 1798554600,
+   "id": 425970,
+   "airingAt": 1799159400,
    "episode": 13,
    "mediaId": 187316
   },
@@ -17916,6 +17916,12 @@
    "airingAt": 1799762400,
    "episode": 2,
    "mediaId": 199590
+  },
+  "187316:14": {
+   "id": 425971,
+   "airingAt": 1799764200,
+   "episode": 14,
+   "mediaId": 187316
   }
  },
  "episode_lists": {
@@ -71676,7 +71682,7 @@
   },
   "tmdb:285710": {
    "1": {
-    "fetched_at": 1798043412.5307395,
+    "fetched_at": 1798556423.852746,
     "episodes": [
      {
       "season": 1,
@@ -175716,7 +175722,7 @@
   },
   "tvdb:482279": {
    "official": {
-    "fetched_at": 1798043412.390582,
+    "fetched_at": 1798556423.38351,
     "episodes": [
      {
       "season": 0,
@@ -272551,7 +272557,7 @@
   },
   "tvdb:449642": {
    "official": {
-    "fetched_at": 1798511516.107974,
+    "fetched_at": 1798556408.044301,
     "episodes": [
      {
       "season": 1,
@@ -274712,13 +274718,49 @@
       "date": null,
       "official_season": 1,
       "official_number": 240
+     },
+     {
+      "season": 1,
+      "episode": 241,
+      "id": 12170078,
+      "title": "第241集",
+      "date": null,
+      "official_season": 1,
+      "official_number": 241
+     },
+     {
+      "season": 1,
+      "episode": 242,
+      "id": 12170079,
+      "title": "第242集",
+      "date": null,
+      "official_season": 1,
+      "official_number": 242
+     },
+     {
+      "season": 1,
+      "episode": 243,
+      "id": 12170080,
+      "title": "第243集",
+      "date": null,
+      "official_season": 1,
+      "official_number": 243
+     },
+     {
+      "season": 1,
+      "episode": 244,
+      "id": 12170081,
+      "title": "第244集",
+      "date": null,
+      "official_season": 1,
+      "official_number": 244
      }
     ]
    }
   },
   "tmdb:273263": {
    "1": {
-    "fetched_at": 1798511516.2683058,
+    "fetched_at": 1798556408.535558,
     "episodes": [
      {
       "season": 1,
@@ -276803,7 +276845,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798511516.3619974,
+    "fetched_at": 1798556408.599863,
     "episodes": [
      {
       "season": 2,
@@ -305264,5 +305306,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-29T17:28:25+03:00"
+ "updated_at_riyadh": "2026-12-29T18:00:23+03:00"
 }

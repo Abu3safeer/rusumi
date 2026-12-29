@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T17:22+03:00",
+ "generated_at_riyadh": "2026-12-29T17:54+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 36
+   "observations": 34
   },
   "simkl": {
    "ok": true,
@@ -15,11 +15,16 @@
   "shikimori": {
    "ok": true,
    "observations": 104,
-   "secs": 1
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
+   "secs": 1
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 72,
    "secs": 1
   },
   "livechart": {
@@ -30,7 +35,7 @@
   "youtube": {
    "ok": true,
    "observations": 86,
-   "secs": 2
+   "secs": 3
   },
   "hikka": {
    "ok": true,
@@ -39,23 +44,18 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 412,
-   "secs": 8
+   "observations": 410,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
    "secs": 11
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 74,
-   "secs": 37
-  },
   "tvmaze": {
    "ok": true,
    "observations": 442,
-   "secs": 37
+   "secs": 34
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,55 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Gensou Suikoden",
-   "title_en": "Suikoden",
-   "title_ar": "سويكودن",
-   "anilist_id": 187316,
-   "anidb_id": null,
-   "mal_id": 61140,
-   "episode": 12,
-   "episode_total": 23,
-   "air_time_utc": "2026-12-22T14:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Official Site",
-    "YouTube",
-    "YouTube",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-22T15:23:25Z"
-  },
   {
    "title": "Love Hina",
    "title_en": "Love Hina",
@@ -7924,6 +7875,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -7934,7 +7886,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-29T14:22:49Z"
   },
@@ -8044,6 +7996,42 @@
     "notes": []
    },
    "notes": "auto: 3 sources agree (anilist, bangumi, simkl)"
+  },
+  {
+   "title": "Giant Gorg",
+   "title_en": "Giant Gorg",
+   "title_ar": "العملاق غورغ",
+   "anilist_id": 3327,
+   "anidb_id": null,
+   "mal_id": 3327,
+   "episode": 5,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-29T15:30:00Z",
+   "platform": [
+    "Tubi TV",
+    "Crunchyroll",
+    "Amazon Prime Video",
+    "RetroCrush"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 1984",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "mofusand",
@@ -54651,5 +54639,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T14:22:49Z"
+ "last_checked_utc": "2026-12-29T14:54:53Z"
 }
