@@ -1,8 +1,25 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T13:20+03:00",
+ "generated_at_riyadh": "2026-12-29T13:44+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
+  "discovery_anilist": {
+   "ok": true,
+   "shows": 237
+  },
+  "discovery_jikan": {
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "discovery_kitsu": {
+   "ok": true,
+   "confirmed": 17
+  },
+  "season_catalog": {
+   "ok": true,
+   "shows": 303,
+   "no_schedule": 65
+  },
   "anilist": {
    "ok": true,
    "observations": 35
@@ -27,14 +44,14 @@
    "observations": 73,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 75,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 74,
+   "secs": 1
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 75,
    "secs": 1
   },
   "hikka": {
@@ -49,13 +66,13 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 408,
+   "observations": 410,
    "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 439,
-   "secs": 30
+   "secs": 31
   },
   "donghua_platforms": {
    "ok": true,
@@ -54842,5 +54859,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T10:20:52Z"
+ "last_checked_utc": "2026-12-29T10:44:31Z"
 }
