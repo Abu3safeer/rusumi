@@ -2285,7 +2285,7 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 3,
+     "from_anilist_episode": 4,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -3495,6 +3495,19 @@
      "offset": 0,
      "from_anilist_episode": 1,
      "mapping": "default season; resolved by mapped"
+    }
+   }
+  },
+  "209980": {
+   "series_romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+   "anidb_aid": 19980,
+   "tmdb_tv_id": 208493,
+   "numbering": {
+    "tmdb": {
+     "season": 2,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
     }
    }
   }
@@ -14410,6 +14423,45 @@
      }
     ]
    }
+  },
+  "209980": {
+   "id": 209980,
+   "title": {
+    "romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+    "english": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season",
+    "native": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season"
+   },
+   "synonyms": [
+    "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
+    "Iseleve Season 2",
+    "いせれべ 2"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/209980",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 116063,
+       "title": {
+        "romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta"
+       }
+      }
+     },
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 170110,
+       "title": {
+        "romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -17922,6 +17974,24 @@
    "airingAt": 1799764200,
    "episode": 14,
    "mediaId": 187316
+  },
+  "188892:2": {
+   "id": 424516,
+   "airingAt": 1799766000,
+   "episode": 2,
+   "mediaId": 188892
+  },
+  "209980:1": {
+   "id": 425397,
+   "airingAt": 1799767800,
+   "episode": 1,
+   "mediaId": 209980
+  },
+  "202282:4": {
+   "id": 426008,
+   "airingAt": 1799766000,
+   "episode": 4,
+   "mediaId": 202282
   }
  },
  "episode_lists": {
@@ -305304,7 +305374,131 @@
      }
     ]
    }
+  },
+  "tmdb:208493": {
+   "1": {
+    "fetched_at": 1798558324.3030372,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 3903924,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/1",
+      "title": "To Another World",
+      "date": "2023-04-07"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 4340242,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/2",
+      "title": "Ousei Academy",
+      "date": "2023-04-14"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 4340243,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/3",
+      "title": "Life Changes",
+      "date": "2023-04-21"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 4340245,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/4",
+      "title": "A Step of Courage",
+      "date": "2023-04-28"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 4340246,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/5",
+      "title": "New Family",
+      "date": "2023-05-05"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 4340247,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/6",
+      "title": "The Sage and Magic",
+      "date": "2023-05-12"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 4340248,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/7",
+      "title": "An Encounter in the Woods",
+      "date": "2023-05-19"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 4340249,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/8",
+      "title": "Off-Campus Study Trip",
+      "date": "2023-05-26"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 4340250,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/9",
+      "title": "The Princess and the Assassin",
+      "date": "2023-06-02"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 4340251,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/10",
+      "title": "Master and Apprentice",
+      "date": "2023-06-09"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 4340252,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/11",
+      "title": "To the Royal Capital",
+      "date": "2023-06-16"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 4340253,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/12",
+      "title": "The Mysterious Assailant",
+      "date": "2023-06-23"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 4360402,
+      "url": "https://www.themoviedb.org/tv/208493/season/1/episode/13",
+      "title": "Yuuya and Kaori",
+      "date": "2023-06-30"
+     }
+    ]
+   },
+   "2": {
+    "fetched_at": 1798558324.3931615,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 8252586,
+      "url": "https://www.themoviedb.org/tv/208493/season/2/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-13"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-29T18:00:23+03:00"
+ "updated_at_riyadh": "2026-12-29T18:32:04+03:00"
 }
