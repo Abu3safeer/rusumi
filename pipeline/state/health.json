@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 312,
+  "secs": 309,
   "episodes": 1532,
   "held": 3,
   "watchlist": 309,
@@ -15,14 +15,19 @@
     "observations": 978,
     "secs": 0
    },
-   "shikimori": {
-    "ok": true,
-    "observations": 105,
-    "secs": 0
-   },
    "crunchyroll": {
     "ok": true,
     "observations": 50,
+    "secs": 1
+   },
+   "shikimori": {
+    "ok": true,
+    "observations": 105,
+    "secs": 1
+   },
+   "bangumi": {
+    "ok": true,
+    "observations": 77,
     "secs": 1
    },
    "livechart": {
@@ -30,35 +35,30 @@
     "observations": 74,
     "secs": 1
    },
-   "bangumi": {
+   "hikka": {
     "ok": true,
-    "observations": 77,
-    "secs": 2
+    "observations": 603,
+    "secs": 5
    },
    "youtube": {
     "ok": true,
     "observations": 88,
-    "secs": 3
-   },
-   "hikka": {
-    "ok": true,
-    "observations": 603,
-    "secs": 7
+    "secs": 8
    },
    "syoboi": {
     "ok": true,
-    "observations": 384,
-    "secs": 8
+    "observations": 385,
+    "secs": 9
    },
    "animeschedule": {
     "ok": true,
     "observations": 338,
-    "secs": 12
+    "secs": 10
    },
    "tvmaze": {
     "ok": true,
     "observations": 440,
-    "secs": 61
+    "secs": 53
    },
    "donghua_platforms": {
     "ok": true,
@@ -73,35 +73,35 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-29T02:26:09Z",
- "run_at_utc": "2026-12-29T02:33:34Z",
+ "tracker_run_utc": "2026-12-29T02:53:51Z",
+ "run_at_utc": "2026-12-29T02:59:58Z",
  "mode": "live",
- "run_secs": 445,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/52432974366",
+ "run_secs": 367,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/52436605435",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 312
+   "secs": 309
   },
   "match": {
    "rc": 0,
-   "secs": 52
+   "secs": 41
   },
   "links": {
    "rc": 0,
-   "secs": 29
+   "secs": 0
   },
   "enrich": {
    "rc": 0,
-   "secs": 27
+   "secs": 1
   },
   "publish": {
    "rc": 0,
-   "secs": 20
+   "secs": 14
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
@@ -125,7 +125,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-29T02:33:34Z",
+  "run_utc": "2026-12-29T02:59:57Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -140,8 +140,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-29T02:33:33Z",
-  "site_hash": "463c099c91532919",
+  "checked_utc": "2026-12-29T02:59:57Z",
+  "site_hash": "0f2c7b631fccc26e",
   "result": "throttled",
   "next_allowed_utc": "2026-12-29T03:24:46Z",
   "last_push_utc": "2026-12-29T00:24:46Z"
