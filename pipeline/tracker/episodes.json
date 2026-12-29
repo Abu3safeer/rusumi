@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T06:25+03:00",
+ "generated_at_riyadh": "2026-12-29T07:01+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,50 +12,50 @@
    "observations": 978,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 105,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 105,
+   "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 74,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 76,
-   "secs": 2
-  },
   "hikka": {
    "ok": true,
    "observations": 603,
-   "secs": 6
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 387,
-   "secs": 8
+   "secs": 4
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 12
+   "secs": 10
   },
-  "youtube": {
+  "syoboi": {
    "ok": true,
-   "observations": 18,
-   "secs": 49
+   "observations": 390,
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 440,
-   "secs": 65
+   "secs": 45
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 0,
+   "secs": 64
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 76,
+   "secs": 68
   },
   "donghua_platforms": {
    "ok": true,
@@ -5021,8 +5021,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
+     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
@@ -7151,18 +7151,16 @@
     "crunchyroll",
     "livechart",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-28T05:43:49Z"
   },
@@ -54868,5 +54866,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T03:25:50Z"
+ "last_checked_utc": "2026-12-29T04:01:43Z"
 }
