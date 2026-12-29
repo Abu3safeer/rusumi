@@ -1,30 +1,25 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T05:53+03:00",
+ "generated_at_riyadh": "2026-12-29T06:25+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 42
+   "observations": 41
   },
   "simkl": {
    "ok": true,
    "observations": 978,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
-  },
   "shikimori": {
    "ok": true,
    "observations": 105,
    "secs": 1
   },
-  "bangumi": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 77,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
@@ -32,35 +27,40 @@
    "observations": 74,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 76,
+   "secs": 2
+  },
   "hikka": {
    "ok": true,
    "observations": 603,
-   "secs": 5
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 88,
-   "secs": 8
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 385,
-   "secs": 9
+   "observations": 387,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 10
+   "secs": 12
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 18,
+   "secs": 49
   },
   "tvmaze": {
    "ok": true,
    "observations": 440,
-   "secs": 53
+   "secs": 65
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 22,
+   "new_records": 23,
    "errors": 0
   },
   "arabic_titles": {
@@ -4420,32 +4420,26 @@
    ],
    "is_ecchi": false,
    "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "platform:Bilibili",
-    "simkl"
-   ],
-   "sources_conflicting": [],
    "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 30 = الترقيم التراكمي 206"
-    ],
     "official_platform": {
      "platform": "Bilibili",
      "url": "https://www.bilibili.com/bangumi/play/ep3854830",
      "episode": 206
     }
    },
-   "notes": "auto: official platform list (Bilibili) latest = 206 (offset 176)",
+   "sources_agreed": [
+    "platform:Bilibili",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
    "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
    "platform_episode": 206,
    "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3854830",
+   "notes": "auto: official platform list (Bilibili) latest = 206 (offset 176)",
    "released_at_utc": "2026-12-26T03:06:50Z"
   },
   {
@@ -5505,14 +5499,13 @@
     }
    },
    "sources_agreed": [
-    "platform:Youku",
-    "youtube"
+    "platform:Youku"
    ],
    "new_or_rerun": "new",
    "is_rerun": false,
    "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
+   "confidence": "medium",
+   "verification_level": 1,
    "platform_episode": 54,
    "platform_episode_url": "https://v.youku.com/v_show/id_XNjUzMDk4Nzk2OA==.html",
    "notes": "auto: official platform list (Youku) latest = 54",
@@ -6190,17 +6183,15 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "youtube",
     "platform:YouTube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
-     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 54",
-     "youtube: ترقيم تراكمي: 54 = الحلقة 28 داخل الموسم"
+     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 54"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, youtube, platform:YouTube)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, platform:YouTube)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T02:16:42Z"
   },
@@ -6897,14 +6888,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "syoboi",
-    "youtube"
+    "syoboi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T12:11:07Z"
   },
@@ -7168,8 +7158,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -54878,5 +54868,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T02:53:51Z"
+ "last_checked_utc": "2026-12-29T03:25:50Z"
 }
