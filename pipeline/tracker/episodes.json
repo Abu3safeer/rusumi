@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T00:50+03:00",
+ "generated_at_riyadh": "2026-12-30T01:21+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 33
+   "observations": 31
   },
   "simkl": {
    "ok": true,
@@ -22,40 +22,40 @@
    "observations": 104,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 70,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 66,
    "secs": 1
   },
-  "hikka": {
-   "ok": true,
-   "observations": 601,
-   "secs": 6
-  },
   "youtube": {
    "ok": true,
    "observations": 86,
-   "secs": 7
+   "secs": 2
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 601,
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 356,
-   "secs": 7
+   "observations": 350,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
    "observations": 343,
-   "secs": 11
+   "secs": 10
   },
   "tvmaze": {
    "ok": true,
-   "observations": 451,
-   "secs": 36
+   "observations": 457,
+   "secs": 28
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 67,
+   "secs": 51
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,50 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Chibi Godzilla no Gyakushuu Season 4",
-   "title_en": "Chibi Godzilla Raids Again Season 4",
-   "title_ar": "عودة تشيبي غودزيلا - الموسم الرابع",
-   "anilist_id": 218008,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 20,
-   "episode_total": null,
-   "air_time_utc": "2026-12-22T22:06:00Z",
-   "platform": [
-    "Twitter",
-    "TikTok",
-    "Official Site",
-    "YouTube",
-    "YouTube",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "livechart",
-    "simkl"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 3 sources agree (anilist, livechart, simkl)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-22T22:17:36Z"
-  },
   {
    "title": "mofusand",
    "title_en": null,
@@ -7786,13 +7742,18 @@
    "season": "شتاء 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "hikka",
+    "livechart"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, hikka, livechart)"
   },
   {
    "title": "Yi Nian Yongheng 4",
@@ -53923,5 +53884,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T21:50:11Z"
+ "last_checked_utc": "2026-12-29T22:21:23Z"
 }
