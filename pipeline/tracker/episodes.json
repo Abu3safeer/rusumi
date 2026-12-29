@@ -1,66 +1,66 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-29T03:50+03:00",
+ "generated_at_riyadh": "2026-12-29T04:21+03:00",
  "window_riyadh": "2026-12-22..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 44
+   "observations": 43
   },
   "simkl": {
    "ok": true,
    "observations": 978,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 105,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 105,
+   "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 74,
    "secs": 1
   },
-  "hikka": {
-   "ok": true,
-   "observations": 603,
-   "secs": 6
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 382,
-   "secs": 8
-  },
   "youtube": {
    "ok": true,
    "observations": 103,
+   "secs": 2
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 603,
+   "secs": 5
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 78,
    "secs": 9
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 381,
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 338,
-   "secs": 11
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 79,
-   "secs": 34
+   "secs": 10
   },
   "tvmaze": {
    "ok": true,
    "observations": 440,
-   "secs": 58
+   "secs": 45
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 20,
+   "new_records": 21,
    "errors": 0
   },
   "arabic_titles": {
@@ -76,52 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Lian Qi Shiwan Nian",
-   "title_en": null,
-   "title_ar": "مئة ألف عام من تكرير التشي",
-   "anilist_id": 165524,
-   "anidb_id": null,
-   "mal_id": 54437,
-   "episode": 405,
-   "episode_total": 420,
-   "air_time_utc": "2026-12-22T01:00:00Z",
-   "platform": [
-    "WeTV",
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2023",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc002006n62s11/i4103rwcqv2.html",
-     "episode": 405
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl",
-    "animeschedule"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 405,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006n62s11/i4103rwcqv2.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 405",
-   "released_at_utc": "2026-12-22T01:55:45Z"
-  },
   {
    "title": "Wan Jie Du Zun 3",
    "title_en": null,
@@ -4375,31 +4329,26 @@
    ],
    "is_ecchi": false,
    "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "platform:iQIYI",
-    "simkl",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
    "cross_check": {
-    "notes": [],
     "official_platform": {
      "platform": "iQIYI",
      "url": "https://www.iq.com/album/a-good-day-to-ascend-2026-czj8cu7hzx",
      "episode": 26
     }
    },
-   "notes": "auto: official platform list (iQIYI) latest = 26",
+   "sources_agreed": [
+    "platform:iQIYI",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
    "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
    "platform_episode": 26,
    "platform_episode_url": "https://www.iq.com/album/a-good-day-to-ascend-2026-czj8cu7hzx",
+   "notes": "auto: official platform list (iQIYI) latest = 26",
    "released_at_utc": "2026-12-26T01:15:50Z"
   },
   {
@@ -7301,8 +7250,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -8676,7 +8625,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "MONOGATARI Series: OFF & MONSTER Season Wazamonogatari: Karen Ogre",
+   "title": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 195448,
@@ -8694,7 +8643,7 @@
     "TikTok"
    ],
    "jp_tv_stations": null,
-   "type": null,
+   "type": "SPECIAL",
    "country": "JP",
    "genres": [
     "Drama",
@@ -54875,5 +54824,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-29T00:50:22Z"
+ "last_checked_utc": "2026-12-29T01:21:49Z"
 }
