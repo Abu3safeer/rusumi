@@ -1,41 +1,41 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T18:07+03:00",
+ "generated_at_riyadh": "2026-12-30T18:30+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 10
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 51,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 103,
-   "secs": 0
+   "secs": 1
   },
-  "youtube": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 31,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 65,
-   "secs": 1
+   "secs": 2
   },
-  "hikka": {
+  "youtube": {
    "ok": true,
-   "observations": 596,
-   "secs": 4
+   "observations": 31,
+   "secs": 3
   },
   "bangumi": {
    "ok": true,
    "observations": 8,
-   "secs": 9
+   "secs": 5
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 596,
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
@@ -45,17 +45,17 @@
   "simkl": {
    "ok": true,
    "observations": 995,
-   "secs": 9
-  },
-  "tvmaze": {
-   "ok": true,
-   "observations": 342,
    "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 344,
    "secs": 11
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 342,
+   "secs": 14
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 237,
-   "with_ar": 100
+   "shows": 236,
+   "with_ar": 99
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,87 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Juuou Mujin Dandivine",
-   "title_en": "Dandivine",
-   "title_ar": "داندي ڤاين",
-   "anilist_id": 213068,
-   "anidb_id": null,
-   "mal_id": 64344,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-23T15:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Mecha"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
-  {
-   "title": "Giant Gorg",
-   "title_en": "Giant Gorg",
-   "title_ar": "العملاق غورغ",
-   "anilist_id": 3327,
-   "anidb_id": null,
-   "mal_id": 3327,
-   "episode": 1,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-23T15:30:00Z",
-   "platform": [
-    "Tubi TV",
-    "Crunchyroll",
-    "Amazon Prime Video",
-    "RetroCrush"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Mecha",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 1984",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
    "title_en": "A Returner's Magic Should be Special Season 2",
@@ -53712,5 +53631,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T15:07:08Z"
+ "last_checked_utc": "2026-12-30T15:30:24Z"
 }

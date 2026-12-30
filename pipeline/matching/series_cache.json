@@ -3571,6 +3571,20 @@
      "mapping": "none; resolved by mapped"
     }
    }
+  },
+  "203141": {
+   "series_romaji": "Everyday Host Season 2",
+   "anidb_aid": 19748,
+   "tvdb_series_id": 457902,
+   "tvdb_slug": "eburi-dei-hosuto",
+   "numbering": {
+    "tvdb": {
+     "season": 2,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by air-date"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -14633,6 +14647,45 @@
      }
     ]
    }
+  },
+  "203141": {
+   "id": 203141,
+   "title": {
+    "romaji": "Everyday Host Season 2",
+    "english": null,
+    "native": "えぶりでいホスト Season2"
+   },
+   "synonyms": [
+    "Everyday Host Club",
+    "Ebuhosu",
+    "えぶホス"
+   ],
+   "format": "TV_SHORT",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/203141",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 185582,
+       "title": {
+        "romaji": "Everyday Host"
+       }
+      }
+     },
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 185584,
+       "title": {
+        "romaji": "Everyday Host"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -18247,6 +18300,12 @@
    "airingAt": 1799851500,
    "episode": 12,
    "mediaId": 178868
+  },
+  "203141:1": {
+   "id": 425651,
+   "airingAt": 1799853960,
+   "episode": 1,
+   "mediaId": 203141
   }
  },
  "episode_lists": {
@@ -306714,7 +306773,465 @@
      }
     ]
    }
+  },
+  "tvdb:457902": {
+   "official": {
+    "fetched_at": 1798644902.2465312,
+    "episodes": [
+     {
+      "season": 0,
+      "episode": 1,
+      "id": 11309636,
+      "title": "ミオにいろいろ聞いてみた",
+      "date": "2025-07-24",
+      "official_season": 0,
+      "official_number": 1
+     },
+     {
+      "season": 0,
+      "episode": 2,
+      "id": 12133173,
+      "title": "特別編「1杯目おかわり！オーディオコメンタリー」",
+      "date": "2025-08-02",
+      "official_season": 0,
+      "official_number": 2
+     },
+     {
+      "season": 0,
+      "episode": 3,
+      "id": 12133174,
+      "title": "特別編2「みんなで歌おう！ラスソンイッキ見DAY」",
+      "date": "2025-09-20",
+      "official_season": 0,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 10856396,
+      "title": "1杯目「転職の夜」",
+      "date": "2025-04-05",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 11070307,
+      "title": "2杯目「性癖」",
+      "date": "2025-04-12",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 11081940,
+      "title": "3杯目「友情の印」",
+      "date": "2025-04-19",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 11099171,
+      "title": "4杯目「ハジメの選択」",
+      "date": "2025-04-26",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 11121952,
+      "title": "5杯目「二人の戦士」",
+      "date": "2025-05-03",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 11121953,
+      "title": "6杯目「コーイチの過去」",
+      "date": "2025-05-10",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 11149571,
+      "title": "7杯目「メイクの達人」",
+      "date": "2025-05-17",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 11149572,
+      "title": "8杯目「けんかをやめて」",
+      "date": "2025-05-24",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 11160844,
+      "title": "9杯目「西からの客」",
+      "date": "2025-05-31",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 11164904,
+      "title": "10杯目「火種」",
+      "date": "2025-06-07",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 11164905,
+      "title": "11杯目「刺客」",
+      "date": "2025-06-14",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 11164906,
+      "title": "12杯目「夜を統べる者」",
+      "date": "2025-06-21",
+      "official_season": 1,
+      "official_number": 12
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 11208584,
+      "title": "13杯目「支配の煙」",
+      "date": "2025-06-28",
+      "official_season": 1,
+      "official_number": 13
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 11229414,
+      "title": "14杯目「ミオ様☆御来店」",
+      "date": "2025-07-05",
+      "official_season": 1,
+      "official_number": 14
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 11229415,
+      "title": "15杯目「選ばれなかった男」",
+      "date": "2025-07-12",
+      "official_season": 1,
+      "official_number": 15
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 11240702,
+      "title": "16杯目「鋼のメンタル」",
+      "date": "2025-07-19",
+      "official_season": 1,
+      "official_number": 16
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 11261950,
+      "title": "17杯目「神と踊る夜」",
+      "date": "2025-07-26",
+      "official_season": 1,
+      "official_number": 17
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 11283854,
+      "title": "18杯目「星を仰ぐホスト」",
+      "date": "2025-08-09",
+      "official_season": 1,
+      "official_number": 18
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 11283855,
+      "title": "19杯目「店外デート」",
+      "date": "2025-08-16",
+      "official_season": 1,
+      "official_number": 19
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 11302173,
+      "title": "20杯目「貢物」",
+      "date": "2025-08-23",
+      "official_season": 1,
+      "official_number": 20
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 11302178,
+      "title": "21杯目「ラスソン」",
+      "date": "2025-08-30",
+      "official_season": 1,
+      "official_number": 21
+     },
+     {
+      "season": 1,
+      "episode": 22,
+      "id": 11325317,
+      "title": "22杯目「裸のお付き合い」",
+      "date": "2025-09-06",
+      "official_season": 1,
+      "official_number": 22
+     },
+     {
+      "season": 1,
+      "episode": 23,
+      "id": 11325318,
+      "title": "23杯目「ターニングポイント」",
+      "date": "2025-09-13",
+      "official_season": 1,
+      "official_number": 23
+     },
+     {
+      "season": 1,
+      "episode": 24,
+      "id": 11369915,
+      "title": "24杯目「宴」",
+      "date": "2025-09-27",
+      "official_season": 1,
+      "official_number": 24
+     },
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 12127719,
+      "title": "TBA",
+      "date": "2027-01-14",
+      "official_season": 2,
+      "official_number": 1
+     }
+    ]
+   }
+  },
+  "tmdb:279710": {
+   "1": {
+    "fetched_at": 1798644903.352583,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 5839106,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/1",
+      "title": "First Drink: \"Career Change Night\"",
+      "date": "2025-04-05"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 6089793,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/2",
+      "title": "Second Drink: \"Sexuality\"",
+      "date": "2025-04-12"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 6095628,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/3",
+      "title": "Third Drink: \"Symbol Of Friendship\"",
+      "date": "2025-04-19"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 6095629,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/4",
+      "title": "Fourth Drink: \"Hajime's Choice\"",
+      "date": "2025-04-26"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 6095630,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/5",
+      "title": "Fifth Drink: \"Two Warriors\"",
+      "date": "2025-05-03"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 6095631,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/6",
+      "title": "6th Drink: \"Koichi's Past\"",
+      "date": "2025-05-10"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 6231660,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/7",
+      "title": "7th Drink: \"Makeup Master\"",
+      "date": "2025-05-17"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 6231661,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/8",
+      "title": "8th Drink: \"Stop Fighting\"",
+      "date": "2025-05-24"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 6263719,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/9",
+      "title": "9th Drink: \"Guest From the West\"",
+      "date": "2025-05-31"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 6263720,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/10",
+      "title": "10th Drink: \"Firestarter\"",
+      "date": "2025-06-07"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 6277660,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/11",
+      "title": "11th Drink: \"Hitman\"",
+      "date": "2025-06-14"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 6277662,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/12",
+      "title": "12th Drink: \"Lord of the Night\"",
+      "date": "2025-06-21"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 6330508,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/13",
+      "title": "13th Drink: \"Dominating Smoke\"",
+      "date": "2025-06-28"
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 6330509,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/14",
+      "title": "14th Drink: \"Mio-Sama visits\"",
+      "date": "2025-07-05"
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 6330510,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/15",
+      "title": "15th Drink: \"The Man Who Wasn't Chosen\"",
+      "date": "2025-07-12"
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 6330511,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/16",
+      "title": "16th Drink: \"Mental strength of steel\"",
+      "date": "2025-07-19"
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 6384416,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/17",
+      "title": "17th Drink: \"A Night Dancing with God\"",
+      "date": "2025-07-26"
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 6404065,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/18",
+      "title": "18th Drink: \"Host looking up at the stars\"",
+      "date": "2025-08-09"
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 6430941,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/19",
+      "title": "19th Drink: \"Date outside the bar\"",
+      "date": "2025-08-16"
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 6470941,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/20",
+      "title": "20th Drink: \"Tribute\"",
+      "date": "2025-08-23"
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 6470942,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/21",
+      "title": "21st Drink: \"Lasson\"",
+      "date": "2025-08-30"
+     },
+     {
+      "season": 1,
+      "episode": 22,
+      "id": 6474320,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/22",
+      "title": "22nd Drink: \"Naked Friendship\"",
+      "date": "2025-09-06"
+     },
+     {
+      "season": 1,
+      "episode": 23,
+      "id": 6474323,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/23",
+      "title": "23rd Drink: \"Turning Point\"",
+      "date": "2025-09-13"
+     },
+     {
+      "season": 1,
+      "episode": 24,
+      "id": 6474325,
+      "url": "https://www.themoviedb.org/tv/279710/season/1/episode/24",
+      "title": "24th Drink: \"Banquet\"",
+      "date": "2025-09-27"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-30T18:11:45+03:00"
+ "updated_at_riyadh": "2026-12-30T18:35:03+03:00"
 }
