@@ -1,61 +1,61 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T12:52+03:00",
+ "generated_at_riyadh": "2026-12-30T13:26+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 13
   },
-  "simkl": {
-   "ok": true,
-   "observations": 995,
-   "secs": 0
-  },
   "bangumi": {
    "ok": true,
    "observations": 12,
    "secs": 0
   },
-  "crunchyroll": {
+  "simkl": {
    "ok": true,
-   "observations": 50,
+   "observations": 995,
    "secs": 0
   },
   "shikimori": {
    "ok": true,
    "observations": 104,
-   "secs": 0
+   "secs": 1
   },
-  "youtube": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 56,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
    "ok": true,
-   "observations": 65,
+   "observations": 63,
    "secs": 1
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 56,
+   "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 597,
-   "secs": 5
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 347,
-   "secs": 8
+   "observations": 348,
+   "secs": 7
   },
   "animeschedule": {
    "ok": true,
    "observations": 344,
-   "secs": 10
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
-   "observations": 341,
-   "secs": 14
+   "observations": 342,
+   "secs": 21
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,75 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Waccha PriMagi!",
-   "title_en": "Waccha PriMagi!",
-   "title_ar": null,
-   "anilist_id": 136119,
-   "anidb_id": null,
-   "mal_id": 49285,
-   "episode": 2,
-   "episode_total": 51,
-   "air_time_utc": "2026-12-23T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "HIDIVE",
-    "Official Site"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mahou Shoujo",
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2021",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "ClassicaLoid",
-   "title_en": "ClassicaLoid",
-   "title_ar": null,
-   "anilist_id": 21250,
-   "anidb_id": null,
-   "mal_id": 31157,
-   "episode": 13,
-   "episode_total": 25,
-   "air_time_utc": "2026-12-23T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": "NHK Eテレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Music"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2016",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Kimi to Idol Precure♪",
    "title_en": "You and Idol Precure ♪",
@@ -7835,6 +7766,52 @@
    ],
    "cross_check": {},
    "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Wanmei Shijie 7",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 217628,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 288,
+   "episode_total": 52,
+   "air_time_utc": "2026-12-30T10:26:00Z",
+   "platform": [
+    "Tencent Video",
+    "WeTV",
+    "YouTube",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mcv8hkc8zk8lnov/a4102croeyt.html",
+     "episode": 288
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 288,
+   "platform_episode_url": "https://v.qq.com/x/cover/mcv8hkc8zk8lnov/a4102croeyt.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 288",
+   "released_at_utc": "2026-12-30T10:26:31Z"
   },
   {
    "title": "Kimi to Idol Precure♪",
@@ -53879,5 +53856,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T09:52:41Z"
+ "last_checked_utc": "2026-12-30T10:26:31Z"
 }
