@@ -852,14 +852,14 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 11,
-     "mapping": "default season; resolved by mapped-date-conflict"
+     "from_anilist_episode": 12,
+     "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 11,
-     "mapping": "default season; resolved by mapped-date-conflict"
+     "from_anilist_episode": 12,
+     "mapping": "default season; resolved by mapped"
     }
    }
   },
@@ -3551,6 +3551,19 @@
      "from_anilist_episode": 1,
      "mapping": "none; resolved by air-date"
     },
+    "tmdb": {
+     "season": 2,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
+  },
+  "181951": {
+   "series_romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
+   "anidb_aid": 18876,
+   "tmdb_tv_id": 229676,
+   "numbering": {
     "tmdb": {
      "season": 2,
      "offset": 0,
@@ -14583,6 +14596,43 @@
      }
     ]
    }
+  },
+  "181951": {
+   "id": 181951,
+   "title": {
+    "romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
+    "english": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2",
+    "native": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期"
+   },
+   "synonyms": [
+    "Spice and Wolf (2024) Season 2"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/181951",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 145728,
+       "title": {
+        "romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF"
+       }
+      }
+     },
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 39115,
+       "title": {
+        "romaji": "Ookami to Koushinryou"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -15559,8 +15609,8 @@
    "mediaId": 178868
   },
   "178868:11": {
-   "id": 424358,
-   "airingAt": 1797432300,
+   "id": 425219,
+   "airingAt": 1799246700,
    "episode": 11,
    "mediaId": 178868
   },
@@ -18179,6 +18229,24 @@
    "airingAt": 1799848800,
    "episode": 2,
    "mediaId": 214969
+  },
+  "202503:3": {
+   "id": 423915,
+   "airingAt": 1799852400,
+   "episode": 3,
+   "mediaId": 202503
+  },
+  "181951:1": {
+   "id": 424615,
+   "airingAt": 1799852400,
+   "episode": 1,
+   "mediaId": 181951
+  },
+  "178868:12": {
+   "id": 425220,
+   "airingAt": 1799851500,
+   "episode": 12,
+   "mediaId": 178868
   }
  },
  "episode_lists": {
@@ -185148,7 +185216,7 @@
   },
   "tvdb:452013": {
    "official": {
-    "fetched_at": 1798043417.6226707,
+    "fetched_at": 1798643504.3532684,
     "episodes": [
      {
       "season": 1,
@@ -185344,7 +185412,7 @@
   },
   "tmdb:303272": {
    "1": {
-    "fetched_at": 1798043417.9659104,
+    "fetched_at": 1798643504.6161325,
     "episodes": [
      {
       "season": 1,
@@ -277587,13 +277655,13 @@
   },
   "tvdb:470611": {
    "official": {
-    "fetched_at": 1798043381.2398267,
+    "fetched_at": 1798643505.7774274,
     "episodes": [
      {
       "season": 1,
       "episode": 1,
       "id": 11850504,
-      "title": "TBA",
+      "title": "転生エルフ",
       "date": "2027-01-07",
       "official_season": 1,
       "official_number": 1
@@ -277603,7 +277671,7 @@
   },
   "tmdb:306120": {
    "1": {
-    "fetched_at": 1798043381.5806696,
+    "fetched_at": 1798643505.838976,
     "episodes": [
      {
       "season": 1,
@@ -306426,7 +306494,227 @@
      }
     ]
    }
+  },
+  "tmdb:229676": {
+   "1": {
+    "fetched_at": 1798643505.4569917,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 4777387,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/1",
+      "title": "The Harvest Festival and the Crowded Driver's Box",
+      "date": "2024-04-02"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 5238238,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/2",
+      "title": "Mischievous Wolf and No Laughing Matter",
+      "date": "2024-04-09"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 5238239,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/3",
+      "title": "Port Town and Sweet Temptation",
+      "date": "2024-04-16"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 5238241,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/4",
+      "title": "Romantic Merchant and Moonlit Farewell",
+      "date": "2024-04-23"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 5238242,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/5",
+      "title": "Wolf Incarnate and Obedient Lamb",
+      "date": "2024-04-30"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 5238243,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/6",
+      "title": "Merchant and Unreasonable God",
+      "date": "2024-05-07"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 5238244,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/7",
+      "title": "Scale of God and Sorcerer of the Grasslands",
+      "date": "2024-05-14"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 5238245,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/8",
+      "title": "Fellow Traveler and Foreboding News",
+      "date": "2024-05-21"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 5238246,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/9",
+      "title": "Sweet Honey and Bitter Armor",
+      "date": "2024-05-28"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 5238247,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/10",
+      "title": "Wisdom of a Wolf and Smooth Talk of a Merchant",
+      "date": "2024-06-04"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 5238248,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/11",
+      "title": "Forest of Wolves and Frigid Rain",
+      "date": "2024-06-11"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 5238249,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/12",
+      "title": "Price of Betrayal and Price of Gold",
+      "date": "2024-06-18"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 5238250,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/13",
+      "title": "Supper of Three and Afternoon of Two",
+      "date": "2024-06-25"
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 5238251,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/14",
+      "title": "New Town and Nostalgic Feeling",
+      "date": "2024-07-02"
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 5238252,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/15",
+      "title": "Bird Feather and Mysterious Ore",
+      "date": "2024-07-09"
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 5238253,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/16",
+      "title": "Night of the Festival and Misaligned Gear",
+      "date": "2024-07-16"
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 5238254,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/17",
+      "title": "Traveling Merchant's Shallow Thinking and Town Merchant's Signboard",
+      "date": "2024-07-23"
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 5238255,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/18",
+      "title": "Goods of Intent and Negotiation of Resolve",
+      "date": "2024-07-30"
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 5238256,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/19",
+      "title": "God's Unseen Hand and Wolf's Unseen Heart",
+      "date": "2024-08-13"
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 5238257,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/20",
+      "title": "Church Girl and Miller Boy",
+      "date": "2024-08-20"
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 5238258,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/21",
+      "title": "Pagan Village and Priest's Contract",
+      "date": "2024-08-27"
+     },
+     {
+      "season": 1,
+      "episode": 22,
+      "id": 5238259,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/22",
+      "title": "Church Teachings and Memories of Father",
+      "date": "2024-09-03"
+     },
+     {
+      "season": 1,
+      "episode": 23,
+      "id": 5238260,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/23",
+      "title": "Orchestrated Catastrophe and Appropriate Retribution",
+      "date": "2024-09-10"
+     },
+     {
+      "season": 1,
+      "episode": 24,
+      "id": 5238261,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/24",
+      "title": "Path of the Snake God and Answer of the Wise Wolf",
+      "date": "2024-09-17"
+     },
+     {
+      "season": 1,
+      "episode": 25,
+      "id": 5252713,
+      "url": "https://www.themoviedb.org/tv/229676/season/1/episode/25",
+      "title": "Miracle's Path and Journey's Continuation",
+      "date": "2024-09-24"
+     }
+    ]
+   },
+   "2": {
+    "fetched_at": 1798643505.4872475,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 8207296,
+      "url": "https://www.themoviedb.org/tv/229676/season/2/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-14"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-30T17:41:08+03:00"
+ "updated_at_riyadh": "2026-12-30T18:11:45+03:00"
 }

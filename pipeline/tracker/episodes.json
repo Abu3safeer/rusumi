@@ -1,25 +1,25 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T17:36+03:00",
+ "generated_at_riyadh": "2026-12-30T18:07+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 11
+   "observations": 10
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 51,
+   "secs": 0
   },
   "shikimori": {
    "ok": true,
    "observations": 103,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
-  },
   "youtube": {
    "ok": true,
-   "observations": 44,
+   "observations": 31,
    "secs": 1
   },
   "livechart": {
@@ -34,12 +34,12 @@
   },
   "bangumi": {
    "ok": true,
-   "observations": 9,
-   "secs": 4
+   "observations": 8,
+   "secs": 9
   },
   "syoboi": {
    "ok": true,
-   "observations": 338,
+   "observations": 337,
    "secs": 9
   },
   "simkl": {
@@ -47,15 +47,15 @@
    "observations": 995,
    "secs": 9
   },
+  "tvmaze": {
+   "ok": true,
+   "observations": 342,
+   "secs": 10
+  },
   "animeschedule": {
    "ok": true,
    "observations": 344,
    "secs": 11
-  },
-  "tvmaze": {
-   "ok": true,
-   "observations": 342,
-   "secs": 14
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 238,
-   "with_ar": 101
+   "shows": 237,
+   "with_ar": 100
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,88 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Love Hina",
-   "title_en": "Love Hina",
-   "title_ar": null,
-   "anilist_id": 189,
-   "anidb_id": null,
-   "mal_id": 189,
-   "episode": 9,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-23T15:00:00Z",
-   "platform": [
-    "OceanVeil"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "season": "ربيع 2000",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
-   "title_en": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
-   "title_ar": "أمير التنس 2 - كأس العالم U-17: مباراة اختيار تشكيلة النهائي",
-   "anilist_id": 199068,
-   "anidb_id": null,
-   "mal_id": 62534,
-   "episode": 13,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-23T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "YouTube",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)"
-    ]
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
   {
    "title": "Juuou Mujin Dandivine",
    "title_en": "Dandivine",
@@ -7784,7 +7702,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)"
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2026-12-30T15:07:08Z"
   },
   {
    "title": "Giant Gorg",
@@ -7812,6 +7732,42 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 1984",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Mahou Shoujo ni Akogarete",
+   "title_en": "Gushing Over Magical Girls",
+   "title_ar": null,
+   "anilist_id": 162780,
+   "anidb_id": null,
+   "mal_id": 54722,
+   "episode": 13,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-30T16:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "HIDIVE"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Mahou Shoujo",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "season": "شتاء 2024",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -53756,5 +53712,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T14:36:32Z"
+ "last_checked_utc": "2026-12-30T15:07:08Z"
 }
