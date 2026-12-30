@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T18:30+03:00",
+ "generated_at_riyadh": "2026-12-30T19:01+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
@@ -20,27 +20,22 @@
   "livechart": {
    "ok": true,
    "observations": 65,
-   "secs": 2
+   "secs": 1
   },
   "youtube": {
    "ok": true,
    "observations": 31,
-   "secs": 3
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 8,
-   "secs": 5
+   "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 596,
-   "secs": 6
+   "secs": 3
   },
   "syoboi": {
    "ok": true,
-   "observations": 337,
-   "secs": 9
+   "observations": 340,
+   "secs": 8
   },
   "simkl": {
    "ok": true,
@@ -55,7 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 342,
-   "secs": 14
+   "secs": 13
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 8,
+   "secs": 69
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 236,
-   "with_ar": 99
+   "shows": 235,
+   "with_ar": 98
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,92 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-   "title_en": "A Returner's Magic Should be Special Season 2",
-   "title_ar": "سحر العائد مميز - الموسم الثاني",
-   "anilist_id": 172192,
-   "anidb_id": null,
-   "mal_id": 57612,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-23T15:45:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 12 = الترقيم التراكمي 24",
-     "syoboi: ترقيم تراكمي: 24 = الحلقة 12 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T18:00:00Z"
-  },
-  {
-   "title": "Mahou Shoujo ni Akogarete",
-   "title_en": "Gushing Over Magical Girls",
-   "title_ar": null,
-   "anilist_id": 162780,
-   "anidb_id": null,
-   "mal_id": 54722,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-23T16:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "HIDIVE"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Mahou Shoujo",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "season": "شتاء 2024",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Lingjing Xingzhe",
    "title_en": "Spiritual Realm Walker",
@@ -53631,5 +53545,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T15:30:24Z"
+ "last_checked_utc": "2026-12-30T16:01:08Z"
 }
