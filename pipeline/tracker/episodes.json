@@ -1,26 +1,31 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T08:04+03:00",
+ "generated_at_riyadh": "2026-12-30T08:34+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
+  "season_catalog": {
+   "ok": true,
+   "shows": 303,
+   "no_schedule": 65
+  },
   "anilist": {
    "ok": true,
    "observations": 25
   },
   "simkl": {
    "ok": true,
-   "observations": 992,
+   "observations": 995,
+   "secs": 0
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 0
   },
   "shikimori": {
    "ok": true,
    "observations": 104,
-   "secs": 1
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
+   "secs": 0
   },
   "livechart": {
    "ok": true,
@@ -30,32 +35,32 @@
   "bangumi": {
    "ok": true,
    "observations": 63,
-   "secs": 3
+   "secs": 1
   },
   "hikka": {
    "ok": true,
    "observations": 600,
-   "secs": 6
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 347,
-   "secs": 9
+   "observations": 348,
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 344,
-   "secs": 11
+   "secs": 10
   },
   "tvmaze": {
    "ok": true,
    "observations": 341,
-   "secs": 22
+   "secs": 15
   },
   "youtube": {
    "ok": true,
-   "observations": 12,
-   "secs": 48
+   "observations": 0,
+   "secs": 55
   },
   "donghua_platforms": {
    "ok": false,
@@ -5741,14 +5746,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "syoboi",
-    "youtube"
+    "syoboi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T12:11:07Z"
   },
@@ -5901,7 +5905,7 @@
     "Official Site",
     "Netflix"
    ],
-   "jp_tv_stations": "BS日テレ",
+   "jp_tv_stations": "TOKYO MX",
    "type": "ONA",
    "country": "JP",
    "genres": [
@@ -53710,5 +53714,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T05:04:25Z"
+ "last_checked_utc": "2026-12-30T05:34:28Z"
 }
