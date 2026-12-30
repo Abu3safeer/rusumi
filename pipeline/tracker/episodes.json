@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T05:31+03:00",
+ "generated_at_riyadh": "2026-12-30T06:01+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
@@ -22,45 +22,45 @@
    "observations": 50,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 56,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
-   "observations": 66,
+   "observations": 64,
    "secs": 1
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 63,
-   "secs": 4
   },
   "hikka": {
    "ok": true,
    "observations": 601,
-   "secs": 5
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 342,
-   "secs": 9
+   "observations": 343,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 343,
-   "secs": 10
+   "secs": 11
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 56,
+   "secs": 14
   },
   "tvmaze": {
    "ok": true,
    "observations": 341,
-   "secs": 20
+   "secs": 24
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 63,
+   "secs": 31
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 24,
+   "new_records": 23,
    "errors": 0
   },
   "arabic_titles": {
@@ -76,91 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "San Ti Duan Pian Ji: Ping Xing Zhi Jing",
-   "title_en": "Three-Body Animated Anthology: Parallel Realms",
-   "title_ar": null,
-   "anilist_id": 220211,
-   "anidb_id": null,
-   "mal_id": 65529,
-   "episode": 2,
-   "episode_total": 6,
-   "air_time_utc": "2026-12-23T03:00:00Z",
-   "platform": [
-    "Bilibili",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Bilibili",
-     "url": "https://www.bilibili.com/bangumi/play/ep8835754",
-     "episode": 2
-    }
-   },
-   "sources_agreed": [
-    "platform:Bilibili",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 2,
-   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep8835754",
-   "notes": "auto: official platform list (Bilibili) latest = 2",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
-  {
-   "title": "San Ti Duan Pian Ji: Ping Xing Zhi Jing",
-   "title_en": "Three-Body Animated Anthology: Parallel Realms",
-   "title_ar": null,
-   "anilist_id": 220211,
-   "anidb_id": null,
-   "mal_id": 65529,
-   "episode": 1,
-   "episode_total": 6,
-   "air_time_utc": "2026-12-23T03:00:00Z",
-   "platform": [
-    "Bilibili",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "cross_check": {},
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "sources_agreed": [
-    "platform:Bilibili"
-   ],
-   "platform_episode": 1,
-   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep8835753",
-   "notes": "auto: official platform list (Bilibili) episode 1",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
   {
    "title": "Nyani ga Nyandaa Nyandaa Kamen",
    "title_en": null,
@@ -6097,8 +6012,8 @@
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
    "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
@@ -7757,6 +7672,52 @@
    },
    "notes": "auto: 3 sources agree (anilist, bangumi, simkl)",
    "release_status": "held_no_platform_listing"
+  },
+  {
+   "title": "San Ti Duan Pian Ji: Ping Xing Zhi Jing",
+   "title_en": "Three-Body Animated Anthology: Parallel Realms",
+   "title_ar": null,
+   "anilist_id": 220211,
+   "anidb_id": null,
+   "mal_id": 65529,
+   "episode": 3,
+   "episode_total": 6,
+   "air_time_utc": "2026-12-30T03:00:00Z",
+   "platform": [
+    "Bilibili",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Bilibili",
+     "url": "https://www.bilibili.com/bangumi/play/ep8835755",
+     "episode": 3
+    }
+   },
+   "sources_agreed": [
+    "platform:Bilibili",
+    "simkl"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 3,
+   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep8835755",
+   "notes": "auto: official platform list (Bilibili) latest = 3",
+   "released_at_utc": "2026-12-30T03:01:36Z"
   },
   {
    "title": "Tantei wa Mou, Shindeiru. Season 2",
@@ -53752,5 +53713,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T02:31:30Z"
+ "last_checked_utc": "2026-12-30T03:01:36Z"
 }
