@@ -1,41 +1,41 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T11:52+03:00",
+ "generated_at_riyadh": "2026-12-30T12:22+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 22
+   "observations": 14
   },
   "simkl": {
    "ok": true,
    "observations": 995,
    "secs": 0
   },
-  "shikimori": {
+  "bangumi": {
    "ok": true,
-   "observations": 104,
-   "secs": 1
+   "observations": 12,
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
   },
-  "livechart": {
+  "shikimori": {
    "ok": true,
-   "observations": 63,
-   "secs": 1
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 61,
-   "secs": 1
+   "observations": 104,
+   "secs": 0
   },
   "youtube": {
    "ok": true,
    "observations": 56,
-   "secs": 2
+   "secs": 1
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 65,
+   "secs": 1
   },
   "hikka": {
    "ok": true,
@@ -44,23 +44,23 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 338,
-   "secs": 7
+   "observations": 347,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 344,
-   "secs": 11
+   "secs": 10
   },
   "tvmaze": {
    "ok": true,
    "observations": 341,
-   "secs": 21
+   "secs": 12
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 23,
+   "new_records": 22,
    "errors": 0
   },
   "arabic_titles": {
@@ -76,53 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Xue Zhong Han Dao Xíng",
-   "title_en": "Warriors Brisk in Snow",
-   "title_ar": null,
-   "anilist_id": 122510,
-   "anidb_id": null,
-   "mal_id": 62740,
-   "episode": 5,
-   "episode_total": 30,
-   "air_time_utc": "2026-12-23T09:00:00Z",
-   "platform": [
-    "Tencent Video",
-    "Weibo",
-    "WeTV",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200a7a7znw/k4103cxec18.html",
-     "episode": 5
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 5,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200a7a7znw/k4103cxec18.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 5",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
   {
    "title": "Ojamajo Doremi Sharp",
    "title_en": null,
@@ -7488,17 +7441,18 @@
    "season": "شتاء 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "livechart"
+    "livechart",
+    "syoboi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, livechart)",
+   "notes": "auto: 3 sources agree (anilist, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-29T23:22:39Z"
   },
@@ -7746,6 +7700,75 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2000",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Waccha PriMagi!",
+   "title_en": "Waccha PriMagi!",
+   "title_ar": null,
+   "anilist_id": 136119,
+   "anidb_id": null,
+   "mal_id": 49285,
+   "episode": 3,
+   "episode_total": 51,
+   "air_time_utc": "2026-12-30T10:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "HIDIVE",
+    "Official Site"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mahou Shoujo",
+    "Music",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2021",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "ClassicaLoid",
+   "title_en": "ClassicaLoid",
+   "title_ar": null,
+   "anilist_id": 21250,
+   "anidb_id": null,
+   "mal_id": 31157,
+   "episode": 14,
+   "episode_total": 25,
+   "air_time_utc": "2026-12-30T10:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Music"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2016",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -53750,5 +53773,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T08:52:31Z"
+ "last_checked_utc": "2026-12-30T09:22:38Z"
 }
