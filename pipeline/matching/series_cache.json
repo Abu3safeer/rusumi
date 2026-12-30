@@ -2714,13 +2714,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 1,
+     "from_anilist_episode": 2,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 1,
+     "from_anilist_episode": 2,
      "mapping": "default season; resolved by mapped"
     }
    }
@@ -3537,6 +3537,27 @@
   },
   "217628": {
    "series_romaji": "Wanmei Shijie 7"
+  },
+  "169579": {
+   "series_romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
+   "anidb_aid": 18207,
+   "tvdb_series_id": 398193,
+   "tvdb_slug": "sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru",
+   "tmdb_tv_id": 118821,
+   "numbering": {
+    "tvdb": {
+     "season": 2,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by air-date"
+    },
+    "tmdb": {
+     "season": 2,
+     "offset": 0,
+     "from_anilist_episode": 1,
+     "mapping": "none; resolved by mapped"
+    }
+   }
   }
  },
  "anilist_media": {
@@ -14515,6 +14536,53 @@
      }
     ]
    }
+  },
+  "169579": {
+   "id": 169579,
+   "title": {
+    "romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
+    "english": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+    "native": "世界最高の暗殺者、異世界貴族に転生する 2ndシーズン"
+   },
+   "synonyms": [
+    "Ansatsu Kizoku 2",
+    "暗殺貴族 2"
+   ],
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/169579",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "ADAPTATION",
+      "node": {
+       "id": 107604,
+       "title": {
+        "romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru"
+       }
+      }
+     },
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 129898,
+       "title": {
+        "romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru"
+       }
+      }
+     },
+     {
+      "relationType": "ALTERNATIVE",
+      "node": {
+       "id": 107603,
+       "title": {
+        "romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -18081,6 +18149,18 @@
    "airingAt": 1799845200,
    "episode": 2,
    "mediaId": 209221
+  },
+  "169579:1": {
+   "id": 425422,
+   "airingAt": 1799847000,
+   "episode": 1,
+   "mediaId": 169579
+  },
+  "197620:2": {
+   "id": 426065,
+   "airingAt": 1799847000,
+   "episode": 2,
+   "mediaId": 197620
   }
  },
  "episode_lists": {
@@ -293981,14 +294061,14 @@
   },
   "tvdb:466791": {
    "official": {
-    "fetched_at": 1798043416.2302184,
+    "fetched_at": 1798637776.9533007,
     "episodes": [
      {
       "season": 1,
       "episode": 1,
       "id": 11285170,
       "title": "TBA",
-      "date": null,
+      "date": "2027-01-06",
       "official_season": 1,
       "official_number": 1
      },
@@ -294060,7 +294140,7 @@
   },
   "tmdb:298754": {
    "1": {
-    "fetched_at": 1798043416.5454435,
+    "fetched_at": 1798637777.284423,
     "episodes": [
      {
       "season": 1,
@@ -294068,7 +294148,7 @@
       "id": 6468412,
       "url": "https://www.themoviedb.org/tv/298754/season/1/episode/1",
       "title": "Episode 1",
-      "date": null
+      "date": "2027-01-06"
      },
      {
       "season": 1,
@@ -305901,7 +305981,434 @@
      }
     ]
    }
+  },
+  "tvdb:398193": {
+   "official": {
+    "fetched_at": 1798637775.3851423,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 8270379,
+      "title": "信用の報酬",
+      "date": "2021-10-06",
+      "official_season": 1,
+      "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8740112,
+      "title": "転生の取引",
+      "date": "2021-10-13",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 8740113,
+      "title": "絆の魔法",
+      "date": "2021-10-20",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 8740114,
+      "title": "女神の計画",
+      "date": "2021-10-27",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 8740115,
+      "title": "暗殺者の資格",
+      "date": "2021-11-03",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 8740116,
+      "title": "少女の館",
+      "date": "2021-11-10",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 8740117,
+      "title": "偽りの生活",
+      "date": "2021-11-17",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 8740118,
+      "title": "選択の儀式",
+      "date": "2021-11-24",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 8740119,
+      "title": "暗殺の代償",
+      "date": "2021-12-01",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 8740120,
+      "title": "初めてのデート",
+      "date": "2021-12-08",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 8740121,
+      "title": "裏切りの決意",
+      "date": "2021-12-15",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 8740122,
+      "title": "暗殺者の戦い",
+      "date": "2021-12-22",
+      "official_season": 1,
+      "official_number": 12
+     },
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 11481537,
+      "title": "TBA",
+      "date": "2027-01-13",
+      "official_season": 2,
+      "official_number": 1
+     },
+     {
+      "season": 2,
+      "episode": 2,
+      "id": 12129694,
+      "title": "TBA",
+      "date": null,
+      "official_season": 2,
+      "official_number": 2
+     },
+     {
+      "season": 2,
+      "episode": 3,
+      "id": 12137156,
+      "title": "TBA",
+      "date": null,
+      "official_season": 2,
+      "official_number": 3
+     },
+     {
+      "season": 2,
+      "episode": 4,
+      "id": 12137157,
+      "title": "TBA",
+      "date": null,
+      "official_season": 2,
+      "official_number": 4
+     },
+     {
+      "season": 2,
+      "episode": 5,
+      "id": 12137158,
+      "title": "TBA",
+      "date": null,
+      "official_season": 2,
+      "official_number": 5
+     },
+     {
+      "season": 2,
+      "episode": 6,
+      "id": 12137159,
+      "title": "TBA",
+      "date": null,
+      "official_season": 2,
+      "official_number": 6
+     },
+     {
+      "season": 2,
+      "episode": 7,
+      "id": 12137160,
+      "title": "TBA",
+      "date": null,
+      "official_season": 2,
+      "official_number": 7
+     },
+     {
+      "season": 2,
+      "episode": 8,
+      "id": 12137161,
+      "title": "TBA",
+      "date": null,
+      "official_season": 2,
+      "official_number": 8
+     },
+     {
+      "season": 2,
+      "episode": 9,
+      "id": 12137162,
+      "title": "TBA",
+      "date": null,
+      "official_season": 2,
+      "official_number": 9
+     },
+     {
+      "season": 2,
+      "episode": 10,
+      "id": 12137163,
+      "title": "TBA",
+      "date": null,
+      "official_season": 2,
+      "official_number": 10
+     },
+     {
+      "season": 2,
+      "episode": 11,
+      "id": 12137164,
+      "title": "TBA",
+      "date": null,
+      "official_season": 2,
+      "official_number": 11
+     },
+     {
+      "season": 2,
+      "episode": 12,
+      "id": 12137165,
+      "title": "TBA",
+      "date": null,
+      "official_season": 2,
+      "official_number": 12
+     }
+    ]
+   }
+  },
+  "tmdb:118821": {
+   "1": {
+    "fetched_at": 1798637775.8552318,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 2732700,
+      "url": "https://www.themoviedb.org/tv/118821/season/1/episode/1",
+      "title": "Quantum of Trust",
+      "date": "2021-10-06"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 3253960,
+      "url": "https://www.themoviedb.org/tv/118821/season/1/episode/2",
+      "title": "Deal of Reincarnation",
+      "date": "2021-10-13"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 3266233,
+      "url": "https://www.themoviedb.org/tv/118821/season/1/episode/3",
+      "title": "Magic of Bonds",
+      "date": "2021-10-20"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 3266234,
+      "url": "https://www.themoviedb.org/tv/118821/season/1/episode/4",
+      "title": "Plan of Goddess",
+      "date": "2021-10-27"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 3266235,
+      "url": "https://www.themoviedb.org/tv/118821/season/1/episode/5",
+      "title": "Qualifications of Assassins",
+      "date": "2021-11-03"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 3266236,
+      "url": "https://www.themoviedb.org/tv/118821/season/1/episode/6",
+      "title": "Residence of Girls",
+      "date": "2021-11-10"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 3266237,
+      "url": "https://www.themoviedb.org/tv/118821/season/1/episode/7",
+      "title": "Life of Falsehoods",
+      "date": "2021-11-17"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 3266238,
+      "url": "https://www.themoviedb.org/tv/118821/season/1/episode/8",
+      "title": "Rites of Choice",
+      "date": "2021-11-24"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 3266239,
+      "url": "https://www.themoviedb.org/tv/118821/season/1/episode/9",
+      "title": "Compensation of Assassination",
+      "date": "2021-12-01"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 3266240,
+      "url": "https://www.themoviedb.org/tv/118821/season/1/episode/10",
+      "title": "First of Dates",
+      "date": "2021-12-08"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 3266241,
+      "url": "https://www.themoviedb.org/tv/118821/season/1/episode/11",
+      "title": "Choice of Betrayal",
+      "date": "2021-12-15"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 3266242,
+      "url": "https://www.themoviedb.org/tv/118821/season/1/episode/12",
+      "title": "Battle of Assassin",
+      "date": "2021-12-22"
+     }
+    ]
+   },
+   "2": {
+    "fetched_at": 1798637775.9502482,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 8273518,
+      "url": "https://www.themoviedb.org/tv/118821/season/2/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-13"
+     },
+     {
+      "season": 2,
+      "episode": 2,
+      "id": 8335243,
+      "url": "https://www.themoviedb.org/tv/118821/season/2/episode/2",
+      "title": "Episode 2",
+      "date": "2027-01-20"
+     },
+     {
+      "season": 2,
+      "episode": 3,
+      "id": 8335247,
+      "url": "https://www.themoviedb.org/tv/118821/season/2/episode/3",
+      "title": "Episode 3",
+      "date": "2027-01-27"
+     },
+     {
+      "season": 2,
+      "episode": 4,
+      "id": 8335250,
+      "url": "https://www.themoviedb.org/tv/118821/season/2/episode/4",
+      "title": "Episode 4",
+      "date": "2027-02-03"
+     },
+     {
+      "season": 2,
+      "episode": 5,
+      "id": 8335252,
+      "url": "https://www.themoviedb.org/tv/118821/season/2/episode/5",
+      "title": "Episode 5",
+      "date": "2027-02-10"
+     },
+     {
+      "season": 2,
+      "episode": 6,
+      "id": 8335255,
+      "url": "https://www.themoviedb.org/tv/118821/season/2/episode/6",
+      "title": "Episode 6",
+      "date": "2027-02-17"
+     },
+     {
+      "season": 2,
+      "episode": 7,
+      "id": 8335257,
+      "url": "https://www.themoviedb.org/tv/118821/season/2/episode/7",
+      "title": "Episode 7",
+      "date": "2027-02-24"
+     },
+     {
+      "season": 2,
+      "episode": 8,
+      "id": 8335260,
+      "url": "https://www.themoviedb.org/tv/118821/season/2/episode/8",
+      "title": "Episode 8",
+      "date": "2027-03-03"
+     },
+     {
+      "season": 2,
+      "episode": 9,
+      "id": 8335262,
+      "url": "https://www.themoviedb.org/tv/118821/season/2/episode/9",
+      "title": "Episode 9",
+      "date": "2027-03-10"
+     },
+     {
+      "season": 2,
+      "episode": 10,
+      "id": 8335265,
+      "url": "https://www.themoviedb.org/tv/118821/season/2/episode/10",
+      "title": "Episode 10",
+      "date": "2027-03-17"
+     },
+     {
+      "season": 2,
+      "episode": 11,
+      "id": 8335267,
+      "url": "https://www.themoviedb.org/tv/118821/season/2/episode/11",
+      "title": "Episode 11",
+      "date": "2027-03-24"
+     },
+     {
+      "season": 2,
+      "episode": 12,
+      "id": 8335271,
+      "url": "https://www.themoviedb.org/tv/118821/season/2/episode/12",
+      "title": "Episode 12",
+      "date": "2027-03-31"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-30T16:08:51+03:00"
+ "updated_at_riyadh": "2026-12-30T16:36:17+03:00"
 }
