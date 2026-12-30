@@ -1,25 +1,25 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T10:50+03:00",
+ "generated_at_riyadh": "2026-12-30T11:21+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 24
+   "observations": 23
   },
   "simkl": {
    "ok": true,
    "observations": 995,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 104,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
+   "secs": 1
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 104,
    "secs": 1
   },
   "livechart": {
@@ -27,46 +27,46 @@
    "observations": 63,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 56,
+   "secs": 1
+  },
   "hikka": {
    "ok": true,
-   "observations": 599,
-   "secs": 4
+   "observations": 597,
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 331,
+   "observations": 336,
    "secs": 7
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 62,
-   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 344,
-   "secs": 10
+   "secs": 12
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 61,
+   "secs": 19
   },
   "tvmaze": {
    "ok": true,
    "observations": 341,
-   "secs": 25
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 0,
-   "secs": 56
+   "secs": 21
   },
   "donghua_platforms": {
-   "ok": false,
+   "ok": true,
    "shows": 40,
    "new_records": 23,
-   "errors": 1
+   "errors": 0
   },
   "arabic_titles": {
    "ok": true,
    "shows": 239,
-   "with_ar": 102
+   "with_ar": 103
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,35 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Nyani ga Nyandaa Nyandaa Kamen",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 9810,
-   "anidb_id": null,
-   "mal_id": 9810,
-   "episode": 38,
-   "episode_total": 83,
-   "air_time_utc": "2026-12-23T08:00:00Z",
-   "platform": [],
-   "jp_tv_stations": "チバテレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2000",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Xue Zhong Han Dao Xíng",
    "title_en": "Warriors Brisk in Snow",
@@ -5741,13 +5712,14 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "syoboi"
+    "syoboi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T12:11:07Z"
   },
@@ -6004,16 +5976,18 @@
     "crunchyroll",
     "livechart",
     "syoboi",
-    "tvmaze"
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
+     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
      "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-28T05:43:49Z"
   },
@@ -7605,7 +7579,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "platform:Tencent Video",
     "simkl",
@@ -7660,9 +7633,7 @@
     "bangumi",
     "simkl"
    ],
-   "sources_conflicting": [
-    "hikka"
-   ],
+   "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
@@ -7714,6 +7685,41 @@
    "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep8835755",
    "notes": "auto: official platform list (Bilibili) latest = 3",
    "released_at_utc": "2026-12-30T03:01:36Z"
+  },
+  {
+   "title": "Pocket Monsters (2023)",
+   "title_en": "Pokémon Horizons: The Series",
+   "title_ar": "بوكيمون آفاق: المسلسل",
+   "anilist_id": 158871,
+   "anidb_id": null,
+   "mal_id": 53876,
+   "episode": 30,
+   "episode_total": 162,
+   "air_time_utc": "2026-12-30T09:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Netflix"
+   ],
+   "jp_tv_stations": "三重テレビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2023",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Tantei wa Mou, Shindeiru. Season 2",
@@ -53709,5 +53715,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T07:50:30Z"
+ "last_checked_utc": "2026-12-30T08:21:33Z"
 }
