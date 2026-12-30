@@ -97,9 +97,9 @@
     },
     "tmdb": {
      "season": 1,
-     "offset": -1,
-     "from_anilist_episode": 1227,
-     "mapping": "none; resolved by air-date"
+     "offset": 0,
+     "from_anilist_episode": 1226,
+     "mapping": "absolute -> cumulative TMDB season counts; resolved by mapped-date-conflict"
     }
    }
   },
@@ -307351,5 +307351,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-30T23:12:40+03:00"
+ "updated_at_riyadh": "2026-12-30T23:43:59+03:00"
 }
