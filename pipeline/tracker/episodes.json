@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T06:01+03:00",
+ "generated_at_riyadh": "2026-12-30T06:32+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
@@ -24,17 +24,22 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 64,
-   "secs": 1
+   "observations": 66,
+   "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 601,
    "secs": 6
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 63,
+   "secs": 7
+  },
   "syoboi": {
    "ok": true,
-   "observations": 343,
+   "observations": 344,
    "secs": 8
   },
   "animeschedule": {
@@ -42,20 +47,15 @@
    "observations": 343,
    "secs": 11
   },
-  "youtube": {
-   "ok": true,
-   "observations": 56,
-   "secs": 14
-  },
   "tvmaze": {
    "ok": true,
    "observations": 341,
-   "secs": 24
+   "secs": 23
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 63,
-   "secs": 31
+   "observations": 0,
+   "secs": 64
   },
   "donghua_platforms": {
    "ok": true,
@@ -5741,14 +5741,13 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "syoboi",
-    "youtube"
+    "syoboi"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, youtube)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T12:11:07Z"
   },
@@ -6005,18 +6004,16 @@
     "crunchyroll",
     "livechart",
     "syoboi",
-    "tvmaze",
-    "youtube"
+    "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 26",
-     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم",
-     "youtube: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
+     "syoboi: ترقيم تراكمي: 26 = الحلقة 13 داخل الموسم"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze, youtube)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-28T05:43:49Z"
   },
@@ -53713,5 +53710,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T03:01:36Z"
+ "last_checked_utc": "2026-12-30T03:32:02Z"
 }
