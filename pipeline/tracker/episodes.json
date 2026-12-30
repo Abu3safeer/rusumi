@@ -1,20 +1,30 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T19:01+03:00",
+ "generated_at_riyadh": "2026-12-30T19:34+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 10
   },
-  "shikimori": {
+  "bangumi": {
    "ok": true,
-   "observations": 103,
-   "secs": 1
+   "observations": 8,
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
+   "secs": 0
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 31,
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 104,
    "secs": 1
   },
   "livechart": {
@@ -22,25 +32,20 @@
    "observations": 65,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 31,
-   "secs": 2
-  },
   "hikka": {
    "ok": true,
    "observations": 596,
-   "secs": 3
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 340,
+   "observations": 341,
    "secs": 8
   },
   "simkl": {
    "ok": true,
    "observations": 995,
-   "secs": 10
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -50,12 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 342,
-   "secs": 13
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 8,
-   "secs": 69
+   "secs": 12
   },
   "donghua_platforms": {
    "ok": true,
@@ -76,52 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Lingjing Xingzhe",
-   "title_en": "Spiritual Realm Walker",
-   "title_ar": null,
-   "anilist_id": 216620,
-   "anidb_id": null,
-   "mal_id": 62734,
-   "episode": 18,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-23T16:22:00Z",
-   "platform": [
-    "Tencent Video",
-    "WeTV",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc0020082u0tna/b41035l2c7e.html",
-     "episode": 18
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 18,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc0020082u0tna/b41035l2c7e.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 18",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
   {
    "title": "Mahou no Angel Sweet Mint",
    "title_en": null,
@@ -7526,6 +7480,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -7535,7 +7490,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, simkl, syoboi)",
    "release_status": "released",
    "released_at_utc": "2026-12-30T15:07:08Z"
   },
@@ -53545,5 +53500,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T16:01:08Z"
+ "last_checked_utc": "2026-12-30T16:34:12Z"
 }
