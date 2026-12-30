@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T07:35+03:00",
+ "generated_at_riyadh": "2026-12-30T08:04+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,56 +12,56 @@
    "observations": 992,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 104,
-   "secs": 0
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 66,
    "secs": 1
   },
-  "hikka": {
-   "ok": true,
-   "observations": 601,
-   "secs": 4
-  },
   "bangumi": {
    "ok": true,
    "observations": 63,
-   "secs": 8
+   "secs": 3
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 600,
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 344,
+   "observations": 347,
    "secs": 9
   },
   "animeschedule": {
    "ok": true,
    "observations": 344,
-   "secs": 10
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 341,
-   "secs": 17
+   "secs": 22
   },
   "youtube": {
    "ok": true,
-   "observations": 15,
-   "secs": 46
+   "observations": 12,
+   "secs": 48
   },
   "donghua_platforms": {
-   "ok": true,
+   "ok": false,
    "shows": 40,
    "new_records": 23,
-   "errors": 0
+   "errors": 1
   },
   "arabic_titles": {
    "ok": true,
@@ -5741,13 +5741,14 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "syoboi"
+    "syoboi",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, syoboi, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-27T12:11:07Z"
   },
@@ -7514,18 +7515,17 @@
    "season": "شتاء 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
     "anilist",
-    "hikka",
     "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, hikka, livechart)",
+   "notes": "auto: 2 sources agree (anilist, livechart)",
    "release_status": "released",
    "released_at_utc": "2026-12-29T23:22:39Z"
   },
@@ -53710,5 +53710,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T04:35:00Z"
+ "last_checked_utc": "2026-12-30T05:04:25Z"
 }
