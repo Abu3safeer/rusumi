@@ -1,51 +1,46 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T16:04+03:00",
+ "generated_at_riyadh": "2026-12-30T17:02+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 12
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 11,
-   "secs": 0
-  },
-  "simkl": {
-   "ok": true,
-   "observations": 995,
-   "secs": 0
+   "observations": 13
   },
   "shikimori": {
    "ok": true,
    "observations": 103,
-   "secs": 1
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
    "secs": 1
   },
-  "livechart": {
-   "ok": true,
-   "observations": 63,
-   "secs": 1
-  },
   "youtube": {
    "ok": true,
    "observations": 44,
-   "secs": 2
+   "secs": 1
+  },
+  "livechart": {
+   "ok": true,
+   "observations": 65,
+   "secs": 1
   },
   "hikka": {
    "ok": true,
-   "observations": 597,
+   "observations": 596,
    "secs": 3
   },
   "syoboi": {
    "ok": true,
-   "observations": 347,
-   "secs": 7
+   "observations": 344,
+   "secs": 9
+  },
+  "simkl": {
+   "ok": true,
+   "observations": 995,
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
@@ -55,7 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 342,
-   "secs": 21
+   "secs": 17
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 11,
+   "secs": 234
   },
   "donghua_platforms": {
    "ok": true,
@@ -7622,6 +7622,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "simkl",
@@ -7631,10 +7632,11 @@
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
+     "crunchyroll: نسخة مدبلجة متأخرة (الحلقة 10)",
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-30T12:32:56Z"
   },
@@ -7708,6 +7710,40 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Love Hina",
+   "title_en": "Love Hina",
+   "title_ar": null,
+   "anilist_id": 189,
+   "anidb_id": null,
+   "mal_id": 189,
+   "episode": 14,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-30T15:00:00Z",
+   "platform": [
+    "OceanVeil"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "season": "ربيع 2000",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
    "title_en": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
    "title_ar": null,
@@ -7734,13 +7770,21 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "simkl",
+    "syoboi"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, simkl, syoboi)"
   },
   {
    "title": "Xue Zhong Han Dao Xíng",
@@ -53676,5 +53720,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T13:04:39Z"
+ "last_checked_utc": "2026-12-30T14:02:24Z"
 }
