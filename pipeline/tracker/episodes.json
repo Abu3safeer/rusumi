@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T14:29+03:00",
+ "generated_at_riyadh": "2026-12-30T15:01+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
@@ -12,55 +12,55 @@
    "observations": 995,
    "secs": 0
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 104,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
   },
-  "bangumi": {
+  "shikimori": {
    "ok": true,
-   "observations": 12,
-   "secs": 1
+   "observations": 104,
+   "secs": 0
   },
   "youtube": {
    "ok": true,
-   "observations": 56,
+   "observations": 44,
    "secs": 1
   },
   "livechart": {
    "ok": true,
-   "observations": 63,
+   "observations": 65,
    "secs": 1
   },
   "hikka": {
    "ok": true,
    "observations": 597,
-   "secs": 5
+   "secs": 3
   },
   "syoboi": {
    "ok": true,
-   "observations": 346,
-   "secs": 7
+   "observations": 347,
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
    "observations": 344,
-   "secs": 11
+   "secs": 10
   },
   "tvmaze": {
    "ok": true,
    "observations": 342,
-   "secs": 21
+   "secs": 13
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 12,
+   "secs": 124
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 22,
+   "new_records": 23,
    "errors": 0
   },
   "arabic_titles": {
@@ -76,38 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Dokonjou Gaeru",
-   "title_en": "The Gutsy Frog",
-   "title_ar": null,
-   "anilist_id": 5618,
-   "anidb_id": null,
-   "mal_id": 5618,
-   "episode": 28,
-   "episode_total": 103,
-   "air_time_utc": "2026-12-23T12:00:00Z",
-   "platform": [
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "J:COM BS",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1972",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Tantei wa Mou, Shindeiru. Season 2",
    "title_en": "The Detective Is Already Dead Season 2",
@@ -281,57 +249,6 @@
     ]
    },
    "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
-  {
-   "title": "Sekai Saikyou no Majo, Hajimemashita",
-   "title_en": "The World's Strongest Witch",
-   "title_ar": "بدأتُ حياتي كأقوى ساحرة في العالم",
-   "anilist_id": 211778,
-   "anidb_id": null,
-   "mal_id": 64084,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-23T13:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "Bilibili TV",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
-    ]
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2026-12-23T16:22:58Z"
   },
@@ -7875,13 +7792,95 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl",
+    "syoboi",
+    "tvmaze"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
+    ]
+   },
+   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)"
+  },
+  {
+   "title": "Dokonjou Gaeru",
+   "title_en": "The Gutsy Frog",
+   "title_ar": null,
+   "anilist_id": 5618,
+   "anidb_id": null,
+   "mal_id": 5618,
+   "episode": 39,
+   "episode_total": 103,
+   "air_time_utc": "2026-12-30T12:30:00Z",
+   "platform": [
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "J:COM BS",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 1972",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Sekai Saikyou no Majo, Hajimemashita",
+   "title_en": "The World's Strongest Witch",
+   "title_ar": "بدأتُ حياتي كأقوى ساحرة في العالم",
+   "anilist_id": 211778,
+   "anidb_id": null,
+   "mal_id": 64084,
+   "episode": 12,
+   "episode_total": 12,
+   "air_time_utc": "2026-12-30T13:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll",
+    "Bilibili TV",
+    "YouTube"
+   ],
+   "jp_tv_stations": "TOKYO MX",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
@@ -53852,5 +53851,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T11:29:54Z"
+ "last_checked_utc": "2026-12-30T12:01:15Z"
 }
