@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T15:32+03:00",
+ "generated_at_riyadh": "2026-12-30T16:04+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
@@ -17,15 +17,15 @@
    "observations": 995,
    "secs": 0
   },
+  "shikimori": {
+   "ok": true,
+   "observations": 103,
+   "secs": 1
+  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 0
-  },
-  "shikimori": {
-   "ok": true,
-   "observations": 104,
-   "secs": 0
+   "secs": 1
   },
   "livechart": {
    "ok": true,
@@ -35,38 +35,38 @@
   "youtube": {
    "ok": true,
    "observations": 44,
-   "secs": 3
+   "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 597,
-   "secs": 6
+   "secs": 3
   },
   "syoboi": {
    "ok": true,
-   "observations": 348,
+   "observations": 347,
    "secs": 7
   },
   "animeschedule": {
    "ok": true,
    "observations": 344,
-   "secs": 12
+   "secs": 11
   },
   "tvmaze": {
    "ok": true,
    "observations": 342,
-   "secs": 20
+   "secs": 21
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 22,
+   "new_records": 23,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 240,
-   "with_ar": 103
+   "shows": 238,
+   "with_ar": 101
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,97 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "GelPiyo 2",
-   "title_en": null,
-   "title_ar": "جيلبيو 2",
-   "anilist_id": 217282,
-   "anidb_id": null,
-   "mal_id": 65409,
-   "episode": 10,
-   "episode_total": 10,
-   "air_time_utc": "2026-12-23T12:54:00Z",
-   "platform": [
-    "Instagram",
-    "Twitter",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "livechart"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "livechart: ترقيم تراكمي: 20 = الحلقة 10 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 3 sources agree (anilist, bangumi, livechart)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
-  {
-   "title": "Sasaki to Pii-chan Season 2",
-   "title_en": "Sasaki and Peeps Season 2",
-   "title_ar": "ساساكي وبيي-تشان - الموسم الثاني",
-   "anilist_id": 176314,
-   "anidb_id": null,
-   "mal_id": 58518,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-23T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Mahou Shoujo"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-23T16:22:58Z"
-  },
   {
    "title": "Love Hina",
    "title_en": "Love Hina",
@@ -7715,7 +7624,6 @@
     "bangumi",
     "hikka",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -7726,7 +7634,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 9 sources agree (anilist, animeschedule, bangumi, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-30T12:32:56Z"
   },
@@ -53768,5 +53676,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T12:32:56Z"
+ "last_checked_utc": "2026-12-30T13:04:39Z"
 }
