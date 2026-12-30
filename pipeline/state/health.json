@@ -1,7 +1,7 @@
 {
  "tracker": {
   "ok": true,
-  "secs": 397,
+  "secs": 419,
   "episodes": 1501,
   "held": 4,
   "watchlist": 311,
@@ -35,7 +35,7 @@
    "shikimori": {
     "ok": true,
     "observations": 104,
-    "secs": 0
+    "secs": 1
    },
    "crunchyroll": {
     "ok": true,
@@ -44,7 +44,7 @@
    },
    "livechart": {
     "ok": true,
-    "observations": 64,
+    "observations": 66,
     "secs": 1
    },
    "bangumi": {
@@ -55,12 +55,17 @@
    "hikka": {
     "ok": true,
     "observations": 599,
-    "secs": 6
+    "secs": 5
+   },
+   "bangumi": {
+    "ok": true,
+    "observations": 63,
+    "secs": 5
    },
    "syoboi": {
     "ok": true,
     "observations": 330,
-    "secs": 6
+    "secs": 9
    },
    "animeschedule": {
     "ok": true,
@@ -70,7 +75,7 @@
    "tvmaze": {
     "ok": true,
     "observations": 341,
-    "secs": 25
+    "secs": 20
    },
    "youtube": {
     "ok": true,
@@ -90,19 +95,19 @@
    }
   }
  },
- "tracker_run_utc": "2026-12-30T07:07:34Z",
- "run_at_utc": "2026-12-30T07:16:26Z",
+ "tracker_run_utc": "2026-12-30T07:16:47Z",
+ "run_at_utc": "2026-12-30T07:24:41Z",
  "mode": "live",
- "run_secs": 532,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/52700227616",
+ "run_secs": 474,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/52700270007",
  "steps": {
   "tracker": {
    "rc": 0,
-   "secs": 397
+   "secs": 419
   },
   "match": {
    "rc": 0,
-   "secs": 39
+   "secs": 40
   },
   "links": {
    "rc": 0,
@@ -118,7 +123,7 @@
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
@@ -142,7 +147,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2026-12-30T07:16:26Z",
+  "run_utc": "2026-12-30T07:24:41Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -157,7 +162,7 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2026-12-30T07:16:25Z",
+  "checked_utc": "2026-12-30T07:24:41Z",
   "site_hash": "01a1e71461719c98",
   "result": "throttled",
   "next_allowed_utc": "2026-12-30T07:38:48Z",
