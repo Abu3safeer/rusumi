@@ -1,30 +1,25 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-30T03:59+03:00",
+ "generated_at_riyadh": "2026-12-30T04:30+03:00",
  "window_riyadh": "2026-12-23..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 27
+   "observations": 28
   },
   "simkl": {
    "ok": true,
    "observations": 992,
    "secs": 0
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 104,
-   "secs": 0
+   "secs": 1
   },
-  "youtube": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 71,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
@@ -32,30 +27,35 @@
    "observations": 66,
    "secs": 1
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 63,
-   "secs": 4
+   "observations": 71,
+   "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 601,
-   "secs": 4
+   "secs": 3
   },
   "syoboi": {
    "ok": true,
-   "observations": 337,
-   "secs": 9
+   "observations": 336,
+   "secs": 8
   },
   "animeschedule": {
    "ok": true,
    "observations": 343,
-   "secs": 10
+   "secs": 11
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 65,
+   "secs": 16
   },
   "tvmaze": {
    "ok": true,
    "observations": 341,
-   "secs": 15
+   "secs": 18
   },
   "donghua_platforms": {
    "ok": true,
@@ -7714,6 +7714,51 @@
    "released_at_utc": "2026-12-29T23:22:39Z"
   },
   {
+   "title": "Dushi Gu Xian Yi",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 185725,
+   "anidb_id": null,
+   "mal_id": 59967,
+   "episode": 242,
+   "episode_total": 250,
+   "air_time_utc": "2026-12-30T01:30:00Z",
+   "platform": [
+    "iQ",
+    "iQIYI"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2024",
+   "cross_check": {
+    "official_platform": {
+     "platform": "iQIYI",
+     "url": "https://www.iq.com/album/urban-miracle-doctor-2024-102vgnfh5zp",
+     "episode": 242
+    }
+   },
+   "sources_agreed": [
+    "platform:iQIYI"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 242,
+   "platform_episode_url": "https://www.iq.com/album/urban-miracle-doctor-2024-102vgnfh5zp",
+   "notes": "auto: official platform list (iQIYI) latest = 242",
+   "released_at_utc": "2026-12-30T01:30:34Z"
+  },
+  {
    "title": "Yi Nian Yongheng 4",
    "title_en": null,
    "title_ar": "أبدية في لحظة - الموسم الرابع",
@@ -7744,12 +7789,18 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "hikka",
     "livechart",
     "platform:Tencent Video",
-    "simkl"
+    "simkl",
+    "tvmaze"
    ],
+   "sources_conflicting": [],
    "cross_check": {
+    "notes": [
+     "Bangumi: الموسم الحلقة 26 = الترقيم التراكمي 191"
+    ],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/d4103k78ntl.html",
@@ -7787,13 +7838,20 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "hikka"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)"
   },
   {
    "title": "Tantei wa Mou, Shindeiru. Season 2",
@@ -53842,5 +53900,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-30T00:59:18Z"
+ "last_checked_utc": "2026-12-30T01:30:34Z"
 }
