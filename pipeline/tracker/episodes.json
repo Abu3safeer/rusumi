@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-31T05:27+03:00",
+ "generated_at_riyadh": "2026-12-31T05:56+03:00",
  "window_riyadh": "2026-12-24..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 14
+   "observations": 16
   },
   "crunchyroll": {
    "ok": true,
@@ -17,45 +17,45 @@
    "observations": 105,
    "secs": 0
   },
-  "youtube": {
-   "ok": true,
-   "observations": 31,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 48,
    "secs": 1
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 31,
+   "secs": 4
   },
   "hikka": {
    "ok": true,
    "observations": 592,
    "secs": 4
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 324,
-   "secs": 9
-  },
   "simkl": {
    "ok": true,
    "observations": 995,
    "secs": 9
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 324,
+   "secs": 10
+  },
   "tvmaze": {
    "ok": true,
    "observations": 395,
-   "secs": 9
-  },
-  "animeschedule": {
-   "ok": true,
-   "observations": 148,
    "secs": 10
   },
   "bangumi": {
    "ok": true,
    "observations": 11,
-   "secs": 22
+   "secs": 10
+  },
+  "animeschedule": {
+   "ok": true,
+   "observations": 148,
+   "secs": 10
   },
   "donghua_platforms": {
    "ok": true,
@@ -7869,7 +7869,7 @@
    "anidb_id": null,
    "mal_id": null,
    "episode": 1,
-   "episode_total": null,
+   "episode_total": 15,
    "air_time_utc": "2026-12-31T02:00:00Z",
    "platform": [
     "Tencent Video",
@@ -7907,6 +7907,101 @@
    "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, shikimori, platform:Tencent Video)",
    "release_status": "released",
    "released_at_utc": "2026-12-31T02:27:27Z"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 2,
+   "episode_total": 15,
+   "air_time_utc": "2026-12-31T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 2,
+   "confidence": "high",
+   "sources_agreed": [
+    "anilist",
+    "animeschedule",
+    "crunchyroll",
+    "hikka",
+    "livechart",
+    "platform:Tencent Video"
+   ],
+   "sources_conflicting": [
+    "crunchyroll",
+    "hikka"
+   ],
+   "cross_check": {
+    "notes": [
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 1) — لا يُحتسب"
+    ]
+   },
+   "notes": "auto: 5 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-31T02:56:37Z"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 3,
+   "episode_total": 15,
+   "air_time_utc": "2026-12-31T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "anilist",
+    "livechart",
+    "platform:Tencent Video"
+   ],
+   "sources_conflicting": [
+    "animeschedule",
+    "crunchyroll",
+    "hikka"
+   ],
+   "cross_check": {
+    "notes": [
+     "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 1) — لا يُحتسب",
+     "تنبيه: 2 مصادر مستقلة (crunchyroll, hikka) تعرض الحلقة 1 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ]
+   },
+   "notes": "auto: 2 sources agree (anilist, livechart); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-31T02:56:37Z"
   },
   {
    "title": "Da Xia Shou Mu Ren",
@@ -9211,7 +9306,7 @@
    "title_ar": null,
    "anilist_id": 211258,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 63998,
    "episode": 1,
    "episode_total": null,
    "air_time_utc": "2027-01-04T12:30:00Z",
@@ -9383,7 +9478,7 @@
    "title_ar": null,
    "anilist_id": 217433,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65078,
    "episode": 1,
    "episode_total": null,
    "air_time_utc": "2027-01-05T13:00:00Z",
@@ -9999,6 +10094,72 @@
    "genres": [
     "Action",
     "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 4,
+   "episode_total": 15,
+   "air_time_utc": "2027-01-07T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 5,
+   "episode_total": 15,
+   "air_time_utc": "2027-01-07T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
     "Fantasy"
    ],
    "is_ecchi": false,
@@ -12765,7 +12926,7 @@
    "title_ar": null,
    "anilist_id": 211258,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 63998,
    "episode": 2,
    "episode_total": null,
    "air_time_utc": "2027-01-11T12:30:00Z",
@@ -12974,7 +13135,7 @@
    "title_ar": null,
    "anilist_id": 217433,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65078,
    "episode": 2,
    "episode_total": null,
    "air_time_utc": "2027-01-12T13:00:00Z",
@@ -13731,6 +13892,72 @@
    "genres": [
     "Action",
     "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 6,
+   "episode_total": 15,
+   "air_time_utc": "2027-01-14T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 7,
+   "episode_total": 15,
+   "air_time_utc": "2027-01-14T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
     "Fantasy"
    ],
    "is_ecchi": false,
@@ -16647,7 +16874,7 @@
    "title_ar": null,
    "anilist_id": 211258,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 63998,
    "episode": 3,
    "episode_total": null,
    "air_time_utc": "2027-01-18T12:30:00Z",
@@ -16928,7 +17155,7 @@
    "title_ar": null,
    "anilist_id": 217433,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65078,
    "episode": 3,
    "episode_total": null,
    "air_time_utc": "2027-01-19T13:00:00Z",
@@ -17722,6 +17949,72 @@
    "genres": [
     "Action",
     "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 8,
+   "episode_total": 15,
+   "air_time_utc": "2027-01-21T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 9,
+   "episode_total": 15,
+   "air_time_utc": "2027-01-21T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
     "Fantasy"
    ],
    "is_ecchi": false,
@@ -20596,7 +20889,7 @@
    "title_ar": null,
    "anilist_id": 211258,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 63998,
    "episode": 4,
    "episode_total": null,
    "air_time_utc": "2027-01-25T12:30:00Z",
@@ -20841,7 +21134,7 @@
    "title_ar": null,
    "anilist_id": 217433,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65078,
    "episode": 4,
    "episode_total": null,
    "air_time_utc": "2027-01-26T13:00:00Z",
@@ -21627,6 +21920,72 @@
    "genres": [
     "Action",
     "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 10,
+   "episode_total": 15,
+   "air_time_utc": "2027-01-28T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 11,
+   "episode_total": 15,
+   "air_time_utc": "2027-01-28T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
     "Fantasy"
    ],
    "is_ecchi": false,
@@ -24468,7 +24827,7 @@
    "title_ar": null,
    "anilist_id": 211258,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 63998,
    "episode": 5,
    "episode_total": null,
    "air_time_utc": "2027-02-01T12:30:00Z",
@@ -24713,7 +25072,7 @@
    "title_ar": null,
    "anilist_id": 217433,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65078,
    "episode": 5,
    "episode_total": null,
    "air_time_utc": "2027-02-02T13:00:00Z",
@@ -28542,7 +28901,7 @@
    "title_ar": null,
    "anilist_id": 211258,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 63998,
    "episode": 6,
    "episode_total": null,
    "air_time_utc": "2027-02-08T12:30:00Z",
@@ -28787,7 +29146,7 @@
    "title_ar": null,
    "anilist_id": 217433,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65078,
    "episode": 6,
    "episode_total": null,
    "air_time_utc": "2027-02-09T13:00:00Z",
@@ -32280,7 +32639,7 @@
    "title_ar": null,
    "anilist_id": 211258,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 63998,
    "episode": 7,
    "episode_total": null,
    "air_time_utc": "2027-02-15T12:30:00Z",
@@ -32525,7 +32884,7 @@
    "title_ar": null,
    "anilist_id": 217433,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65078,
    "episode": 7,
    "episode_total": null,
    "air_time_utc": "2027-02-16T13:00:00Z",
@@ -36023,7 +36382,7 @@
    "title_ar": null,
    "anilist_id": 211258,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 63998,
    "episode": 8,
    "episode_total": null,
    "air_time_utc": "2027-02-22T12:30:00Z",
@@ -36268,7 +36627,7 @@
    "title_ar": null,
    "anilist_id": 217433,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65078,
    "episode": 8,
    "episode_total": null,
    "air_time_utc": "2027-02-23T13:00:00Z",
@@ -39696,7 +40055,7 @@
    "title_ar": null,
    "anilist_id": 211258,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 63998,
    "episode": 9,
    "episode_total": null,
    "air_time_utc": "2027-03-01T12:30:00Z",
@@ -39941,7 +40300,7 @@
    "title_ar": null,
    "anilist_id": 217433,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65078,
    "episode": 9,
    "episode_total": null,
    "air_time_utc": "2027-03-02T13:00:00Z",
@@ -40667,6 +41026,72 @@
    "genres": [
     "Action",
     "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 12,
+   "episode_total": 15,
+   "air_time_utc": "2027-03-04T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 13,
+   "episode_total": 15,
+   "air_time_utc": "2027-03-04T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
     "Fantasy"
    ],
    "is_ecchi": false,
@@ -43370,7 +43795,7 @@
    "title_ar": null,
    "anilist_id": 211258,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 63998,
    "episode": 10,
    "episode_total": null,
    "air_time_utc": "2027-03-08T12:30:00Z",
@@ -43615,7 +44040,7 @@
    "title_ar": null,
    "anilist_id": 217433,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65078,
    "episode": 10,
    "episode_total": null,
    "air_time_utc": "2027-03-09T13:00:00Z",
@@ -44304,6 +44729,72 @@
    "genres": [
     "Action",
     "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 14,
+   "episode_total": 15,
+   "air_time_utc": "2027-03-11T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Xing Men",
+   "title_en": "Star Gate",
+   "title_ar": null,
+   "anilist_id": 168102,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 15,
+   "episode_total": 15,
+   "air_time_utc": "2027-03-11T02:00:00Z",
+   "platform": [
+    "Tencent Video",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
     "Fantasy"
    ],
    "is_ecchi": false,
@@ -46901,7 +47392,7 @@
    "title_ar": null,
    "anilist_id": 211258,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 63998,
    "episode": 11,
    "episode_total": null,
    "air_time_utc": "2027-03-15T12:30:00Z",
@@ -47184,7 +47675,7 @@
    "title_ar": null,
    "anilist_id": 217433,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65078,
    "episode": 11,
    "episode_total": null,
    "air_time_utc": "2027-03-16T13:00:00Z",
@@ -50464,7 +50955,7 @@
    "title_ar": null,
    "anilist_id": 211258,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 63998,
    "episode": 12,
    "episode_total": null,
    "air_time_utc": "2027-03-22T12:30:00Z",
@@ -50709,7 +51200,7 @@
    "title_ar": null,
    "anilist_id": 217433,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 65078,
    "episode": 12,
    "episode_total": null,
    "air_time_utc": "2027-03-23T13:00:00Z",
@@ -53781,5 +54272,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-31T02:27:27Z"
+ "last_checked_utc": "2026-12-31T02:56:37Z"
 }

@@ -2330,15 +2330,15 @@
    "numbering": {
     "tmdb": {
      "season": 1,
-     "offset": 0,
-     "from_anilist_episode": 1,
-     "mapping": "none; resolved by mapped"
+     "offset": -2,
+     "from_anilist_episode": 3,
+     "mapping": "none; resolved by air-date"
     },
     "tvdb": {
      "season": 1,
-     "offset": 0,
-     "from_anilist_episode": 1,
-     "mapping": "none; resolved by mapped"
+     "offset": -2,
+     "from_anilist_episode": 3,
+     "mapping": "none; resolved by air-date"
     }
    },
    "tvdb_series_id": 487009,
@@ -2565,7 +2565,7 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 1,
+     "from_anilist_episode": 2,
      "mapping": "default season; resolved by mapped"
     },
     "tmdb": {
@@ -2648,7 +2648,7 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 1,
+     "from_anilist_episode": 2,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -17546,7 +17546,7 @@
    "mediaId": 183231
   },
   "168102:1": {
-   "id": 425483,
+   "id": 426843,
    "airingAt": 1798682400,
    "episode": 1,
    "mediaId": 168102
@@ -18318,6 +18318,54 @@
    "airingAt": 1799892000,
    "episode": 8,
    "mediaId": 122510
+  },
+  "206283:5": {
+   "id": 421398,
+   "airingAt": 1799895600,
+   "episode": 5,
+   "mediaId": 206283
+  },
+  "213356:31": {
+   "id": 424212,
+   "airingAt": 1800151200,
+   "episode": 31,
+   "mediaId": 213356
+  },
+  "168102:2": {
+   "id": 426844,
+   "airingAt": 1798682400,
+   "episode": 2,
+   "mediaId": 168102
+  },
+  "168102:3": {
+   "id": 426845,
+   "airingAt": 1798682400,
+   "episode": 3,
+   "mediaId": 168102
+  },
+  "168102:4": {
+   "id": 426846,
+   "airingAt": 1799287200,
+   "episode": 4,
+   "mediaId": 168102
+  },
+  "168102:5": {
+   "id": 426847,
+   "airingAt": 1799287200,
+   "episode": 5,
+   "mediaId": 168102
+  },
+  "168102:6": {
+   "id": 426848,
+   "airingAt": 1799892000,
+   "episode": 6,
+   "mediaId": 168102
+  },
+  "168102:7": {
+   "id": 426849,
+   "airingAt": 1799892000,
+   "episode": 7,
+   "mediaId": 168102
   }
  },
  "episode_lists": {
@@ -293738,7 +293786,7 @@
   },
   "tvdb:477053": {
    "official": {
-    "fetched_at": 1798641666.5718095,
+    "fetched_at": 1798686056.538652,
     "episodes": [
      {
       "season": 1,
@@ -293748,13 +293796,121 @@
       "date": "2027-01-04",
       "official_season": 1,
       "official_number": 1
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 12175857,
+      "title": "TBA",
+      "date": "2027-01-11",
+      "official_season": 1,
+      "official_number": 2
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 12175858,
+      "title": "TBA",
+      "date": "2027-01-18",
+      "official_season": 1,
+      "official_number": 3
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 12175859,
+      "title": "TBA",
+      "date": "2027-01-25",
+      "official_season": 1,
+      "official_number": 4
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 12175860,
+      "title": "TBA",
+      "date": "2027-02-01",
+      "official_season": 1,
+      "official_number": 5
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 12175861,
+      "title": "TBA",
+      "date": "2027-02-08",
+      "official_season": 1,
+      "official_number": 6
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 12175862,
+      "title": "TBA",
+      "date": "2027-02-15",
+      "official_season": 1,
+      "official_number": 7
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 12175863,
+      "title": "TBA",
+      "date": "2027-02-22",
+      "official_season": 1,
+      "official_number": 8
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 12175864,
+      "title": "TBA",
+      "date": "2027-03-01",
+      "official_season": 1,
+      "official_number": 9
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 12175865,
+      "title": "TBA",
+      "date": "2027-03-08",
+      "official_season": 1,
+      "official_number": 10
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 12175866,
+      "title": "TBA",
+      "date": "2027-03-15",
+      "official_season": 1,
+      "official_number": 11
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 12175867,
+      "title": "TBA",
+      "date": "2027-03-22",
+      "official_season": 1,
+      "official_number": 12
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 12175868,
+      "title": "TBA",
+      "date": "2027-03-29",
+      "official_season": 1,
+      "official_number": 13
      }
     ]
    }
   },
   "tmdb:320589": {
    "1": {
-    "fetched_at": 1798641666.69454,
+    "fetched_at": 1798686056.8686373,
     "episodes": [
      {
       "season": 1,
@@ -294019,7 +294175,7 @@
   },
   "tvdb:468758": {
    "official": {
-    "fetched_at": 1798641667.1706374,
+    "fetched_at": 1798686057.3495166,
     "episodes": [
      {
       "season": 1,
@@ -294143,7 +294299,7 @@
   },
   "tmdb:324599": {
    "1": {
-    "fetched_at": 1798641667.3381577,
+    "fetched_at": 1798686057.4121249,
     "episodes": [
      {
       "season": 1,
@@ -294152,6 +294308,94 @@
       "url": "https://www.themoviedb.org/tv/324599/season/1/episode/1",
       "title": "Episode 1",
       "date": "2027-01-05"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8361103,
+      "url": "https://www.themoviedb.org/tv/324599/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2027-01-12"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 8361104,
+      "url": "https://www.themoviedb.org/tv/324599/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2027-01-19"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 8361105,
+      "url": "https://www.themoviedb.org/tv/324599/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2027-01-26"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 8361107,
+      "url": "https://www.themoviedb.org/tv/324599/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2027-02-02"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 8361108,
+      "url": "https://www.themoviedb.org/tv/324599/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2027-02-09"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 8361110,
+      "url": "https://www.themoviedb.org/tv/324599/season/1/episode/7",
+      "title": "Episode 7",
+      "date": "2027-02-16"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 8361111,
+      "url": "https://www.themoviedb.org/tv/324599/season/1/episode/8",
+      "title": "Episode 8",
+      "date": "2027-02-23"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 8361113,
+      "url": "https://www.themoviedb.org/tv/324599/season/1/episode/9",
+      "title": "Episode 9",
+      "date": "2027-03-02"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 8361114,
+      "url": "https://www.themoviedb.org/tv/324599/season/1/episode/10",
+      "title": "Episode 10",
+      "date": "2027-03-09"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 8361116,
+      "url": "https://www.themoviedb.org/tv/324599/season/1/episode/11",
+      "title": "Episode 11",
+      "date": "2027-03-16"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 8361118,
+      "url": "https://www.themoviedb.org/tv/324599/season/1/episode/12",
+      "title": "Episode 12",
+      "date": "2027-03-23"
      }
     ]
    }
@@ -301881,7 +302125,7 @@
   },
   "tvdb:395483": {
    "official": {
-    "fetched_at": 1798641663.6723554,
+    "fetched_at": 1798686054.2026973,
     "episodes": [
      {
       "season": 0,
@@ -302113,7 +302357,7 @@
   },
   "tvdb:486275": {
    "official": {
-    "fetched_at": 1798641664.1358006,
+    "fetched_at": 1798686054.5123887,
     "episodes": [
      {
       "season": 1,
@@ -302129,7 +302373,7 @@
   },
   "tvdb:486276": {
    "official": {
-    "fetched_at": 1798641664.7740529,
+    "fetched_at": 1798686055.0675764,
     "episodes": [
      {
       "season": 1,
@@ -307443,7 +307687,4501 @@
      }
     ]
    }
+  },
+  "tmdb:206215": {
+   "1": {
+    "fetched_at": 1798686050.793461,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 3841061,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 4049324,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 4049325,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 4049326,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 4049327,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 4049328,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 4049329,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/7",
+      "title": "Episode 7",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 4049330,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/8",
+      "title": "Episode 8",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 4049331,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/9",
+      "title": "Episode 9",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 4049332,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/10",
+      "title": "Episode 10",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 4049333,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/11",
+      "title": "Episode 11",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 4049334,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/12",
+      "title": "Episode 12",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 4049335,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/13",
+      "title": "Episode 13",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 4049336,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/14",
+      "title": "Episode 14",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 4049337,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/15",
+      "title": "Episode 15",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 4049338,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/16",
+      "title": "Episode 16",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 4049339,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/17",
+      "title": "Episode 17",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 4049340,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/18",
+      "title": "Episode 18",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 4049341,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/19",
+      "title": "Episode 19",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 4049342,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/20",
+      "title": "Episode 20",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 4049343,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/21",
+      "title": "Episode 21",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 22,
+      "id": 4049344,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/22",
+      "title": "Episode 22",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 23,
+      "id": 4049345,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/23",
+      "title": "Episode 23",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 24,
+      "id": 4049346,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/24",
+      "title": "Episode 24",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 25,
+      "id": 4049347,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/25",
+      "title": "Episode 25",
+      "date": "2017-05-22"
+     },
+     {
+      "season": 1,
+      "episode": 26,
+      "id": 4049348,
+      "url": "https://www.themoviedb.org/tv/206215/season/1/episode/26",
+      "title": "Episode 26",
+      "date": "2017-05-22"
+     }
+    ]
+   },
+   "2": {
+    "fetched_at": 1798686050.8297303,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 4049349,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/1",
+      "title": "Episode 1",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 2,
+      "id": 4049350,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/2",
+      "title": "Episode 2",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 3,
+      "id": 4049351,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/3",
+      "title": "Episode 3",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 4,
+      "id": 4049352,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/4",
+      "title": "Episode 4",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 5,
+      "id": 4049353,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/5",
+      "title": "Episode 5",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 6,
+      "id": 4049354,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/6",
+      "title": "Episode 6",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 7,
+      "id": 4049355,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/7",
+      "title": "Episode 7",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 8,
+      "id": 4049356,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/8",
+      "title": "Episode 8",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 9,
+      "id": 4049357,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/9",
+      "title": "Episode 9",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 10,
+      "id": 4049358,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/10",
+      "title": "Episode 10",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 11,
+      "id": 4049359,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/11",
+      "title": "Episode 11",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 12,
+      "id": 4049360,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/12",
+      "title": "Episode 12",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 13,
+      "id": 4049361,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/13",
+      "title": "Episode 13",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 14,
+      "id": 4049362,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/14",
+      "title": "Episode 14",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 15,
+      "id": 4049363,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/15",
+      "title": "Episode 15",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 16,
+      "id": 4049365,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/16",
+      "title": "Episode 16",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 17,
+      "id": 4049366,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/17",
+      "title": "Episode 17",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 18,
+      "id": 4049367,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/18",
+      "title": "Episode 18",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 19,
+      "id": 4049368,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/19",
+      "title": "Episode 19",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 20,
+      "id": 4049369,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/20",
+      "title": "Episode 20",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 21,
+      "id": 4049370,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/21",
+      "title": "Episode 21",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 22,
+      "id": 4049371,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/22",
+      "title": "Episode 22",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 23,
+      "id": 4049372,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/23",
+      "title": "Episode 23",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 24,
+      "id": 4049373,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/24",
+      "title": "Episode 24",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 25,
+      "id": 4049374,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/25",
+      "title": "Episode 25",
+      "date": "2017-07-04"
+     },
+     {
+      "season": 2,
+      "episode": 26,
+      "id": 4049375,
+      "url": "https://www.themoviedb.org/tv/206215/season/2/episode/26",
+      "title": "Episode 26",
+      "date": "2017-07-04"
+     }
+    ]
+   },
+   "3": {
+    "fetched_at": 1798686050.8658388,
+    "episodes": [
+     {
+      "season": 3,
+      "episode": 1,
+      "id": 4049376,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/1",
+      "title": "Episode 1",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 2,
+      "id": 4049377,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/2",
+      "title": "Episode 2",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 3,
+      "id": 4049378,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/3",
+      "title": "Episode 3",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 4,
+      "id": 4049379,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/4",
+      "title": "Episode 4",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 5,
+      "id": 4049380,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/5",
+      "title": "Episode 5",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 6,
+      "id": 4049381,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/6",
+      "title": "Episode 6",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 7,
+      "id": 4049382,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/7",
+      "title": "Episode 7",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 8,
+      "id": 4049383,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/8",
+      "title": "Episode 8",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 9,
+      "id": 4049384,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/9",
+      "title": "Episode 9",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 10,
+      "id": 4049385,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/10",
+      "title": "Episode 10",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 11,
+      "id": 4049386,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/11",
+      "title": "Episode 11",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 12,
+      "id": 4049387,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/12",
+      "title": "Episode 12",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 13,
+      "id": 4049388,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/13",
+      "title": "Episode 13",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 14,
+      "id": 4049389,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/14",
+      "title": "Episode 14",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 15,
+      "id": 4049390,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/15",
+      "title": "Episode 15",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 16,
+      "id": 4049391,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/16",
+      "title": "Episode 16",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 17,
+      "id": 4049392,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/17",
+      "title": "Episode 17",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 18,
+      "id": 4049393,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/18",
+      "title": "Episode 18",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 19,
+      "id": 4049394,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/19",
+      "title": "Episode 19",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 20,
+      "id": 4049395,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/20",
+      "title": "Episode 20",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 21,
+      "id": 4049396,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/21",
+      "title": "Episode 21",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 22,
+      "id": 4049397,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/22",
+      "title": "Episode 22",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 23,
+      "id": 4049398,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/23",
+      "title": "Episode 23",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 24,
+      "id": 4049399,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/24",
+      "title": "Episode 24",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 25,
+      "id": 4049400,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/25",
+      "title": "Episode 25",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 26,
+      "id": 4049401,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/26",
+      "title": "Episode 26",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 27,
+      "id": 4049402,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/27",
+      "title": "Episode 27",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 28,
+      "id": 4049403,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/28",
+      "title": "Episode 28",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 29,
+      "id": 4049404,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/29",
+      "title": "Episode 29",
+      "date": "2017-10-24"
+     },
+     {
+      "season": 3,
+      "episode": 30,
+      "id": 4049405,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/30",
+      "title": "Episode 30",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 31,
+      "id": 4049406,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/31",
+      "title": "Episode 31",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 32,
+      "id": 4049407,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/32",
+      "title": "Episode 32",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 33,
+      "id": 4049408,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/33",
+      "title": "Episode 33",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 34,
+      "id": 4049409,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/34",
+      "title": "Episode 34",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 35,
+      "id": 4049410,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/35",
+      "title": "Episode 35",
+      "date": "2017-10-23"
+     },
+     {
+      "season": 3,
+      "episode": 36,
+      "id": 4049411,
+      "url": "https://www.themoviedb.org/tv/206215/season/3/episode/36",
+      "title": "Episode 36",
+      "date": "2017-10-23"
+     }
+    ]
+   },
+   "4": {
+    "fetched_at": 1798686050.8981397,
+    "episodes": [
+     {
+      "season": 4,
+      "episode": 1,
+      "id": 4049412,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/1",
+      "title": "Episode 1",
+      "date": "2018-12-01"
+     },
+     {
+      "season": 4,
+      "episode": 2,
+      "id": 4049413,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/2",
+      "title": "Episode 2",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 3,
+      "id": 4049414,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/3",
+      "title": "Episode 3",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 4,
+      "id": 4049415,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/4",
+      "title": "Episode 4",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 5,
+      "id": 4049416,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/5",
+      "title": "Episode 5",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 6,
+      "id": 4049417,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/6",
+      "title": "Episode 6",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 7,
+      "id": 4049418,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/7",
+      "title": "Episode 7",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 8,
+      "id": 4049419,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/8",
+      "title": "Episode 8",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 9,
+      "id": 4049420,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/9",
+      "title": "Episode 9",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 10,
+      "id": 4049421,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/10",
+      "title": "Episode 10",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 11,
+      "id": 4049422,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/11",
+      "title": "Episode 11",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 12,
+      "id": 4049423,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/12",
+      "title": "Episode 12",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 13,
+      "id": 4049424,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/13",
+      "title": "Episode 13",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 14,
+      "id": 4049425,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/14",
+      "title": "Episode 14",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 15,
+      "id": 4049426,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/15",
+      "title": "Episode 15",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 16,
+      "id": 4049427,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/16",
+      "title": "Episode 16",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 17,
+      "id": 4049428,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/17",
+      "title": "Episode 17",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 18,
+      "id": 4049429,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/18",
+      "title": "Episode 18",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 19,
+      "id": 4049430,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/19",
+      "title": "Episode 19",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 20,
+      "id": 4049431,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/20",
+      "title": "Episode 20",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 21,
+      "id": 4049432,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/21",
+      "title": "Episode 21",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 22,
+      "id": 4049433,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/22",
+      "title": "Episode 22",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 23,
+      "id": 4049434,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/23",
+      "title": "Episode 23",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 24,
+      "id": 4049435,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/24",
+      "title": "Episode 24",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 25,
+      "id": 4049436,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/25",
+      "title": "Episode 25",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 26,
+      "id": 4049437,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/26",
+      "title": "Episode 26",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 27,
+      "id": 4049438,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/27",
+      "title": "Episode 27",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 28,
+      "id": 4049439,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/28",
+      "title": "Episode 28",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 29,
+      "id": 4049440,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/29",
+      "title": "Episode 29",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 30,
+      "id": 4049441,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/30",
+      "title": "Episode 30",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 31,
+      "id": 4049442,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/31",
+      "title": "Episode 31",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 32,
+      "id": 4049443,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/32",
+      "title": "Episode 32",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 33,
+      "id": 4049444,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/33",
+      "title": "Episode 33",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 34,
+      "id": 4049445,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/34",
+      "title": "Episode 34",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 35,
+      "id": 4049446,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/35",
+      "title": "Episode 35",
+      "date": "2018-12-22"
+     },
+     {
+      "season": 4,
+      "episode": 36,
+      "id": 4049447,
+      "url": "https://www.themoviedb.org/tv/206215/season/4/episode/36",
+      "title": "Episode 36",
+      "date": "2018-12-22"
+     }
+    ]
+   }
+  },
+  "tmdb:281986": {
+   "1": {
+    "fetched_at": 1798686050.9690948,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 5900288,
+      "url": "https://www.themoviedb.org/tv/281986/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2024-10-01"
+     }
+    ]
+   }
+  },
+  "tmdb:6710": {
+   "1": {
+    "fetched_at": 1798686051.0359757,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 379905,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2007-03-11"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 379907,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2007-03-18"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 379908,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2007-03-25"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 379910,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2007-04-01"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 379911,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2007-04-08"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 379913,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2007-04-15"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 379914,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/7",
+      "title": "Episode 7",
+      "date": "2007-04-22"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 379916,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/8",
+      "title": "Episode 8",
+      "date": "2007-04-29"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 379917,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/9",
+      "title": "Episode 9",
+      "date": "2007-05-06"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 379919,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/10",
+      "title": "Episode 10",
+      "date": "2007-05-13"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 379920,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/11",
+      "title": "Episode 11",
+      "date": "2007-05-20"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 379922,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/12",
+      "title": "Episode 12",
+      "date": "2007-05-27"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 379924,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/13",
+      "title": "Episode 13",
+      "date": "2007-06-03"
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 379925,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/14",
+      "title": "Episode 14",
+      "date": "2007-06-10"
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 379930,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/15",
+      "title": "Episode 15",
+      "date": "2007-06-17"
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 379931,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/16",
+      "title": "Episode 16",
+      "date": "2007-06-24"
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 379933,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/17",
+      "title": "Episode 17",
+      "date": "2007-07-01"
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 379934,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/18",
+      "title": "Episode 18",
+      "date": "2007-07-08"
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 379936,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/19",
+      "title": "Episode 19",
+      "date": "2007-07-15"
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 379937,
+      "url": "https://www.themoviedb.org/tv/6710/season/1/episode/20",
+      "title": "Episode 20",
+      "date": "2007-07-22"
+     }
+    ]
+   }
+  },
+  "tmdb:4629": {
+   "1": {
+    "fetched_at": 1798686051.1514082,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 336043,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/1",
+      "title": "Children of the Gods (1)",
+      "date": "1997-07-27"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 336063,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/2",
+      "title": "Children of the Gods (2)",
+      "date": "1997-07-27"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 336044,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/3",
+      "title": "The Enemy Within",
+      "date": "1997-08-01"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 336046,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/4",
+      "title": "Emancipation",
+      "date": "1997-08-08"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 336045,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/5",
+      "title": "The Broca Divide",
+      "date": "1997-08-15"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 336047,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/6",
+      "title": "The First Commandment",
+      "date": "1997-08-22"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 336048,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/7",
+      "title": "Cold Lazarus",
+      "date": "1997-08-29"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 336049,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/8",
+      "title": "The Nox",
+      "date": "1997-09-12"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 336050,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/9",
+      "title": "Brief Candle",
+      "date": "1997-09-19"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 336051,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/10",
+      "title": "Thor's Hammer",
+      "date": "1997-09-26"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 336052,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/11",
+      "title": "The Torment of Tantalus",
+      "date": "1997-10-03"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 336053,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/12",
+      "title": "Bloodlines",
+      "date": "1997-10-10"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 336054,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/13",
+      "title": "Fire and Water",
+      "date": "1997-10-17"
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 336060,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/14",
+      "title": "Hathor",
+      "date": "1997-10-24"
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 336059,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/15",
+      "title": "Singularity",
+      "date": "1997-10-31"
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 336058,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/16",
+      "title": "Cor-Ai",
+      "date": "1998-01-23"
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 336042,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/17",
+      "title": "Enigma",
+      "date": "1998-01-30"
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 336055,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/18",
+      "title": "Solitudes",
+      "date": "1998-02-06"
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 336056,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/19",
+      "title": "Tin Man",
+      "date": "1998-02-13"
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 336057,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/20",
+      "title": "There But For the Grace of God",
+      "date": "1998-02-20"
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 336062,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/21",
+      "title": "Politics (1)",
+      "date": "1998-02-27"
+     },
+     {
+      "season": 1,
+      "episode": 22,
+      "id": 336061,
+      "url": "https://www.themoviedb.org/tv/4629/season/1/episode/22",
+      "title": "Within the Serpent's Grasp (2)",
+      "date": "1998-03-06"
+     }
+    ]
+   },
+   "2": {
+    "fetched_at": 1798686051.190327,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 335861,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/1",
+      "title": "The Serpent's Lair (3)",
+      "date": "1998-06-26"
+     },
+     {
+      "season": 2,
+      "episode": 2,
+      "id": 335852,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/2",
+      "title": "In the Line of Duty",
+      "date": "1998-07-03"
+     },
+     {
+      "season": 2,
+      "episode": 3,
+      "id": 335854,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/3",
+      "title": "Prisoners",
+      "date": "1998-07-10"
+     },
+     {
+      "season": 2,
+      "episode": 4,
+      "id": 335855,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/4",
+      "title": "The Gamekeeper",
+      "date": "1998-07-17"
+     },
+     {
+      "season": 2,
+      "episode": 5,
+      "id": 335853,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/5",
+      "title": "Need",
+      "date": "1998-07-24"
+     },
+     {
+      "season": 2,
+      "episode": 6,
+      "id": 335858,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/6",
+      "title": "Thor's Chariot",
+      "date": "1998-07-31"
+     },
+     {
+      "season": 2,
+      "episode": 7,
+      "id": 335856,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/7",
+      "title": "Message in a Bottle",
+      "date": "1998-08-07"
+     },
+     {
+      "season": 2,
+      "episode": 8,
+      "id": 335857,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/8",
+      "title": "Family",
+      "date": "1998-08-14"
+     },
+     {
+      "season": 2,
+      "episode": 9,
+      "id": 335859,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/9",
+      "title": "Secrets",
+      "date": "1998-08-21"
+     },
+     {
+      "season": 2,
+      "episode": 10,
+      "id": 335860,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/10",
+      "title": "Bane",
+      "date": "1998-09-25"
+     },
+     {
+      "season": 2,
+      "episode": 11,
+      "id": 335862,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/11",
+      "title": "The Tok'ra (1)",
+      "date": "1998-10-02"
+     },
+     {
+      "season": 2,
+      "episode": 12,
+      "id": 335864,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/12",
+      "title": "The Tok'ra (2)",
+      "date": "1998-10-09"
+     },
+     {
+      "season": 2,
+      "episode": 13,
+      "id": 335863,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/13",
+      "title": "Spirits",
+      "date": "1998-10-23"
+     },
+     {
+      "season": 2,
+      "episode": 14,
+      "id": 335865,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/14",
+      "title": "Touchstone",
+      "date": "1998-10-30"
+     },
+     {
+      "season": 2,
+      "episode": 15,
+      "id": 335873,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/15",
+      "title": "The Fifth Race",
+      "date": "1999-01-22"
+     },
+     {
+      "season": 2,
+      "episode": 16,
+      "id": 335867,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/16",
+      "title": "A Matter of Time",
+      "date": "1999-01-29"
+     },
+     {
+      "season": 2,
+      "episode": 17,
+      "id": 335866,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/17",
+      "title": "Holiday",
+      "date": "1999-02-05"
+     },
+     {
+      "season": 2,
+      "episode": 18,
+      "id": 335868,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/18",
+      "title": "Serpent's Song",
+      "date": "1999-02-12"
+     },
+     {
+      "season": 2,
+      "episode": 19,
+      "id": 335869,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/19",
+      "title": "One False Step",
+      "date": "1999-02-19"
+     },
+     {
+      "season": 2,
+      "episode": 20,
+      "id": 335872,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/20",
+      "title": "Show and Tell",
+      "date": "1999-02-26"
+     },
+     {
+      "season": 2,
+      "episode": 21,
+      "id": 335870,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/21",
+      "title": "1969",
+      "date": "1999-03-05"
+     },
+     {
+      "season": 2,
+      "episode": 22,
+      "id": 335871,
+      "url": "https://www.themoviedb.org/tv/4629/season/2/episode/22",
+      "title": "Out of Mind (1)",
+      "date": "1999-03-12"
+     }
+    ]
+   },
+   "3": {
+    "fetched_at": 1798686051.229047,
+    "episodes": [
+     {
+      "season": 3,
+      "episode": 1,
+      "id": 335885,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/1",
+      "title": "Into the Fire (2)",
+      "date": "1999-06-25"
+     },
+     {
+      "season": 3,
+      "episode": 2,
+      "id": 335883,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/2",
+      "title": "Seth",
+      "date": "1999-07-02"
+     },
+     {
+      "season": 3,
+      "episode": 3,
+      "id": 335875,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/3",
+      "title": "Fair Game",
+      "date": "1999-07-09"
+     },
+     {
+      "season": 3,
+      "episode": 4,
+      "id": 335874,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/4",
+      "title": "Legacy",
+      "date": "1999-07-16"
+     },
+     {
+      "season": 3,
+      "episode": 5,
+      "id": 335876,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/5",
+      "title": "Learning Curve",
+      "date": "1999-07-23"
+     },
+     {
+      "season": 3,
+      "episode": 6,
+      "id": 335877,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/6",
+      "title": "Point of View",
+      "date": "1999-07-30"
+     },
+     {
+      "season": 3,
+      "episode": 7,
+      "id": 335879,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/7",
+      "title": "Deadman Switch",
+      "date": "1999-08-06"
+     },
+     {
+      "season": 3,
+      "episode": 8,
+      "id": 335878,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/8",
+      "title": "Demons",
+      "date": "1999-08-13"
+     },
+     {
+      "season": 3,
+      "episode": 9,
+      "id": 335880,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/9",
+      "title": "Rules of Engagement",
+      "date": "1999-08-20"
+     },
+     {
+      "season": 3,
+      "episode": 10,
+      "id": 335882,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/10",
+      "title": "Forever in a Day",
+      "date": "1999-10-08"
+     },
+     {
+      "season": 3,
+      "episode": 11,
+      "id": 335881,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/11",
+      "title": "Past and Present",
+      "date": "1999-10-15"
+     },
+     {
+      "season": 3,
+      "episode": 12,
+      "id": 335884,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/12",
+      "title": "Jolinar's Memories (1)",
+      "date": "1999-10-22"
+     },
+     {
+      "season": 3,
+      "episode": 13,
+      "id": 335888,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/13",
+      "title": "The Devil You Know (2)",
+      "date": "1999-10-29"
+     },
+     {
+      "season": 3,
+      "episode": 14,
+      "id": 335886,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/14",
+      "title": "Foothold",
+      "date": "1999-11-05"
+     },
+     {
+      "season": 3,
+      "episode": 15,
+      "id": 335887,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/15",
+      "title": "Pretense",
+      "date": "2000-01-21"
+     },
+     {
+      "season": 3,
+      "episode": 16,
+      "id": 335890,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/16",
+      "title": "Urgo",
+      "date": "2000-01-28"
+     },
+     {
+      "season": 3,
+      "episode": 17,
+      "id": 335889,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/17",
+      "title": "A Hundred Days",
+      "date": "2000-02-04"
+     },
+     {
+      "season": 3,
+      "episode": 18,
+      "id": 335893,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/18",
+      "title": "Shades of Grey",
+      "date": "2000-02-11"
+     },
+     {
+      "season": 3,
+      "episode": 19,
+      "id": 335892,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/19",
+      "title": "New Ground",
+      "date": "2000-02-18"
+     },
+     {
+      "season": 3,
+      "episode": 20,
+      "id": 335891,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/20",
+      "title": "Maternal Instinct",
+      "date": "2000-02-25"
+     },
+     {
+      "season": 3,
+      "episode": 21,
+      "id": 335894,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/21",
+      "title": "Crystal Skull",
+      "date": "2000-03-03"
+     },
+     {
+      "season": 3,
+      "episode": 22,
+      "id": 335895,
+      "url": "https://www.themoviedb.org/tv/4629/season/3/episode/22",
+      "title": "Nemesis (1)",
+      "date": "2000-03-10"
+     }
+    ]
+   },
+   "4": {
+    "fetched_at": 1798686051.2828636,
+    "episodes": [
+     {
+      "season": 4,
+      "episode": 1,
+      "id": 335896,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/1",
+      "title": "Small Victories (2)",
+      "date": "2000-06-30"
+     },
+     {
+      "season": 4,
+      "episode": 2,
+      "id": 335897,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/2",
+      "title": "The Other Side",
+      "date": "2000-07-07"
+     },
+     {
+      "season": 4,
+      "episode": 3,
+      "id": 335900,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/3",
+      "title": "Upgrades",
+      "date": "2000-07-14"
+     },
+     {
+      "season": 4,
+      "episode": 4,
+      "id": 335901,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/4",
+      "title": "Crossroads",
+      "date": "2000-07-21"
+     },
+     {
+      "season": 4,
+      "episode": 5,
+      "id": 335899,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/5",
+      "title": "Divide and Conquer",
+      "date": "2000-07-28"
+     },
+     {
+      "season": 4,
+      "episode": 6,
+      "id": 335903,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/6",
+      "title": "Window of Opportunity",
+      "date": "2000-08-04"
+     },
+     {
+      "season": 4,
+      "episode": 7,
+      "id": 335902,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/7",
+      "title": "Watergate",
+      "date": "2000-08-11"
+     },
+     {
+      "season": 4,
+      "episode": 8,
+      "id": 335906,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/8",
+      "title": "The First Ones",
+      "date": "2000-08-18"
+     },
+     {
+      "season": 4,
+      "episode": 9,
+      "id": 335905,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/9",
+      "title": "Scorched Earth",
+      "date": "2000-08-25"
+     },
+     {
+      "season": 4,
+      "episode": 10,
+      "id": 335904,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/10",
+      "title": "Beneath the Surface",
+      "date": "2000-09-01"
+     },
+     {
+      "season": 4,
+      "episode": 11,
+      "id": 335898,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/11",
+      "title": "Point of No Return",
+      "date": "2000-09-08"
+     },
+     {
+      "season": 4,
+      "episode": 12,
+      "id": 335907,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/12",
+      "title": "Tangent",
+      "date": "2000-09-15"
+     },
+     {
+      "season": 4,
+      "episode": 13,
+      "id": 335908,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/13",
+      "title": "The Curse",
+      "date": "2000-09-22"
+     },
+     {
+      "season": 4,
+      "episode": 14,
+      "id": 335910,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/14",
+      "title": "The Serpent's Venom",
+      "date": "2000-09-29"
+     },
+     {
+      "season": 4,
+      "episode": 15,
+      "id": 335909,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/15",
+      "title": "Chain Reaction",
+      "date": "2001-01-05"
+     },
+     {
+      "season": 4,
+      "episode": 16,
+      "id": 335913,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/16",
+      "title": "2010",
+      "date": "2001-01-12"
+     },
+     {
+      "season": 4,
+      "episode": 17,
+      "id": 335911,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/17",
+      "title": "Absolute Power",
+      "date": "2001-01-19"
+     },
+     {
+      "season": 4,
+      "episode": 18,
+      "id": 335912,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/18",
+      "title": "The Light",
+      "date": "2001-01-26"
+     },
+     {
+      "season": 4,
+      "episode": 19,
+      "id": 335915,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/19",
+      "title": "Prodigy",
+      "date": "2001-02-02"
+     },
+     {
+      "season": 4,
+      "episode": 20,
+      "id": 335914,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/20",
+      "title": "Entity",
+      "date": "2001-02-09"
+     },
+     {
+      "season": 4,
+      "episode": 21,
+      "id": 335916,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/21",
+      "title": "Double Jeopardy",
+      "date": "2001-02-16"
+     },
+     {
+      "season": 4,
+      "episode": 22,
+      "id": 335917,
+      "url": "https://www.themoviedb.org/tv/4629/season/4/episode/22",
+      "title": "Exodus (1)",
+      "date": "2001-02-23"
+     }
+    ]
+   },
+   "5": {
+    "fetched_at": 1798686051.3283021,
+    "episodes": [
+     {
+      "season": 5,
+      "episode": 1,
+      "id": 335918,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/1",
+      "title": "Enemies (2)",
+      "date": "2001-06-29"
+     },
+     {
+      "season": 5,
+      "episode": 2,
+      "id": 335922,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/2",
+      "title": "Threshold (3)",
+      "date": "2001-07-06"
+     },
+     {
+      "season": 5,
+      "episode": 3,
+      "id": 335842,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/3",
+      "title": "Ascension",
+      "date": "2001-07-13"
+     },
+     {
+      "season": 5,
+      "episode": 4,
+      "id": 335920,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/4",
+      "title": "The Fifth Man",
+      "date": "2001-07-20"
+     },
+     {
+      "season": 5,
+      "episode": 5,
+      "id": 335919,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/5",
+      "title": "Red Sky",
+      "date": "2001-07-27"
+     },
+     {
+      "season": 5,
+      "episode": 6,
+      "id": 335921,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/6",
+      "title": "Rite of Passage",
+      "date": "2001-08-03"
+     },
+     {
+      "season": 5,
+      "episode": 7,
+      "id": 335923,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/7",
+      "title": "Beast of Burden",
+      "date": "2001-08-10"
+     },
+     {
+      "season": 5,
+      "episode": 8,
+      "id": 335928,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/8",
+      "title": "The Tomb",
+      "date": "2001-08-17"
+     },
+     {
+      "season": 5,
+      "episode": 9,
+      "id": 335924,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/9",
+      "title": "Between Two Fires",
+      "date": "2001-08-24"
+     },
+     {
+      "season": 5,
+      "episode": 10,
+      "id": 335926,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/10",
+      "title": "2001",
+      "date": "2001-08-31"
+     },
+     {
+      "season": 5,
+      "episode": 11,
+      "id": 335927,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/11",
+      "title": "Desperate Measures",
+      "date": "2001-09-07"
+     },
+     {
+      "season": 5,
+      "episode": 12,
+      "id": 335925,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/12",
+      "title": "Wormhole X-Treme!",
+      "date": "2001-09-08"
+     },
+     {
+      "season": 5,
+      "episode": 13,
+      "id": 335929,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/13",
+      "title": "Proving Ground",
+      "date": "2002-03-08"
+     },
+     {
+      "season": 5,
+      "episode": 14,
+      "id": 335930,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/14",
+      "title": "48 Hours",
+      "date": "2002-03-15"
+     },
+     {
+      "season": 5,
+      "episode": 15,
+      "id": 335931,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/15",
+      "title": "Summit (1)",
+      "date": "2002-03-22"
+     },
+     {
+      "season": 5,
+      "episode": 16,
+      "id": 335934,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/16",
+      "title": "Last Stand (2)",
+      "date": "2002-03-29"
+     },
+     {
+      "season": 5,
+      "episode": 17,
+      "id": 335932,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/17",
+      "title": "Fail Safe",
+      "date": "2002-04-05"
+     },
+     {
+      "season": 5,
+      "episode": 18,
+      "id": 335933,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/18",
+      "title": "The Warrior",
+      "date": "2002-04-12"
+     },
+     {
+      "season": 5,
+      "episode": 19,
+      "id": 335936,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/19",
+      "title": "Menace",
+      "date": "2002-04-26"
+     },
+     {
+      "season": 5,
+      "episode": 20,
+      "id": 335935,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/20",
+      "title": "The Sentinel",
+      "date": "2002-05-03"
+     },
+     {
+      "season": 5,
+      "episode": 21,
+      "id": 335937,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/21",
+      "title": "Meridian",
+      "date": "2002-05-10"
+     },
+     {
+      "season": 5,
+      "episode": 22,
+      "id": 335938,
+      "url": "https://www.themoviedb.org/tv/4629/season/5/episode/22",
+      "title": "Revelations",
+      "date": "2002-05-17"
+     }
+    ]
+   },
+   "6": {
+    "fetched_at": 1798686051.3734295,
+    "episodes": [
+     {
+      "season": 6,
+      "episode": 1,
+      "id": 335945,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/1",
+      "title": "Redemption (1)",
+      "date": "2002-06-07"
+     },
+     {
+      "season": 6,
+      "episode": 2,
+      "id": 335946,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/2",
+      "title": "Redemption (2)",
+      "date": "2002-06-14"
+     },
+     {
+      "season": 6,
+      "episode": 3,
+      "id": 335939,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/3",
+      "title": "Descent",
+      "date": "2002-06-21"
+     },
+     {
+      "season": 6,
+      "episode": 4,
+      "id": 335843,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/4",
+      "title": "Frozen",
+      "date": "2002-06-28"
+     },
+     {
+      "season": 6,
+      "episode": 5,
+      "id": 335940,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/5",
+      "title": "Nightwalkers",
+      "date": "2002-07-12"
+     },
+     {
+      "season": 6,
+      "episode": 6,
+      "id": 335942,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/6",
+      "title": "Abyss",
+      "date": "2002-07-19"
+     },
+     {
+      "season": 6,
+      "episode": 7,
+      "id": 335941,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/7",
+      "title": "Shadow Play",
+      "date": "2002-07-26"
+     },
+     {
+      "season": 6,
+      "episode": 8,
+      "id": 335957,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/8",
+      "title": "The Other Guys",
+      "date": "2002-08-02"
+     },
+     {
+      "season": 6,
+      "episode": 9,
+      "id": 335844,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/9",
+      "title": "Allegiance",
+      "date": "2002-08-09"
+     },
+     {
+      "season": 6,
+      "episode": 10,
+      "id": 335943,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/10",
+      "title": "Cure",
+      "date": "2002-08-16"
+     },
+     {
+      "season": 6,
+      "episode": 11,
+      "id": 335944,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/11",
+      "title": "Prometheus (1)",
+      "date": "2002-08-23"
+     },
+     {
+      "season": 6,
+      "episode": 12,
+      "id": 335949,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/12",
+      "title": "Unnatural Selection (2)",
+      "date": "2003-01-10"
+     },
+     {
+      "season": 6,
+      "episode": 13,
+      "id": 335948,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/13",
+      "title": "Sight Unseen",
+      "date": "2003-01-17"
+     },
+     {
+      "season": 6,
+      "episode": 14,
+      "id": 335845,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/14",
+      "title": "Smoke & Mirrors",
+      "date": "2003-01-24"
+     },
+     {
+      "season": 6,
+      "episode": 15,
+      "id": 335947,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/15",
+      "title": "Paradise Lost",
+      "date": "2003-01-31"
+     },
+     {
+      "season": 6,
+      "episode": 16,
+      "id": 335952,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/16",
+      "title": "Metamorphosis",
+      "date": "2003-02-07"
+     },
+     {
+      "season": 6,
+      "episode": 17,
+      "id": 335951,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/17",
+      "title": "Disclosure",
+      "date": "2003-02-14"
+     },
+     {
+      "season": 6,
+      "episode": 18,
+      "id": 335950,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/18",
+      "title": "Forsaken",
+      "date": "2003-02-21"
+     },
+     {
+      "season": 6,
+      "episode": 19,
+      "id": 335954,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/19",
+      "title": "The Changeling",
+      "date": "2003-02-28"
+     },
+     {
+      "season": 6,
+      "episode": 20,
+      "id": 335953,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/20",
+      "title": "Memento",
+      "date": "2003-03-07"
+     },
+     {
+      "season": 6,
+      "episode": 21,
+      "id": 335955,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/21",
+      "title": "Prophecy",
+      "date": "2003-03-14"
+     },
+     {
+      "season": 6,
+      "episode": 22,
+      "id": 335956,
+      "url": "https://www.themoviedb.org/tv/4629/season/6/episode/22",
+      "title": "Full Circle",
+      "date": "2003-03-21"
+     }
+    ]
+   },
+   "7": {
+    "fetched_at": 1798686051.419525,
+    "episodes": [
+     {
+      "season": 7,
+      "episode": 1,
+      "id": 335958,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/1",
+      "title": "Fallen (1)",
+      "date": "2003-06-13"
+     },
+     {
+      "season": 7,
+      "episode": 2,
+      "id": 335960,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/2",
+      "title": "Homecoming (2)",
+      "date": "2003-06-13"
+     },
+     {
+      "season": 7,
+      "episode": 3,
+      "id": 335846,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/3",
+      "title": "Fragile Balance",
+      "date": "2003-06-20"
+     },
+     {
+      "season": 7,
+      "episode": 4,
+      "id": 335959,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/4",
+      "title": "Orpheus",
+      "date": "2003-06-27"
+     },
+     {
+      "season": 7,
+      "episode": 5,
+      "id": 335961,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/5",
+      "title": "Revisions",
+      "date": "2003-07-11"
+     },
+     {
+      "season": 7,
+      "episode": 6,
+      "id": 335962,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/6",
+      "title": "Lifeboat",
+      "date": "2003-07-18"
+     },
+     {
+      "season": 7,
+      "episode": 7,
+      "id": 335847,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/7",
+      "title": "Enemy Mine",
+      "date": "2003-07-25"
+     },
+     {
+      "season": 7,
+      "episode": 8,
+      "id": 335964,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/8",
+      "title": "Space Race",
+      "date": "2003-08-01"
+     },
+     {
+      "season": 7,
+      "episode": 9,
+      "id": 335963,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/9",
+      "title": "Avenger 2.0",
+      "date": "2003-08-08"
+     },
+     {
+      "season": 7,
+      "episode": 10,
+      "id": 335966,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/10",
+      "title": "Birthright",
+      "date": "2003-08-15"
+     },
+     {
+      "season": 7,
+      "episode": 11,
+      "id": 335967,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/11",
+      "title": "Evolution (1)",
+      "date": "2003-08-22"
+     },
+     {
+      "season": 7,
+      "episode": 12,
+      "id": 335968,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/12",
+      "title": "Evolution (2)",
+      "date": "2004-01-09"
+     },
+     {
+      "season": 7,
+      "episode": 13,
+      "id": 335965,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/13",
+      "title": "Grace",
+      "date": "2004-01-16"
+     },
+     {
+      "season": 7,
+      "episode": 14,
+      "id": 335970,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/14",
+      "title": "Fallout",
+      "date": "2004-01-23"
+     },
+     {
+      "season": 7,
+      "episode": 15,
+      "id": 335971,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/15",
+      "title": "Chimera",
+      "date": "2004-01-30"
+     },
+     {
+      "season": 7,
+      "episode": 16,
+      "id": 335969,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/16",
+      "title": "Death Knell",
+      "date": "2004-02-06"
+     },
+     {
+      "season": 7,
+      "episode": 17,
+      "id": 335974,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/17",
+      "title": "Heroes (1)",
+      "date": "2004-02-13"
+     },
+     {
+      "season": 7,
+      "episode": 18,
+      "id": 335975,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/18",
+      "title": "Heroes (2)",
+      "date": "2004-02-20"
+     },
+     {
+      "season": 7,
+      "episode": 19,
+      "id": 335973,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/19",
+      "title": "Resurrection",
+      "date": "2004-02-27"
+     },
+     {
+      "season": 7,
+      "episode": 20,
+      "id": 335972,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/20",
+      "title": "Inauguration",
+      "date": "2004-03-05"
+     },
+     {
+      "season": 7,
+      "episode": 21,
+      "id": 335977,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/21",
+      "title": "Lost City (1)",
+      "date": "2004-03-12"
+     },
+     {
+      "season": 7,
+      "episode": 22,
+      "id": 335976,
+      "url": "https://www.themoviedb.org/tv/4629/season/7/episode/22",
+      "title": "Lost City (2)",
+      "date": "2004-03-19"
+     }
+    ]
+   },
+   "8": {
+    "fetched_at": 1798686051.4654412,
+    "episodes": [
+     {
+      "season": 8,
+      "episode": 1,
+      "id": 335985,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/1",
+      "title": "New Order (1)",
+      "date": "2004-07-09"
+     },
+     {
+      "season": 8,
+      "episode": 2,
+      "id": 335996,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/2",
+      "title": "New Order (2)",
+      "date": "2004-07-09"
+     },
+     {
+      "season": 8,
+      "episode": 3,
+      "id": 335978,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/3",
+      "title": "Lockdown",
+      "date": "2004-07-23"
+     },
+     {
+      "season": 8,
+      "episode": 4,
+      "id": 335980,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/4",
+      "title": "Zero Hour",
+      "date": "2004-07-30"
+     },
+     {
+      "season": 8,
+      "episode": 5,
+      "id": 335981,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/5",
+      "title": "Icon",
+      "date": "2004-08-06"
+     },
+     {
+      "season": 8,
+      "episode": 6,
+      "id": 335979,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/6",
+      "title": "Avatar",
+      "date": "2004-08-13"
+     },
+     {
+      "season": 8,
+      "episode": 7,
+      "id": 335848,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/7",
+      "title": "Affinity",
+      "date": "2004-08-20"
+     },
+     {
+      "season": 8,
+      "episode": 8,
+      "id": 335982,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/8",
+      "title": "Covenant",
+      "date": "2004-08-27"
+     },
+     {
+      "season": 8,
+      "episode": 9,
+      "id": 335983,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/9",
+      "title": "Sacrifices",
+      "date": "2004-09-10"
+     },
+     {
+      "season": 8,
+      "episode": 10,
+      "id": 335984,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/10",
+      "title": "Endgame",
+      "date": "2004-09-17"
+     },
+     {
+      "season": 8,
+      "episode": 11,
+      "id": 335986,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/11",
+      "title": "Gemini",
+      "date": "2005-01-21"
+     },
+     {
+      "season": 8,
+      "episode": 12,
+      "id": 335989,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/12",
+      "title": "Prometheus Unbound",
+      "date": "2005-01-28"
+     },
+     {
+      "season": 8,
+      "episode": 13,
+      "id": 335988,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/13",
+      "title": "It's Good to Be King",
+      "date": "2005-02-04"
+     },
+     {
+      "season": 8,
+      "episode": 14,
+      "id": 335987,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/14",
+      "title": "Full Alert",
+      "date": "2005-02-11"
+     },
+     {
+      "season": 8,
+      "episode": 15,
+      "id": 335990,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/15",
+      "title": "Citizen Joe",
+      "date": "2005-02-18"
+     },
+     {
+      "season": 8,
+      "episode": 16,
+      "id": 335992,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/16",
+      "title": "Reckoning (1)",
+      "date": "2005-02-25"
+     },
+     {
+      "season": 8,
+      "episode": 17,
+      "id": 335991,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/17",
+      "title": "Reckoning (2)",
+      "date": "2005-03-04"
+     },
+     {
+      "season": 8,
+      "episode": 18,
+      "id": 335993,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/18",
+      "title": "Threads",
+      "date": "2005-03-11"
+     },
+     {
+      "season": 8,
+      "episode": 19,
+      "id": 335995,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/19",
+      "title": "Moebius (1)",
+      "date": "2005-03-18"
+     },
+     {
+      "season": 8,
+      "episode": 20,
+      "id": 335994,
+      "url": "https://www.themoviedb.org/tv/4629/season/8/episode/20",
+      "title": "Moebius (2)",
+      "date": "2005-03-25"
+     }
+    ]
+   },
+   "9": {
+    "fetched_at": 1798686051.5129516,
+    "episodes": [
+     {
+      "season": 9,
+      "episode": 1,
+      "id": 336005,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/1",
+      "title": "Avalon (1)",
+      "date": "2005-07-15"
+     },
+     {
+      "season": 9,
+      "episode": 2,
+      "id": 336004,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/2",
+      "title": "Avalon (2)",
+      "date": "2005-07-22"
+     },
+     {
+      "season": 9,
+      "episode": 3,
+      "id": 335998,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/3",
+      "title": "Origin (3)",
+      "date": "2005-07-29"
+     },
+     {
+      "season": 9,
+      "episode": 4,
+      "id": 335997,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/4",
+      "title": "The Ties That Bind",
+      "date": "2005-08-05"
+     },
+     {
+      "season": 9,
+      "episode": 5,
+      "id": 336001,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/5",
+      "title": "The Powers That Be",
+      "date": "2005-08-12"
+     },
+     {
+      "season": 9,
+      "episode": 6,
+      "id": 335999,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/6",
+      "title": "Beachhead",
+      "date": "2005-08-19"
+     },
+     {
+      "season": 9,
+      "episode": 7,
+      "id": 336000,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/7",
+      "title": "Ex Deus Machina",
+      "date": "2005-08-26"
+     },
+     {
+      "season": 9,
+      "episode": 8,
+      "id": 336002,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/8",
+      "title": "Babylon",
+      "date": "2005-09-09"
+     },
+     {
+      "season": 9,
+      "episode": 9,
+      "id": 336003,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/9",
+      "title": "Prototype",
+      "date": "2005-09-16"
+     },
+     {
+      "season": 9,
+      "episode": 10,
+      "id": 336007,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/10",
+      "title": "The Fourth Horseman (1)",
+      "date": "2005-09-16"
+     },
+     {
+      "season": 9,
+      "episode": 11,
+      "id": 336008,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/11",
+      "title": "The Fourth Horseman (2)",
+      "date": "2006-01-06"
+     },
+     {
+      "season": 9,
+      "episode": 12,
+      "id": 336006,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/12",
+      "title": "Collateral Damage",
+      "date": "2006-01-13"
+     },
+     {
+      "season": 9,
+      "episode": 13,
+      "id": 336011,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/13",
+      "title": "Ripple Effect",
+      "date": "2006-01-20"
+     },
+     {
+      "season": 9,
+      "episode": 14,
+      "id": 336010,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/14",
+      "title": "Stronghold",
+      "date": "2006-01-27"
+     },
+     {
+      "season": 9,
+      "episode": 15,
+      "id": 336009,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/15",
+      "title": "Ethon",
+      "date": "2006-02-03"
+     },
+     {
+      "season": 9,
+      "episode": 16,
+      "id": 336015,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/16",
+      "title": "Off the Grid",
+      "date": "2006-02-10"
+     },
+     {
+      "season": 9,
+      "episode": 17,
+      "id": 336014,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/17",
+      "title": "The Scourge",
+      "date": "2006-02-17"
+     },
+     {
+      "season": 9,
+      "episode": 18,
+      "id": 336016,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/18",
+      "title": "Arthur's Mantle",
+      "date": "2006-02-24"
+     },
+     {
+      "season": 9,
+      "episode": 19,
+      "id": 336012,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/19",
+      "title": "Crusade",
+      "date": "2006-03-03"
+     },
+     {
+      "season": 9,
+      "episode": 20,
+      "id": 336013,
+      "url": "https://www.themoviedb.org/tv/4629/season/9/episode/20",
+      "title": "Camelot",
+      "date": "2006-03-10"
+     }
+    ]
+   },
+   "10": {
+    "fetched_at": 1798686051.5706584,
+    "episodes": [
+     {
+      "season": 10,
+      "episode": 1,
+      "id": 336019,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/1",
+      "title": "Flesh and Blood",
+      "date": "2006-07-14"
+     },
+     {
+      "season": 10,
+      "episode": 2,
+      "id": 336020,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/2",
+      "title": "Morpheus",
+      "date": "2006-07-21"
+     },
+     {
+      "season": 10,
+      "episode": 3,
+      "id": 336017,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/3",
+      "title": "The Pegasus Project",
+      "date": "2006-07-28"
+     },
+     {
+      "season": 10,
+      "episode": 4,
+      "id": 336018,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/4",
+      "title": "Insiders",
+      "date": "2006-08-04"
+     },
+     {
+      "season": 10,
+      "episode": 5,
+      "id": 336021,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/5",
+      "title": "Uninvited",
+      "date": "2006-08-11"
+     },
+     {
+      "season": 10,
+      "episode": 6,
+      "id": 336023,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/6",
+      "title": "200",
+      "date": "2006-08-18"
+     },
+     {
+      "season": 10,
+      "episode": 7,
+      "id": 336022,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/7",
+      "title": "Counterstrike",
+      "date": "2006-08-25"
+     },
+     {
+      "season": 10,
+      "episode": 8,
+      "id": 336026,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/8",
+      "title": "Memento Mori",
+      "date": "2006-09-08"
+     },
+     {
+      "season": 10,
+      "episode": 9,
+      "id": 336024,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/9",
+      "title": "Company of Thieves",
+      "date": "2006-09-15"
+     },
+     {
+      "season": 10,
+      "episode": 10,
+      "id": 336027,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/10",
+      "title": "The Quest (1)",
+      "date": "2006-09-22"
+     },
+     {
+      "season": 10,
+      "episode": 11,
+      "id": 336029,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/11",
+      "title": "The Quest (2)",
+      "date": "2007-04-13"
+     },
+     {
+      "season": 10,
+      "episode": 12,
+      "id": 336025,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/12",
+      "title": "Line in the Sand",
+      "date": "2007-04-20"
+     },
+     {
+      "season": 10,
+      "episode": 13,
+      "id": 336028,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/13",
+      "title": "The Road Not Taken",
+      "date": "2007-04-27"
+     },
+     {
+      "season": 10,
+      "episode": 14,
+      "id": 336030,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/14",
+      "title": "The Shroud",
+      "date": "2007-05-04"
+     },
+     {
+      "season": 10,
+      "episode": 15,
+      "id": 336031,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/15",
+      "title": "Bounty",
+      "date": "2007-05-11"
+     },
+     {
+      "season": 10,
+      "episode": 16,
+      "id": 336032,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/16",
+      "title": "Bad Guys",
+      "date": "2007-05-18"
+     },
+     {
+      "season": 10,
+      "episode": 17,
+      "id": 336033,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/17",
+      "title": "Talion",
+      "date": "2007-06-01"
+     },
+     {
+      "season": 10,
+      "episode": 18,
+      "id": 336036,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/18",
+      "title": "Family Ties",
+      "date": "2007-06-08"
+     },
+     {
+      "season": 10,
+      "episode": 19,
+      "id": 336034,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/19",
+      "title": "Dominion",
+      "date": "2007-06-15"
+     },
+     {
+      "season": 10,
+      "episode": 20,
+      "id": 336035,
+      "url": "https://www.themoviedb.org/tv/4629/season/10/episode/20",
+      "title": "Unending",
+      "date": "2007-06-22"
+     }
+    ]
+   }
+  },
+  "tmdb:2290": {
+   "1": {
+    "fetched_at": 1798686051.646264,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 168437,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/1",
+      "title": "Rising (1)",
+      "date": "2004-07-15"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 168439,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/2",
+      "title": "Rising (2)",
+      "date": "2004-07-15"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 168440,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/3",
+      "title": "Hide and Seek",
+      "date": "2004-07-23"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 168448,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/4",
+      "title": "Thirty Eight Minutes",
+      "date": "2004-07-30"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 168443,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/5",
+      "title": "Suspicion",
+      "date": "2004-08-06"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 168450,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/6",
+      "title": "Childhood's End",
+      "date": "2004-08-13"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 168449,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/7",
+      "title": "Poisoning the Well",
+      "date": "2004-08-20"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 168441,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/8",
+      "title": "Underground",
+      "date": "2004-08-27"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 168457,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/9",
+      "title": "Home",
+      "date": "2004-09-10"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 168452,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/10",
+      "title": "The Storm (1)",
+      "date": "2004-09-17"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 168455,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/11",
+      "title": "The Eye (2)",
+      "date": "2004-11-08"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 168453,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/12",
+      "title": "The Defiant One",
+      "date": "2004-11-15"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 168454,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/13",
+      "title": "Hot Zone",
+      "date": "2004-11-22"
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 168456,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/14",
+      "title": "Sanctuary",
+      "date": "2004-11-29"
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 168458,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/15",
+      "title": "Before I Sleep",
+      "date": "2004-12-06"
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 168461,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/16",
+      "title": "The Brotherhood",
+      "date": "2005-01-03"
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 168451,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/17",
+      "title": "Letters From Pegasus",
+      "date": "2005-01-10"
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 168460,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/18",
+      "title": "The Gift",
+      "date": "2005-01-17"
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 168463,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/19",
+      "title": "The Siege (1)",
+      "date": "2005-01-24"
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 970508,
+      "url": "https://www.themoviedb.org/tv/2290/season/1/episode/20",
+      "title": "The Siege (2)",
+      "date": "2005-01-31"
+     }
+    ]
+   },
+   "2": {
+    "fetched_at": 1798686051.6905885,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 168476,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/1",
+      "title": "The Siege (3)",
+      "date": "2005-07-15"
+     },
+     {
+      "season": 2,
+      "episode": 2,
+      "id": 168480,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/2",
+      "title": "The Intruder",
+      "date": "2005-07-22"
+     },
+     {
+      "season": 2,
+      "episode": 3,
+      "id": 168473,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/3",
+      "title": "Runner",
+      "date": "2005-07-29"
+     },
+     {
+      "season": 2,
+      "episode": 4,
+      "id": 168479,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/4",
+      "title": "Duet",
+      "date": "2005-08-05"
+     },
+     {
+      "season": 2,
+      "episode": 5,
+      "id": 168478,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/5",
+      "title": "Condemned",
+      "date": "2005-08-12"
+     },
+     {
+      "season": 2,
+      "episode": 6,
+      "id": 168472,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/6",
+      "title": "Trinity",
+      "date": "2005-08-19"
+     },
+     {
+      "season": 2,
+      "episode": 7,
+      "id": 168475,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/7",
+      "title": "Instinct",
+      "date": "2005-08-26"
+     },
+     {
+      "season": 2,
+      "episode": 8,
+      "id": 168471,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/8",
+      "title": "Conversion",
+      "date": "2005-09-09"
+     },
+     {
+      "season": 2,
+      "episode": 9,
+      "id": 168474,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/9",
+      "title": "Aurora",
+      "date": "2005-09-23"
+     },
+     {
+      "season": 2,
+      "episode": 10,
+      "id": 168477,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/10",
+      "title": "The Lost Boys (1)",
+      "date": "2005-09-23"
+     },
+     {
+      "season": 2,
+      "episode": 11,
+      "id": 168484,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/11",
+      "title": "The Hive (2)",
+      "date": "2005-11-16"
+     },
+     {
+      "season": 2,
+      "episode": 12,
+      "id": 168488,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/12",
+      "title": "Epiphany",
+      "date": "2005-11-28"
+     },
+     {
+      "season": 2,
+      "episode": 13,
+      "id": 168492,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/13",
+      "title": "Critical Mass",
+      "date": "2005-12-05"
+     },
+     {
+      "season": 2,
+      "episode": 14,
+      "id": 168490,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/14",
+      "title": "Grace Under Pressure",
+      "date": "2005-12-10"
+     },
+     {
+      "season": 2,
+      "episode": 15,
+      "id": 168487,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/15",
+      "title": "The Tower",
+      "date": "2005-12-19"
+     },
+     {
+      "season": 2,
+      "episode": 16,
+      "id": 168486,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/16",
+      "title": "The Long Goodbye",
+      "date": "2006-01-02"
+     },
+     {
+      "season": 2,
+      "episode": 17,
+      "id": 168491,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/17",
+      "title": "Coup D'etat",
+      "date": "2006-01-09"
+     },
+     {
+      "season": 2,
+      "episode": 18,
+      "id": 168489,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/18",
+      "title": "Michael",
+      "date": "2006-01-16"
+     },
+     {
+      "season": 2,
+      "episode": 19,
+      "id": 168493,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/19",
+      "title": "Inferno",
+      "date": "2006-01-23"
+     },
+     {
+      "season": 2,
+      "episode": 20,
+      "id": 168494,
+      "url": "https://www.themoviedb.org/tv/2290/season/2/episode/20",
+      "title": "Allies (1)",
+      "date": "2006-01-30"
+     }
+    ]
+   },
+   "3": {
+    "fetched_at": 1798686051.7374635,
+    "episodes": [
+     {
+      "season": 3,
+      "episode": 1,
+      "id": 168495,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/1",
+      "title": "No Man's Land (2)",
+      "date": "2006-07-13"
+     },
+     {
+      "season": 3,
+      "episode": 2,
+      "id": 168496,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/2",
+      "title": "Misbegotten (3)",
+      "date": "2006-07-20"
+     },
+     {
+      "season": 3,
+      "episode": 3,
+      "id": 168497,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/3",
+      "title": "Irresistible",
+      "date": "2006-07-27"
+     },
+     {
+      "season": 3,
+      "episode": 4,
+      "id": 168498,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/4",
+      "title": "Sateda",
+      "date": "2006-08-03"
+     },
+     {
+      "season": 3,
+      "episode": 5,
+      "id": 168500,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/5",
+      "title": "Progeny",
+      "date": "2006-08-10"
+     },
+     {
+      "season": 3,
+      "episode": 6,
+      "id": 168501,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/6",
+      "title": "The Real World",
+      "date": "2006-08-17"
+     },
+     {
+      "season": 3,
+      "episode": 7,
+      "id": 168505,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/7",
+      "title": "Common Ground",
+      "date": "2006-08-24"
+     },
+     {
+      "season": 3,
+      "episode": 8,
+      "id": 168506,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/8",
+      "title": "McKay and Mrs. Miller",
+      "date": "2006-09-07"
+     },
+     {
+      "season": 3,
+      "episode": 9,
+      "id": 168507,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/9",
+      "title": "Phantoms",
+      "date": "2006-09-14"
+     },
+     {
+      "season": 3,
+      "episode": 10,
+      "id": 168508,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/10",
+      "title": "The Return (1)",
+      "date": "2006-09-21"
+     },
+     {
+      "season": 3,
+      "episode": 11,
+      "id": 168509,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/11",
+      "title": "The Return (2)",
+      "date": "2006-11-19"
+     },
+     {
+      "season": 3,
+      "episode": 12,
+      "id": 168510,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/12",
+      "title": "Echoes",
+      "date": "2006-11-26"
+     },
+     {
+      "season": 3,
+      "episode": 13,
+      "id": 168511,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/13",
+      "title": "Irresponsible",
+      "date": "2006-12-03"
+     },
+     {
+      "season": 3,
+      "episode": 14,
+      "id": 168512,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/14",
+      "title": "Tao of Rodney",
+      "date": "2006-12-10"
+     },
+     {
+      "season": 3,
+      "episode": 15,
+      "id": 168514,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/15",
+      "title": "The Game",
+      "date": "2006-12-17"
+     },
+     {
+      "season": 3,
+      "episode": 16,
+      "id": 168518,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/16",
+      "title": "The Ark",
+      "date": "2007-01-07"
+     },
+     {
+      "season": 3,
+      "episode": 17,
+      "id": 168517,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/17",
+      "title": "Sunday",
+      "date": "2007-01-11"
+     },
+     {
+      "season": 3,
+      "episode": 18,
+      "id": 168519,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/18",
+      "title": "Submersion",
+      "date": "2007-01-14"
+     },
+     {
+      "season": 3,
+      "episode": 19,
+      "id": 168513,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/19",
+      "title": "Vengeance",
+      "date": "2007-01-28"
+     },
+     {
+      "season": 3,
+      "episode": 20,
+      "id": 168520,
+      "url": "https://www.themoviedb.org/tv/2290/season/3/episode/20",
+      "title": "First Strike (1)",
+      "date": "2007-02-04"
+     }
+    ]
+   },
+   "4": {
+    "fetched_at": 1798686051.7765281,
+    "episodes": [
+     {
+      "season": 4,
+      "episode": 1,
+      "id": 168521,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/1",
+      "title": "Adrift (2)",
+      "date": "2007-09-27"
+     },
+     {
+      "season": 4,
+      "episode": 2,
+      "id": 168522,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/2",
+      "title": "Lifeline (3)",
+      "date": "2007-10-04"
+     },
+     {
+      "season": 4,
+      "episode": 3,
+      "id": 168523,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/3",
+      "title": "Reunion",
+      "date": "2007-10-11"
+     },
+     {
+      "season": 4,
+      "episode": 4,
+      "id": 168525,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/4",
+      "title": "Doppelganger",
+      "date": "2007-10-18"
+     },
+     {
+      "season": 4,
+      "episode": 5,
+      "id": 168526,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/5",
+      "title": "Travelers",
+      "date": "2007-10-25"
+     },
+     {
+      "season": 4,
+      "episode": 6,
+      "id": 168527,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/6",
+      "title": "Tabula Rasa",
+      "date": "2007-11-01"
+     },
+     {
+      "season": 4,
+      "episode": 7,
+      "id": 168528,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/7",
+      "title": "Missing",
+      "date": "2007-11-08"
+     },
+     {
+      "season": 4,
+      "episode": 8,
+      "id": 168530,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/8",
+      "title": "The Seer",
+      "date": "2007-11-15"
+     },
+     {
+      "season": 4,
+      "episode": 9,
+      "id": 168531,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/9",
+      "title": "Miller's Crossing",
+      "date": "2007-11-29"
+     },
+     {
+      "season": 4,
+      "episode": 10,
+      "id": 168532,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/10",
+      "title": "This Mortal Coil (1)",
+      "date": "2007-12-06"
+     },
+     {
+      "season": 4,
+      "episode": 11,
+      "id": 168533,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/11",
+      "title": "Be All My Sins Remember'd (2)",
+      "date": "2008-01-03"
+     },
+     {
+      "season": 4,
+      "episode": 12,
+      "id": 168534,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/12",
+      "title": "Spoils of War",
+      "date": "2008-01-10"
+     },
+     {
+      "season": 4,
+      "episode": 13,
+      "id": 168535,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/13",
+      "title": "Quarantine",
+      "date": "2008-01-17"
+     },
+     {
+      "season": 4,
+      "episode": 14,
+      "id": 168537,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/14",
+      "title": "Harmony",
+      "date": "2008-01-24"
+     },
+     {
+      "season": 4,
+      "episode": 15,
+      "id": 168539,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/15",
+      "title": "Outcast",
+      "date": "2008-01-31"
+     },
+     {
+      "season": 4,
+      "episode": 16,
+      "id": 168540,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/16",
+      "title": "Trio",
+      "date": "2008-02-07"
+     },
+     {
+      "season": 4,
+      "episode": 17,
+      "id": 168541,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/17",
+      "title": "Midway",
+      "date": "2008-02-14"
+     },
+     {
+      "season": 4,
+      "episode": 18,
+      "id": 168542,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/18",
+      "title": "The Kindred (1)",
+      "date": "2008-02-21"
+     },
+     {
+      "season": 4,
+      "episode": 19,
+      "id": 168543,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/19",
+      "title": "The Kindred (2)",
+      "date": "2008-02-28"
+     },
+     {
+      "season": 4,
+      "episode": 20,
+      "id": 168544,
+      "url": "https://www.themoviedb.org/tv/2290/season/4/episode/20",
+      "title": "The Last Man (1)",
+      "date": "2008-03-06"
+     }
+    ]
+   },
+   "5": {
+    "fetched_at": 1798686051.8249629,
+    "episodes": [
+     {
+      "season": 5,
+      "episode": 1,
+      "id": 168546,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/1",
+      "title": "Search and Rescue (2)",
+      "date": "2008-07-10"
+     },
+     {
+      "season": 5,
+      "episode": 2,
+      "id": 168547,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/2",
+      "title": "The Seed",
+      "date": "2008-07-17"
+     },
+     {
+      "season": 5,
+      "episode": 3,
+      "id": 168548,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/3",
+      "title": "Broken Ties",
+      "date": "2008-07-24"
+     },
+     {
+      "season": 5,
+      "episode": 4,
+      "id": 168549,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/4",
+      "title": "The Daedalus Variations",
+      "date": "2008-07-31"
+     },
+     {
+      "season": 5,
+      "episode": 5,
+      "id": 168551,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/5",
+      "title": "Ghost in the Machine",
+      "date": "2008-08-14"
+     },
+     {
+      "season": 5,
+      "episode": 6,
+      "id": 168552,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/6",
+      "title": "The Shrine",
+      "date": "2008-08-21"
+     },
+     {
+      "season": 5,
+      "episode": 7,
+      "id": 168553,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/7",
+      "title": "Whispers",
+      "date": "2008-09-04"
+     },
+     {
+      "season": 5,
+      "episode": 8,
+      "id": 168555,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/8",
+      "title": "The Queen",
+      "date": "2008-09-11"
+     },
+     {
+      "season": 5,
+      "episode": 9,
+      "id": 168556,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/9",
+      "title": "Tracker",
+      "date": "2008-09-18"
+     },
+     {
+      "season": 5,
+      "episode": 10,
+      "id": 168557,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/10",
+      "title": "First Contact (1)",
+      "date": "2008-09-25"
+     },
+     {
+      "season": 5,
+      "episode": 11,
+      "id": 168558,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/11",
+      "title": "The Lost Tribe (2)",
+      "date": "2008-10-09"
+     },
+     {
+      "season": 5,
+      "episode": 12,
+      "id": 168559,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/12",
+      "title": "Outsiders",
+      "date": "2008-10-16"
+     },
+     {
+      "season": 5,
+      "episode": 13,
+      "id": 168560,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/13",
+      "title": "Inquisition",
+      "date": "2008-10-19"
+     },
+     {
+      "season": 5,
+      "episode": 14,
+      "id": 168561,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/14",
+      "title": "The Prodigal",
+      "date": "2008-11-06"
+     },
+     {
+      "season": 5,
+      "episode": 15,
+      "id": 168562,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/15",
+      "title": "Remnants",
+      "date": "2008-11-13"
+     },
+     {
+      "season": 5,
+      "episode": 16,
+      "id": 168563,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/16",
+      "title": "Brain Storm",
+      "date": "2008-11-20"
+     },
+     {
+      "season": 5,
+      "episode": 17,
+      "id": 168564,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/17",
+      "title": "Infection",
+      "date": "2008-12-04"
+     },
+     {
+      "season": 5,
+      "episode": 18,
+      "id": 168565,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/18",
+      "title": "Identity",
+      "date": "2008-12-11"
+     },
+     {
+      "season": 5,
+      "episode": 19,
+      "id": 168566,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/19",
+      "title": "Vegas",
+      "date": "2008-12-18"
+     },
+     {
+      "season": 5,
+      "episode": 20,
+      "id": 168567,
+      "url": "https://www.themoviedb.org/tv/2290/season/5/episode/20",
+      "title": "Enemy at the Gate",
+      "date": "2009-01-08"
+     }
+    ]
+   }
+  },
+  "tmdb:273795": {
+   "1": {
+    "fetched_at": 1798686051.9202082,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 5657238,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2018-01-23"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8076239,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2018-01-23"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 8076249,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/3",
+      "title": "Episode 3",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 8076252,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/4",
+      "title": "Episode 4",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 8076257,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/5",
+      "title": "Episode 5",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 8076261,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/6",
+      "title": "Episode 6",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 8076263,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/7",
+      "title": "Episode 7",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 8076264,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/8",
+      "title": "Episode 8",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 8076267,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/9",
+      "title": "Episode 9",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 8076269,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/10",
+      "title": "Episode 10",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 8076272,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/11",
+      "title": "Episode 11",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 8076275,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/12",
+      "title": "Episode 12",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 8076277,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/13",
+      "title": "Episode 13",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 8076280,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/14",
+      "title": "Episode 14",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 8076282,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/15",
+      "title": "Episode 15",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 8076295,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/16",
+      "title": "Episode 16",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 8076298,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/17",
+      "title": "Episode 17",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 8076299,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/18",
+      "title": "Episode 18",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 8076302,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/19",
+      "title": "Episode 19",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 8076304,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/20",
+      "title": "Episode 20",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 21,
+      "id": 8076307,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/21",
+      "title": "Episode 21",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 22,
+      "id": 8076309,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/22",
+      "title": "Episode 22",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 23,
+      "id": 8076311,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/23",
+      "title": "Episode 23",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 24,
+      "id": 8076313,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/24",
+      "title": "Episode 24",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 25,
+      "id": 8076315,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/25",
+      "title": "Episode 25",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 26,
+      "id": 8076318,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/26",
+      "title": "Episode 26",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 27,
+      "id": 8076320,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/27",
+      "title": "Episode 27",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 28,
+      "id": 8076322,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/28",
+      "title": "Episode 28",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 29,
+      "id": 8076324,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/29",
+      "title": "Episode 29",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 30,
+      "id": 8076326,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/30",
+      "title": "Episode 30",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 31,
+      "id": 8076329,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/31",
+      "title": "Episode 31",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 32,
+      "id": 8076331,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/32",
+      "title": "Episode 32",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 33,
+      "id": 8076333,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/33",
+      "title": "Episode 33",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 34,
+      "id": 8076335,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/34",
+      "title": "Episode 34",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 35,
+      "id": 8076336,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/35",
+      "title": "Episode 35",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 36,
+      "id": 8076337,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/36",
+      "title": "Episode 36",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 37,
+      "id": 8076338,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/37",
+      "title": "Episode 37",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 38,
+      "id": 8076339,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/38",
+      "title": "Episode 38",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 39,
+      "id": 8076340,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/39",
+      "title": "Episode 39",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 40,
+      "id": 8076341,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/40",
+      "title": "Episode 40",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 41,
+      "id": 8076342,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/41",
+      "title": "Episode 41",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 42,
+      "id": 8076343,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/42",
+      "title": "Episode 42",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 43,
+      "id": 8076344,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/43",
+      "title": "Episode 43",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 44,
+      "id": 8076345,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/44",
+      "title": "Episode 44",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 45,
+      "id": 8076346,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/45",
+      "title": "Episode 45",
+      "date": null
+     },
+     {
+      "season": 1,
+      "episode": 46,
+      "id": 6817293,
+      "url": "https://www.themoviedb.org/tv/273795/season/1/episode/46",
+      "title": "Episode 46",
+      "date": null
+     }
+    ]
+   }
+  },
+  "tmdb:5148": {
+   "1": {
+    "fetched_at": 1798686052.009047,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 353500,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/1",
+      "title": "Air (1)",
+      "date": "2009-10-02"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 353508,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/2",
+      "title": "Air (2)",
+      "date": "2009-10-02"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 353511,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/3",
+      "title": "Air (3)",
+      "date": "2009-10-09"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 353514,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/4",
+      "title": "Darkness",
+      "date": "2009-10-16"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 353526,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/5",
+      "title": "Light",
+      "date": "2009-10-23"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 353529,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/6",
+      "title": "Water",
+      "date": "2009-10-30"
+     },
+     {
+      "season": 1,
+      "episode": 7,
+      "id": 353531,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/7",
+      "title": "Earth",
+      "date": "2009-11-06"
+     },
+     {
+      "season": 1,
+      "episode": 8,
+      "id": 353536,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/8",
+      "title": "Time",
+      "date": "2009-11-13"
+     },
+     {
+      "season": 1,
+      "episode": 9,
+      "id": 353538,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/9",
+      "title": "Life",
+      "date": "2009-11-20"
+     },
+     {
+      "season": 1,
+      "episode": 10,
+      "id": 353540,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/10",
+      "title": "Justice",
+      "date": "2009-12-04"
+     },
+     {
+      "season": 1,
+      "episode": 11,
+      "id": 353542,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/11",
+      "title": "Space (1)",
+      "date": "2010-04-02"
+     },
+     {
+      "season": 1,
+      "episode": 12,
+      "id": 353544,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/12",
+      "title": "Divided (2)",
+      "date": "2010-04-09"
+     },
+     {
+      "season": 1,
+      "episode": 13,
+      "id": 353547,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/13",
+      "title": "Faith",
+      "date": "2010-04-16"
+     },
+     {
+      "season": 1,
+      "episode": 14,
+      "id": 353549,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/14",
+      "title": "Human",
+      "date": "2010-04-23"
+     },
+     {
+      "season": 1,
+      "episode": 15,
+      "id": 353551,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/15",
+      "title": "Lost",
+      "date": "2010-04-30"
+     },
+     {
+      "season": 1,
+      "episode": 16,
+      "id": 353552,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/16",
+      "title": "Sabotage",
+      "date": "2010-05-07"
+     },
+     {
+      "season": 1,
+      "episode": 17,
+      "id": 353553,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/17",
+      "title": "Pain",
+      "date": "2010-05-14"
+     },
+     {
+      "season": 1,
+      "episode": 18,
+      "id": 353554,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/18",
+      "title": "Subversion",
+      "date": "2010-05-21"
+     },
+     {
+      "season": 1,
+      "episode": 19,
+      "id": 353555,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/19",
+      "title": "Incursion (1)",
+      "date": "2010-06-04"
+     },
+     {
+      "season": 1,
+      "episode": 20,
+      "id": 353556,
+      "url": "https://www.themoviedb.org/tv/5148/season/1/episode/20",
+      "title": "Incursion (2)",
+      "date": "2010-06-11"
+     }
+    ]
+   },
+   "2": {
+    "fetched_at": 1798686052.0537536,
+    "episodes": [
+     {
+      "season": 2,
+      "episode": 1,
+      "id": 353560,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/1",
+      "title": "Intervention (3)",
+      "date": "2010-09-28"
+     },
+     {
+      "season": 2,
+      "episode": 2,
+      "id": 353557,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/2",
+      "title": "Aftermath",
+      "date": "2010-10-05"
+     },
+     {
+      "season": 2,
+      "episode": 3,
+      "id": 353558,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/3",
+      "title": "Awakening",
+      "date": "2010-10-12"
+     },
+     {
+      "season": 2,
+      "episode": 4,
+      "id": 353562,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/4",
+      "title": "Pathogen",
+      "date": "2010-10-19"
+     },
+     {
+      "season": 2,
+      "episode": 5,
+      "id": 353561,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/5",
+      "title": "Cloverdale",
+      "date": "2010-10-26"
+     },
+     {
+      "season": 2,
+      "episode": 6,
+      "id": 353564,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/6",
+      "title": "Trial and Error",
+      "date": "2010-11-02"
+     },
+     {
+      "season": 2,
+      "episode": 7,
+      "id": 353567,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/7",
+      "title": "The Greater Good",
+      "date": "2010-11-09"
+     },
+     {
+      "season": 2,
+      "episode": 8,
+      "id": 353568,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/8",
+      "title": "Malice",
+      "date": "2010-11-16"
+     },
+     {
+      "season": 2,
+      "episode": 9,
+      "id": 353578,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/9",
+      "title": "Visitation",
+      "date": "2010-11-23"
+     },
+     {
+      "season": 2,
+      "episode": 10,
+      "id": 353569,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/10",
+      "title": "Resurgence (1)",
+      "date": "2010-11-30"
+     },
+     {
+      "season": 2,
+      "episode": 11,
+      "id": 353559,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/11",
+      "title": "Deliverance (2)",
+      "date": "2011-03-07"
+     },
+     {
+      "season": 2,
+      "episode": 12,
+      "id": 353563,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/12",
+      "title": "Twin Destinies",
+      "date": "2011-03-14"
+     },
+     {
+      "season": 2,
+      "episode": 13,
+      "id": 353570,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/13",
+      "title": "Alliances",
+      "date": "2011-03-21"
+     },
+     {
+      "season": 2,
+      "episode": 14,
+      "id": 353571,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/14",
+      "title": "Hope",
+      "date": "2011-03-28"
+     },
+     {
+      "season": 2,
+      "episode": 15,
+      "id": 353572,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/15",
+      "title": "Seizure",
+      "date": "2011-04-04"
+     },
+     {
+      "season": 2,
+      "episode": 16,
+      "id": 353573,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/16",
+      "title": "The Hunt",
+      "date": "2011-04-11"
+     },
+     {
+      "season": 2,
+      "episode": 17,
+      "id": 353565,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/17",
+      "title": "Common Descent (1)",
+      "date": "2011-04-18"
+     },
+     {
+      "season": 2,
+      "episode": 18,
+      "id": 353566,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/18",
+      "title": "Epilogue (2)",
+      "date": "2011-04-25"
+     },
+     {
+      "season": 2,
+      "episode": 19,
+      "id": 353574,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/19",
+      "title": "Blockade",
+      "date": "2011-05-02"
+     },
+     {
+      "season": 2,
+      "episode": 20,
+      "id": 353577,
+      "url": "https://www.themoviedb.org/tv/5148/season/2/episode/20",
+      "title": "Gauntlet",
+      "date": "2011-05-09"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2026-12-31T05:11:28+03:00"
+ "updated_at_riyadh": "2026-12-31T06:00:59+03:00"
 }
