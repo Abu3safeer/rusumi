@@ -1,28 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-31T06:27+03:00",
+ "generated_at_riyadh": "2026-12-31T07:00+03:00",
  "window_riyadh": "2026-12-24..2027-04-01",
  "sources": {
-  "discovery_anilist": {
-   "ok": true,
-   "shows": 236
-  },
-  "discovery_jikan": {
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  "discovery_kitsu": {
-   "ok": true,
-   "confirmed": 16
-  },
   "anilist": {
    "ok": true,
    "observations": 16
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 11,
-   "secs": 0
   },
   "shikimori": {
    "ok": true,
@@ -36,13 +19,18 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 47,
+   "observations": 48,
    "secs": 1
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 11,
+   "secs": 5
   },
   "hikka": {
    "ok": true,
    "observations": 592,
-   "secs": 4
+   "secs": 5
   },
   "syoboi": {
    "ok": true,
@@ -52,7 +40,7 @@
   "simkl": {
    "ok": true,
    "observations": 995,
-   "secs": 9
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
@@ -62,12 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 395,
-   "secs": 17
+   "secs": 14
   },
   "youtube": {
    "ok": true,
    "observations": 15,
-   "secs": 28
+   "secs": 39
   },
   "donghua_platforms": {
    "ok": true,
@@ -7964,8 +7952,9 @@
      "تنبيه: 2 مصادر مستقلة (crunchyroll, hikka) تعرض الحلقة 1 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, livechart, platform:Tencent Video)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, livechart); official platform latest = 3",
+   "release_status": "released",
+   "released_at_utc": "2026-12-31T04:00:30Z"
   },
   {
    "title": "Da Xia Shou Mu Ren",
@@ -8093,8 +8082,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-31T04:00:30Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -12439,7 +12429,7 @@
   },
   {
    "title": "Ore to Yuu-nii!",
-   "title_en": null,
+   "title_en": "Yu-ni and Me!",
    "title_ar": null,
    "anilist_id": 188546,
    "anidb_id": null,
@@ -12449,7 +12439,8 @@
    "air_time_utc": "2027-01-10T13:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -16387,7 +16378,7 @@
   },
   {
    "title": "Ore to Yuu-nii!",
-   "title_en": null,
+   "title_en": "Yu-ni and Me!",
    "title_ar": null,
    "anilist_id": 188546,
    "anidb_id": null,
@@ -16397,7 +16388,8 @@
    "air_time_utc": "2027-01-17T13:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -20402,7 +20394,7 @@
   },
   {
    "title": "Ore to Yuu-nii!",
-   "title_en": null,
+   "title_en": "Yu-ni and Me!",
    "title_ar": null,
    "anilist_id": 188546,
    "anidb_id": null,
@@ -20412,7 +20404,8 @@
    "air_time_utc": "2027-01-24T13:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -24340,7 +24333,7 @@
   },
   {
    "title": "Ore to Yuu-nii!",
-   "title_en": null,
+   "title_en": "Yu-ni and Me!",
    "title_ar": null,
    "anilist_id": 188546,
    "anidb_id": null,
@@ -24350,7 +24343,8 @@
    "air_time_utc": "2027-01-31T13:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -28414,7 +28408,7 @@
   },
   {
    "title": "Ore to Yuu-nii!",
-   "title_en": null,
+   "title_en": "Yu-ni and Me!",
    "title_ar": null,
    "anilist_id": 188546,
    "anidb_id": null,
@@ -28424,7 +28418,8 @@
    "air_time_utc": "2027-02-07T13:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -32188,7 +32183,7 @@
   },
   {
    "title": "Ore to Yuu-nii!",
-   "title_en": null,
+   "title_en": "Yu-ni and Me!",
    "title_ar": null,
    "anilist_id": 188546,
    "anidb_id": null,
@@ -32198,7 +32193,8 @@
    "air_time_utc": "2027-02-14T13:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -35931,7 +35927,7 @@
   },
   {
    "title": "Ore to Yuu-nii!",
-   "title_en": null,
+   "title_en": "Yu-ni and Me!",
    "title_ar": null,
    "anilist_id": 188546,
    "anidb_id": null,
@@ -35941,7 +35937,8 @@
    "air_time_utc": "2027-02-21T13:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -39637,7 +39634,7 @@
   },
   {
    "title": "Ore to Yuu-nii!",
-   "title_en": null,
+   "title_en": "Yu-ni and Me!",
    "title_ar": null,
    "anilist_id": 188546,
    "anidb_id": null,
@@ -39647,7 +39644,8 @@
    "air_time_utc": "2027-02-28T13:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -43377,7 +43375,7 @@
   },
   {
    "title": "Ore to Yuu-nii!",
-   "title_en": null,
+   "title_en": "Yu-ni and Me!",
    "title_ar": null,
    "anilist_id": 188546,
    "anidb_id": null,
@@ -43387,7 +43385,8 @@
    "air_time_utc": "2027-03-07T13:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -46974,7 +46973,7 @@
   },
   {
    "title": "Ore to Yuu-nii!",
-   "title_en": null,
+   "title_en": "Yu-ni and Me!",
    "title_ar": null,
    "anilist_id": 188546,
    "anidb_id": null,
@@ -46984,7 +46983,8 @@
    "air_time_utc": "2027-03-14T13:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -50537,7 +50537,7 @@
   },
   {
    "title": "Ore to Yuu-nii!",
-   "title_en": null,
+   "title_en": "Yu-ni and Me!",
    "title_ar": null,
    "anilist_id": 188546,
    "anidb_id": null,
@@ -50547,7 +50547,8 @@
    "air_time_utc": "2027-03-21T13:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -53681,7 +53682,7 @@
   },
   {
    "title": "Ore to Yuu-nii!",
-   "title_en": null,
+   "title_en": "Yu-ni and Me!",
    "title_ar": null,
    "anilist_id": 188546,
    "anidb_id": null,
@@ -53691,7 +53692,8 @@
    "air_time_utc": "2027-03-28T13:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -54243,5 +54245,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-31T03:27:39Z"
+ "last_checked_utc": "2026-12-31T04:00:30Z"
 }
