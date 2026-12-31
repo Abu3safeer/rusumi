@@ -1,16 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-31T10:07+03:00",
+ "generated_at_riyadh": "2026-12-31T10:38+03:00",
  "window_riyadh": "2026-12-24..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 16
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 11,
-   "secs": 0
   },
   "shikimori": {
    "ok": true,
@@ -40,17 +35,22 @@
   "simkl": {
    "ok": true,
    "observations": 995,
-   "secs": 9
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 148,
    "secs": 10
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 20,
+   "secs": 11
+  },
   "tvmaze": {
    "ok": true,
    "observations": 395,
-   "secs": 16
+   "secs": 15
   },
   "youtube": {
    "ok": true,
@@ -7830,6 +7830,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "crunchyroll",
     "hikka",
     "livechart",
@@ -7837,13 +7838,14 @@
     "platform:Tencent Video"
    ],
    "sources_conflicting": [
+    "bangumi",
     "crunchyroll",
     "hikka"
    ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, shikimori, platform:Tencent Video)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, shikimori, platform:Tencent Video)",
    "release_status": "released",
    "released_at_utc": "2026-12-31T02:27:27Z"
   },
@@ -7877,12 +7879,14 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "crunchyroll",
     "hikka",
     "livechart",
     "platform:Tencent Video"
    ],
    "sources_conflicting": [
+    "bangumi",
     "crunchyroll",
     "hikka"
    ],
@@ -7891,7 +7895,7 @@
      "shikimori: Shikimori يعرض الحلقة القادمة فقط في تقويمه، فرقمها غير موثوق للمطابقة (الحلقة 1) — لا يُحتسب"
     ]
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, crunchyroll, hikka, livechart, platform:Tencent Video)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, livechart, platform:Tencent Video)",
    "release_status": "released",
    "released_at_utc": "2026-12-31T02:56:37Z"
   },
@@ -7920,15 +7924,17 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
     "anilist",
+    "bangumi",
     "livechart",
     "platform:Tencent Video"
    ],
    "sources_conflicting": [
     "animeschedule",
+    "bangumi",
     "crunchyroll",
     "hikka"
    ],
@@ -7938,7 +7944,7 @@
      "تنبيه: 2 مصادر مستقلة (crunchyroll, hikka) تعرض الحلقة 1 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, livechart); official platform latest = 3",
+   "notes": "auto: 3 sources agree (anilist, bangumi, livechart); official platform latest = 3",
    "release_status": "released",
    "released_at_utc": "2026-12-31T04:00:30Z"
   },
@@ -8068,9 +8074,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-31T07:07:35Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -54231,5 +54236,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-31T07:07:35Z"
+ "last_checked_utc": "2026-12-31T07:38:01Z"
 }
