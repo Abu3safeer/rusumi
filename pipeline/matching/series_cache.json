@@ -2872,7 +2872,7 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 1,
+     "from_anilist_episode": 2,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -3588,6 +3588,10 @@
   },
   "214872": {
    "series_romaji": "Liangyao"
+  },
+  "183692": {
+   "series_romaji": "Kidou Senshi Gundam SEED FREEDOM ZERO",
+   "anidb_aid": 18958
   }
  },
  "anilist_media": {
@@ -14705,6 +14709,50 @@
    "relations": {
     "edges": []
    }
+  },
+  "183692": {
+   "id": 183692,
+   "title": {
+    "romaji": "Kidou Senshi Gundam SEED FREEDOM ZERO",
+    "english": "Mobile Suit Gundam SEED FREEDOM ZERO",
+    "native": "機動戦士ガンダムSEED FREEDOM ZERO"
+   },
+   "synonyms": [],
+   "format": "MOVIE",
+   "episodes": 1,
+   "status": "NOT_YET_RELEASED",
+   "siteUrl": "https://anilist.co/anime/183692",
+   "relations": {
+    "edges": [
+     {
+      "relationType": "SEQUEL",
+      "node": {
+       "id": 134761,
+       "title": {
+        "romaji": "Kidou Senshi Gundam SEED FREEDOM"
+       }
+      }
+     },
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 94,
+       "title": {
+        "romaji": "Kidou Senshi Gundam SEED DESTINY"
+       }
+      }
+     },
+     {
+      "relationType": "PREQUEL",
+      "node": {
+       "id": 1241,
+       "title": {
+        "romaji": "Kidou Senshi Gundam SEED DESTINY FINAL PLUS: Erabareta Mirai"
+       }
+      }
+     }
+    ]
+   }
   }
  },
  "anilist_schedule": {
@@ -18439,6 +18487,24 @@
    "airingAt": 1799937000,
    "episode": 3,
    "mediaId": 213497
+  },
+  "183692:1": {
+   "id": 422391,
+   "airingAt": 1799938800,
+   "episode": 1,
+   "mediaId": 183692
+  },
+  "203116:2": {
+   "id": 424821,
+   "airingAt": 1799938560,
+   "episode": 2,
+   "mediaId": 203116
+  },
+  "219866:2": {
+   "id": 424833,
+   "airingAt": 1799938800,
+   "episode": 2,
+   "mediaId": 219866
   }
  },
  "episode_lists": {
@@ -294283,7 +294349,7 @@
   },
   "tvdb:477053": {
    "official": {
-    "fetched_at": 1798686056.538652,
+    "fetched_at": 1798730535.0981011,
     "episodes": [
      {
       "season": 1,
@@ -294407,7 +294473,7 @@
   },
   "tmdb:320589": {
    "1": {
-    "fetched_at": 1798686056.8686373,
+    "fetched_at": 1798730535.3116384,
     "episodes": [
      {
       "season": 1,
@@ -298383,7 +298449,7 @@
   },
   "tvdb:486140": {
    "official": {
-    "fetched_at": 1798124968.3473034,
+    "fetched_at": 1798730538.6343825,
     "episodes": [
      {
       "season": 1,
@@ -298399,7 +298465,7 @@
   },
   "tmdb:342019": {
    "1": {
-    "fetched_at": 1798124968.9491105,
+    "fetched_at": 1798730539.2117252,
     "episodes": [
      {
       "season": 1,
@@ -302807,7 +302873,7 @@
   },
   "tvdb:395483": {
    "official": {
-    "fetched_at": 1798686054.2026973,
+    "fetched_at": 1798730533.0881104,
     "episodes": [
      {
       "season": 0,
@@ -303039,7 +303105,7 @@
   },
   "tvdb:486275": {
    "official": {
-    "fetched_at": 1798686054.5123887,
+    "fetched_at": 1798730533.401692,
     "episodes": [
      {
       "season": 1,
@@ -303055,7 +303121,7 @@
   },
   "tvdb:486276": {
    "official": {
-    "fetched_at": 1798686055.0675764,
+    "fetched_at": 1798730533.7877903,
     "episodes": [
      {
       "season": 1,
@@ -313078,5 +313144,5 @@
    }
   }
  },
- "updated_at_riyadh": "2026-12-31T17:52:14+03:00"
+ "updated_at_riyadh": "2026-12-31T18:22:19+03:00"
 }

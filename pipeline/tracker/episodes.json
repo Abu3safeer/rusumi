@@ -1,66 +1,61 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-31T17:46+03:00",
+ "generated_at_riyadh": "2026-12-31T18:18+03:00",
  "window_riyadh": "2026-12-24..2027-04-01",
  "sources": {
-  "season_catalog": {
-   "ok": true,
-   "shows": 302,
-   "no_schedule": 66
-  },
   "anilist": {
    "ok": true,
    "observations": 19
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 104,
-   "secs": 0
+   "secs": 1
   },
-  "youtube": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 26,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
    "ok": true,
-   "observations": 46,
+   "observations": 45,
+   "secs": 1
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 26,
    "secs": 2
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 21,
+   "secs": 4
   },
   "hikka": {
    "ok": true,
-   "observations": 587,
+   "observations": 586,
    "secs": 4
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 359,
+   "secs": 8
   },
   "simkl": {
    "ok": true,
    "observations": 1013,
    "secs": 9
   },
-  "tvmaze": {
-   "ok": true,
-   "observations": 398,
-   "secs": 9
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 357,
-   "secs": 10
-  },
   "animeschedule": {
    "ok": true,
    "observations": 148,
    "secs": 10
   },
-  "bangumi": {
+  "tvmaze": {
    "ok": true,
-   "observations": 21,
-   "secs": 94
+   "observations": 398,
+   "secs": 15
   },
   "donghua_platforms": {
    "ok": false,
@@ -70,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 231,
-   "with_ar": 96
+   "shows": 228,
+   "with_ar": 93
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -81,165 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Love Hina",
-   "title_en": "Love Hina",
-   "title_ar": null,
-   "anilist_id": 189,
-   "anidb_id": null,
-   "mal_id": 189,
-   "episode": 10,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-24T15:00:00Z",
-   "platform": [
-    "OceanVeil"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "season": "ربيع 2000",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Tetsuryou! meet with Tetsudou Musume",
-   "title_en": "TETSURYO! Meet With Tetsudou Musume",
-   "title_ar": "تيتسوريو! لقاء مع فتيات السكك الحديدية",
-   "anilist_id": 199594,
-   "anidb_id": null,
-   "mal_id": 62615,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-24T15:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "HIDIVE",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze",
-    "youtube"
-   ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 2)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 9: YouTube؛ الحلقة 12: BSフジ / TOKYO MX). التفسير المرجّح: القنوات (YouTube) تبث الحلقة 9 بينما القنوات (BSフジ / TOKYO MX) تبث الحلقة 12 في نفس اليوم (فرق 3 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze, youtube) تعرض الحلقة 12"
-    ]
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-24T15:04:34Z"
-  },
-  {
-   "title": "FX Senshi Kurumi-chan",
-   "title_en": "FX Fighter Kurumi-chan",
-   "title_ar": "المقاتلة كورومي-تشان في سوق الفوركس",
-   "anilist_id": 206401,
-   "anidb_id": null,
-   "mal_id": 63337,
-   "episode": 1,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-24T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Yuusanchi! from Yuuhachi",
-   "title_en": "YU-SANCHi! from YU-HACHi",
-   "title_ar": "يوسانتشي! من يوهاتشي",
-   "anilist_id": 214593,
-   "anidb_id": null,
-   "mal_id": 64717,
-   "episode": 24,
-   "episode_total": null,
-   "air_time_utc": "2026-12-24T15:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 1 sources agree (anilist); released after 12 h without contradicting source",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T03:02:32Z"
-  },
   {
    "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
    "title_en": "The Exiled Heavy Knight Knows How to Game the System",
@@ -7671,9 +7507,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-31T14:46:21Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8105,7 +7940,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 1 sources agree (anilist)"
+   "notes": "auto: 1 sources agree (anilist); kept released: already listed in the previous output",
+   "release_status": "released",
+   "released_at_utc": "2026-12-31T15:18:36Z"
   },
   {
    "title": "Giant Gorg",
@@ -54161,5 +53998,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-31T14:46:21Z"
+ "last_checked_utc": "2026-12-31T15:18:36Z"
 }
