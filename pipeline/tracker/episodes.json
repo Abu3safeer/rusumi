@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-31T09:36+03:00",
+ "generated_at_riyadh": "2026-12-31T10:07+03:00",
  "window_riyadh": "2026-12-24..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 16
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 105,
-   "secs": 1
-  },
   "bangumi": {
    "ok": true,
    "observations": 11,
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 105,
    "secs": 1
   },
   "crunchyroll": {
@@ -24,23 +24,23 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 48,
+   "observations": 47,
    "secs": 1
   },
   "hikka": {
    "ok": true,
    "observations": 591,
-   "secs": 5
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 343,
-   "secs": 8
+   "observations": 341,
+   "secs": 7
   },
   "simkl": {
    "ok": true,
    "observations": 995,
-   "secs": 10
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -50,18 +50,18 @@
   "tvmaze": {
    "ok": true,
    "observations": 395,
-   "secs": 12
+   "secs": 16
   },
   "youtube": {
    "ok": true,
    "observations": 0,
-   "secs": 46
+   "secs": 47
   },
   "donghua_platforms": {
-   "ok": true,
+   "ok": false,
    "shows": 40,
-   "new_records": 22,
-   "errors": 0
+   "new_records": 9,
+   "errors": 23
   },
   "arabic_titles": {
    "ok": true,
@@ -6581,25 +6581,18 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "platform:Tencent Video",
     "simkl",
-    "tvmaze"
+    "tvmaze",
+    "platform:Tencent Video"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": [
      "Bangumi: الموسم الحلقة 26 = الترقيم التراكمي 191"
-    ],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/d4103k78ntl.html",
-     "episode": 26
-    }
+    ]
    },
-   "notes": "auto: official platform list (Tencent Video) latest = 26",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze, platform:Tencent Video)",
    "release_status": "released",
-   "platform_episode": 26,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/d4103k78ntl.html",
    "released_at_utc": "2026-12-29T10:20:52Z"
   },
   {
@@ -7796,22 +7789,15 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "platform:Tencent Video",
-    "simkl"
+    "simkl",
+    "platform:Tencent Video"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": [],
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200a7a7znw/i410327wqwa.html",
-     "episode": 6
-    }
+    "notes": []
    },
-   "notes": "auto: official platform list (Tencent Video) latest = 6",
+   "notes": "auto: 4 sources agree (anilist, bangumi, simkl, platform:Tencent Video)",
    "release_status": "released",
-   "platform_episode": 6,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200a7a7znw/i410327wqwa.html",
    "released_at_utc": "2026-12-30T09:52:41Z"
   },
   {
@@ -8082,8 +8068,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-31T07:07:35Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -54244,5 +54231,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-31T06:36:54Z"
+ "last_checked_utc": "2026-12-31T07:07:35Z"
 }
