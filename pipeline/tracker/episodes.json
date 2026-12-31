@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-31T16:17+03:00",
+ "generated_at_riyadh": "2026-12-31T16:46+03:00",
  "window_riyadh": "2026-12-24..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 17
+   "observations": 19
   },
   "shikimori": {
    "ok": true,
@@ -17,29 +17,24 @@
    "observations": 50,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 26,
+   "secs": 1
+  },
   "livechart": {
    "ok": true,
    "observations": 46,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 21,
-   "secs": 4
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 26,
-   "secs": 5
-  },
   "hikka": {
    "ok": true,
    "observations": 587,
-   "secs": 6
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 361,
+   "observations": 360,
    "secs": 8
   },
   "simkl": {
@@ -55,7 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 398,
-   "secs": 15
+   "secs": 14
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 22,
+   "secs": 29
   },
   "donghua_platforms": {
    "ok": false,
@@ -76,79 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Majutsushi Kunon wa Mieteiru",
-   "title_en": "Kunon the Sorcerer Can See",
-   "title_ar": "الساحر كونون يستطيع الرؤية",
-   "anilist_id": 186333,
-   "anidb_id": null,
-   "mal_id": 60810,
-   "episode": 1,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-24T13:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2026",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "BanG Dream! Yume∞Mita",
-   "title_en": "BanG Dream! YUME∞MITA",
-   "title_ar": null,
-   "anilist_id": 198376,
-   "anidb_id": null,
-   "mal_id": 62430,
-   "episode": 12,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-24T13:30:00Z",
-   "platform": [
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Golden Kamuy 4th Season",
    "title_en": "Golden Kamuy Season 4",
@@ -7856,8 +7783,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-31T13:46:51Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7973,16 +7901,19 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
-    "livechart",
     "simkl",
     "tvmaze"
    ],
-   "sources_conflicting": [],
+   "sources_conflicting": [
+    "crunchyroll",
+    "livechart"
+   ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-31T12:16:58Z"
   },
@@ -8017,6 +7948,57 @@
    ],
    "cross_check": {},
    "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 195448,
+   "anidb_id": null,
+   "mal_id": 61968,
+   "episode": 2,
+   "episode_total": 2,
+   "air_time_utc": "2026-12-31T12:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Facebook",
+    "Twitter",
+    "Official Site",
+    "TikTok"
+   ],
+   "jp_tv_stations": null,
+   "type": "SPECIAL",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 2,
+   "confidence": "high",
+   "sources_agreed": [
+    "anilist",
+    "crunchyroll",
+    "livechart"
+   ],
+   "sources_conflicting": [
+    "animeschedule",
+    "bangumi",
+    "crunchyroll",
+    "hikka"
+   ],
+   "cross_check": {
+    "notes": [
+     "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, hikka) تعرض الحلقة 1 بدل 2 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
+    ]
+   },
+   "notes": "auto: 3 sources agree (anilist, crunchyroll, livechart)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Dokonjou Gaeru",
@@ -8114,13 +8096,20 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, shikimori)"
   },
   {
    "title": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi",
@@ -54173,5 +54162,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-31T13:17:15Z"
+ "last_checked_utc": "2026-12-31T13:46:51Z"
 }
