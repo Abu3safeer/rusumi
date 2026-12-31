@@ -1,16 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-31T11:08+03:00",
+ "generated_at_riyadh": "2026-12-31T12:06+03:00",
  "window_riyadh": "2026-12-24..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 16
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 20,
-   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
@@ -24,7 +19,7 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 31,
+   "observations": 26,
    "secs": 1
   },
   "livechart": {
@@ -32,10 +27,20 @@
    "observations": 48,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 20,
+   "secs": 3
+  },
   "hikka": {
    "ok": true,
-   "observations": 589,
+   "observations": 588,
    "secs": 4
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 350,
+   "secs": 9
   },
   "simkl": {
    "ok": true,
@@ -50,11 +55,6 @@
   "animeschedule": {
    "ok": true,
    "observations": 148,
-   "secs": 10
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 347,
    "secs": 10
   },
   "donghua_platforms": {
@@ -7974,7 +7974,6 @@
    "confidence": "high",
    "sources_agreed": [
     "anilist",
-    "hikka",
     "livechart",
     "simkl"
    ],
@@ -7982,7 +7981,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, hikka, livechart, simkl)",
+   "notes": "auto: 3 sources agree (anilist, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2026-12-31T03:27:39Z"
   },
@@ -8029,9 +8028,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-31T08:08:24Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8058,13 +8056,20 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": [
+     "livechart: LiveChart يدرج السلسلة كاملة في صفحة واحدة (PetitCure ~Precure Fairies~) ويرقّم تراكمياً: 91 مقابل 14 داخل الموسم — لا يوجد مصدر يعطي فرق الترقيم، فلا يُحتسب كتعارض ولا كتأييد"
+    ]
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, hikka)"
   },
   {
    "title": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
@@ -54192,5 +54197,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-31T08:08:24Z"
+ "last_checked_utc": "2026-12-31T09:06:03Z"
 }
