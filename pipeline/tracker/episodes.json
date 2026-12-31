@@ -1,25 +1,15 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-31T03:39+03:00",
+ "generated_at_riyadh": "2026-12-31T04:08+03:00",
  "window_riyadh": "2026-12-24..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 10
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 8,
-   "secs": 0
+   "observations": 13
   },
   "shikimori": {
    "ok": true,
    "observations": 105,
-   "secs": 1
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 31,
    "secs": 1
   },
   "crunchyroll": {
@@ -27,9 +17,14 @@
    "observations": 50,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 31,
+   "secs": 1
+  },
   "livechart": {
    "ok": true,
-   "observations": 48,
+   "observations": 47,
    "secs": 1
   },
   "hikka": {
@@ -39,8 +34,8 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 321,
-   "secs": 8
+   "observations": 319,
+   "secs": 7
   },
   "simkl": {
    "ok": true,
@@ -55,7 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 395,
-   "secs": 13
+   "secs": 17
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 11,
+   "secs": 33
   },
   "donghua_platforms": {
    "ok": true,
@@ -1306,48 +1306,6 @@
    ],
    "cross_check": {},
    "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Pan Dorobou",
-   "title_en": null,
-   "title_ar": "لصّ الخبز",
-   "anilist_id": 194207,
-   "anidb_id": null,
-   "mal_id": 62039,
-   "episode": 13,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-25T09:40:00Z",
-   "platform": [
-    "Official Site",
-    "Instagram",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T09:58:46Z"
   },
   {
    "title": "Douluo Dalu 2: Jueshi Tangmen",
@@ -7908,6 +7866,39 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Pan Dorobou",
+   "title_en": null,
+   "title_ar": "لصّ الخبز",
+   "anilist_id": 194207,
+   "anidb_id": null,
+   "mal_id": 62039,
+   "episode": 13,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-31T01:48:00Z",
+   "platform": [
+    "Official Site",
+    "Instagram",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Xue Zhong Han Dao Xíng",
    "title_en": "Warriors Brisk in Snow",
    "title_ar": null,
@@ -7939,10 +7930,13 @@
    "confidence": "high",
    "sources_agreed": [
     "anilist",
+    "bangumi",
     "platform:Tencent Video",
     "simkl"
    ],
+   "sources_conflicting": [],
    "cross_check": {
+    "notes": [],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc00200a7a7znw/i410327wqwa.html",
@@ -7980,13 +7974,20 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, shikimori)"
   },
   {
    "title": "Da Xia Shou Mu Ren",
@@ -8013,13 +8014,18 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "bangumi",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)"
   },
   {
    "title": "Gekkan! Nanmono Anime",
@@ -53839,5 +53845,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-31T00:39:19Z"
+ "last_checked_utc": "2026-12-31T01:08:38Z"
 }
