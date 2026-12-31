@@ -1,30 +1,30 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-31T19:18+03:00",
+ "generated_at_riyadh": "2026-12-31T19:48+03:00",
  "window_riyadh": "2026-12-24..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 19
   },
-  "crunchyroll": {
+  "shikimori": {
    "ok": true,
-   "observations": 50,
-   "secs": 0
+   "observations": 104,
+   "secs": 1
   },
   "bangumi": {
    "ok": true,
    "observations": 21,
-   "secs": 0
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 1
   },
   "youtube": {
    "ok": true,
    "observations": 26,
-   "secs": 1
-  },
-  "shikimori": {
-   "ok": true,
-   "observations": 104,
    "secs": 1
   },
   "livechart": {
@@ -35,17 +35,12 @@
   "hikka": {
    "ok": true,
    "observations": 585,
-   "secs": 4
+   "secs": 3
   },
   "syoboi": {
    "ok": true,
    "observations": 359,
-   "secs": 9
-  },
-  "tvmaze": {
-   "ok": true,
-   "observations": 410,
-   "secs": 9
+   "secs": 8
   },
   "simkl": {
    "ok": true,
@@ -56,6 +51,11 @@
    "ok": true,
    "observations": 152,
    "secs": 10
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 406,
+   "secs": 11
   },
   "donghua_platforms": {
    "ok": false,
@@ -7373,8 +7373,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2026-12-31T16:48:16Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -53892,5 +53893,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-31T16:18:34Z"
+ "last_checked_utc": "2026-12-31T16:48:16Z"
 }
