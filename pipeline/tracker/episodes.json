@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-31T15:46+03:00",
+ "generated_at_riyadh": "2026-12-31T16:17+03:00",
  "window_riyadh": "2026-12-24..2027-04-01",
  "sources": {
   "anilist": {
@@ -10,37 +10,37 @@
   "shikimori": {
    "ok": true,
    "observations": 105,
-   "secs": 0
+   "secs": 1
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 26,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 46,
-   "secs": 2
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 588,
-   "secs": 4
+   "secs": 1
   },
   "bangumi": {
    "ok": true,
    "observations": 21,
+   "secs": 4
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 26,
    "secs": 5
+  },
+  "hikka": {
+   "ok": true,
+   "observations": 587,
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 364,
-   "secs": 9
+   "observations": 361,
+   "secs": 8
   },
   "simkl": {
    "ok": true,
@@ -55,7 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 398,
-   "secs": 13
+   "secs": 15
   },
   "donghua_platforms": {
    "ok": false,
@@ -7856,9 +7856,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-31T12:46:52Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7946,7 +7945,7 @@
    "anidb_id": null,
    "mal_id": 61968,
    "episode": 1,
-   "episode_total": 1,
+   "episode_total": 2,
    "air_time_utc": "2026-12-31T12:00:00Z",
    "platform": [
     "Official Site",
@@ -54174,5 +54173,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-31T12:46:52Z"
+ "last_checked_utc": "2026-12-31T13:17:15Z"
 }
