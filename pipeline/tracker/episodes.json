@@ -1,26 +1,26 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-31T20:49+03:00",
+ "generated_at_riyadh": "2026-12-31T21:19+03:00",
  "window_riyadh": "2026-12-24..2027-04-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 19
   },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 0
+  },
   "shikimori": {
    "ok": true,
    "observations": 104,
-   "secs": 1
+   "secs": 0
   },
   "bangumi": {
    "ok": true,
    "observations": 23,
-   "secs": 1
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
+   "secs": 0
   },
   "youtube": {
    "ok": true,
@@ -29,18 +29,23 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 45,
+   "observations": 46,
    "secs": 1
   },
   "hikka": {
    "ok": true,
-   "observations": 585,
+   "observations": 584,
    "secs": 4
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 438,
+   "secs": 9
   },
   "syoboi": {
    "ok": true,
    "observations": 357,
-   "secs": 7
+   "secs": 9
   },
   "simkl": {
    "ok": true,
@@ -51,11 +56,6 @@
    "ok": true,
    "observations": 152,
    "secs": 10
-  },
-  "tvmaze": {
-   "ok": true,
-   "observations": 438,
-   "secs": 15
   },
   "donghua_platforms": {
    "ok": false,
@@ -7288,9 +7288,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-31T17:49:27Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7406,7 +7405,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "simkl",
     "tvmaze"
    ],
@@ -7418,7 +7416,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, hikka, simkl, tvmaze)",
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, simkl, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-31T12:16:58Z"
   },
@@ -7495,8 +7493,7 @@
    ],
    "sources_conflicting": [
     "bangumi",
-    "crunchyroll",
-    "hikka"
+    "crunchyroll"
    ],
    "cross_check": {
     "notes": []
@@ -53809,5 +53806,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-31T17:49:27Z"
+ "last_checked_utc": "2026-12-31T18:19:25Z"
 }
