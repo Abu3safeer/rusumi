@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2026-12-31T16:46+03:00",
+ "generated_at_riyadh": "2026-12-31T17:17+03:00",
  "window_riyadh": "2026-12-24..2027-04-01",
  "sources": {
   "anilist": {
@@ -17,45 +17,45 @@
    "observations": 50,
    "secs": 1
   },
+  "livechart": {
+   "ok": true,
+   "observations": 45,
+   "secs": 1
+  },
   "youtube": {
    "ok": true,
    "observations": 26,
-   "secs": 1
-  },
-  "livechart": {
-   "ok": true,
-   "observations": 46,
-   "secs": 1
+   "secs": 3
   },
   "hikka": {
    "ok": true,
    "observations": 587,
-   "secs": 4
+   "secs": 5
   },
   "syoboi": {
    "ok": true,
-   "observations": 360,
+   "observations": 359,
    "secs": 8
   },
   "simkl": {
    "ok": true,
    "observations": 1013,
-   "secs": 9
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 148,
    "secs": 10
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 21,
+   "secs": 12
+  },
   "tvmaze": {
    "ok": true,
    "observations": 398,
-   "secs": 14
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 22,
-   "secs": 29
+   "secs": 16
   },
   "donghua_platforms": {
    "ok": false,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 232,
-   "with_ar": 97
+   "shows": 233,
+   "with_ar": 98
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -7783,9 +7783,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2026-12-31T13:46:51Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -8112,6 +8111,75 @@
    "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, shikimori)"
   },
   {
+   "title": "Golden Kamuy: Saishuushou",
+   "title_en": "Golden Kamuy Final Season",
+   "title_ar": "الكاموي الذهبي",
+   "anilist_id": 166521,
+   "anidb_id": null,
+   "mal_id": 55772,
+   "episode": 50,
+   "episode_total": 13,
+   "air_time_utc": "2026-12-31T15:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Love Hina",
+   "title_en": "Love Hina",
+   "title_ar": null,
+   "anilist_id": 189,
+   "anidb_id": null,
+   "mal_id": 189,
+   "episode": 15,
+   "episode_total": 24,
+   "air_time_utc": "2026-12-31T15:00:00Z",
+   "platform": [
+    "OceanVeil"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+   ],
+   "is_ecchi": true,
+   "season": "ربيع 2000",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi",
    "title_en": null,
    "title_ar": null,
@@ -8137,12 +8205,15 @@
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
-   "confidence": "scheduled",
+   "confidence": "low",
    "sources_agreed": [
     "anilist"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 1 sources agree (anilist)"
   },
   {
    "title": "Zhen Hun Jie 5",
@@ -54162,5 +54233,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2026-12-31T13:46:51Z"
+ "last_checked_utc": "2026-12-31T14:17:00Z"
 }
