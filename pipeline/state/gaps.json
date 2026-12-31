@@ -836,13 +836,13 @@
  },
  "168102:3": {
   "first_seen_utc": "2026-12-31T04:04:09Z",
-  "attempts": 1,
-  "next_try_utc": "2026-12-31T05:04:09Z",
+  "attempts": 2,
+  "next_try_utc": "2026-12-31T08:08:59Z",
   "missing": [
    "anidb_eid",
    "episode_link"
   ],
-  "last_try_utc": "2026-12-31T04:04:09Z"
+  "last_try_utc": "2026-12-31T05:08:59Z"
  },
  "214974:30": {
   "first_seen_utc": "2026-12-31T02:10:11Z",
@@ -862,5 +862,17 @@
    "episode_link"
   ],
   "last_try_utc": "2026-12-31T04:04:09Z"
+ },
+ "206283:3": {
+  "first_seen_utc": "2026-12-31T05:08:59Z",
+  "attempts": 1,
+  "next_try_utc": "2026-12-31T06:08:59Z",
+  "missing": [
+   "anidb_eid",
+   "tvdb",
+   "tmdb",
+   "episode_link"
+  ],
+  "last_try_utc": "2026-12-31T05:08:59Z"
  }
 }
