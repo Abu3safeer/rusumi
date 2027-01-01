@@ -2234,7 +2234,7 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 7,
+     "from_anilist_episode": 9,
      "mapping": "none; resolved by mapped"
     },
     "tmdb": {
@@ -2997,15 +2997,15 @@
    "tmdb_tv_id": 315880,
    "numbering": {
     "tvdb": {
-     "season": 0,
+     "season": 1,
      "offset": 0,
-     "from_anilist_episode": 1,
-     "mapping": "none; resolved by mapped-date-conflict"
+     "from_anilist_episode": 2,
+     "mapping": "none; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 1,
+     "from_anilist_episode": 2,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -18600,6 +18600,24 @@
    "airingAt": 1800021600,
    "episode": 2,
    "mediaId": 186822
+  },
+  "208766:2": {
+   "id": 424700,
+   "airingAt": 1800023400,
+   "episode": 2,
+   "mediaId": 208766
+  },
+  "219548:9": {
+   "id": 425185,
+   "airingAt": 1800023400,
+   "episode": 9,
+   "mediaId": 219548
+  },
+  "189121:2": {
+   "id": 425196,
+   "airingAt": 1800023400,
+   "episode": 2,
+   "mediaId": 189121
   }
  },
  "episode_lists": {
@@ -272555,7 +272573,7 @@
   },
   "tvdb:484832": {
    "official": {
-    "fetched_at": 1798457932.186916,
+    "fetched_at": 1798814334.9038942,
     "episodes": [
      {
       "season": 1,
@@ -272724,7 +272742,7 @@
   },
   "tmdb:341099": {
    "1": {
-    "fetched_at": 1798457932.9320507,
+    "fetched_at": 1798814335.2032576,
     "episodes": [
      {
       "season": 1,
@@ -299956,7 +299974,7 @@
   },
   "tvdb:475021": {
    "official": {
-    "fetched_at": 1798209637.790726,
+    "fetched_at": 1798814333.82124,
     "episodes": [
      {
       "season": 0,
@@ -300080,7 +300098,7 @@
   },
   "tmdb:82653": {
    "1": {
-    "fetched_at": 1798209638.4078367,
+    "fetched_at": 1798814334.308112,
     "episodes": [
      {
       "season": 1,
@@ -300165,7 +300183,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798209638.503856,
+    "fetched_at": 1798814334.3331869,
     "episodes": [
      {
       "season": 2,
@@ -300364,7 +300382,7 @@
   },
   "tmdb:198": {
    "1": {
-    "fetched_at": 1798209638.6949213,
+    "fetched_at": 1798814334.3669353,
     "episodes": [
      {
       "season": 1,
@@ -300465,7 +300483,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798209638.7882624,
+    "fetched_at": 1798814334.387985,
     "episodes": [
      {
       "season": 2,
@@ -300566,7 +300584,7 @@
     ]
    },
    "3": {
-    "fetched_at": 1798209638.8825054,
+    "fetched_at": 1798814334.4052172,
     "episodes": [
      {
       "season": 3,
@@ -300667,7 +300685,7 @@
     ]
    },
    "4": {
-    "fetched_at": 1798209638.9760993,
+    "fetched_at": 1798814334.4234383,
     "episodes": [
      {
       "season": 4,
@@ -300728,7 +300746,7 @@
     ]
    },
    "5": {
-    "fetched_at": 1798209639.072423,
+    "fetched_at": 1798814334.4418228,
     "episodes": [
      {
       "season": 5,
@@ -300813,7 +300831,7 @@
     ]
    },
    "6": {
-    "fetched_at": 1798209639.1718154,
+    "fetched_at": 1798814334.4617422,
     "episodes": [
      {
       "season": 6,
@@ -300924,7 +300942,7 @@
   },
   "tmdb:86129": {
    "1": {
-    "fetched_at": 1798209639.3532786,
+    "fetched_at": 1798814334.4973679,
     "episodes": [
      {
       "season": 1,
@@ -300977,7 +300995,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798209639.5131404,
+    "fetched_at": 1798814334.5180812,
     "episodes": [
      {
       "season": 2,
@@ -301279,7 +301297,7 @@
   },
   "tmdb:315880": {
    "1": {
-    "fetched_at": 1798209639.922892,
+    "fetched_at": 1798814334.552153,
     "episodes": [
      {
       "season": 1,
@@ -301512,7 +301530,7 @@
   },
   "tvdb:486195": {
    "official": {
-    "fetched_at": 1798211928.457174,
+    "fetched_at": 1798814333.107765,
     "episodes": [
      {
       "season": 1,
@@ -301528,7 +301546,7 @@
   },
   "tmdb:339929": {
    "1": {
-    "fetched_at": 1798211929.0833628,
+    "fetched_at": 1798814333.4214787,
     "episodes": [
      {
       "season": 1,
@@ -314635,5 +314653,5 @@
    }
   }
  },
- "updated_at_riyadh": "2027-01-01T17:08:32+03:00"
+ "updated_at_riyadh": "2027-01-01T17:38:55+03:00"
 }
