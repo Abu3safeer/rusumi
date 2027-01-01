@@ -2552,8 +2552,15 @@
      "offset": 0,
      "from_anilist_episode": 2,
      "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 2,
+     "mapping": "none; resolved by mapped-date-conflict"
     }
-   }
+   },
+   "tmdb_tv_id": 347625
   },
   "211258": {
    "series_romaji": "Arafou Kenja no Isekai Seikatsu Nikki",
@@ -319488,7 +319495,30 @@
      }
     ]
    }
+  },
+  "tmdb:347625": {
+   "1": {
+    "fetched_at": 1798824862.2888973,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 8366754,
+      "url": "https://www.themoviedb.org/tv/347625/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-03"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8366806,
+      "url": "https://www.themoviedb.org/tv/347625/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2027-01-04"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2027-01-01T20:05:43+03:00"
+ "updated_at_riyadh": "2027-01-01T20:34:41+03:00"
 }
