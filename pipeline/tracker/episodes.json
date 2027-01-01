@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-01T08:29+03:00",
+ "generated_at_riyadh": "2027-01-01T09:00+03:00",
  "window_riyadh": "2026-12-25..2027-07-01",
  "sources": {
   "anilist": {
@@ -12,20 +12,20 @@
    "observations": 50,
    "secs": 0
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 25,
+   "secs": 0
+  },
   "shikimori": {
    "ok": true,
-   "observations": 103,
+   "observations": 102,
    "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 39,
    "secs": 1
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 25,
-   "secs": 3
   },
   "hikka": {
    "ok": true,
@@ -49,7 +49,7 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 342,
+   "observations": 346,
    "secs": 10
   },
   "youtube": {
@@ -7068,9 +7068,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2027-01-01T05:29:54Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7614,8 +7613,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, hikka, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, hikka); official platform latest = 5",
+   "release_status": "released",
+   "released_at_utc": "2027-01-01T06:00:10Z"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -63607,5 +63607,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-01T05:29:54Z"
+ "last_checked_utc": "2027-01-01T06:00:10Z"
 }
