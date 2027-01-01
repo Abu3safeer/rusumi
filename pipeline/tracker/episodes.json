@@ -1,45 +1,45 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-01T07:59+03:00",
+ "generated_at_riyadh": "2027-01-01T08:29+03:00",
  "window_riyadh": "2026-12-25..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 20
   },
-  "bangumi": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 25,
+   "observations": 50,
    "secs": 0
   },
   "shikimori": {
    "ok": true,
    "observations": 103,
-   "secs": 1
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 1
+   "secs": 0
   },
   "livechart": {
    "ok": true,
    "observations": 39,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 25,
+   "secs": 3
+  },
   "hikka": {
    "ok": true,
    "observations": 582,
-   "secs": 3
+   "secs": 4
   },
-  "syoboi": {
+  "tvmaze": {
    "ok": true,
-   "observations": 337,
+   "observations": 414,
    "secs": 8
   },
   "simkl": {
    "ok": true,
-   "observations": 1013,
+   "observations": 1017,
    "secs": 9
   },
   "animeschedule": {
@@ -47,15 +47,15 @@
    "observations": 152,
    "secs": 10
   },
-  "tvmaze": {
+  "syoboi": {
    "ok": true,
-   "observations": 414,
-   "secs": 11
+   "observations": 342,
+   "secs": 10
   },
   "youtube": {
    "ok": true,
    "observations": 0,
-   "secs": 28
+   "secs": 37
   },
   "donghua_platforms": {
    "ok": false,
@@ -6218,6 +6218,7 @@
     "animeschedule",
     "crunchyroll",
     "livechart",
+    "simkl",
     "syoboi",
     "tvmaze"
    ],
@@ -6225,7 +6226,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, crunchyroll, livechart, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-30T15:07:08Z"
   },
@@ -7067,8 +7068,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2027-01-01T05:29:54Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7612,9 +7614,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, hikka); official platform latest = 5",
-   "release_status": "released",
-   "released_at_utc": "2027-01-01T04:59:40Z"
+   "notes": "auto: 3 sources agree (anilist, hikka, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -63606,5 +63607,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-01T04:59:40Z"
+ "last_checked_utc": "2027-01-01T05:29:54Z"
 }
