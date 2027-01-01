@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-01T17:03+03:00",
+ "generated_at_riyadh": "2027-01-01T22:56+03:00",
  "window_riyadh": "2026-12-25..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 22
+   "observations": 23
   },
   "shikimori": {
    "ok": true,
@@ -25,22 +25,22 @@
   "livechart": {
    "ok": true,
    "observations": 40,
-   "secs": 2
+   "secs": 1
   },
   "hikka": {
    "ok": true,
-   "observations": 581,
-   "secs": 6
+   "observations": 578,
+   "secs": 5
   },
   "syoboi": {
    "ok": true,
-   "observations": 358,
-   "secs": 9
+   "observations": 379,
+   "secs": 8
   },
   "simkl": {
    "ok": true,
    "observations": 1036,
-   "secs": 10
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -49,13 +49,13 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 417,
+   "observations": 428,
    "secs": 13
   },
   "bangumi": {
    "ok": true,
    "observations": 26,
-   "secs": 38
+   "secs": 33
   },
   "donghua_platforms": {
    "ok": false,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 232,
-   "with_ar": 92
+   "shows": 230,
+   "with_ar": 90
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,329 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Hotaru no Yomeiri",
-   "title_en": "Firefly Wedding",
-   "title_ar": "زفاف اليراعة",
-   "anilist_id": 205909,
-   "anidb_id": null,
-   "mal_id": 63293,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-25T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "TikTok",
-    "Instagram"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 11: AT-X؛ الحلقة 12: Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ). التفسير المرجّح: القنوات (AT-X) تبث الحلقة 11 بينما القنوات (Abemaアニメ / UHB北海道文化放送 / フジテレビ / 東海テレビ / 関西テレビ) تبث الحلقة 12 في نفس اليوم (فرق 1 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (animeschedule, livechart, simkl, tvmaze) تعرض الحلقة 12"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T15:06:44Z"
-  },
-  {
-   "title": "Tempal: Item no Chikara",
-   "title_en": "Overgeared",
-   "title_ar": "أوفرغيرد: قوة العتاد",
-   "anilist_id": 212888,
-   "anidb_id": null,
-   "mal_id": 64340,
-   "episode": 9,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-25T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "Crunchyroll",
-    "Twitter",
-    "Instagram",
-    "TikTok"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "ONA",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Love Hina",
-   "title_en": "Love Hina",
-   "title_ar": null,
-   "anilist_id": 189,
-   "anidb_id": null,
-   "mal_id": 189,
-   "episode": 11,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-25T15:00:00Z",
-   "platform": [
-    "OceanVeil"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "season": "ربيع 2000",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Yu☆Gi☆Oh! GO RUSH!!",
-   "title_en": "Yu-Gi-Oh! GO RUSH!!",
-   "title_ar": "يوغي يو! : غو راش !!",
-   "anilist_id": 142842,
-   "anidb_id": null,
-   "mal_id": 50607,
-   "episode": 68,
-   "episode_total": 151,
-   "air_time_utc": "2026-12-25T15:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Disney Plus"
-   ],
-   "jp_tv_stations": "BSテレ東",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2022",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Giant Gorg",
-   "title_en": "Giant Gorg",
-   "title_ar": "العملاق غورغ",
-   "anilist_id": 3327,
-   "anidb_id": null,
-   "mal_id": 3327,
-   "episode": 3,
-   "episode_total": 26,
-   "air_time_utc": "2026-12-25T15:30:00Z",
-   "platform": [
-    "Tubi TV",
-    "Crunchyroll",
-    "Amazon Prime Video",
-    "RetroCrush"
-   ],
-   "jp_tv_stations": "AT-X",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Mecha",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 1984",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "ONE PIECE",
-   "title_en": "ONE PIECE",
-   "title_ar": "ون بيس",
-   "anilist_id": 21,
-   "anidb_id": null,
-   "mal_id": 21,
-   "episode": 1002,
-   "episode_total": null,
-   "air_time_utc": "2026-12-25T16:00:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Official Site",
-    "Hulu",
-    "Netflix",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": "BSフジ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 1999",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Tokyo Revengers: Santen Sensou-hen",
-   "title_en": "Tokyo Revengers: War of the Three Titans Arc",
-   "title_ar": "طوكيو ريفينجرز: آرك حرب الجبابرة الثلاثة",
-   "anilist_id": 178083,
-   "anidb_id": null,
-   "mal_id": 59088,
-   "episode": 13,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-25T16:23:00Z",
-   "platform": [
-    "Official Site",
-    "TikTok",
-    "YouTube",
-    "Twitter",
-    "Hulu"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Drama",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 63",
-     "syoboi: ترقيم تراكمي: 63 = الحلقة 13 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T17:00:00Z"
-  },
-  {
-   "title": "Anne Shirley",
-   "title_en": "Anne Shirley",
-   "title_ar": "آن شيرلي",
-   "anilist_id": 184639,
-   "anidb_id": null,
-   "mal_id": 60334,
-   "episode": 12,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-25T17:35:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Instagram",
-    "YouTube",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "UHB北海道文化放送",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2025",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Ghost Meets Gal!",
    "title_en": "Ghost Meets Gal!",
@@ -6491,8 +6168,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2027-01-01T19:56:21Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7035,9 +6713,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
-   "release_status": "released",
-   "released_at_utc": "2027-01-01T14:03:17Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -7385,7 +7062,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "livechart",
     "simkl"
    ],
@@ -7393,7 +7069,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, hikka, livechart, simkl)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
    "release_status": "released",
    "released_at_utc": "2027-01-01T14:03:17Z"
   },
@@ -7529,7 +7205,7 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "hikka",
+    "crunchyroll",
     "livechart",
     "shikimori",
     "simkl",
@@ -7540,7 +7216,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, livechart, shikimori, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2027-01-01T14:03:17Z"
   },
@@ -7655,6 +7331,77 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Giant Gorg",
+   "title_en": "Giant Gorg",
+   "title_ar": "العملاق غورغ",
+   "anilist_id": 3327,
+   "anidb_id": null,
+   "mal_id": 3327,
+   "episode": 8,
+   "episode_total": 26,
+   "air_time_utc": "2027-01-01T15:30:00Z",
+   "platform": [
+    "Tubi TV",
+    "Crunchyroll",
+    "Amazon Prime Video",
+    "RetroCrush"
+   ],
+   "jp_tv_stations": "AT-X",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 1984",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Yu☆Gi☆Oh! GO RUSH!!",
+   "title_en": "Yu-Gi-Oh! GO RUSH!!",
+   "title_ar": "يوغي يو! : غو راش !!",
+   "anilist_id": 142842,
+   "anidb_id": null,
+   "mal_id": 50607,
+   "episode": 69,
+   "episode_total": 151,
+   "air_time_utc": "2027-01-01T16:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Disney Plus"
+   ],
+   "jp_tv_stations": "BSテレ東",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2022",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
    "title_en": null,
    "title_ar": null,
@@ -7681,13 +7428,63 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "livechart",
+    "simkl",
+    "syoboi"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "release_status": "released",
+   "released_at_utc": "2027-01-01T19:56:21Z"
+  },
+  {
+   "title": "ONE PIECE",
+   "title_en": "ONE PIECE",
+   "title_ar": "ون بيس",
+   "anilist_id": 21,
+   "anidb_id": null,
+   "mal_id": 21,
+   "episode": 1003,
+   "episode_total": null,
+   "air_time_utc": "2027-01-01T16:00:00Z",
+   "platform": [
+    "Crunchyroll",
+    "Official Site",
+    "Hulu",
+    "Netflix",
+    "Bilibili TV",
+    "iQ"
+   ],
+   "jp_tv_stations": "BSフジ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 1999",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Shin Oishinbo",
@@ -7716,13 +7513,53 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart",
+    "shikimori",
+    "simkl"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)",
+   "release_status": "released",
+   "released_at_utc": "2027-01-01T19:56:21Z"
+  },
+  {
+   "title": "Hakushon Daimaou",
+   "title_en": "Bob in the Bottle",
+   "title_ar": "الفتى برهان",
+   "anilist_id": 2892,
+   "anidb_id": null,
+   "mal_id": 2892,
+   "episode": 9,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-01T17:00:00Z",
+   "platform": [],
+   "jp_tv_stations": "BS12トゥエルビ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 1969",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Rilakkuma",
@@ -8268,6 +8105,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 1969",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "title_ar": null,
+   "anilist_id": 207328,
+   "anidb_id": null,
+   "mal_id": 63424,
+   "episode": 1,
+   "episode_total": null,
+   "air_time_utc": "2027-01-03T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -10726,42 +10599,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-   "title_ar": null,
-   "anilist_id": 207328,
-   "anidb_id": null,
-   "mal_id": 63424,
-   "episode": 1,
-   "episode_total": null,
-   "air_time_utc": "2027-01-09T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "MURCIÉLAGO",
    "title_en": "MURCIÉLAGO",
    "title_ar": null,
@@ -11743,6 +11580,42 @@
    "genres": [
     "Romance",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "title_ar": null,
+   "anilist_id": 207328,
+   "anidb_id": null,
+   "mal_id": 63424,
+   "episode": 2,
+   "episode_total": null,
+   "air_time_utc": "2027-01-10T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -14638,42 +14511,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-   "title_ar": null,
-   "anilist_id": 207328,
-   "anidb_id": null,
-   "mal_id": 63424,
-   "episode": 2,
-   "episode_total": null,
-   "air_time_utc": "2027-01-16T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "MURCIÉLAGO",
    "title_en": "MURCIÉLAGO",
    "title_ar": null,
@@ -15692,6 +15529,42 @@
    "genres": [
     "Romance",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "title_ar": null,
+   "anilist_id": 207328,
+   "anidb_id": null,
+   "mal_id": 63424,
+   "episode": 3,
+   "episode_total": null,
+   "air_time_utc": "2027-01-17T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -18654,42 +18527,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-   "title_ar": null,
-   "anilist_id": 207328,
-   "anidb_id": null,
-   "mal_id": 63424,
-   "episode": 3,
-   "episode_total": null,
-   "air_time_utc": "2027-01-23T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "MURCIÉLAGO",
    "title_en": "MURCIÉLAGO",
    "title_ar": null,
@@ -19708,6 +19545,42 @@
    "genres": [
     "Romance",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "title_ar": null,
+   "anilist_id": 207328,
+   "anidb_id": null,
+   "mal_id": 63424,
+   "episode": 4,
+   "episode_total": null,
+   "air_time_utc": "2027-01-24T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -22559,42 +22432,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-   "title_ar": null,
-   "anilist_id": 207328,
-   "anidb_id": null,
-   "mal_id": 63424,
-   "episode": 4,
-   "episode_total": null,
-   "air_time_utc": "2027-01-30T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "MURCIÉLAGO",
    "title_en": "MURCIÉLAGO",
    "title_ar": null,
@@ -23647,6 +23484,42 @@
    "genres": [
     "Romance",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "title_ar": null,
+   "anilist_id": 207328,
+   "anidb_id": null,
+   "mal_id": 63424,
+   "episode": 5,
+   "episode_total": null,
+   "air_time_utc": "2027-01-31T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -26703,42 +26576,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-   "title_ar": null,
-   "anilist_id": 207328,
-   "anidb_id": null,
-   "mal_id": 63424,
-   "episode": 5,
-   "episode_total": null,
-   "air_time_utc": "2027-02-06T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "MURCIÉLAGO",
    "title_en": "MURCIÉLAGO",
    "title_ar": null,
@@ -27722,6 +27559,42 @@
    "genres": [
     "Romance",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "title_ar": null,
+   "anilist_id": 207328,
+   "anidb_id": null,
+   "mal_id": 63424,
+   "episode": 6,
+   "episode_total": null,
+   "air_time_utc": "2027-02-07T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -30478,42 +30351,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-   "title_ar": null,
-   "anilist_id": 207328,
-   "anidb_id": null,
-   "mal_id": 63424,
-   "episode": 6,
-   "episode_total": null,
-   "air_time_utc": "2027-02-13T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "MURCIÉLAGO",
    "title_en": "MURCIÉLAGO",
    "title_ar": null,
@@ -31497,6 +31334,42 @@
    "genres": [
     "Romance",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "title_ar": null,
+   "anilist_id": 207328,
+   "anidb_id": null,
+   "mal_id": 63424,
+   "episode": 7,
+   "episode_total": null,
+   "air_time_utc": "2027-02-14T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -34222,42 +34095,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-   "title_ar": null,
-   "anilist_id": 207328,
-   "anidb_id": null,
-   "mal_id": 63424,
-   "episode": 7,
-   "episode_total": null,
-   "air_time_utc": "2027-02-20T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "MURCIÉLAGO",
    "title_en": "MURCIÉLAGO",
    "title_ar": null,
@@ -35241,6 +35078,42 @@
    "genres": [
     "Romance",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "title_ar": null,
+   "anilist_id": 207328,
+   "anidb_id": null,
+   "mal_id": 63424,
+   "episode": 8,
+   "episode_total": null,
+   "air_time_utc": "2027-02-21T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -37895,42 +37768,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-   "title_ar": null,
-   "anilist_id": 207328,
-   "anidb_id": null,
-   "mal_id": 63424,
-   "episode": 8,
-   "episode_total": null,
-   "air_time_utc": "2027-02-27T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "MURCIÉLAGO",
    "title_en": "MURCIÉLAGO",
    "title_ar": null,
@@ -38948,6 +38785,42 @@
    "genres": [
     "Romance",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "title_ar": null,
+   "anilist_id": 207328,
+   "anidb_id": null,
+   "mal_id": 63424,
+   "episode": 9,
+   "episode_total": null,
+   "air_time_utc": "2027-02-28T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -41670,42 +41543,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-   "title_ar": null,
-   "anilist_id": 207328,
-   "anidb_id": null,
-   "mal_id": 63424,
-   "episode": 9,
-   "episode_total": null,
-   "air_time_utc": "2027-03-06T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "MURCIÉLAGO",
    "title_en": "MURCIÉLAGO",
    "title_ar": null,
@@ -42689,6 +42526,42 @@
    "genres": [
     "Romance",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "title_ar": null,
+   "anilist_id": 207328,
+   "anidb_id": null,
+   "mal_id": 63424,
+   "episode": 10,
+   "episode_total": null,
+   "air_time_utc": "2027-03-07T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -45268,42 +45141,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-   "title_ar": null,
-   "anilist_id": 207328,
-   "anidb_id": null,
-   "mal_id": 63424,
-   "episode": 10,
-   "episode_total": null,
-   "air_time_utc": "2027-03-13T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "MURCIÉLAGO",
    "title_en": "MURCIÉLAGO",
    "title_ar": null,
@@ -46287,6 +46124,42 @@
    "genres": [
     "Romance",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "title_ar": null,
+   "anilist_id": 207328,
+   "anidb_id": null,
+   "mal_id": 63424,
+   "episode": 11,
+   "episode_total": null,
+   "air_time_utc": "2027-03-14T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -48832,42 +48705,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-   "title_ar": null,
-   "anilist_id": 207328,
-   "anidb_id": null,
-   "mal_id": 63424,
-   "episode": 11,
-   "episode_total": null,
-   "air_time_utc": "2027-03-20T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "MURCIÉLAGO",
    "title_en": "MURCIÉLAGO",
    "title_ar": null,
@@ -49851,6 +49688,42 @@
    "genres": [
     "Romance",
     "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "title_ar": null,
+   "anilist_id": 207328,
+   "anidb_id": null,
+   "mal_id": 63424,
+   "episode": 12,
+   "episode_total": null,
+   "air_time_utc": "2027-03-21T13:00:00Z",
+   "platform": [
+    "Twitter",
+    "Crunchyroll",
+    "Official Site"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
@@ -51964,42 +51837,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 1996",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-   "title_en": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-   "title_ar": null,
-   "anilist_id": 207328,
-   "anidb_id": null,
-   "mal_id": 63424,
-   "episode": 12,
-   "episode_total": null,
-   "air_time_utc": "2027-03-27T13:00:00Z",
-   "platform": [
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -63409,5 +63246,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-01T14:03:17Z"
+ "last_checked_utc": "2027-01-01T19:56:21Z"
 }
