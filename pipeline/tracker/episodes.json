@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-01T06:58+03:00",
+ "generated_at_riyadh": "2027-01-01T07:29+03:00",
  "window_riyadh": "2026-12-25..2027-07-01",
  "sources": {
   "anilist": {
@@ -10,12 +10,12 @@
   "bangumi": {
    "ok": true,
    "observations": 25,
-   "secs": 1
+   "secs": 0
   },
   "shikimori": {
    "ok": true,
    "observations": 103,
-   "secs": 1
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
@@ -24,18 +24,18 @@
   },
   "livechart": {
    "ok": true,
-   "observations": 40,
+   "observations": 39,
    "secs": 1
   },
   "hikka": {
    "ok": true,
-   "observations": 583,
-   "secs": 5
+   "observations": 582,
+   "secs": 2
   },
   "syoboi": {
    "ok": true,
-   "observations": 332,
-   "secs": 7
+   "observations": 338,
+   "secs": 8
   },
   "simkl": {
    "ok": true,
@@ -50,7 +50,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 414,
-   "secs": 13
+   "secs": 11
   },
   "youtube": {
    "ok": true,
@@ -60,7 +60,7 @@
   "donghua_platforms": {
    "ok": false,
    "shows": 40,
-   "new_records": 11,
+   "new_records": 10,
    "errors": 23
   },
   "arabic_titles": {
@@ -76,45 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "AOTU Shijie Reborn",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 188036,
-   "anidb_id": null,
-   "mal_id": 61214,
-   "episode": 7,
-   "episode_total": null,
-   "air_time_utc": "2026-12-25T04:00:00Z",
-   "platform": [
-    "Bilibili",
-    "Weibo"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2025",
-   "cross_check": {},
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "sources_agreed": [
-    "platform:Bilibili"
-   ],
-   "platform_episode": 7,
-   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3725635",
-   "notes": "auto: official platform list (Bilibili) episode 7",
-   "released_at_utc": "2026-12-25T04:06:20Z"
-  },
   {
    "title": "Hana no Ko Lunlun",
    "title_en": "Angel",
@@ -7106,8 +7067,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2027-01-01T04:29:14Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7651,9 +7613,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, hikka); official platform latest = 5",
-   "release_status": "released",
-   "released_at_utc": "2027-01-01T03:58:42Z"
+   "notes": "auto: 3 sources agree (anilist, hikka, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -63645,5 +63606,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-01T03:58:42Z"
+ "last_checked_utc": "2027-01-01T04:29:14Z"
 }
