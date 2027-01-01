@@ -1,56 +1,56 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-01T06:39+03:00",
+ "generated_at_riyadh": "2027-01-01T06:58+03:00",
  "window_riyadh": "2026-12-25..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 20
   },
-  "crunchyroll": {
+  "bangumi": {
    "ok": true,
-   "observations": 50,
-   "secs": 0
+   "observations": 25,
+   "secs": 1
   },
   "shikimori": {
    "ok": true,
    "observations": 103,
-   "secs": 0
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 40,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 25,
-   "secs": 2
-  },
   "hikka": {
    "ok": true,
    "observations": 583,
-   "secs": 4
+   "secs": 5
   },
-  "tvmaze": {
+  "syoboi": {
    "ok": true,
-   "observations": 414,
-   "secs": 9
+   "observations": 332,
+   "secs": 7
   },
   "simkl": {
    "ok": true,
    "observations": 1013,
    "secs": 9
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 332,
-   "secs": 9
-  },
   "animeschedule": {
    "ok": true,
    "observations": 152,
    "secs": 10
+  },
+  "tvmaze": {
+   "ok": true,
+   "observations": 414,
+   "secs": 13
   },
   "youtube": {
    "ok": true,
@@ -60,7 +60,7 @@
   "donghua_platforms": {
    "ok": false,
    "shows": 40,
-   "new_records": 10,
+   "new_records": 11,
    "errors": 23
   },
   "arabic_titles": {
@@ -101,24 +101,18 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 2025",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Bilibili",
-     "url": "https://www.bilibili.com/bangumi/play/ep3725635",
-     "episode": 7
-    }
-   },
-   "sources_agreed": [
-    "platform:Bilibili"
-   ],
+   "cross_check": {},
    "new_or_rerun": "new",
    "is_rerun": false,
    "release_status": "released",
    "confidence": "medium",
    "verification_level": 1,
+   "sources_agreed": [
+    "platform:Bilibili"
+   ],
    "platform_episode": 7,
    "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3725635",
-   "notes": "auto: official platform list (Bilibili) latest = 7",
+   "notes": "auto: official platform list (Bilibili) episode 7",
    "released_at_utc": "2026-12-25T04:06:20Z"
   },
   {
@@ -7112,9 +7106,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2027-01-01T03:39:12Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -7658,8 +7651,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 3 sources agree (anilist, hikka, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 2 sources agree (anilist, hikka); official platform latest = 5",
+   "release_status": "released",
+   "released_at_utc": "2027-01-01T03:58:42Z"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -7748,6 +7742,51 @@
    "platform_episode_url": "https://www.iq.com/album/the-great-ruler-2023-123o36k0uo9",
    "notes": "auto: official platform list (iQIYI) latest = 106",
    "released_at_utc": "2027-01-01T03:39:12Z"
+  },
+  {
+   "title": "AOTU Shijie Reborn",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 188036,
+   "anidb_id": null,
+   "mal_id": 61214,
+   "episode": 8,
+   "episode_total": null,
+   "air_time_utc": "2027-01-01T04:00:00Z",
+   "platform": [
+    "Bilibili",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2025",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Bilibili",
+     "url": "https://www.bilibili.com/bangumi/play/ep3725636",
+     "episode": 8
+    }
+   },
+   "sources_agreed": [
+    "platform:Bilibili"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 8,
+   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3725636",
+   "notes": "auto: official platform list (Bilibili) latest = 8",
+   "released_at_utc": "2027-01-01T03:58:42Z"
   },
   {
    "title": "Atashinchi NEXT 3",
@@ -63606,5 +63645,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-01T03:39:12Z"
+ "last_checked_utc": "2027-01-01T03:58:42Z"
 }
