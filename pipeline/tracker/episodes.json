@@ -1,11 +1,16 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T17:48+03:00",
+ "generated_at_riyadh": "2027-01-02T18:22+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
+  "season_catalog": {
+   "ok": true,
+   "shows": 354,
+   "no_schedule": 114
+  },
   "anilist": {
    "ok": true,
-   "observations": 27
+   "observations": 26
   },
   "shikimori": {
    "ok": true,
@@ -17,30 +22,20 @@
    "observations": 50,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 48,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 44,
-   "secs": 2
+   "secs": 1
   },
   "hikka": {
    "ok": true,
    "observations": 574,
-   "secs": 6
+   "secs": 5
   },
-  "syoboi": {
+  "youtube": {
    "ok": true,
-   "observations": 383,
-   "secs": 8
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 28,
-   "secs": 9
+   "observations": 48,
+   "secs": 5
   },
   "simkl": {
    "ok": true,
@@ -52,10 +47,20 @@
    "observations": 152,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 382,
+   "secs": 10
+  },
   "tvmaze": {
    "ok": true,
    "observations": 408,
-   "secs": 26
+   "secs": 24
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 28,
+   "secs": 39
   },
   "donghua_platforms": {
    "ok": true,
@@ -65414,5 +65419,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T14:48:58Z"
+ "last_checked_utc": "2027-01-02T15:22:36Z"
 }
