@@ -1,36 +1,41 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T06:58+03:00",
+ "generated_at_riyadh": "2027-01-02T07:57+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 24
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 26,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 102,
-   "secs": 0
+   "secs": 1
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
+   "secs": 1
   },
   "livechart": {
    "ok": true,
    "observations": 44,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 26,
+   "secs": 3
+  },
   "hikka": {
    "ok": true,
    "observations": 577,
    "secs": 4
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 357,
+   "secs": 8
   },
   "simkl": {
    "ok": true,
@@ -45,17 +50,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 403,
-   "secs": 10
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 358,
-   "secs": 11
+   "secs": 18
   },
   "youtube": {
    "ok": true,
-   "observations": 5,
-   "secs": 46
+   "observations": 18,
+   "secs": 44
   },
   "donghua_platforms": {
    "ok": false,
@@ -5813,9 +5813,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T03:58:50Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6358,8 +6357,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T04:57:05Z"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -8513,6 +8513,76 @@
    "episode": 2,
    "episode_total": 12,
    "air_time_utc": "2027-01-02T04:55:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "YouTube",
+    "iQ"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Aoashi 2nd Season",
+   "title_en": "Aoashi Season 2",
+   "title_ar": "آوأشي - الموسم الثاني",
+   "anilist_id": 191788,
+   "anidb_id": null,
+   "mal_id": 61603,
+   "episode": 3,
+   "episode_total": 12,
+   "air_time_utc": "2027-01-02T05:20:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "YouTube",
+    "iQ"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Aoashi 2nd Season",
+   "title_en": "Aoashi Season 2",
+   "title_ar": "آوأشي - الموسم الثاني",
+   "anilist_id": 191788,
+   "anidb_id": null,
+   "mal_id": 61603,
+   "episode": 4,
+   "episode_total": 12,
+   "air_time_utc": "2027-01-02T05:45:00Z",
    "platform": [
     "Twitter",
     "Official Site",
@@ -64830,5 +64900,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T03:58:50Z"
+ "last_checked_utc": "2027-01-02T04:57:05Z"
 }
