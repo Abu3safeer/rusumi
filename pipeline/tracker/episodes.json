@@ -1,25 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T13:37+03:00",
+ "generated_at_riyadh": "2027-01-02T14:09+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 28
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 102,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
    "secs": 1
   },
-  "bangumi": {
+  "shikimori": {
    "ok": true,
-   "observations": 27,
+   "observations": 102,
    "secs": 1
   },
   "livechart": {
@@ -30,12 +25,17 @@
   "youtube": {
    "ok": true,
    "observations": 49,
-   "secs": 4
+   "secs": 3
   },
   "hikka": {
    "ok": true,
    "observations": 575,
-   "secs": 4
+   "secs": 5
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 27,
+   "secs": 7
   },
   "syoboi": {
    "ok": true,
@@ -55,12 +55,12 @@
   "tvmaze": {
    "ok": true,
    "observations": 403,
-   "secs": 34
+   "secs": 31
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 20,
+   "new_records": 19,
    "errors": 0
   },
   "arabic_titles": {
@@ -5498,8 +5498,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T11:09:37Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6086,9 +6087,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T10:37:37Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -64199,5 +64199,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T10:37:37Z"
+ "last_checked_utc": "2027-01-02T11:09:37Z"
 }
