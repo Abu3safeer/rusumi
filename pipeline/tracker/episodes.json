@@ -1,13 +1,8 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T12:01+03:00",
+ "generated_at_riyadh": "2027-01-02T12:33+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
-  "season_catalog": {
-   "ok": true,
-   "shows": 354,
-   "no_schedule": 114
-  },
   "anilist": {
    "ok": true,
    "observations": 28
@@ -19,7 +14,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 50,
+   "observations": 52,
    "secs": 1
   },
   "livechart": {
@@ -35,16 +30,11 @@
   "youtube": {
    "ok": true,
    "observations": 49,
-   "secs": 6
+   "secs": 5
   },
   "syoboi": {
    "ok": true,
-   "observations": 382,
-   "secs": 8
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 27,
+   "observations": 381,
    "secs": 8
   },
   "simkl": {
@@ -57,10 +47,15 @@
    "observations": 152,
    "secs": 10
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 27,
+   "secs": 31
+  },
   "tvmaze": {
    "ok": true,
    "observations": 403,
-   "secs": 32
+   "secs": 34
   },
   "donghua_platforms": {
    "ok": true,
@@ -81,83 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Norimono Man: Mobile Land no Car-kun",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 116258,
-   "anidb_id": null,
-   "mal_id": 41384,
-   "episode": 91,
-   "episode_total": 104,
-   "air_time_utc": "2026-12-26T09:20:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": "NHK Eテレ",
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2020",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Marronnier Oukoku no Shichinin no Kishi",
-   "title_en": "The Seven Knights of the Marronnier Kingdom",
-   "title_ar": "فرسان مملكة مارونييه السبعة",
-   "anilist_id": 212799,
-   "anidb_id": null,
-   "mal_id": 64326,
-   "episode": 12,
-   "episode_total": 20,
-   "air_time_utc": "2026-12-26T09:25:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Amazon Prime Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 6 sources agree (anilist, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T09:35:23Z"
-  },
   {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
@@ -5697,9 +5615,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T09:01:20Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6286,8 +6203,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T09:33:28Z"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -9057,6 +8975,42 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 2016",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Kidou Senshi Gundam SEED DESTINY",
+   "title_en": "Mobile Suit Gundam Seed Destiny",
+   "title_ar": "البدلة المتنقلة جاندام سيد ديستني",
+   "anilist_id": 94,
+   "anidb_id": null,
+   "mal_id": 94,
+   "episode": 30,
+   "episode_total": 50,
+   "air_time_utc": "2027-01-02T10:30:00Z",
+   "platform": [
+    "Crunchyroll",
+    "Netflix"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2004",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -64348,5 +64302,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T09:01:20Z"
+ "last_checked_utc": "2027-01-02T09:33:28Z"
 }
