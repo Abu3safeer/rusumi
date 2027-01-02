@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T22:19+03:00",
+ "generated_at_riyadh": "2027-01-02T23:19+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
@@ -17,45 +17,45 @@
    "observations": 50,
    "secs": 1
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 28,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 43,
-   "secs": 1
+   "secs": 2
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 48,
+   "observations": 28,
    "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 571,
+   "secs": 4
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 48,
    "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 378,
+   "observations": 375,
    "secs": 8
   },
   "simkl": {
    "ok": true,
    "observations": 1043,
-   "secs": 10
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
-   "observations": 152,
+   "observations": 153,
    "secs": 10
   },
   "tvmaze": {
    "ok": true,
-   "observations": 419,
-   "secs": 24
+   "observations": 422,
+   "secs": 28
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +65,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 219,
-   "with_ar": 85
+   "shows": 218,
+   "with_ar": 84
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,43 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Anne Shirley",
-   "title_en": "Anne Shirley",
-   "title_ar": "آن شيرلي",
-   "anilist_id": 184639,
-   "anidb_id": null,
-   "mal_id": 60334,
-   "episode": 13,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-26T20:10:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Instagram",
-    "YouTube",
-    "Crunchyroll",
-    "YouTube"
-   ],
-   "jp_tv_stations": "フジテレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2025",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Odekake Kozame Season 2",
    "title_en": "Little Shark's Day Out Season 2",
@@ -65216,5 +65179,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T19:19:32Z"
+ "last_checked_utc": "2027-01-02T20:19:28Z"
 }
