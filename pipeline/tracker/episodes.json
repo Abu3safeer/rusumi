@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T16:45+03:00",
+ "generated_at_riyadh": "2027-01-02T17:16+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 28
+   "observations": 27
   },
   "shikimori": {
    "ok": true,
@@ -24,28 +24,28 @@
   },
   "youtube": {
    "ok": true,
-   "observations": 49,
+   "observations": 48,
    "secs": 2
   },
   "bangumi": {
    "ok": true,
-   "observations": 26,
-   "secs": 4
+   "observations": 28,
+   "secs": 3
   },
   "hikka": {
    "ok": true,
-   "observations": 575,
+   "observations": 574,
    "secs": 5
   },
   "syoboi": {
    "ok": true,
-   "observations": 383,
-   "secs": 8
+   "observations": 382,
+   "secs": 9
   },
   "simkl": {
    "ok": true,
    "observations": 1043,
-   "secs": 9
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
@@ -55,7 +55,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 408,
-   "secs": 30
+   "secs": 26
   },
   "donghua_platforms": {
    "ok": true,
@@ -66,7 +66,7 @@
   "arabic_titles": {
    "ok": true,
    "shows": 227,
-   "with_ar": 89
+   "with_ar": 88
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,92 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "BanG Dream! Morfonication",
-   "title_en": "Morfonication",
-   "title_ar": null,
-   "anilist_id": 146501,
-   "anidb_id": null,
-   "mal_id": 51989,
-   "episode": 1,
-   "episode_total": 2,
-   "air_time_utc": "2026-12-26T14:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "YouTube"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "SPECIAL",
-   "country": "JP",
-   "genres": [
-    "Music",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2022",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Black Clover 2nd Season",
-   "title_en": "Black Clover Season 2",
-   "title_ar": "بلاك كلوڤر - الموسم الثاني",
-   "anilist_id": 195604,
-   "anidb_id": null,
-   "mal_id": 61967,
-   "episode": 13,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-26T14:00:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Twitter",
-    "Twitter",
-    "Official Site",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 13 = الترقيم التراكمي 183",
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 11)",
-     "syoboi: ترقيم تراكمي: 183 = الحلقة 13 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T14:01:48Z"
-  },
   {
    "title": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
    "title_en": "Botan Kamiina Fully Blossoms When Drunk",
@@ -4935,7 +4849,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 1,
    "episode_total": 15,
    "air_time_utc": "2026-12-31T02:00:00Z",
@@ -4983,7 +4897,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 2,
    "episode_total": 15,
    "air_time_utc": "2026-12-31T02:00:00Z",
@@ -5031,7 +4945,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 3,
    "episode_total": 15,
    "air_time_utc": "2026-12-31T02:00:00Z",
@@ -8332,11 +8246,10 @@
    "season": "ربيع 2005",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
+   "verification_level": 0,
+   "confidence": "low",
    "sources_agreed": [
-    "anilist",
-    "hikka"
+    "anilist"
    ],
    "sources_conflicting": [
     "animeschedule"
@@ -8344,56 +8257,8 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, hikka)",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T08:24:06Z"
-  },
-  {
-   "title": "Meitantei Conan",
-   "title_en": "Detective Conan",
-   "title_ar": "المحقق كونان",
-   "anilist_id": 235,
-   "anidb_id": null,
-   "mal_id": 235,
-   "episode": 1226,
-   "episode_total": null,
-   "air_time_utc": "2027-01-02T09:00:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Netflix",
-    "Official Site",
-    "Twitter",
-    "Official Site",
-    "Crackle"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Mystery",
-    "Psychological"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 1996",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule"
-   ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 2 sources agree (anilist, animeschedule)",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T09:01:20Z"
+   "notes": "auto: 1 sources agree (anilist)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Huo Wang",
@@ -8662,6 +8527,44 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 1993",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Nozomanu Fushi no Boukensha",
+   "title_en": "The Unwanted Undead Adventurer",
+   "title_ar": null,
+   "anilist_id": 147642,
+   "anidb_id": null,
+   "mal_id": 51648,
+   "episode": 1,
+   "episode_total": 12,
+   "air_time_utc": "2027-01-02T15:00:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "Bilibili TV",
+    "YouTube",
+    "Netflix"
+   ],
+   "jp_tv_stations": "BS日テレ",
+   "type": "ONA",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2024",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -10084,7 +9987,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 4,
    "episode_total": 15,
    "air_time_utc": "2027-01-07T02:00:00Z",
@@ -10117,7 +10020,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 5,
    "episode_total": 15,
    "air_time_utc": "2027-01-07T02:00:00Z",
@@ -11366,7 +11269,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1227,
+   "episode": 1226,
    "episode_total": null,
    "air_time_utc": "2027-01-09T09:00:00Z",
    "platform": [
@@ -13984,7 +13887,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 6,
    "episode_total": 15,
    "air_time_utc": "2027-01-14T02:00:00Z",
@@ -14017,7 +13920,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 7,
    "episode_total": 15,
    "air_time_utc": "2027-01-14T02:00:00Z",
@@ -15350,7 +15253,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1228,
+   "episode": 1227,
    "episode_total": null,
    "air_time_utc": "2027-01-16T09:00:00Z",
    "platform": [
@@ -18114,7 +18017,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 8,
    "episode_total": 15,
    "air_time_utc": "2027-01-21T02:00:00Z",
@@ -18147,7 +18050,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 9,
    "episode_total": 15,
    "air_time_utc": "2027-01-21T02:00:00Z",
@@ -19438,7 +19341,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1229,
+   "episode": 1228,
    "episode_total": null,
    "air_time_utc": "2027-01-23T09:00:00Z",
    "platform": [
@@ -22158,7 +22061,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 10,
    "episode_total": 15,
    "air_time_utc": "2027-01-28T02:00:00Z",
@@ -22191,7 +22094,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 11,
    "episode_total": 15,
    "air_time_utc": "2027-01-28T02:00:00Z",
@@ -23415,7 +23318,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1230,
+   "episode": 1229,
    "episode_total": null,
    "air_time_utc": "2027-01-30T09:00:00Z",
    "platform": [
@@ -27631,7 +27534,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1231,
+   "episode": 1230,
    "episode_total": null,
    "air_time_utc": "2027-02-06T09:00:00Z",
    "platform": [
@@ -31478,7 +31381,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1232,
+   "episode": 1231,
    "episode_total": null,
    "air_time_utc": "2027-02-13T09:00:00Z",
    "platform": [
@@ -35294,7 +35197,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1233,
+   "episode": 1232,
    "episode_total": null,
    "air_time_utc": "2027-02-20T09:00:00Z",
    "platform": [
@@ -39039,7 +38942,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1234,
+   "episode": 1233,
    "episode_total": null,
    "air_time_utc": "2027-02-27T09:00:00Z",
    "platform": [
@@ -41629,7 +41532,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 12,
    "episode_total": 15,
    "air_time_utc": "2027-03-04T02:00:00Z",
@@ -41662,7 +41565,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 13,
    "episode_total": 15,
    "air_time_utc": "2027-03-04T02:00:00Z",
@@ -42921,7 +42824,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1235,
+   "episode": 1234,
    "episode_total": null,
    "air_time_utc": "2027-03-06T09:00:00Z",
    "platform": [
@@ -45405,7 +45308,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 14,
    "episode_total": 15,
    "air_time_utc": "2027-03-11T02:00:00Z",
@@ -45438,7 +45341,7 @@
    "title_ar": null,
    "anilist_id": 168102,
    "anidb_id": null,
-   "mal_id": null,
+   "mal_id": 62748,
    "episode": 15,
    "episode_total": 15,
    "air_time_utc": "2027-03-11T02:00:00Z",
@@ -46591,7 +46494,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1236,
+   "episode": 1235,
    "episode_total": null,
    "air_time_utc": "2027-03-13T09:00:00Z",
    "platform": [
@@ -50227,7 +50130,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1237,
+   "episode": 1236,
    "episode_total": null,
    "air_time_utc": "2027-03-20T09:00:00Z",
    "platform": [
@@ -53511,7 +53414,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1238,
+   "episode": 1237,
    "episode_total": null,
    "air_time_utc": "2027-03-27T09:00:00Z",
    "platform": [
@@ -55573,7 +55476,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1239,
+   "episode": 1238,
    "episode_total": null,
    "air_time_utc": "2027-04-03T09:00:00Z",
    "platform": [
@@ -56592,7 +56495,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1240,
+   "episode": 1239,
    "episode_total": null,
    "air_time_utc": "2027-04-10T09:00:00Z",
    "platform": [
@@ -57575,7 +57478,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1241,
+   "episode": 1240,
    "episode_total": null,
    "air_time_utc": "2027-04-17T09:00:00Z",
    "platform": [
@@ -58453,7 +58356,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1242,
+   "episode": 1241,
    "episode_total": null,
    "air_time_utc": "2027-04-24T09:00:00Z",
    "platform": [
@@ -59364,7 +59267,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1243,
+   "episode": 1242,
    "episode_total": null,
    "air_time_utc": "2027-05-01T09:00:00Z",
    "platform": [
@@ -60209,7 +60112,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1244,
+   "episode": 1243,
    "episode_total": null,
    "air_time_utc": "2027-05-08T09:00:00Z",
    "platform": [
@@ -61054,7 +60957,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1245,
+   "episode": 1244,
    "episode_total": null,
    "air_time_utc": "2027-05-15T09:00:00Z",
    "platform": [
@@ -61936,7 +61839,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1246,
+   "episode": 1245,
    "episode_total": null,
    "air_time_utc": "2027-05-22T09:00:00Z",
    "platform": [
@@ -62747,7 +62650,7 @@
    "anilist_id": 235,
    "anidb_id": null,
    "mal_id": 235,
-   "episode": 1247,
+   "episode": 1246,
    "episode_total": null,
    "air_time_utc": "2027-05-29T09:00:00Z",
    "platform": [
@@ -65680,5 +65583,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T13:45:02Z"
+ "last_checked_utc": "2027-01-02T14:16:44Z"
 }

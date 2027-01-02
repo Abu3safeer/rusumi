@@ -92,14 +92,14 @@
     "tvdb": {
      "season": 35,
      "offset": -1226,
-     "from_anilist_episode": 1228,
+     "from_anilist_episode": 1227,
      "mapping": "mapping-list range; resolved by air-date"
     },
     "tmdb": {
      "season": 1,
-     "offset": 0,
-     "from_anilist_episode": 1226,
-     "mapping": "absolute -> cumulative TMDB season counts; resolved by mapped-date-conflict"
+     "offset": -1,
+     "from_anilist_episode": 1227,
+     "mapping": "none; resolved by air-date"
     }
    }
   },
@@ -2847,8 +2847,15 @@
      "offset": 0,
      "from_anilist_episode": 1,
      "mapping": "none; resolved by mapped"
+    },
+    "tmdb": {
+     "season": 1,
+     "offset": 0,
+     "from_anilist_episode": 2,
+     "mapping": "none; resolved by mapped"
     }
-   }
+   },
+   "tmdb_tv_id": 347661
   },
   "214055": {
    "series_romaji": "Toratsugumi: Tsugumi Project",
@@ -18782,6 +18789,12 @@
    "airingAt": 1800106200,
    "episode": 2,
    "mediaId": 213877
+  },
+  "204747:2": {
+   "id": 424688,
+   "airingAt": 1800108000,
+   "episode": 2,
+   "mediaId": 204747
   }
  },
  "episode_lists": {
@@ -295587,7 +295600,7 @@
   },
   "tvdb:475407": {
    "official": {
-    "fetched_at": 1798855349.8863196,
+    "fetched_at": 1798899774.6382778,
     "episodes": [
      {
       "season": 1,
@@ -295612,7 +295625,7 @@
   },
   "tmdb:316521": {
    "1": {
-    "fetched_at": 1798855349.9640799,
+    "fetched_at": 1798899774.7421935,
     "episodes": [
      {
       "season": 1,
@@ -296400,7 +296413,7 @@
   },
   "tvdb:464221": {
    "official": {
-    "fetched_at": 1798855351.2928133,
+    "fetched_at": 1798899776.7882953,
     "episodes": [
      {
       "season": 1,
@@ -296434,7 +296447,7 @@
   },
   "tmdb:327596": {
    "1": {
-    "fetched_at": 1798855351.3682988,
+    "fetched_at": 1798899776.8837206,
     "episodes": [
      {
       "season": 1,
@@ -319752,7 +319765,7 @@
   },
   "tmdb:232230": {
    "1": {
-    "fetched_at": 1798855356.647236,
+    "fetched_at": 1798899778.582522,
     "episodes": [
      {
       "season": 1,
@@ -319860,7 +319873,62 @@
      }
     ]
    }
+  },
+  "tmdb:347661": {
+   "1": {
+    "fetched_at": 1798899770.1375382,
+    "episodes": [
+     {
+      "season": 1,
+      "episode": 1,
+      "id": 8368484,
+      "url": "https://www.themoviedb.org/tv/347661/season/1/episode/1",
+      "title": "Episode 1",
+      "date": "2027-01-07"
+     },
+     {
+      "season": 1,
+      "episode": 2,
+      "id": 8368489,
+      "url": "https://www.themoviedb.org/tv/347661/season/1/episode/2",
+      "title": "Episode 2",
+      "date": "2027-01-14"
+     },
+     {
+      "season": 1,
+      "episode": 3,
+      "id": 8368490,
+      "url": "https://www.themoviedb.org/tv/347661/season/1/episode/3",
+      "title": "Episode 3",
+      "date": "2027-01-21"
+     },
+     {
+      "season": 1,
+      "episode": 4,
+      "id": 8368491,
+      "url": "https://www.themoviedb.org/tv/347661/season/1/episode/4",
+      "title": "Episode 4",
+      "date": "2027-01-28"
+     },
+     {
+      "season": 1,
+      "episode": 5,
+      "id": 8368492,
+      "url": "https://www.themoviedb.org/tv/347661/season/1/episode/5",
+      "title": "Episode 5",
+      "date": "2027-02-04"
+     },
+     {
+      "season": 1,
+      "episode": 6,
+      "id": 8368493,
+      "url": "https://www.themoviedb.org/tv/347661/season/1/episode/6",
+      "title": "Episode 6",
+      "date": "2027-02-11"
+     }
+    ]
+   }
   }
  },
- "updated_at_riyadh": "2027-01-02T16:50:36+03:00"
+ "updated_at_riyadh": "2027-01-02T17:22:59+03:00"
 }
