@@ -1,46 +1,41 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T07:57+03:00",
+ "generated_at_riyadh": "2027-01-02T08:28+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 24
   },
-  "shikimori": {
+  "bangumi": {
    "ok": true,
-   "observations": 102,
-   "secs": 1
+   "observations": 26,
+   "secs": 0
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
    "secs": 1
   },
+  "shikimori": {
+   "ok": true,
+   "observations": 102,
+   "secs": 1
+  },
   "livechart": {
    "ok": true,
    "observations": 44,
-   "secs": 1
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 26,
-   "secs": 3
+   "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 577,
-   "secs": 4
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 357,
-   "secs": 8
+   "secs": 3
   },
   "simkl": {
    "ok": true,
-   "observations": 1036,
-   "secs": 9
+   "observations": 1043,
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
@@ -50,12 +45,17 @@
   "tvmaze": {
    "ok": true,
    "observations": 403,
-   "secs": 18
+   "secs": 11
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 362,
+   "secs": 13
   },
   "youtube": {
    "ok": true,
-   "observations": 18,
-   "secs": 44
+   "observations": 0,
+   "secs": 49
   },
   "donghua_platforms": {
    "ok": false,
@@ -5582,16 +5582,18 @@
     "bangumi",
     "crunchyroll",
     "livechart",
+    "simkl",
     "platform:Tencent Video"
    ],
    "sources_conflicting": [
     "bangumi",
-    "crunchyroll"
+    "crunchyroll",
+    "simkl"
    ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, platform:Tencent Video)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, platform:Tencent Video)",
    "release_status": "released",
    "released_at_utc": "2026-12-31T02:27:27Z"
   },
@@ -5628,16 +5630,18 @@
     "bangumi",
     "crunchyroll",
     "livechart",
+    "simkl",
     "platform:Tencent Video"
    ],
    "sources_conflicting": [
     "bangumi",
-    "crunchyroll"
+    "crunchyroll",
+    "simkl"
    ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, platform:Tencent Video)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, platform:Tencent Video)",
    "release_status": "released",
    "released_at_utc": "2026-12-31T02:56:37Z"
   },
@@ -5673,17 +5677,18 @@
     "animeschedule",
     "bangumi",
     "livechart",
-    "platform:Tencent Video"
+    "platform:Tencent Video",
+    "simkl"
    ],
    "sources_conflicting": [
-    "animeschedule",
     "bangumi",
-    "crunchyroll"
+    "crunchyroll",
+    "simkl"
    ],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, livechart); official platform latest = 3",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl); official platform latest = 3",
    "release_status": "released",
    "released_at_utc": "2026-12-31T04:00:30Z"
   },
@@ -5813,8 +5818,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T05:28:00Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6357,9 +6363,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T04:57:05Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -8583,6 +8588,41 @@
    "episode": 4,
    "episode_total": 12,
    "air_time_utc": "2027-01-02T05:45:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "YouTube",
+    "iQ"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Aoashi 2nd Season",
+   "title_en": "Aoashi Season 2",
+   "title_ar": "آوأشي - الموسم الثاني",
+   "anilist_id": 191788,
+   "anidb_id": null,
+   "mal_id": 61603,
+   "episode": 5,
+   "episode_total": 12,
+   "air_time_utc": "2027-01-02T06:10:00Z",
    "platform": [
     "Twitter",
     "Official Site",
@@ -64900,5 +64940,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T04:57:05Z"
+ "last_checked_utc": "2027-01-02T05:28:00Z"
 }
