@@ -268,6 +268,9 @@ def strip(e):
         o[k] = v
     return o
 
+def timedelta_h(a, b):
+    return (a - b).total_seconds() / 3600.0
+
 MOVED_IDS = set()   # episode ids moved off an already-passed day to a future date (series archive follows)
 
 def merge_days(tree, data):
@@ -288,7 +291,10 @@ def merge_days(tree, data):
             _nowu = datetime.datetime.now(datetime.timezone.utc)
             _oldt = datetime.datetime.fromisoformat(old["air_time_utc"].replace("Z", "+00:00"))
             _newt = datetime.datetime.fromisoformat(e["air_time_utc"].replace("Z", "+00:00"))
-            if _oldt > _nowu or _newt > _nowu:
+            # a detection time (first seen) later corrected to the platform publish time: the published time is more than
+            # 20 h after the corrected one (a detection delay), and the correction is within 7 days
+            _det = (_oldt <= _nowu and _newt <= _nowu and timedelta_h(_oldt, _newt) > 20 and timedelta_h(_oldt, _newt) < 24 * 7)
+            if _oldt > _nowu or _newt > _nowu or _det:
                 # rescheduled before airing, or postponed after the old (wrong) date had already passed:
                 # the episode has not aired at its new date, so it moves there
                 days[old_d]["episodes"] = [x for x in days[old_d]["episodes"] if x["id"] != e["id"]]; touched.add(old_d)
@@ -815,6 +821,23 @@ def upstream_slots():
         m.setdefault((str(aid), sl), set()).add(str(e["episode"]))
     return m
 
+
+def _batch_neighbour(e, up, slots):
+    src = load(SRC, {}) or {}
+    notes = {}
+    for r in (src.get("episodes", []) if isinstance(src, dict) else []):
+        notes[(str(r.get("anilist_id")), str(r.get("episode")))] = str(r.get("notes") or "")
+    try: epn = int(e.get("episode"))
+    except Exception: return False
+    aid = str(e.get("anilist_id"))
+    for u in up:
+        try: un = int(u)
+        except Exception: return False
+        note = notes.get((aid, str(u)), "")
+        if abs(un - epn) > 3 or "official platform list" not in note or " episode " not in note or "latest =" in note:
+            return False
+    return True
+
 def dedupe_days(tree, slots):
     """In published day files: drop rows whose (series, air slot) is claimed upstream by a different episode number."""
     changed = []; removed = []
@@ -828,6 +851,10 @@ def dedupe_days(tree, slots):
         for e in eps:
             up = slots.get((str(e.get("anilist_id")), _slot(e.get("air_time_utc"))))
             if up and str(e.get("episode")) not in up and e.get("anilist_id") is not None:
+                # a backfilled gap episode can share its publish time with a neighbouring episode released together
+                # (e.g. Diyi Xulie 2 eps 1 and 2). That neighbour is not a stale duplicate, so keep it.
+                if _batch_neighbour(e, up, slots):
+                    keep.append(e); continue
                 removed.append((e.get("anilist_id"), e.get("episode"))); continue
             keep.append(e)
         if len(keep) != len(eps):
@@ -858,6 +885,8 @@ def dedupe_archive_episodes(aid, eps, slots):
         sl = _slot(e.get("air_time_utc"))
         up = slots.get((str(aid), sl)) if sl else None
         if up and str(k) not in up:
+            if _batch_neighbour({"anilist_id": aid, "episode": k}, up, slots):
+                continue
             drop.append(k); continue
         if str(k) in up_ep_slot and sl and up_ep_slot[str(k)] != sl:
             drop.append(k)   # same episode number, but upstream says it aired at a different slot
@@ -1140,6 +1169,13 @@ def sync_archive_removals(tree, removed, moved):
         st = dst.get(str(aid)) or {}
         sa = _utc(st.get("air_utc"))
         stale_series = n_future >= 50 and aid not in tseries and sa is not None and sa < nowu - datetime.timedelta(days=keep_days)
+        sched = None
+        try:
+            si = (load_enrich()[0] or {}).get(str(aid)) or {}
+            if si.get("airing_schedule"):
+                sched = {int(x["episode"]) for x in si["airing_schedule"] if isinstance(x, dict) and str(x.get("episode", "")).isdigit()}
+        except Exception:
+            sched = None
         for k in list(eps):
             e = eps[k]
             try: epn = int(k)
@@ -1149,6 +1185,9 @@ def sync_archive_removals(tree, removed, moved):
             if not e.get("air_time_utc"):
                 del eps[k]; ch = True; continue
             if stale_series and t and t > nowu and (aid, epn) not in tmap:
+                del eps[k]; ch = True
+            # projected future row that is on no day file, not in the tracker, and not in the series' current schedule
+            if sched and n_future >= 50 and t and t > nowu and epn not in sched and (aid, epn) not in tmap:
                 del eps[k]; ch = True
         if ch:
             cj(p, a)

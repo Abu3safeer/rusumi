@@ -64,10 +64,44 @@ def tencent(cid):
         if _tq_released(tab_items): break
         i -= 1
         time.sleep(0.3)
+    # the newest tab can start after an episode that belongs with the recent ones (e.g. tab 721-723 while 720 is on the
+    # previous tab), so also read the tab before the newest released one
+    if i - 1 >= 0 and i < len(tabs) and not tabs[i - 1].get("selected"):
+        time.sleep(0.3)
+        items += _tq_items(_tq_tab(cid, page_id, tabs[i - 1].get("page_context") or ""))
     released = _tq_released(items)
     if not released: return None
     n = max(released); vid, title = released[n]
-    return {"episode": n, "url": "https://v.qq.com/x/cover/%s/%s.html" % (cid, vid), "title": title, "platform": "Tencent Video"}
+    # recent released episodes with their platform publish time (video_checkup_time, China time), so a newly listed
+    # episode gets the platform time instead of the detection time, and episodes skipped between runs can be backfilled
+    recent = sorted(released)[-15:]
+    times = checkup_times([released[x][0] for x in recent])
+    alleps = [{"episode": x, "url": "https://v.qq.com/x/cover/%s/%s.html" % (cid, released[x][0]),
+               "publish_ms": times.get(released[x][0])} for x in recent]
+    return {"episode": n, "url": "https://v.qq.com/x/cover/%s/%s.html" % (cid, vid), "title": title, "platform": "Tencent Video",
+            "publish_ms": times.get(vid), "episodes": alleps}
+
+def checkup_times(vids):
+    """{vid: publish time in ms} from Tencent's public video info endpoint (video_checkup_time is UTC+8)."""
+    out = {}
+    vids = [v for v in vids if v]
+    for i in range(0, len(vids), 20):
+        u = ("https://union.video.qq.com/fcgi-bin/data?otype=json&tid=682&appid=20001238&appkey=6c03bbe9658448a4&idlist="
+             + ",".join(vids[i:i + 20]))
+        try:
+            s = CC.http(u, headers=UA).decode("utf-8", "replace")
+            j = json.loads(s[s.index("{"):s.rindex("}") + 1])
+        except Exception:
+            continue
+        for r in j.get("results") or []:
+            ct = (r.get("fields") or {}).get("video_checkup_time")
+            if not ct: continue
+            try:
+                t = datetime.datetime.fromisoformat(str(ct)).replace(tzinfo=datetime.timezone(datetime.timedelta(hours=8)))
+                out[r.get("id")] = int(t.timestamp() * 1000)
+            except Exception:
+                pass
+    return out
 
 def iqiyi(aid):
     h = dict(UA, Referer="https://www.iqiyi.com/")
@@ -105,7 +139,25 @@ def youku(show_id, keyword):
             n = max(staged)
         for vid, disp, stage in entries:
             if disp == n and stage not in ("null", ""): url = "https://v.youku.com/v_show/id_%s.html" % vid
-        return {"episode": n, "url": url, "title": None, "platform": "Youku"}
+        out = {"episode": n, "url": url, "title": None, "platform": "Youku"}
+        alleps = []
+        for d in sorted({d for _, d, st in entries if d <= n and st not in ("null", "")}):
+            vid = next(v for v, dd, st in entries if dd == d and st not in ("null", ""))
+            alleps.append({"episode": d, "url": "https://v.youku.com/v_show/id_%s.html" % vid, "publish_ms": youku_publish_ms(vid)})
+        if alleps:
+            out["episodes"] = alleps[-6:]
+            if alleps[-1]["episode"] == n: out["publish_ms"] = alleps[-1]["publish_ms"]
+        return out
+
+def youku_publish_ms(vid):
+    """Publish time (ms) of a Youku video from the public video info endpoint; the time is China time (UTC+8)."""
+    try:
+        j = json.loads(CC.http("https://openapi.youku.com/v2/videos/show.json?client_id=53e6cc67237fc59a&video_id=%s" % vid, headers=UA))
+        if float(j.get("duration") or 0) < 120: return None      # short clip = preview, not the episode
+        t = datetime.datetime.fromisoformat(str(j.get("published"))).replace(tzinfo=datetime.timezone(datetime.timedelta(hours=8)))
+        return int(t.timestamp() * 1000)
+    except Exception:
+        return None
     return None
 
 def bilibili(season_id):

@@ -4,7 +4,7 @@ Discovery (AniList seasons/airing + Jikan/Kitsu seasons) -> multi-source verific
 Syoboi, Crunchyroll RSS, Simkl, TVmaze, AnimeSchedule, Bangumi, YouTube, Hikka, Shikimori) -> episodes.json (schema 1, same
 fields the old bot wrote) + watchlist.json + health section. No AI.
 Usage: build_tracker.py [--out PATH] [--links PATH] [--state DIR]"""
-import argparse, re, json, os, sys, time, urllib.request
+import argparse, re, json, os, sys, time, urllib.request, glob
 from datetime import datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -338,6 +338,17 @@ def main():
         recs[k] = rec
     # 3b) donghua: official platform lists (platform numbering wins; required for CN releases)
     dmap = {k: v for k, v in load(os.path.join(HERE, "donghua_map.json"), {}).items() if not k.startswith("_")}
+    published_keys = set()   # (anilist_id, episode) already on the site: backfill must not re-add or re-time them
+    for _fn in glob.glob(os.path.join(ROOT, "..", "data", "days", "*.json")) + glob.glob(os.path.join(ROOT, "data", "days", "*.json")):
+        for _e in (load(_fn, {}) or {}).get("episodes", []):
+            published_keys.add((_e.get("anilist_id"), _e.get("episode")))
+    for _fn in glob.glob(os.path.join(ROOT, "..", "data", "series", "*.json")) + glob.glob(os.path.join(ROOT, "data", "series", "*.json")):
+        if _fn.endswith("index.json"): continue
+        try: _aid = int(os.path.basename(_fn)[:-5])
+        except Exception: continue
+        for _e in (load(_fn, {}) or {}).get("episodes", []):
+            if _e.get("air_time_utc"): published_keys.add((_aid, _e.get("episode")))
+
     auto_p = os.path.join(a.state, "donghua_map_auto.json"); auto = load(auto_p, {})
     retired = {k for k, v in wl.get("shows", {}).items() if v.get("retired_utc")}
     cn_ids = [int(k) for k, v in wl.get("shows", {}).items() if v.get("country") == "CN" and k not in retired] \
@@ -364,6 +375,7 @@ def main():
         if k not in dmap and k not in retired and any(v.get(p) for p in ("tencent", "iqiyi", "youku", "bilibili", "iq_album")): dmap[k] = v
     ENR = load("/workspace/anime-enrichment/enrich.json", {}).get("series", {}) or load(os.path.join(ROOT, "enrichment/enrich.json"), {}).get("series", {})
     dst_p = os.path.join(a.state, "donghua_state.json"); dst = load(dst_p, {}); dn = derr = 0
+    corrected_detection = set(); dst_air = {}; st_detection = {}
     for k, ent in dmap.items():
         best, obs_, errs = DH.latest_for(ent)
         if errs: derr += 1
@@ -413,8 +425,20 @@ def main():
         ep = best["episode"] - off
         if st.get("episode") == ep and st.get("baseline_only"):
             st["checked_utc"] = now.strftime("%Y-%m-%dT%H:%M:%SZ"); continue
-        if st.get("episode") == ep and st.get("air_utc") and st["air_utc"] <= now.strftime("%Y-%m-%dT%H:%M:%SZ"):
+        # the stored episode may be the cumulative platform number while ep is the season number (offset applied later)
+        same_latest = st.get("episode") == ep or (isinstance(st.get("platform_episode"), int) and st.get("platform_episode") == best.get("episode"))
+        if same_latest and st.get("air_utc") and st["air_utc"] <= now.strftime("%Y-%m-%dT%H:%M:%SZ"):
             air = datetime.fromisoformat(st["air_utc"].replace("Z", "+00:00"))
+            # a time that was only the detection time ("first seen") is replaced by the platform publish time when known
+            if st.get("air_source") == "first seen on platform list" and best.get("publish_ms"):
+                pt = datetime.fromtimestamp(best["publish_ms"] / 1000, UTC)
+                if pt <= now and air - timedelta(days=7) <= pt <= air + timedelta(hours=1):
+                    air_before = st["air_utc"]
+                    print("donghua %s: episode %s detection time %s -> platform publish time %s" % (k, ep, st["air_utc"], pt.strftime("%Y-%m-%dT%H:%M:%SZ")), flush=True)
+                    air = pt; st["air_utc"] = pt.strftime("%Y-%m-%dT%H:%M:%SZ"); st["air_source"] = "platform publish time"
+                    dst_air["%s:%s" % (aid, ep)] = st["air_utc"]
+                    corrected_detection.add("%s:%s" % (aid, ep))
+                    st_detection["%s:%s" % (aid, ep)] = air_before
         else:
             air = None; how = None
             if best.get("publish_ms"): air = datetime.fromtimestamp(best["publish_ms"] / 1000, UTC); how = "platform publish time"
@@ -470,14 +494,19 @@ def main():
         for rk in [rk for rk, r in recs.items() if same_scale and not ent.get("anilist_numbering_wrong") and r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and r["episode"] < ep
                    and r.get("air_time_utc", "") > now.strftime("%Y-%m-%dT%H:%M:%SZ") and not r.get("is_rerun")]:
             del recs[rk]   # AniList schedules a number the platform already passed -> its numbering is off
-        if air < keep_from: continue
+        latest_in_window = air >= keep_from
         key = "%s:%s" % (aid, ep)
         agree = ["platform:" + o["platform"] for o in obs_ if o["episode"] - off == ep]
         for o in allobs:
             if (o.get("anilist_id") or (o.get("ids") or {}).get("anilist")) == aid and o.get("ep") == ep and o["source"] not in agree: agree.append(o["source"])
-        if key in recs:
+        if not latest_in_window:
+            r = None   # latest episode is older than the keep window: do not re-list it, but still backfill gaps below
+        elif key in recs:
             r = recs[key]; r["sources_agreed"] = sorted(set(r.get("sources_agreed", []) + agree))
-        else:
+            # only a record that still carries the detection time is moved; a record with its own scheduled time stays
+            if key in corrected_detection and r.get("air_time_utc") == st_detection.get(key):
+                r["air_time_utc"] = air.strftime("%Y-%m-%dT%H:%M:%SZ")
+        elif key not in recs:
             m = meta.get(aid)
             if not m:
                 try: m = meta_for([aid]).get(aid); meta[aid] = m
@@ -485,12 +514,13 @@ def main():
             if not m or adult(m): continue
             r = base_rec(aid, ep, air.strftime("%Y-%m-%dT%H:%M:%SZ"), m); r["cross_check"] = {}; r["sources_agreed"] = agree
             recs[key] = r; dn += 1
-        n_ind = len(r["sources_agreed"])
-        r.update({"new_or_rerun": "new", "is_rerun": False, "release_status": "released",
+        if r is not None:
+          n_ind = len(r["sources_agreed"])
+          r.update({"new_or_rerun": "new", "is_rerun": False, "release_status": "released",
                   "confidence": "high" if n_ind >= 2 else "medium", "verification_level": 2 if n_ind >= 2 else 1,
                   "platform_episode": best["episode"], "platform_episode_url": best.get("url"),
                   "notes": "auto: official platform list (%s) latest = %d%s" % (best["platform"], best["episode"], " (offset %d)" % off if off else "")})
-        r["cross_check"] = dict(r.get("cross_check") or {}, official_platform={"platform": best["platform"], "url": best.get("url"), "episode": best["episode"]})
+          r["cross_check"] = dict(r.get("cross_check") or {}, official_platform={"platform": best["platform"], "url": best.get("url"), "episode": best["episode"]})
         # earlier released platform episodes that no source listed (e.g. a show with no AniList schedule that dropped several
         # episodes at once): add those aired within keep_days_back, with the platform publish time
         for o in obs_:
@@ -500,7 +530,20 @@ def main():
                 pkey = "%s:%s" % (aid, pep)
                 if pkey in recs: continue
                 pair = datetime.fromtimestamp(pe["publish_ms"] / 1000, UTC)
-                if pair > now or pair < keep_from: continue
+                # backfill only a gap: the episode is not on the site, and the site lists both neighbouring episodes
+                # (so episodes from before the site started tracking, and season archives, are not added)
+                if (aid, pep) in published_keys: continue
+                if off and (aid, pe["episode"]) in published_keys: continue   # already listed under the cumulative platform number
+                # Da Wei Pian keeps cumulative rows (e.g. 716) whose offset differs by a few from the learned one (285);
+                # such a row is the season episode, so do not add the season number again
+                if off and any(a == aid and isinstance(n, int) and n > ep + 20 and abs((n - pep) - off) <= 4 for a, n in published_keys):
+                    continue
+                _below = [n for a, n in published_keys if a == aid and isinstance(n, int) and n < pep]
+                _above = [n for a, n in published_keys if a == aid and isinstance(n, int) and pep < n <= ep]
+                # the nearest listed episode below must be close: a hole between listed neighbours, not an episode
+                # from before this series started being listed (those have only much older archive rows below them)
+                if not _below or pep - max(_below) > 8 or not _above: continue
+                if pair > now or pair < now - timedelta(days=30) or pep < ep - 8: continue
                 m = meta.get(aid)
                 if not m:
                     try: m = meta_for([aid]).get(aid); meta[aid] = m
@@ -522,6 +565,14 @@ def main():
                 if e.get(f) and not recs[k].get(f): recs[k][f] = e[f]
             continue
         if air >= keep_from and (air < vstart or e.get("is_rerun") or e.get("release_status")): recs[k] = e
+    _prev_air = {"%s:%s" % (e.get("anilist_id"), e.get("episode")): e.get("air_time_utc") for e in prev_eps if isinstance(e, dict)}
+    for key in corrected_detection:
+        if key not in recs or key not in dst_air: continue
+        # the previous record is the published one: correct it only if it still carries the detection time
+        if _prev_air.get(key, st_detection.get(key)) == st_detection.get(key):
+            recs[key]["air_time_utc"] = dst_air[key]
+        elif key in _prev_air:
+            recs[key]["air_time_utc"] = _prev_air[key]
     # self-correction of carried records ----------------------------------------------------------
     # 1) cumulative platform numbers recorded before the season offset was known (e.g. 207 = season 31)
     _offs = {}
