@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T05:56+03:00",
+ "generated_at_riyadh": "2027-01-02T06:27+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
@@ -17,11 +17,6 @@
    "observations": 102,
    "secs": 0
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 26,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 44,
@@ -30,7 +25,12 @@
   "hikka": {
    "ok": true,
    "observations": 577,
-   "secs": 4
+   "secs": 5
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 26,
+   "secs": 7
   },
   "simkl": {
    "ok": true,
@@ -49,13 +49,13 @@
   },
   "syoboi": {
    "ok": true,
-   "observations": 352,
+   "observations": 355,
    "secs": 11
   },
   "youtube": {
    "ok": true,
    "observations": 0,
-   "secs": 46
+   "secs": 55
   },
   "donghua_platforms": {
    "ok": false,
@@ -76,96 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
-   "title_en": null,
-   "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
-   "anilist_id": 202851,
-   "anidb_id": null,
-   "mal_id": 63240,
-   "episode": 206,
-   "episode_total": 52,
-   "air_time_utc": "2026-12-26T03:00:00Z",
-   "platform": [
-    "Bilibili",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Bilibili",
-     "url": "https://www.bilibili.com/bangumi/play/ep3854830",
-     "episode": 206
-    }
-   },
-   "sources_agreed": [
-    "platform:Bilibili"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 206,
-   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3854830",
-   "notes": "auto: official platform list (Bilibili) latest = 206",
-   "released_at_utc": "2026-12-29T17:27:23Z"
-  },
-  {
-   "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
-   "title_en": null,
-   "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
-   "anilist_id": 202851,
-   "anidb_id": null,
-   "mal_id": 63240,
-   "episode": 30,
-   "episode_total": 52,
-   "air_time_utc": "2026-12-26T03:00:00Z",
-   "platform": [
-    "Bilibili",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Bilibili",
-     "url": "https://www.bilibili.com/bangumi/play/ep3854830",
-     "episode": 206
-    }
-   },
-   "sources_agreed": [
-    "platform:Bilibili",
-    "simkl",
-    "animeschedule"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 206,
-   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3854830",
-   "notes": "auto: official platform list (Bilibili) latest = 206 (offset 176)",
-   "released_at_utc": "2026-12-26T03:06:50Z"
-  },
   {
    "title": "Crayon Shin-chan",
    "title_en": "Shin Chan",
@@ -5903,9 +5813,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T02:56:43Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6448,8 +6357,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T03:27:37Z"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -8362,7 +8272,52 @@
      "Bangumi: الموسم الحلقة 31 = الترقيم التراكمي 207"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, simkl)"
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, simkl)",
+   "release_status": "held_no_platform_listing"
+  },
+  {
+   "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
+   "title_en": null,
+   "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
+   "anilist_id": 202851,
+   "anidb_id": null,
+   "mal_id": 63240,
+   "episode": 207,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-02T03:00:00Z",
+   "platform": [
+    "Bilibili",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Bilibili",
+     "url": "https://www.bilibili.com/bangumi/play/ep3854831",
+     "episode": 207
+    }
+   },
+   "sources_agreed": [
+    "platform:Bilibili"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 207,
+   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3854831",
+   "notes": "auto: official platform list (Bilibili) latest = 207",
+   "released_at_utc": "2027-01-02T03:27:37Z"
   },
   {
    "title": "Marronnier Oukoku no Shichinin no Kishi",
@@ -8424,6 +8379,39 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Mahou no Princess Minky Momo",
+   "title_en": "Fairy Princess Minky Momo",
+   "title_ar": "مغامرات حنين",
+   "anilist_id": 518,
+   "anidb_id": null,
+   "mal_id": 518,
+   "episode": 14,
+   "episode_total": 63,
+   "air_time_utc": "2027-01-02T04:00:00Z",
+   "platform": [
+    "Crunchyroll",
+    "Instagram",
+    "Twitter"
+   ],
+   "jp_tv_stations": "TOKYO MX2",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mahou Shoujo"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 1982",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -64012,5 +64000,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T02:56:43Z"
+ "last_checked_utc": "2027-01-02T03:27:37Z"
 }
