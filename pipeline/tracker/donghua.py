@@ -5,25 +5,69 @@ import json, re, time, urllib.parse
 import crosscheck as CC
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
-TQ = "https://pbaccess.video.qq.com/trpc.universal_backend_service.page_server_rpc.PageServer/GetPageData?video_appid=3000010&vplatform=2"
+# Since 2026-12-31 the old PageServer/GetPageData episode-list call answers with an empty module list.
+# The current v.qq.com detail page loads the same public episode list through PageService/getPage.
+TQ = "https://pbaccess.video.qq.com/trpc.vector_layout.page_view.PageService/getPage?video_appid=3000010&vversion_platform=2&vversion_name=8.5.96"
+TQ_HEADERS = dict(UA, **{"Content-Type": "application/json", "Origin": "https://v.qq.com", "Referer": "https://v.qq.com/"})
 
-def _tq_page(cid, ctx=""):
-    body = {"page_params": {"req_from": "web_vsite", "page_id": "vsite_episode_list", "page_type": "detail_operation", "id_type": "1",
-            "page_size": "", "cid": cid, "vid": "", "lid": "", "page_num": "", "page_context": ctx, "detail_page_type": "1"}, "has_cache": 1}
-    b = CC.http(TQ, json.dumps(body).encode(), dict(UA, **{"Content-Type": "application/json", "Origin": "https://v.qq.com", "Referer": "https://v.qq.com/"}))
-    return json.loads(b)["data"]["module_list_datas"][0]["module_datas"][0]
+def _tq_post(page_params, bypass):
+    body = {"page_params": page_params, "page_bypass_params": bypass, "page_context": {}}
+    j = json.loads(CC.http(TQ, json.dumps(body).encode(), TQ_HEADERS))
+    if j.get("ret") not in (0, None): raise RuntimeError("Tencent ret=%s %s" % (j.get("ret"), str(j.get("msg"))[:80]))
+    for c in (j.get("data") or {}).get("CardList") or []:
+        if c.get("type") == "pc_web_episode_list": return c
+    return None
+
+def _tq_main(cid):
+    return _tq_post({"req_from": "web_vsite", "page_type": "detail_operation", "id_type": "1", "cid": cid, "vid": "", "lid": "",
+                     "page_num": "", "page_context": "", "detail_page_type": "1"},
+                    {"params": {"caller_id": "3000010", "platform_id": "2"}, "scene": "desk_detail", "app_version": ""})
+
+def _tq_tab(cid, page_id, ctx):
+    return _tq_post({"cid": cid, "vid": "", "page_id": page_id, "page_context": ctx, "page_type": "detail_operation",
+                     "new_mark_label_enabled": "1", "req_from": "", "is_pc_new_detail_page": "1", "is_from_web_flyflow": "0"},
+                    {"params": {"caller_id": "3000010", "platform_id": "2", "page_type": "detail_operation", "page_id": page_id,
+                      "data_mode": "default", "user_mode": "default", "new_mark_label_enabled": "1"}, "scene": "operation", "app_version": ""})
+
+def _tq_items(card):
+    """(episode, vid, is_trailer, play_title) for numbered episode entries of one episode-list card."""
+    out = []
+    ch = (card or {}).get("children_list") or {}
+    groups = ch.values() if isinstance(ch, dict) else ch
+    for g in groups:
+        for x in (g.get("cards") or []) if isinstance(g, dict) else []:
+            p = x.get("params") or {}
+            vid = p.get("vid") or x.get("id")
+            if not vid or not str(p.get("title", "")).isdigit(): continue
+            out.append((int(p["title"]), vid, p.get("is_trailer") == "1", p.get("play_title")))
+    return out
+
+def _tq_released(items):
+    """Released numbered episodes. The list repeats episodes in a second block flagged is_trailer=1, so an episode counts
+    as released when at least one of its entries is not a trailer; previews of upcoming episodes appear only as trailers."""
+    released = {}
+    for n, vid, trailer, title in items:
+        if not trailer and n not in released: released[n] = (vid, title)
+    return released
 
 def tencent(cid):
-    md = _tq_page(cid)
-    tabs = json.loads((md.get("module_params") or {}).get("tabs") or "[]")
-    if tabs and not tabs[-1].get("selected"): md = _tq_page(cid, tabs[-1]["page_context"])
-    best = None
-    for it in md["item_data_lists"]["item_datas"]:
-        p = it.get("item_params") or {}
-        if p.get("is_trailer") == "1" or not p.get("vid") or not str(p.get("title", "")).isdigit(): continue
-        n = int(p["title"])
-        if not best or n > best[0]: best = (n, "https://v.qq.com/x/cover/%s/%s.html" % (cid, p["vid"]), p.get("play_title"))
-    return best and {"episode": best[0], "url": best[1], "title": best[2], "platform": "Tencent Video"}
+    card = _tq_main(cid)
+    if card is None: return None
+    items = _tq_items(card)
+    tabs = json.loads((card.get("params") or {}).get("tabs") or "[]")
+    page_id = (card.get("params") or {}).get("page_id") or "vsite_episode_list"
+    # walk tabs from the last one back until a released episode is found (the last tab can hold only upcoming previews)
+    i = len(tabs) - 1
+    while i >= 0 and not tabs[i].get("selected"):
+        tab_items = _tq_items(_tq_tab(cid, page_id, tabs[i].get("page_context") or ""))
+        items += tab_items
+        if _tq_released(tab_items): break
+        i -= 1
+        time.sleep(0.3)
+    released = _tq_released(items)
+    if not released: return None
+    n = max(released); vid, title = released[n]
+    return {"episode": n, "url": "https://v.qq.com/x/cover/%s/%s.html" % (cid, vid), "title": title, "platform": "Tencent Video"}
 
 def iqiyi(aid):
     h = dict(UA, Referer="https://www.iqiyi.com/")
@@ -47,8 +91,10 @@ def youku(show_id, keyword):
         if cd.get("showId") != show_id and cd.get("realShowId") != show_id: continue
         s = json.dumps(comp, ensure_ascii=False)
         m = re.search(r"更新至(\d+)", s)
+        # finished shows show "N集全" / "全N集" instead of "更新至N"
+        if not m: m = re.search(r"(\d+)集全|全(\d+)集", s)
         if not m: return None
-        n = int(m.group(1)); url = None
+        n = int(m.group(1) or m.group(2)); url = None
         for vid, disp, stage in re.findall(r'"videoId": ?"([^"]+)".{0,200}?"displayName": ?"(\d+)", ?"showVideoStage": ?("?\d*"?|null)', s):
             if int(disp) == n and stage != "null": url = "https://v.youku.com/v_show/id_%s.html" % vid
         return {"episode": n, "url": url, "title": None, "platform": "Youku"}
