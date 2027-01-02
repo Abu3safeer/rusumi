@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-01T22:56+03:00",
- "window_riyadh": "2026-12-25..2027-07-01",
+ "generated_at_riyadh": "2027-01-02T03:35+03:00",
+ "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 23
+   "observations": 24
   },
   "shikimori": {
    "ok": true,
-   "observations": 103,
+   "observations": 102,
    "secs": 1
   },
   "crunchyroll": {
@@ -17,30 +17,30 @@
    "observations": 50,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 15,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
-   "observations": 40,
+   "observations": 44,
    "secs": 1
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 20,
+   "secs": 3
   },
   "hikka": {
    "ok": true,
-   "observations": 578,
-   "secs": 5
+   "observations": 577,
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 379,
+   "observations": 358,
    "secs": 8
   },
   "simkl": {
    "ok": true,
    "observations": 1036,
-   "secs": 9
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
@@ -49,24 +49,24 @@
   },
   "tvmaze": {
    "ok": true,
-   "observations": 428,
-   "secs": 13
+   "observations": 403,
+   "secs": 19
   },
   "bangumi": {
    "ok": true,
-   "observations": 26,
-   "secs": 33
+   "observations": 27,
+   "secs": 28
   },
   "donghua_platforms": {
    "ok": false,
-   "shows": 40,
-   "new_records": 10,
+   "shows": 36,
+   "new_records": 8,
    "errors": 23
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 230,
-   "with_ar": 90
+   "shows": 229,
+   "with_ar": 89
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,99 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Ghost Meets Gal!",
-   "title_en": "Ghost Meets Gal!",
-   "title_ar": "شبح يلتقي بفتاة!",
-   "anilist_id": 214703,
-   "anidb_id": null,
-   "mal_id": 64718,
-   "episode": 14,
-   "episode_total": 14,
-   "air_time_utc": "2026-12-25T23:00:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "YouTube",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "youtube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, youtube)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-25T23:08:54Z"
-  },
-  {
-   "title": "Rilakkuma",
-   "title_en": "RILAKKUMA",
-   "title_ar": "ريلاكوما",
-   "anilist_id": 183231,
-   "anidb_id": null,
-   "mal_id": 60153,
-   "episode": 38,
-   "episode_total": null,
-   "air_time_utc": "2026-12-26T00:26:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll",
-    "YouTube",
-    "YouTube",
-    "Official Site"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV_SHORT",
-   "country": "JP",
-   "genres": [
-    "Fantasy",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "tvmaze: TVmaze يستخدم ترقيم المواسم: S3E14 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)"
-    ]
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, simkl)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T00:44:31Z"
-  },
   {
    "title": "Lian Qi Shiwan Nian",
    "title_en": null,
@@ -6168,9 +6075,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2027-01-01T19:56:21Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6713,8 +6619,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T00:35:20Z"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -6946,8 +6853,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "livechart",
-    "shikimori"
+    "livechart"
    ],
    "sources_conflicting": [],
    "cross_check": {
@@ -6955,7 +6861,7 @@
      "livechart: ترقيم تراكمي: 11 = الحلقة 1 داخل الموسم"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, livechart, shikimori)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, livechart)",
    "release_status": "released",
    "released_at_utc": "2027-01-01T14:03:17Z"
   },
@@ -7207,7 +7113,6 @@
     "animeschedule",
     "crunchyroll",
     "livechart",
-    "shikimori",
     "simkl",
     "syoboi",
     "tvmaze"
@@ -7216,7 +7121,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, crunchyroll, livechart, shikimori, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, crunchyroll, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2027-01-01T14:03:17Z"
   },
@@ -7518,7 +7423,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "hikka",
     "livechart",
     "shikimori",
     "simkl"
@@ -7527,7 +7431,7 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, hikka, livechart, shikimori, simkl)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, livechart, shikimori, simkl)",
    "release_status": "released",
    "released_at_utc": "2027-01-01T19:56:21Z"
   },
@@ -7551,6 +7455,614 @@
    ],
    "is_ecchi": false,
    "season": "خريف 1969",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 53,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T21:35:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 54,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T21:40:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 55,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T21:45:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 56,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T21:50:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 57,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T21:55:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 58,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T22:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 59,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T22:05:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 60,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T22:10:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 61,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T22:15:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 62,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T22:20:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 63,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T22:25:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 64,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T22:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 65,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T22:35:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 66,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T22:40:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 67,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T22:45:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 68,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T22:50:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 69,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T22:55:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 70,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T23:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 71,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-01T23:05:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -7590,13 +8102,20 @@
    "season": "ربيع 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "shikimori"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 3 sources agree (anilist, animeschedule, shikimori)",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T00:35:20Z"
   },
   {
    "title": "Zeri Feisheng",
@@ -7623,13 +8142,150 @@
    "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "bangumi",
+    "hikka"
+   ],
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 4 sources agree (anilist, animeschedule, bangumi, hikka)"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 72,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-02T01:15:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 73,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-02T01:20:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Norimono Man: Mobile Land no Car-kun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 116258,
+   "anidb_id": null,
+   "mal_id": 41384,
+   "episode": 74,
+   "episode_total": 104,
+   "air_time_utc": "2027-01-02T01:25:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Marronnier Oukoku no Shichinin no Kishi",
+   "title_en": "The Seven Knights of the Marronnier Kingdom",
+   "title_ar": "فرسان مملكة مارونييه السبعة",
+   "anilist_id": 212799,
+   "anidb_id": null,
+   "mal_id": 64326,
+   "episode": 1,
+   "episode_total": 20,
+   "air_time_utc": "2027-01-02T01:30:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Amazon Prime Video"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Douluo Dalu 2: Jueshi Tangmen",
@@ -8038,6 +8694,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 29,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-03T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -9535,7 +10227,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Toratsugumi: Tsugumi Project",
+   "title": "Toratsugumi: TSUGUMI PROJECT",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 214055,
@@ -11412,6 +12104,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 30,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-10T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -13382,7 +14110,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Toratsugumi: Tsugumi Project",
+   "title": "Toratsugumi: TSUGUMI PROJECT",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 214055,
@@ -15289,6 +16017,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 31,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-17T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -17440,7 +18204,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Toratsugumi: Tsugumi Project",
+   "title": "Toratsugumi: TSUGUMI PROJECT",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 214055,
@@ -19305,6 +20069,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 32,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-24T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -21412,7 +22212,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Toratsugumi: Tsugumi Project",
+   "title": "Toratsugumi: TSUGUMI PROJECT",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 214055,
@@ -23210,6 +24010,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 33,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-31T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -25524,7 +26360,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Toratsugumi: Tsugumi Project",
+   "title": "Toratsugumi: TSUGUMI PROJECT",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 214055,
@@ -27319,6 +28155,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 34,
+   "episode_total": 52,
+   "air_time_utc": "2027-02-07T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -29365,7 +30237,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Toratsugumi: Tsugumi Project",
+   "title": "Toratsugumi: TSUGUMI PROJECT",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 214055,
@@ -31094,6 +31966,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 35,
+   "episode_total": 52,
+   "air_time_utc": "2027-02-14T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -33075,7 +33983,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Toratsugumi: Tsugumi Project",
+   "title": "Toratsugumi: TSUGUMI PROJECT",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 214055,
@@ -34838,6 +35746,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 36,
+   "episode_total": 52,
+   "air_time_utc": "2027-02-21T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -36782,7 +37726,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Toratsugumi: Tsugumi Project",
+   "title": "Toratsugumi: TSUGUMI PROJECT",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 214055,
@@ -38511,6 +39455,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 37,
+   "episode_total": 52,
+   "air_time_utc": "2027-02-28T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -40523,7 +41503,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Toratsugumi: Tsugumi Project",
+   "title": "Toratsugumi: TSUGUMI PROJECT",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 214055,
@@ -42286,6 +43266,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 38,
+   "episode_total": 52,
+   "air_time_utc": "2027-03-07T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -44227,7 +45243,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Toratsugumi: Tsugumi Project",
+   "title": "Toratsugumi: TSUGUMI PROJECT",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 214055,
@@ -45884,6 +46900,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 39,
+   "episode_total": 52,
+   "air_time_utc": "2027-03-14T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -47758,7 +48810,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Toratsugumi: Tsugumi Project",
+   "title": "Toratsugumi: TSUGUMI PROJECT",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 214055,
@@ -49459,6 +50511,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 40,
+   "episode_total": 52,
+   "air_time_utc": "2027-03-21T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Kaketa Tsuki no Mercedes",
    "title_en": "Mercedes and the Waning Moon",
    "title_ar": null,
@@ -51142,7 +52230,7 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Toratsugumi: Tsugumi Project",
+   "title": "Toratsugumi: TSUGUMI PROJECT",
    "title_en": null,
    "title_ar": null,
    "anilist_id": 214055,
@@ -52559,6 +53647,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 41,
+   "episode_total": 52,
+   "air_time_utc": "2027-03-28T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -54147,6 +55271,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 42,
+   "episode_total": 52,
+   "air_time_utc": "2027-04-04T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -55098,6 +56258,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 43,
+   "episode_total": 52,
+   "air_time_utc": "2027-04-11T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -56011,6 +57207,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 44,
+   "episode_total": 52,
+   "air_time_utc": "2027-04-18T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -56808,6 +58040,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 45,
+   "episode_total": 52,
+   "air_time_utc": "2027-04-25T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -57627,6 +58895,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 46,
+   "episode_total": 52,
+   "air_time_utc": "2027-05-02T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -58402,6 +59706,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 47,
+   "episode_total": 52,
+   "air_time_utc": "2027-05-09T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -59166,6 +60506,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 48,
+   "episode_total": 52,
+   "air_time_utc": "2027-05-16T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -59989,6 +61365,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 49,
+   "episode_total": 52,
+   "air_time_utc": "2027-05-23T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -60730,6 +62142,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 50,
+   "episode_total": 52,
+   "air_time_utc": "2027-05-30T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -61432,6 +62880,42 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 51,
+   "episode_total": 52,
+   "air_time_utc": "2027-06-06T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -62048,6 +63532,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 52,
+   "episode_total": 52,
+   "air_time_utc": "2027-06-13T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -63246,5 +64766,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-01T19:56:21Z"
+ "last_checked_utc": "2027-01-02T00:35:20Z"
 }
