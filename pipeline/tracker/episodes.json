@@ -1,25 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T20:46+03:00",
+ "generated_at_riyadh": "2027-01-02T21:46+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 26
   },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
-  },
   "shikimori": {
    "ok": true,
    "observations": 102,
    "secs": 1
   },
-  "bangumi": {
+  "youtube": {
    "ok": true,
-   "observations": 28,
+   "observations": 48,
    "secs": 1
   },
   "livechart": {
@@ -27,20 +22,20 @@
    "observations": 44,
    "secs": 1
   },
-  "youtube": {
+  "crunchyroll": {
    "ok": true,
-   "observations": 48,
-   "secs": 4
+   "observations": 50,
+   "secs": 2
   },
   "hikka": {
    "ok": true,
-   "observations": 572,
+   "observations": 571,
    "secs": 5
   },
   "syoboi": {
    "ok": true,
    "observations": 380,
-   "secs": 8
+   "secs": 9
   },
   "simkl": {
    "ok": true,
@@ -52,20 +47,25 @@
    "observations": 152,
    "secs": 10
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 28,
+   "secs": 10
+  },
   "tvmaze": {
    "ok": true,
    "observations": 408,
-   "secs": 26
+   "secs": 24
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 39,
-   "new_records": 20,
+   "new_records": 19,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 220,
+   "shows": 219,
    "with_ar": 85
   }
  },
@@ -76,43 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Seihantai na Kimi to Boku 2nd Season",
-   "title_en": "You and I Are Polar Opposites Season 2",
-   "title_ar": null,
-   "anilist_id": 210031,
-   "anidb_id": null,
-   "mal_id": 63832,
-   "episode": 25,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-26T18:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "Official Site"
-   ],
-   "jp_tv_stations": "MBS毎日放送",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Anne Shirley",
    "title_en": "Anne Shirley",
@@ -8057,7 +8020,6 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
-    "hikka",
     "livechart",
     "simkl"
    ],
@@ -8070,7 +8032,7 @@
      "تنبيه: 2 مصادر مستقلة (crunchyroll, syoboi) تعرض الحلقة 13 بدل 1 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)",
+   "notes": "auto: 4 sources agree (anilist, animeschedule, livechart, simkl)",
    "release_status": "held_low_confidence"
   },
   {
@@ -65254,5 +65216,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T17:46:38Z"
+ "last_checked_utc": "2027-01-02T18:46:58Z"
 }
