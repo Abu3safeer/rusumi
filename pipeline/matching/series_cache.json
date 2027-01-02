@@ -3128,9 +3128,9 @@
     },
     "tmdb": {
      "season": 1,
-     "offset": 0,
-     "from_anilist_episode": 1,
-     "mapping": "default season; resolved by mapped-date-conflict"
+     "offset": -1,
+     "from_anilist_episode": 2,
+     "mapping": "default season; resolved by air-date"
     }
    }
   },
@@ -18746,6 +18746,12 @@
    "airingAt": 1800084600,
    "episode": 1370,
    "mediaId": 966
+  },
+  "8687:950": {
+   "id": 380078,
+   "airingAt": 1800086400,
+   "episode": 950,
+   "mediaId": 8687
   }
  },
  "episode_lists": {
@@ -296757,7 +296763,7 @@
   },
   "tvdb:471062": {
    "official": {
-    "fetched_at": 1798833647.2732391,
+    "fetched_at": 1798877606.6897078,
     "episodes": [
      {
       "season": 0,
@@ -297736,7 +297742,7 @@
   },
   "tmdb:270896": {
    "1": {
-    "fetched_at": 1798833647.3725865,
+    "fetched_at": 1798877606.7711926,
     "episodes": [
      {
       "season": 1,
@@ -298333,7 +298339,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798833647.4733543,
+    "fetched_at": 1798877606.853793,
     "episodes": [
      {
       "season": 2,
@@ -298604,7 +298610,7 @@
   },
   "tmdb:55585": {
    "1": {
-    "fetched_at": 1798833647.5703938,
+    "fetched_at": 1798877606.9296534,
     "episodes": [
      {
       "season": 1,
@@ -298635,7 +298641,7 @@
   },
   "tmdb:322633": {
    "1": {
-    "fetched_at": 1798833647.6669717,
+    "fetched_at": 1798877607.0059905,
     "episodes": [
      {
       "season": 1,
@@ -298658,7 +298664,7 @@
   },
   "tmdb:210953": {
    "1": {
-    "fetched_at": 1798833647.762794,
+    "fetched_at": 1798877607.084011,
     "episodes": [
      {
       "season": 1,
@@ -298760,7 +298766,7 @@
   },
   "tmdb:342826": {
    "1": {
-    "fetched_at": 1798833647.965072,
+    "fetched_at": 1798877607.234145,
     "episodes": [
      {
       "season": 1,
@@ -302065,13 +302071,13 @@
   },
   "tvdb:473648": {
    "official": {
-    "fetched_at": 1798833642.3767977,
+    "fetched_at": 1798877611.628168,
     "episodes": [
      {
       "season": 1,
       "episode": 1,
       "id": 11599229,
-      "title": "TBA",
+      "title": "出会いのすゝめ",
       "date": "2027-01-09",
       "official_season": 1,
       "official_number": 1
@@ -302081,7 +302087,7 @@
   },
   "tmdb:313394": {
    "1": {
-    "fetched_at": 1798833642.6575224,
+    "fetched_at": 1798877611.7815742,
     "episodes": [
      {
       "season": 1,
@@ -302089,7 +302095,7 @@
       "id": 6922488,
       "url": "https://www.themoviedb.org/tv/313394/season/1/episode/1",
       "title": "Episode 1",
-      "date": "2027-01-01"
+      "date": "2027-01-09"
      }
     ]
    }
@@ -302911,7 +302917,7 @@
   },
   "tmdb:200881": {
    "1": {
-    "fetched_at": 1798833650.5114439,
+    "fetched_at": 1798877608.8231664,
     "episodes": [
      {
       "season": 1,
@@ -302980,7 +302986,7 @@
     ]
    },
    "2": {
-    "fetched_at": 1798833650.608031,
+    "fetched_at": 1798877608.9023182,
     "episodes": [
      {
       "season": 2,
@@ -303082,7 +303088,7 @@
   },
   "tvdb:486872": {
    "official": {
-    "fetched_at": 1798833634.6638281,
+    "fetched_at": 1798877598.4482176,
     "episodes": [
      {
       "season": 1,
@@ -303143,7 +303149,7 @@
   },
   "tvdb:458008": {
    "official": {
-    "fetched_at": 1798833650.8938172,
+    "fetched_at": 1798877609.092173,
     "episodes": [
      {
       "season": 1,
@@ -319817,5 +319823,5 @@
    }
   }
  },
- "updated_at_riyadh": "2027-01-02T10:36:23+03:00"
+ "updated_at_riyadh": "2027-01-02T11:13:40+03:00"
 }
