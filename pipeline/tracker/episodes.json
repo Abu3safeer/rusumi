@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T12:33+03:00",
+ "generated_at_riyadh": "2027-01-02T13:05+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
@@ -14,7 +14,7 @@
   },
   "crunchyroll": {
    "ok": true,
-   "observations": 52,
+   "observations": 50,
    "secs": 1
   },
   "livechart": {
@@ -22,20 +22,25 @@
    "observations": 44,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 27,
+   "secs": 2
+  },
   "hikka": {
    "ok": true,
    "observations": 575,
-   "secs": 5
+   "secs": 3
   },
   "youtube": {
    "ok": true,
    "observations": 49,
-   "secs": 5
+   "secs": 4
   },
   "syoboi": {
    "ok": true,
-   "observations": 381,
-   "secs": 8
+   "observations": 378,
+   "secs": 7
   },
   "simkl": {
    "ok": true,
@@ -47,11 +52,6 @@
    "observations": 152,
    "secs": 10
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 27,
-   "secs": 31
-  },
   "tvmaze": {
    "ok": true,
    "observations": 403,
@@ -60,7 +60,7 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 21,
+   "new_records": 20,
    "errors": 0
   },
   "arabic_titles": {
@@ -76,86 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Wu Dong Qiankun 7",
-   "title_en": null,
-   "title_ar": "وو دونغ تشيان كون - الموسم السابع",
-   "anilist_id": 206215,
-   "anidb_id": null,
-   "mal_id": 62717,
-   "episode": 7,
-   "episode_total": 24,
-   "air_time_utc": "2026-12-26T10:00:00Z",
-   "platform": [
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc002006ukshj8/u4103u02g16.html",
-     "episode": 7
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video",
-    "simkl"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "high",
-   "verification_level": 2,
-   "platform_episode": 7,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006ukshj8/u4103u02g16.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 7",
-   "released_at_utc": "2026-12-26T10:48:46Z"
-  },
-  {
-   "title": "Kidou Senshi Gundam Unicorn RE: 0096",
-   "title_en": "MOBILE SUIT GUNDAM UNICORN RE:0096",
-   "title_ar": "كاندام يونيكورن آر إي 0096",
-   "anilist_id": 21658,
-   "anidb_id": null,
-   "mal_id": 32792,
-   "episode": 16,
-   "episode_total": 22,
-   "air_time_utc": "2026-12-26T10:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Drama",
-    "Mecha",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2016",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Kidou Senshi Gundam SEED DESTINY",
    "title_en": "Mobile Suit Gundam Seed Destiny",
@@ -4547,7 +4467,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "crunchyroll",
     "livechart",
     "simkl",
     "syoboi",
@@ -4560,7 +4479,7 @@
      "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
     ]
    },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
+   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
    "release_status": "released",
    "released_at_utc": "2026-12-30T12:32:56Z"
   },
@@ -5615,8 +5534,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T10:05:38Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6203,9 +6123,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T09:33:28Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -8928,6 +8847,7 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "crunchyroll",
     "hikka",
     "livechart",
     "platform:Tencent Video",
@@ -9210,13 +9130,26 @@
    "season": "خريف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "platform:Tencent Video",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002006ukshj8/p41039uig6k.html",
+     "episode": 8
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 8",
+   "release_status": "released",
+   "platform_episode": 8,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006ukshj8/p41039uig6k.html",
+   "released_at_utc": "2027-01-02T10:05:38Z"
   },
   {
    "title": "Holo no Graffiti",
@@ -64302,5 +64235,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T09:33:28Z"
+ "last_checked_utc": "2027-01-02T10:05:38Z"
 }
