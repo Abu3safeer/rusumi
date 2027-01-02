@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T18:28:41+03:00",
+ "generated_at_riyadh": "2027-01-02T19:15:06+03:00",
  "source_generated_at": "2027-01-02T18:22+03:00",
  "counts": {
-  "total": 285,
+  "total": 287,
   "full": 131,
-  "partial": 137,
+  "partial": 139,
   "unmatched": 17
  },
  "matches": [
@@ -21324,6 +21324,122 @@
     "anidb"
    ],
    "matched_at_riyadh": "2027-01-02T18:28:41+03:00"
+  },
+  {
+   "key": "210199:2",
+   "anilist_id": 210199,
+   "episode": 2,
+   "series": {
+    "romaji": "The Fable 2nd Season",
+    "english": "The Fable Season 2",
+    "native": "ザ・ファブル 第2期"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/210199",
+    "format": "TV",
+    "episodes_total": null,
+    "air_time_utc": "2027-01-16T15:55:00Z",
+    "air_time_riyadh": "2027-01-16T18:55:00+03:00",
+    "air_date_jst": "2027-01-17",
+    "airing_schedule_id": 424748,
+    "confirmed_by_airingSchedule": true,
+    "source_air_time_utc": "2027-01-16T15:55:00Z"
+   },
+   "mal_id": 63885,
+   "anidb": {
+    "series_id": 19990,
+    "series_url": "https://anidb.net/anime/19990",
+    "series_name": "The Fable (2027)",
+    "series_name_en": null,
+    "series_name_ja": "ザ・ファブル (2027)",
+    "season_number": 1,
+    "episode_number": 2,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (AniDB episode is listed in the mirrors but has no eid yet), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_listed_but_no_eid"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E2",
+    "anidb": "E2"
+   },
+   "notes": [],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T19:15:05+03:00"
+  },
+  {
+   "key": "211070:2",
+   "anilist_id": 211070,
+   "episode": 2,
+   "series": {
+    "romaji": "Pen to Wappa to Jijitsukon",
+    "english": null,
+    "native": "ペンと手錠と事実婚"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/211070",
+    "format": "TV",
+    "episodes_total": null,
+    "air_time_utc": "2027-01-16T16:00:00Z",
+    "air_time_riyadh": "2027-01-16T19:00:00+03:00",
+    "air_date_jst": "2027-01-17",
+    "airing_schedule_id": 424425,
+    "confirmed_by_airingSchedule": true,
+    "source_air_time_utc": "2027-01-16T16:00:00Z"
+   },
+   "mal_id": 63970,
+   "anidb": {
+    "series_id": 20018,
+    "series_url": "https://anidb.net/anime/20018",
+    "series_name": "Pen to Wappa to Jijitsukon",
+    "series_name_en": null,
+    "series_name_ja": "ペンと手錠と事実婚",
+    "season_number": 1,
+    "episode_number": 2,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E2",
+    "anidb": "E2"
+   },
+   "notes": [],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T19:15:06+03:00"
   }
  ]
 }
