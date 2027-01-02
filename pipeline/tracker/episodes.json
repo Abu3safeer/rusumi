@@ -1,25 +1,25 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T15:08+03:00",
+ "generated_at_riyadh": "2027-01-02T15:39+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 29
-  },
-  "crunchyroll": {
-   "ok": true,
-   "observations": 50,
-   "secs": 0
+   "observations": 28
   },
   "shikimori": {
    "ok": true,
    "observations": 102,
+   "secs": 0
+  },
+  "crunchyroll": {
+   "ok": true,
+   "observations": 50,
    "secs": 1
   },
-  "youtube": {
+  "bangumi": {
    "ok": true,
-   "observations": 49,
+   "observations": 26,
    "secs": 1
   },
   "livechart": {
@@ -27,19 +27,24 @@
    "observations": 44,
    "secs": 1
   },
+  "youtube": {
+   "ok": true,
+   "observations": 49,
+   "secs": 3
+  },
   "hikka": {
    "ok": true,
    "observations": 575,
-   "secs": 5
+   "secs": 7
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 383,
+   "secs": 8
   },
   "simkl": {
    "ok": true,
    "observations": 1043,
-   "secs": 9
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 27,
    "secs": 9
   },
   "animeschedule": {
@@ -47,25 +52,20 @@
    "observations": 152,
    "secs": 10
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 382,
-   "secs": 10
-  },
   "tvmaze": {
    "ok": true,
    "observations": 408,
-   "secs": 25
+   "secs": 30
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 20,
+   "new_records": 29,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 229,
+   "shows": 230,
    "with_ar": 89
   }
  },
@@ -76,6 +76,343 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
+  {
+   "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
+   "title_en": null,
+   "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
+   "anilist_id": 202851,
+   "anidb_id": null,
+   "mal_id": 63240,
+   "episode": 28,
+   "episode_total": 52,
+   "air_time_utc": "2026-12-12T03:00:00Z",
+   "platform": [
+    "Bilibili",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "cross_check": {},
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "sources_agreed": [
+    "platform:Bilibili"
+   ],
+   "platform_episode": 204,
+   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3854828",
+   "notes": "auto: official platform list (Bilibili) episode 204",
+   "released_at_utc": "2027-01-02T12:39:59Z"
+  },
+  {
+   "title": "Diyi Xulie 2",
+   "title_en": "The First Order 2",
+   "title_ar": null,
+   "anilist_id": 206283,
+   "anidb_id": null,
+   "mal_id": 62945,
+   "episode": 2,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-17T03:00:00Z",
+   "platform": [
+    "Bilibili",
+    "Bilibili TV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2027",
+   "cross_check": {},
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "sources_agreed": [
+    "platform:Bilibili"
+   ],
+   "platform_episode": 2,
+   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep8427845",
+   "notes": "auto: official platform list (Bilibili) episode 2",
+   "released_at_utc": "2027-01-02T12:39:59Z"
+  },
+  {
+   "title": "Zhu Xian Final",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206189,
+   "anidb_id": null,
+   "mal_id": 62990,
+   "episode": 21,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-18T01:40:01Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "cross_check": {},
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "platform_episode": 21,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200w9z1axf/p4103gabqd7.html",
+   "notes": "auto: official platform list (Tencent Video) episode 21",
+   "released_at_utc": "2027-01-02T12:39:59Z"
+  },
+  {
+   "title": "Zhu Xian Final",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206189,
+   "anidb_id": null,
+   "mal_id": 62990,
+   "episode": 22,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-18T01:40:01Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "cross_check": {},
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "platform_episode": 22,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200w9z1axf/h4103l4eq3o.html",
+   "notes": "auto: official platform list (Tencent Video) episode 22",
+   "released_at_utc": "2027-01-02T12:39:59Z"
+  },
+  {
+   "title": "Zhu Xian Final",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206189,
+   "anidb_id": null,
+   "mal_id": 62990,
+   "episode": 23,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-18T01:40:01Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "cross_check": {},
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "platform_episode": 23,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200w9z1axf/q41036ivryq.html",
+   "notes": "auto: official platform list (Tencent Video) episode 23",
+   "released_at_utc": "2027-01-02T12:39:59Z"
+  },
+  {
+   "title": "Zhu Xian Final",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206189,
+   "anidb_id": null,
+   "mal_id": 62990,
+   "episode": 24,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-18T01:40:01Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "cross_check": {},
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "platform_episode": 24,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200w9z1axf/n4103lekf42.html",
+   "notes": "auto: official platform list (Tencent Video) episode 24",
+   "released_at_utc": "2027-01-02T12:39:59Z"
+  },
+  {
+   "title": "Zhu Xian Final",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206189,
+   "anidb_id": null,
+   "mal_id": 62990,
+   "episode": 25,
+   "episode_total": 26,
+   "air_time_utc": "2026-12-18T01:40:01Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "cross_check": {},
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "platform_episode": 25,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200w9z1axf/h4103y0lix6.html",
+   "notes": "auto: official platform list (Tencent Video) episode 25",
+   "released_at_utc": "2027-01-02T12:39:59Z"
+  },
+  {
+   "title": "Wan Jie Du Zun 3",
+   "title_en": null,
+   "title_ar": "سيّد العوالم العشرة آلاف - الموسم الثالث",
+   "anilist_id": 185720,
+   "anidb_id": null,
+   "mal_id": 60418,
+   "episode": 236,
+   "episode_total": 280,
+   "air_time_utc": "2026-12-19T01:50:05Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2028",
+   "cross_check": {},
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "platform_episode": 510,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/b4103b2hgui.html",
+   "notes": "auto: official platform list (Tencent Video) episode 510",
+   "released_at_utc": "2027-01-02T12:39:59Z"
+  },
+  {
+   "title": "Wushen Zhuzai",
+   "title_en": "The God of War Dominates",
+   "title_ar": "إله الحرب المسيطر",
+   "anilist_id": 117168,
+   "anidb_id": null,
+   "mal_id": 41409,
+   "episode": 720,
+   "episode_total": 272,
+   "air_time_utc": "2026-12-22T01:50:01Z",
+   "platform": [
+    "Tencent Video",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2020",
+   "cross_check": {},
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "platform_episode": 720,
+   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/a4103dq85sy.html",
+   "notes": "auto: official platform list (Tencent Video) episode 720",
+   "released_at_utc": "2027-01-02T12:39:59Z"
+  },
   {
    "title": "Chiikawa",
    "title_en": "Chiikawa",
@@ -2726,7 +3063,7 @@
    "mal_id": 56524,
    "episode": 256,
    "episode_total": 175,
-   "air_time_utc": "2026-12-28T09:57:00Z",
+   "air_time_utc": "2026-12-28T09:50:02Z",
    "platform": [
     "Weibo",
     "Tencent Video",
@@ -4037,7 +4374,7 @@
    "mal_id": 62734,
    "episode": 19,
    "episode_total": 24,
-   "air_time_utc": "2026-12-30T09:52:00Z",
+   "air_time_utc": "2026-12-30T09:50:02Z",
    "platform": [
     "Tencent Video",
     "WeTV",
@@ -5360,8 +5697,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T12:39:59Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -5403,6 +5741,52 @@
    "notes": "auto: 2 sources agree (anilist, animeschedule)",
    "release_status": "released",
    "released_at_utc": "2026-12-31T09:35:24Z"
+  },
+  {
+   "title": "Wanmei Shijie 7",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 217628,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 290,
+   "episode_total": 52,
+   "air_time_utc": "2026-12-31T09:50:02Z",
+   "platform": [
+    "Tencent Video",
+    "WeTV",
+    "YouTube",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mcv8hkc8zk8lnov/t4103255gyj.html",
+     "episode": 290
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 290,
+   "platform_episode_url": "https://v.qq.com/x/cover/mcv8hkc8zk8lnov/t4103255gyj.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 290",
+   "released_at_utc": "2027-01-02T08:24:06Z"
   },
   {
    "title": "Medalist 2nd Season",
@@ -5863,6 +6247,92 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Wu Shang Shen Di 2",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 134107,
+   "anidb_id": null,
+   "mal_id": 48956,
+   "episode": 671,
+   "episode_total": 620,
+   "air_time_utc": "2027-01-01T01:50:01Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2021",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200ilydv1a/s4103zr8cvw.html",
+     "episode": 671
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 671,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200ilydv1a/s4103zr8cvw.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 671",
+   "released_at_utc": "2027-01-02T08:24:06Z"
+  },
+  {
+   "title": "Cang Yuan Tu 3",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 206270,
+   "anidb_id": null,
+   "mal_id": 62651,
+   "episode": 110,
+   "episode_total": null,
+   "air_time_utc": "2027-01-01T01:54:59Z",
+   "platform": [
+    "Youku"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Youku",
+     "url": "https://v.youku.com/v_show/id_XNjUyOTc3MDQ2NA==.html",
+     "episode": 110
+    }
+   },
+   "sources_agreed": [
+    "platform:Youku"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 110,
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjUyOTc3MDQ2NA==.html",
+   "notes": "auto: official platform list (Youku) latest = 110",
+   "released_at_utc": "2027-01-01T03:39:12Z"
+  },
+  {
    "title": "Ni Tian Zhizun",
    "title_en": null,
    "title_ar": null,
@@ -5948,52 +6418,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T12:08:11Z"
-  },
-  {
-   "title": "Cang Yuan Tu 3",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 206270,
-   "anidb_id": null,
-   "mal_id": 62651,
-   "episode": 110,
-   "episode_total": null,
-   "air_time_utc": "2027-01-01T03:39:00Z",
-   "platform": [
-    "Youku"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjUyOTc3MDQ2NA==.html",
-     "episode": 110
-    }
-   },
-   "sources_agreed": [
-    "platform:Youku"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 110,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjUyOTc3MDQ2NA==.html",
-   "notes": "auto: official platform list (Youku) latest = 110",
-   "released_at_utc": "2027-01-01T03:39:12Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Da Zhuzai 3",
@@ -8369,95 +8795,6 @@
    "released_at_utc": "2027-01-02T08:24:06Z"
   },
   {
-   "title": "Wu Shang Shen Di 2",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 134107,
-   "anidb_id": null,
-   "mal_id": 48956,
-   "episode": 671,
-   "episode_total": 620,
-   "air_time_utc": "2027-01-02T08:24:00Z",
-   "platform": [
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2021",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200ilydv1a/s4103zr8cvw.html",
-     "episode": 671
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 671,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200ilydv1a/s4103zr8cvw.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 671",
-   "released_at_utc": "2027-01-02T08:24:06Z"
-  },
-  {
-   "title": "Wanmei Shijie 7",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 217628,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 290,
-   "episode_total": 52,
-   "air_time_utc": "2027-01-02T08:24:00Z",
-   "platform": [
-    "Tencent Video",
-    "WeTV",
-    "YouTube",
-    "Weibo"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mcv8hkc8zk8lnov/t4103255gyj.html",
-     "episode": 290
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 290,
-   "platform_episode_url": "https://v.qq.com/x/cover/mcv8hkc8zk8lnov/t4103255gyj.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 290",
-   "released_at_utc": "2027-01-02T08:24:06Z"
-  },
-  {
    "title": "Meitantei Conan",
    "title_en": "Detective Conan",
    "title_ar": "المحقق كونان",
@@ -8673,7 +9010,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, hikka, livechart)"
+   "notes": "auto: 4 sources agree (anilist, animeschedule, hikka, livechart)",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T12:39:59Z"
   },
   {
    "title": "Chiikawa",
@@ -65720,5 +66059,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T12:08:11Z"
+ "last_checked_utc": "2027-01-02T12:39:59Z"
 }

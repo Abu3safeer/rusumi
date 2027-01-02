@@ -1,14 +1,72 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T15:13:43+03:00",
- "source_generated_at": "2027-01-02T15:08+03:00",
+ "generated_at_riyadh": "2027-01-02T15:45:40+03:00",
+ "source_generated_at": "2027-01-02T15:39+03:00",
  "counts": {
-  "total": 283,
-  "full": 134,
-  "partial": 131,
+  "total": 293,
+  "full": 135,
+  "partial": 140,
   "unmatched": 18
  },
  "matches": [
+  {
+   "key": "202851:28",
+   "anilist_id": 202851,
+   "episode": 28,
+   "series": {
+    "romaji": "Fanren Xiu Xian Zhuan Di Wu Ji",
+    "english": null,
+    "native": "凡人修仙传 第五季"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/202851",
+    "format": "ONA",
+    "episodes_total": 52,
+    "air_time_utc": "2026-12-12T03:00:00Z",
+    "air_time_riyadh": "2026-12-12T06:00:00+03:00",
+    "air_date_jst": "2026-12-12",
+    "airing_schedule_id": 423369,
+    "confirmed_by_airingSchedule": true,
+    "source_air_time_utc": "2026-12-12T03:00:00Z"
+   },
+   "mal_id": 63240,
+   "anidb": {
+    "series_id": 20098,
+    "series_url": "https://anidb.net/anime/20098",
+    "series_name": "Fanren Xiu Xian Chuan: Mulan Zhi Zhan",
+    "series_name_en": null,
+    "series_name_ja": null,
+    "season_number": 1,
+    "episode_number": 28,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (AniDB episode is listed in the mirrors but has no eid yet), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_listed_but_no_eid"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E28",
+    "anidb": "E28"
+   },
+   "notes": [],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:26+03:00"
+  },
   {
    "key": "178868:11",
    "anilist_id": 178868,
@@ -101,6 +159,366 @@
    "matched_at_riyadh": "2026-12-23T19:30:17+03:00"
   },
   {
+   "key": "206189:21",
+   "anilist_id": 206189,
+   "episode": 21,
+   "series": {
+    "romaji": "Zhu Xian Final",
+    "english": null,
+    "native": "诛仙 最终季"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/206189",
+    "format": "ONA",
+    "episodes_total": 26,
+    "air_time_utc": "2026-12-18T01:40:01Z",
+    "air_time_riyadh": "2026-12-18T04:40:01+03:00",
+    "air_date_jst": "2026-12-18",
+    "airing_schedule_id": null,
+    "confirmed_by_airingSchedule": false,
+    "source_air_time_utc": "2026-12-18T01:40:01Z"
+   },
+   "mal_id": 62990,
+   "anidb": {
+    "series_id": 20282,
+    "series_url": "https://anidb.net/anime/20282",
+    "series_name": "Zhu Xian: Zuizhong Ji",
+    "series_name_en": "Jade Dynasty Final Season",
+    "series_name_ja": null,
+    "season_number": 1,
+    "episode_number": 21,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E21",
+    "anidb": "E21"
+   },
+   "notes": [
+    "episode not found in AniList airingSchedule; using episodes.json time"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:25+03:00"
+  },
+  {
+   "key": "206189:22",
+   "anilist_id": 206189,
+   "episode": 22,
+   "series": {
+    "romaji": "Zhu Xian Final",
+    "english": null,
+    "native": "诛仙 最终季"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/206189",
+    "format": "ONA",
+    "episodes_total": 26,
+    "air_time_utc": "2026-12-18T01:40:01Z",
+    "air_time_riyadh": "2026-12-18T04:40:01+03:00",
+    "air_date_jst": "2026-12-18",
+    "airing_schedule_id": null,
+    "confirmed_by_airingSchedule": false,
+    "source_air_time_utc": "2026-12-18T01:40:01Z"
+   },
+   "mal_id": 62990,
+   "anidb": {
+    "series_id": 20282,
+    "series_url": "https://anidb.net/anime/20282",
+    "series_name": "Zhu Xian: Zuizhong Ji",
+    "series_name_en": "Jade Dynasty Final Season",
+    "series_name_ja": null,
+    "season_number": 1,
+    "episode_number": 22,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E22",
+    "anidb": "E22"
+   },
+   "notes": [
+    "episode not found in AniList airingSchedule; using episodes.json time"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:25+03:00"
+  },
+  {
+   "key": "206189:23",
+   "anilist_id": 206189,
+   "episode": 23,
+   "series": {
+    "romaji": "Zhu Xian Final",
+    "english": null,
+    "native": "诛仙 最终季"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/206189",
+    "format": "ONA",
+    "episodes_total": 26,
+    "air_time_utc": "2026-12-18T01:40:01Z",
+    "air_time_riyadh": "2026-12-18T04:40:01+03:00",
+    "air_date_jst": "2026-12-18",
+    "airing_schedule_id": null,
+    "confirmed_by_airingSchedule": false,
+    "source_air_time_utc": "2026-12-18T01:40:01Z"
+   },
+   "mal_id": 62990,
+   "anidb": {
+    "series_id": 20282,
+    "series_url": "https://anidb.net/anime/20282",
+    "series_name": "Zhu Xian: Zuizhong Ji",
+    "series_name_en": "Jade Dynasty Final Season",
+    "series_name_ja": null,
+    "season_number": 1,
+    "episode_number": 23,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E23",
+    "anidb": "E23"
+   },
+   "notes": [
+    "episode not found in AniList airingSchedule; using episodes.json time"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:25+03:00"
+  },
+  {
+   "key": "206189:24",
+   "anilist_id": 206189,
+   "episode": 24,
+   "series": {
+    "romaji": "Zhu Xian Final",
+    "english": null,
+    "native": "诛仙 最终季"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/206189",
+    "format": "ONA",
+    "episodes_total": 26,
+    "air_time_utc": "2026-12-18T01:40:01Z",
+    "air_time_riyadh": "2026-12-18T04:40:01+03:00",
+    "air_date_jst": "2026-12-18",
+    "airing_schedule_id": null,
+    "confirmed_by_airingSchedule": false,
+    "source_air_time_utc": "2026-12-18T01:40:01Z"
+   },
+   "mal_id": 62990,
+   "anidb": {
+    "series_id": 20282,
+    "series_url": "https://anidb.net/anime/20282",
+    "series_name": "Zhu Xian: Zuizhong Ji",
+    "series_name_en": "Jade Dynasty Final Season",
+    "series_name_ja": null,
+    "season_number": 1,
+    "episode_number": 24,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E24",
+    "anidb": "E24"
+   },
+   "notes": [
+    "episode not found in AniList airingSchedule; using episodes.json time"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:25+03:00"
+  },
+  {
+   "key": "206189:25",
+   "anilist_id": 206189,
+   "episode": 25,
+   "series": {
+    "romaji": "Zhu Xian Final",
+    "english": null,
+    "native": "诛仙 最终季"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/206189",
+    "format": "ONA",
+    "episodes_total": 26,
+    "air_time_utc": "2026-12-18T01:40:01Z",
+    "air_time_riyadh": "2026-12-18T04:40:01+03:00",
+    "air_date_jst": "2026-12-18",
+    "airing_schedule_id": null,
+    "confirmed_by_airingSchedule": false,
+    "source_air_time_utc": "2026-12-18T01:40:01Z"
+   },
+   "mal_id": 62990,
+   "anidb": {
+    "series_id": 20282,
+    "series_url": "https://anidb.net/anime/20282",
+    "series_name": "Zhu Xian: Zuizhong Ji",
+    "series_name_en": "Jade Dynasty Final Season",
+    "series_name_ja": null,
+    "season_number": 1,
+    "episode_number": 25,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E25",
+    "anidb": "E25"
+   },
+   "notes": [
+    "episode not found in AniList airingSchedule; using episodes.json time"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:26+03:00"
+  },
+  {
+   "key": "185720:236",
+   "anilist_id": 185720,
+   "episode": 236,
+   "series": {
+    "romaji": "Wan Jie Du Zun 3",
+    "english": null,
+    "native": "万界独尊 第三季"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/185720",
+    "format": "ONA",
+    "episodes_total": 280,
+    "air_time_utc": "2026-12-19T01:50:05Z",
+    "air_time_riyadh": "2026-12-19T04:50:05+03:00",
+    "air_date_jst": "2026-12-19",
+    "airing_schedule_id": null,
+    "confirmed_by_airingSchedule": false,
+    "source_air_time_utc": "2026-12-19T01:50:05Z"
+   },
+   "mal_id": 60418,
+   "anidb": {
+    "series_id": 19034,
+    "series_url": "https://anidb.net/anime/19034",
+    "series_name": "Wan Jie Du Zun Di San Ji",
+    "series_name_en": null,
+    "series_name_ja": null,
+    "season_number": 1,
+    "episode_number": 236,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E236",
+    "anidb": "E236"
+   },
+   "notes": [
+    "episode not found in AniList airingSchedule; using episodes.json time"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:24+03:00"
+  },
+  {
    "key": "217787:12",
    "anilist_id": 217787,
    "episode": 12,
@@ -171,7 +589,154 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:29+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:23+03:00"
+  },
+  {
+   "key": "117168:720",
+   "anilist_id": 117168,
+   "episode": 720,
+   "series": {
+    "romaji": "Wushen Zhuzai",
+    "english": "The God of War Dominates",
+    "native": "武神主宰"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/117168",
+    "format": "ONA",
+    "episodes_total": 272,
+    "air_time_utc": "2026-12-22T01:50:01Z",
+    "air_time_riyadh": "2026-12-22T04:50:01+03:00",
+    "air_date_jst": "2026-12-22",
+    "airing_schedule_id": null,
+    "confirmed_by_airingSchedule": false,
+    "source_air_time_utc": "2026-12-22T01:50:01Z"
+   },
+   "mal_id": 41409,
+   "anidb": {
+    "series_id": 15443,
+    "series_url": "https://anidb.net/anime/15443",
+    "series_name": "Wu Shen Zhuzai",
+    "series_name_en": "The God of War Dominates",
+    "series_name_ja": null,
+    "season_number": 1,
+    "episode_number": 720,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (AniDB episode is listed in the mirrors but has no eid yet), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_listed_but_no_eid"
+   },
+   "tvdb": {
+    "series_id": 379070,
+    "id_source": "TVDB v4 search 'The God of War Dominates' + title/air-date check",
+    "series_url": "https://thetvdb.com/series/martial-master",
+    "series_name": "Martial Master",
+    "series_name_original": "武神主宰",
+    "season_number": 1,
+    "episode_number": 720,
+    "episode_title": "Episode 720",
+    "episode_title_original": "第720集",
+    "episode_title_ar": null,
+    "episode_id": 12045007,
+    "episode_url": "https://thetvdb.com/series/martial-master/episodes/12045007",
+    "air_date": "2026-12-22",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
+   },
+   "tmdb": {
+    "series_id": 110181,
+    "id_source": "TMDB title search 'The God of War Dominates' + title/air-date check",
+    "series_name": "The God of War Dominates",
+    "season_number": 1,
+    "episode_number": 720,
+    "episode_title": "Episode 720",
+    "episode_id": 8051364,
+    "episode_url": "https://www.themoviedb.org/tv/110181/season/1/episode/720",
+    "air_date": "2026-12-22",
+    "air_date_matches": true,
+    "mapping": "none; resolved by mapped",
+    "match_confidence": "medium"
+   },
+   "numbering": {
+    "anilist": "E720",
+    "anidb": "E720",
+    "tvdb": "S1E720",
+    "tmdb": "S1E720"
+   },
+   "notes": [
+    "episode not found in AniList airingSchedule; using episodes.json time",
+    "TMDB title is a placeholder ('Episode 720')"
+   ],
+   "status": "full",
+   "matched_in": [
+    "anidb",
+    "tvdb",
+    "tmdb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:24+03:00"
+  },
+  {
+   "key": "206283:2",
+   "anilist_id": 206283,
+   "episode": 2,
+   "series": {
+    "romaji": "Diyi Xulie 2",
+    "english": "The First Order 2",
+    "native": "第一序列2"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/206283",
+    "format": "ONA",
+    "episodes_total": 26,
+    "air_time_utc": "2026-12-24T03:00:00Z",
+    "air_time_riyadh": "2026-12-24T06:00:00+03:00",
+    "air_date_jst": "2026-12-24",
+    "airing_schedule_id": 421395,
+    "confirmed_by_airingSchedule": false,
+    "source_air_time_utc": "2026-12-17T03:00:00Z"
+   },
+   "mal_id": 62945,
+   "anidb": {
+    "series_id": 19264,
+    "series_url": "https://anidb.net/anime/19264",
+    "series_name": "Di Yi Xulie 2",
+    "series_name_en": "The First Order 2",
+    "series_name_ja": null,
+    "season_number": 1,
+    "episode_number": 2,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E2",
+    "anidb": "E2"
+   },
+   "notes": [
+    "AniList airingSchedule time 2026-12-24T03:00:00Z differs from episodes.json 2026-12-17T03:00:00Z"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:26+03:00"
   },
   {
    "key": "216557:13",
@@ -658,7 +1223,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:29+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:24+03:00"
   },
   {
    "key": "213298:13",
@@ -729,7 +1294,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:29+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:24+03:00"
   },
   {
    "key": "218011:13",
@@ -801,7 +1366,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:29+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:24+03:00"
   },
   {
    "key": "185646:90",
@@ -1032,7 +1597,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:29+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:23+03:00"
   },
   {
    "key": "206523:39",
@@ -1194,7 +1759,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:29+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:23+03:00"
   },
   {
    "key": "185725:241",
@@ -1327,7 +1892,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:28+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:23+03:00"
   },
   {
    "key": "213356:28",
@@ -1385,7 +1950,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:28+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:23+03:00"
   },
   {
    "key": "220171:115",
@@ -1437,7 +2002,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:28+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:23+03:00"
   },
   {
    "key": "189123:12",
@@ -1776,7 +2341,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:28+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:23+03:00"
   },
   {
    "key": "219548:1",
@@ -2425,7 +2990,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:28+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:22+03:00"
   },
   {
    "key": "186541:13",
@@ -3093,7 +3658,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:28+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:22+03:00"
   },
   {
    "key": "218938:12",
@@ -3163,7 +3728,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:28+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:22+03:00"
   },
   {
    "key": "166219:256",
@@ -3178,12 +3743,12 @@
     "url": "https://anilist.co/anime/166219",
     "format": "ONA",
     "episodes_total": 175,
-    "air_time_utc": "2026-12-28T09:57:00Z",
-    "air_time_riyadh": "2026-12-28T12:57:00+03:00",
+    "air_time_utc": "2026-12-28T09:50:02Z",
+    "air_time_riyadh": "2026-12-28T12:50:02+03:00",
     "air_date_jst": "2026-12-28",
     "airing_schedule_id": null,
     "confirmed_by_airingSchedule": false,
-    "source_air_time_utc": "2026-12-28T09:57:00Z"
+    "source_air_time_utc": "2026-12-28T09:50:02Z"
    },
    "mal_id": 56524,
    "anidb": {
@@ -3253,7 +3818,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-28T13:02:56+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:22+03:00"
   },
   {
    "key": "204011:10",
@@ -3415,7 +3980,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:28+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:21+03:00"
   },
   {
    "key": "165524:407",
@@ -3562,7 +4127,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:27+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:21+03:00"
   },
   {
    "key": "137671:196",
@@ -3981,7 +4546,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:27+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:21+03:00"
   },
   {
    "key": "204656:53",
@@ -4050,7 +4615,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:27+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:21+03:00"
   },
   {
    "key": "185725:242",
@@ -4198,7 +4763,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:27+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:21+03:00"
   },
   {
    "key": "214974:29",
@@ -4359,7 +4924,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:27+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:21+03:00"
   },
   {
    "key": "216620:19",
@@ -4374,12 +4939,12 @@
     "url": "https://anilist.co/anime/216620",
     "format": "ONA",
     "episodes_total": 24,
-    "air_time_utc": "2026-12-30T09:52:00Z",
-    "air_time_riyadh": "2026-12-30T12:52:00+03:00",
+    "air_time_utc": "2026-12-30T09:50:02Z",
+    "air_time_riyadh": "2026-12-30T12:50:02+03:00",
     "air_date_jst": "2026-12-30",
     "airing_schedule_id": null,
     "confirmed_by_airingSchedule": false,
-    "source_air_time_utc": "2026-12-30T09:52:00Z"
+    "source_air_time_utc": "2026-12-30T09:50:02Z"
    },
    "mal_id": 62734,
    "anidb": {
@@ -4446,7 +5011,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2026-12-30T12:57:32+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:21+03:00"
   },
   {
    "key": "217628:289",
@@ -4493,7 +5058,7 @@
    ],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:27+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:19+03:00"
   },
   {
    "key": "152677:13",
@@ -4742,7 +5307,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:26+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:18+03:00"
   },
   {
    "key": "168102:1",
@@ -4816,7 +5381,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:26+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:19+03:00"
   },
   {
    "key": "168102:2",
@@ -4890,7 +5455,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:26+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:19+03:00"
   },
   {
    "key": "168102:3",
@@ -4965,7 +5530,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:27+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:19+03:00"
   },
   {
    "key": "212969:25",
@@ -5211,7 +5776,65 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:26+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:18+03:00"
+  },
+  {
+   "key": "206283:3",
+   "anilist_id": 206283,
+   "episode": 3,
+   "series": {
+    "romaji": "Diyi Xulie 2",
+    "english": "The First Order 2",
+    "native": "第一序列2"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/206283",
+    "format": "ONA",
+    "episodes_total": 26,
+    "air_time_utc": "2026-12-31T03:00:00Z",
+    "air_time_riyadh": "2026-12-31T06:00:00+03:00",
+    "air_date_jst": "2026-12-31",
+    "airing_schedule_id": 421396,
+    "confirmed_by_airingSchedule": true,
+    "source_air_time_utc": "2026-12-31T03:00:00Z"
+   },
+   "mal_id": 62945,
+   "anidb": {
+    "series_id": 19264,
+    "series_url": "https://anidb.net/anime/19264",
+    "series_name": "Di Yi Xulie 2",
+    "series_name_en": "The First Order 2",
+    "series_name_ja": null,
+    "season_number": 1,
+    "episode_number": 3,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E3",
+    "anidb": "E3"
+   },
+   "notes": [],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:18+03:00"
   },
   {
    "key": "217624:14",
@@ -5256,7 +5879,54 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:26+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:18+03:00"
+  },
+  {
+   "key": "217628:290",
+   "anilist_id": 217628,
+   "episode": 290,
+   "series": {
+    "romaji": "Wanmei Shijie 7",
+    "english": null,
+    "native": "完美世界 第七季"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/217628",
+    "format": "ONA",
+    "episodes_total": 52,
+    "air_time_utc": "2026-12-31T09:50:02Z",
+    "air_time_riyadh": "2026-12-31T12:50:02+03:00",
+    "air_date_jst": "2026-12-31",
+    "airing_schedule_id": null,
+    "confirmed_by_airingSchedule": false,
+    "source_air_time_utc": "2026-12-31T09:50:02Z"
+   },
+   "mal_id": null,
+   "anidb": {
+    "series_id": null,
+    "reason": "no AniDB id in episodes.json, the community mappings or the public mirrors",
+    "match_confidence": null,
+    "mirror_status": "no_anidb_mapping"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E290"
+   },
+   "notes": [
+    "episode not found in AniList airingSchedule; using episodes.json time"
+   ],
+   "status": "unmatched",
+   "matched_in": [],
+   "matched_at_riyadh": "2027-01-02T15:45:18+03:00"
   },
   {
    "key": "195448:1",
@@ -5314,7 +5984,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:26+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:17+03:00"
   },
   {
    "key": "195448:2",
@@ -5372,7 +6042,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:25+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:17+03:00"
   },
   {
    "key": "213497:1",
@@ -5506,7 +6176,127 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:25+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:17+03:00"
+  },
+  {
+   "key": "134107:671",
+   "anilist_id": 134107,
+   "episode": 671,
+   "series": {
+    "romaji": "Wu Shang Shen Di 2",
+    "english": null,
+    "native": "无上神帝 第二季"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/134107",
+    "format": "ONA",
+    "episodes_total": 620,
+    "air_time_utc": "2027-01-01T01:50:01Z",
+    "air_time_riyadh": "2027-01-01T04:50:01+03:00",
+    "air_date_jst": "2027-01-01",
+    "airing_schedule_id": null,
+    "confirmed_by_airingSchedule": false,
+    "source_air_time_utc": "2027-01-01T01:50:01Z"
+   },
+   "mal_id": 48956,
+   "anidb": {
+    "series_id": 16397,
+    "series_url": "https://anidb.net/anime/16397",
+    "series_name": "Wushang Shen Di Di Er Ji",
+    "series_name_en": null,
+    "series_name_ja": null,
+    "season_number": 1,
+    "episode_number": 671,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E671",
+    "anidb": "E671"
+   },
+   "notes": [
+    "episode not found in AniList airingSchedule; using episodes.json time"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:17+03:00"
+  },
+  {
+   "key": "206270:110",
+   "anilist_id": 206270,
+   "episode": 110,
+   "series": {
+    "romaji": "Cang Yuan Tu 3",
+    "english": null,
+    "native": "沧元图 第三季"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/206270",
+    "format": "ONA",
+    "episodes_total": null,
+    "air_time_utc": "2027-01-01T01:54:59Z",
+    "air_time_riyadh": "2027-01-01T04:54:59+03:00",
+    "air_date_jst": "2027-01-01",
+    "airing_schedule_id": null,
+    "confirmed_by_airingSchedule": false,
+    "source_air_time_utc": "2027-01-01T01:54:59Z"
+   },
+   "mal_id": 62651,
+   "anidb": {
+    "series_id": 19946,
+    "series_url": "https://anidb.net/anime/19946",
+    "series_name": "Cang Yuan Tu 3",
+    "series_name_en": "The Demon Hunter 3",
+    "series_name_ja": null,
+    "season_number": 1,
+    "episode_number": 110,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E110",
+    "anidb": "E110"
+   },
+   "notes": [
+    "episode not found in AniList airingSchedule; using episodes.json time"
+   ],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:17+03:00"
   },
   {
    "key": "136862:580",
@@ -5597,116 +6387,6 @@
    "matched_at_riyadh": "2027-01-02T11:29:39+03:00"
   },
   {
-   "key": "202846:4",
-   "anilist_id": 202846,
-   "episode": 4,
-   "series": {
-    "romaji": "Zhen Hun Jie 5",
-    "english": "RAKSHASA STREET 5",
-    "native": "镇魂街 第五季"
-   },
-   "anilist": {
-    "url": "https://anilist.co/anime/202846",
-    "format": "ONA",
-    "episodes_total": 30,
-    "air_time_utc": "2027-01-01T03:00:00Z",
-    "air_time_riyadh": "2027-01-01T06:00:00+03:00",
-    "air_date_jst": "2027-01-01",
-    "airing_schedule_id": 421423,
-    "confirmed_by_airingSchedule": true,
-    "source_air_time_utc": "2027-01-01T03:00:00Z"
-   },
-   "mal_id": 62958,
-   "anidb": {
-    "series_id": 20604,
-    "reason": "no registered AniDB API client; eid not in the public mirrors (AniDB anime not in the animap mirror), so url is the AniDB series page; episode_no assumed equal to AniList",
-    "match_confidence": null,
-    "id_source": "anime-data-mirrors",
-    "episode_number": 4,
-    "mirror_status": "anidb_anime_not_in_animap"
-   },
-   "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
-   },
-   "tmdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
-   },
-   "numbering": {
-    "anilist": "E4",
-    "anidb": "E4"
-   },
-   "notes": [],
-   "status": "partial",
-   "matched_in": [
-    "anidb"
-   ],
-   "matched_at_riyadh": "2027-01-02T15:13:25+03:00"
-  },
-  {
-   "key": "206270:110",
-   "anilist_id": 206270,
-   "episode": 110,
-   "series": {
-    "romaji": "Cang Yuan Tu 3",
-    "english": null,
-    "native": "沧元图 第三季"
-   },
-   "anilist": {
-    "url": "https://anilist.co/anime/206270",
-    "format": "ONA",
-    "episodes_total": null,
-    "air_time_utc": "2027-01-01T03:39:00Z",
-    "air_time_riyadh": "2027-01-01T06:39:00+03:00",
-    "air_date_jst": "2027-01-01",
-    "airing_schedule_id": null,
-    "confirmed_by_airingSchedule": false,
-    "source_air_time_utc": "2027-01-01T03:39:00Z"
-   },
-   "mal_id": 62651,
-   "anidb": {
-    "series_id": 19946,
-    "series_url": "https://anidb.net/anime/19946",
-    "series_name": "Cang Yuan Tu 3",
-    "series_name_en": "The Demon Hunter 3",
-    "series_name_ja": null,
-    "season_number": 1,
-    "episode_number": 110,
-    "episode_title": null,
-    "episode_id": null,
-    "episode_url": null,
-    "id_source": "Fribb/anime-lists",
-    "match_confidence": "high",
-    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
-    "mirror_status": "episode_not_listed_in_anidb_yet"
-   },
-   "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
-   },
-   "tmdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
-   },
-   "numbering": {
-    "anilist": "E110",
-    "anidb": "E110"
-   },
-   "notes": [
-    "episode not found in AniList airingSchedule; using episodes.json time"
-   ],
-   "status": "partial",
-   "matched_in": [
-    "anidb"
-   ],
-   "matched_at_riyadh": "2027-01-02T15:13:25+03:00"
-  },
-  {
    "key": "221557:106",
    "anilist_id": 221557,
    "episode": 106,
@@ -5764,7 +6444,7 @@
    "matched_in": [
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:25+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:17+03:00"
   },
   {
    "key": "188036:8",
@@ -5824,7 +6504,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:25+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:17+03:00"
   },
   {
    "key": "219924:1",
@@ -5874,7 +6554,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:25+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:17+03:00"
   },
   {
    "key": "203275:10",
@@ -6631,7 +7311,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:24+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:16+03:00"
   },
   {
    "key": "202851:31",
@@ -6689,7 +7369,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:24+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:16+03:00"
   },
   {
    "key": "966:1368",
@@ -6766,7 +7446,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:24+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:16+03:00"
   },
   {
    "key": "8687:948",
@@ -6843,114 +7523,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:24+03:00"
-  },
-  {
-   "key": "134107:671",
-   "anilist_id": 134107,
-   "episode": 671,
-   "series": {
-    "romaji": "Wu Shang Shen Di 2",
-    "english": null,
-    "native": "无上神帝 第二季"
-   },
-   "anilist": {
-    "url": "https://anilist.co/anime/134107",
-    "format": "ONA",
-    "episodes_total": 620,
-    "air_time_utc": "2027-01-02T08:24:00Z",
-    "air_time_riyadh": "2027-01-02T11:24:00+03:00",
-    "air_date_jst": "2027-01-02",
-    "airing_schedule_id": null,
-    "confirmed_by_airingSchedule": false,
-    "source_air_time_utc": "2027-01-02T08:24:00Z"
-   },
-   "mal_id": 48956,
-   "anidb": {
-    "series_id": 16397,
-    "series_url": "https://anidb.net/anime/16397",
-    "series_name": "Wushang Shen Di Di Er Ji",
-    "series_name_en": null,
-    "series_name_ja": null,
-    "season_number": 1,
-    "episode_number": 671,
-    "episode_title": null,
-    "episode_id": null,
-    "episode_url": null,
-    "id_source": "Fribb/anime-lists",
-    "match_confidence": "high",
-    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
-    "mirror_status": "episode_not_listed_in_anidb_yet"
-   },
-   "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
-   },
-   "tmdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
-   },
-   "numbering": {
-    "anilist": "E671",
-    "anidb": "E671"
-   },
-   "notes": [
-    "episode not found in AniList airingSchedule; using episodes.json time"
-   ],
-   "status": "partial",
-   "matched_in": [
-    "anidb"
-   ],
-   "matched_at_riyadh": "2027-01-02T15:13:24+03:00"
-  },
-  {
-   "key": "217628:290",
-   "anilist_id": 217628,
-   "episode": 290,
-   "series": {
-    "romaji": "Wanmei Shijie 7",
-    "english": null,
-    "native": "完美世界 第七季"
-   },
-   "anilist": {
-    "url": "https://anilist.co/anime/217628",
-    "format": "ONA",
-    "episodes_total": 52,
-    "air_time_utc": "2027-01-02T08:24:00Z",
-    "air_time_riyadh": "2027-01-02T11:24:00+03:00",
-    "air_date_jst": "2027-01-02",
-    "airing_schedule_id": null,
-    "confirmed_by_airingSchedule": false,
-    "source_air_time_utc": "2027-01-02T08:24:00Z"
-   },
-   "mal_id": null,
-   "anidb": {
-    "series_id": null,
-    "reason": "no AniDB id in episodes.json, the community mappings or the public mirrors",
-    "match_confidence": null,
-    "mirror_status": "no_anidb_mapping"
-   },
-   "tvdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
-   },
-   "tmdb": {
-    "series_id": null,
-    "match_confidence": null,
-    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
-   },
-   "numbering": {
-    "anilist": "E290"
-   },
-   "notes": [
-    "episode not found in AniList airingSchedule; using episodes.json time"
-   ],
-   "status": "unmatched",
-   "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:24+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:16+03:00"
   },
   {
    "key": "235:1226",
@@ -7034,7 +7607,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:24+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:16+03:00"
   },
   {
    "key": "212799:13",
@@ -7267,7 +7840,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:29+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:16+03:00"
   },
   {
    "key": "204269:39",
@@ -7317,7 +7890,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:30+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:26+03:00"
   },
   {
    "key": "213298:14",
@@ -7389,7 +7962,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:30+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:26+03:00"
   },
   {
    "key": "185646:91",
@@ -7473,7 +8046,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:30+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:26+03:00"
   },
   {
    "key": "202957:48",
@@ -7620,7 +8193,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:30+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:26+03:00"
   },
   {
    "key": "206523:40",
@@ -7705,7 +8278,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:36+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:32+03:00"
   },
   {
    "key": "155723:438",
@@ -7750,7 +8323,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:30+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:26+03:00"
   },
   {
    "key": "206215:8",
@@ -7795,7 +8368,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:30+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:27+03:00"
   },
   {
    "key": "213356:29",
@@ -7853,7 +8426,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:30+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:27+03:00"
   },
   {
    "key": "118123:399",
@@ -7928,7 +8501,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:30+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:27+03:00"
   },
   {
    "key": "2406:2865",
@@ -7986,7 +8559,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:31+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:27+03:00"
   },
   {
    "key": "207328:1",
@@ -8410,7 +8983,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:31+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:27+03:00"
   },
   {
    "key": "206798:1",
@@ -8832,7 +9405,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:31+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:27+03:00"
   },
   {
    "key": "207251:1",
@@ -9150,7 +9723,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:31+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:27+03:00"
   },
   {
    "key": "188892:1",
@@ -9221,7 +9794,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:31+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:27+03:00"
   },
   {
    "key": "202282:3",
@@ -9292,7 +9865,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:31+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:28+03:00"
   },
   {
    "key": "218008:21",
@@ -9351,7 +9924,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:31+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:28+03:00"
   },
   {
    "key": "204656:54",
@@ -9409,7 +9982,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:31+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:28+03:00"
   },
   {
    "key": "173334:1",
@@ -9472,7 +10045,7 @@
    "matched_in": [
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:32+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:28+03:00"
   },
   {
    "key": "199409:27",
@@ -9530,7 +10103,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:32+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:28+03:00"
   },
   {
    "key": "214974:31",
@@ -10130,7 +10703,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:32+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:28+03:00"
   },
   {
    "key": "168102:4",
@@ -10205,7 +10778,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:32+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:28+03:00"
   },
   {
    "key": "168102:5",
@@ -10281,7 +10854,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:32+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:29+03:00"
   },
   {
    "key": "214974:32",
@@ -10425,7 +10998,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:33+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:29+03:00"
   },
   {
    "key": "217624:15",
@@ -10470,7 +11043,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:33+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:29+03:00"
   },
   {
    "key": "194030:1",
@@ -10707,7 +11280,7 @@
    "matched_in": [
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:33+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:29+03:00"
   },
   {
    "key": "213497:2",
@@ -10954,7 +11527,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:33+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:29+03:00"
   },
   {
    "key": "205430:1",
@@ -11378,7 +11951,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:33+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:29+03:00"
   },
   {
    "key": "202846:5",
@@ -11428,7 +12001,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:33+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:30+03:00"
   },
   {
    "key": "203275:11",
@@ -12110,7 +12683,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:34+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:30+03:00"
   },
   {
    "key": "205130:1",
@@ -12342,7 +12915,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:34+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:30+03:00"
   },
   {
    "key": "214537:1",
@@ -12400,7 +12973,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:34+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:30+03:00"
   },
   {
    "key": "183231:40",
@@ -12720,7 +13293,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:34+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:30+03:00"
   },
   {
    "key": "966:1369",
@@ -12797,7 +13370,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:34+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:30+03:00"
   },
   {
    "key": "8687:949",
@@ -12874,7 +13447,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:34+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:30+03:00"
   },
   {
    "key": "199337:1",
@@ -12932,7 +13505,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:34+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:30+03:00"
   },
   {
    "key": "235:1227",
@@ -13255,7 +13828,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:34+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:30+03:00"
   },
   {
    "key": "213877:1",
@@ -13400,7 +13973,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:34+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:30+03:00"
   },
   {
    "key": "213052:1",
@@ -13808,7 +14381,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:34+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:31+03:00"
   },
   {
    "key": "211070:1",
@@ -13970,7 +14543,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:34+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:31+03:00"
   },
   {
    "key": "214049:1",
@@ -14195,7 +14768,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:35+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:31+03:00"
   },
   {
    "key": "213298:15",
@@ -14267,7 +14840,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:35+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:31+03:00"
   },
   {
    "key": "214973:1",
@@ -14312,7 +14885,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:35+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:31+03:00"
   },
   {
    "key": "215695:1",
@@ -14375,7 +14948,7 @@
    "matched_in": [
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:35+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:31+03:00"
   },
   {
    "key": "218011:14",
@@ -14447,7 +15020,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:36+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:32+03:00"
   },
   {
    "key": "219505:1",
@@ -14510,7 +15083,7 @@
    "matched_in": [
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:36+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:32+03:00"
   },
   {
    "key": "185646:92",
@@ -14594,7 +15167,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:36+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:32+03:00"
   },
   {
    "key": "216860:15",
@@ -14652,7 +15225,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:36+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:32+03:00"
   },
   {
    "key": "220004:1",
@@ -14784,7 +15357,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:36+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:33+03:00"
   },
   {
    "key": "206215:9",
@@ -14829,7 +15402,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:37+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:33+03:00"
   },
   {
    "key": "213356:30",
@@ -14887,7 +15460,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:37+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:33+03:00"
   },
   {
    "key": "197095:1",
@@ -15032,7 +15605,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:37+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:33+03:00"
   },
   {
    "key": "118123:400",
@@ -15107,7 +15680,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:37+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:33+03:00"
   },
   {
    "key": "2406:2866",
@@ -15165,7 +15738,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:37+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:33+03:00"
   },
   {
    "key": "188546:1",
@@ -15826,7 +16399,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:37+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:33+03:00"
   },
   {
    "key": "209463:14",
@@ -15908,7 +16481,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:37+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:33+03:00"
   },
   {
    "key": "219618:2",
@@ -15953,7 +16526,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:37+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:34+03:00"
   },
   {
    "key": "206798:2",
@@ -16031,7 +16604,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:38+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:34+03:00"
   },
   {
    "key": "219621:2",
@@ -16378,7 +16951,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:38+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:34+03:00"
   },
   {
    "key": "216858:2",
@@ -16436,7 +17009,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:38+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:34+03:00"
   },
   {
    "key": "207251:2",
@@ -16601,7 +17174,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:38+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:34+03:00"
   },
   {
    "key": "187303:1",
@@ -17007,7 +17580,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:38+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:34+03:00"
   },
   {
    "key": "187316:14",
@@ -17152,7 +17725,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:38+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:34+03:00"
   },
   {
    "key": "202282:4",
@@ -17223,7 +17796,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:38+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:34+03:00"
   },
   {
    "key": "209980:1",
@@ -17295,7 +17868,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:38+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:35+03:00"
   },
   {
    "key": "204656:55",
@@ -17353,7 +17926,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:38+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:35+03:00"
   },
   {
    "key": "173334:2",
@@ -17398,7 +17971,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:39+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:35+03:00"
   },
   {
    "key": "199409:28",
@@ -17456,7 +18029,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:39+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:35+03:00"
   },
   {
    "key": "214974:33",
@@ -17617,7 +18190,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:39+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:35+03:00"
   },
   {
    "key": "169579:1",
@@ -17874,7 +18447,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:39+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:35+03:00"
   },
   {
    "key": "214969:2",
@@ -17932,7 +18505,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:39+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:35+03:00"
   },
   {
    "key": "178868:12",
@@ -18092,7 +18665,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:39+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:35+03:00"
   },
   {
    "key": "202503:3",
@@ -18257,7 +18830,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:39+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:35+03:00"
   },
   {
    "key": "216624:2",
@@ -18315,7 +18888,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:39+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:36+03:00"
   },
   {
    "key": "122510:8",
@@ -18390,7 +18963,7 @@
     "tvdb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:39+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:36+03:00"
   },
   {
    "key": "168102:6",
@@ -18450,7 +19023,7 @@
    "matched_in": [
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:40+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:36+03:00"
   },
   {
    "key": "168102:7",
@@ -18510,7 +19083,7 @@
    "matched_in": [
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:40+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:36+03:00"
   },
   {
    "key": "214974:34",
@@ -18654,7 +19227,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:40+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:36+03:00"
   },
   {
    "key": "214872:1",
@@ -18699,7 +19272,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:40+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:36+03:00"
   },
   {
    "key": "217624:16",
@@ -18744,7 +19317,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:40+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:37+03:00"
   },
   {
    "key": "194030:2",
@@ -18827,7 +19400,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:40+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:37+03:00"
   },
   {
    "key": "200578:2",
@@ -18959,7 +19532,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:41+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:37+03:00"
   },
   {
    "key": "213497:3",
@@ -19119,7 +19692,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:41+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:37+03:00"
   },
   {
    "key": "203116:2",
@@ -19190,7 +19763,7 @@
     "anidb",
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:41+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:37+03:00"
   },
   {
    "key": "183692:1",
@@ -19248,7 +19821,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:41+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:37+03:00"
   },
   {
    "key": "219866:2",
@@ -19306,7 +19879,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:41+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:37+03:00"
   },
   {
    "key": "204579:2",
@@ -19384,7 +19957,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:41+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:37+03:00"
   },
   {
    "key": "183960:2",
@@ -19442,7 +20015,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:41+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:37+03:00"
   },
   {
    "key": "216404:2",
@@ -19501,7 +20074,7 @@
    "matched_in": [
     "tmdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:41+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:38+03:00"
   },
   {
    "key": "202846:6",
@@ -19551,7 +20124,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:41+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:38+03:00"
   },
   {
    "key": "203275:12",
@@ -19628,7 +20201,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:42+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:38+03:00"
   },
   {
    "key": "207782:3",
@@ -19799,7 +20372,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:42+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:38+03:00"
   },
   {
    "key": "189121:2",
@@ -19857,7 +20430,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:42+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:38+03:00"
   },
   {
    "key": "208766:2",
@@ -20019,7 +20592,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:42+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:38+03:00"
   },
   {
    "key": "202564:2",
@@ -20097,7 +20670,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:42+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:38+03:00"
   },
   {
    "key": "174427:3",
@@ -20172,7 +20745,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:42+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:38+03:00"
   },
   {
    "key": "205130:3",
@@ -20247,7 +20820,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:42+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:38+03:00"
   },
   {
    "key": "217008:3",
@@ -20305,7 +20878,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:42+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:38+03:00"
   },
   {
    "key": "214537:2",
@@ -20363,7 +20936,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:42+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:39+03:00"
   },
   {
    "key": "183231:41",
@@ -20441,7 +21014,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:42+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:39+03:00"
   },
   {
    "key": "216557:14",
@@ -20519,7 +21092,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:42+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:39+03:00"
   },
   {
    "key": "214260:29",
@@ -20737,7 +21310,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:43+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:39+03:00"
   },
   {
    "key": "206874:2",
@@ -20782,7 +21355,7 @@
    "notes": [],
    "status": "unmatched",
    "matched_in": [],
-   "matched_at_riyadh": "2027-01-02T15:13:43+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:39+03:00"
   },
   {
    "key": "202851:33",
@@ -20840,7 +21413,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:43+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:40+03:00"
   },
   {
    "key": "966:1370",
@@ -20917,7 +21490,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:43+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:40+03:00"
   },
   {
    "key": "8687:950",
@@ -20994,7 +21567,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:43+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:40+03:00"
   },
   {
    "key": "199337:2",
@@ -21052,7 +21625,7 @@
    "matched_in": [
     "anidb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:43+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:40+03:00"
   },
   {
    "key": "235:1228",
@@ -21136,7 +21709,7 @@
     "anidb",
     "tvdb"
    ],
-   "matched_at_riyadh": "2027-01-02T15:13:43+03:00"
+   "matched_at_riyadh": "2027-01-02T15:45:40+03:00"
   },
   {
    "key": "205907:9",
@@ -21224,6 +21797,64 @@
     "tmdb"
    ],
    "matched_at_riyadh": "2027-01-02T13:11:06+03:00"
+  },
+  {
+   "key": "217011:3",
+   "anilist_id": 217011,
+   "episode": 3,
+   "series": {
+    "romaji": "Neko to Ryuu 2nd Season",
+    "english": "The Cat and the Dragon Season 2",
+    "native": "猫と竜 第2期"
+   },
+   "anilist": {
+    "url": "https://anilist.co/anime/217011",
+    "format": "ONA",
+    "episodes_total": null,
+    "air_time_utc": "2027-01-16T12:30:00Z",
+    "air_time_riyadh": "2027-01-16T15:30:00+03:00",
+    "air_date_jst": "2027-01-16",
+    "airing_schedule_id": 426860,
+    "confirmed_by_airingSchedule": true,
+    "source_air_time_utc": "2027-01-16T12:30:00Z"
+   },
+   "mal_id": 65025,
+   "anidb": {
+    "series_id": 20404,
+    "series_url": "https://anidb.net/anime/20404",
+    "series_name": "Neko to Ryuu (2027)",
+    "series_name_en": null,
+    "series_name_ja": "猫と竜 (2027)",
+    "season_number": 1,
+    "episode_number": 3,
+    "episode_title": null,
+    "episode_id": null,
+    "episode_url": null,
+    "id_source": "Fribb/anime-lists",
+    "match_confidence": "high",
+    "reason": "no registered AniDB API client; eid not in the public mirrors (episode not yet listed in the mirror's AniDB episode list), so url is the AniDB series page; episode_no assumed equal to AniList",
+    "mirror_status": "episode_not_listed_in_anidb_yet"
+   },
+   "tvdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TVDB id in Anime-Lists/Fribb mappings, and TVDB v4 search found no series with a matching title that lists this episode"
+   },
+   "tmdb": {
+    "series_id": null,
+    "match_confidence": null,
+    "reason": "no TMDB id in mappings, and TMDB search found no TV series with a matching title that lists an episode airing on this date"
+   },
+   "numbering": {
+    "anilist": "E3",
+    "anidb": "E3"
+   },
+   "notes": [],
+   "status": "partial",
+   "matched_in": [
+    "anidb"
+   ],
+   "matched_at_riyadh": "2027-01-02T15:45:40+03:00"
   }
  ]
 }
