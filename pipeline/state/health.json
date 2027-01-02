@@ -74,18 +74,18 @@
   }
  },
  "tracker_run_utc": "2027-01-02T17:46:38Z",
- "run_at_utc": "2027-01-02T17:53:28Z",
+ "run_at_utc": "2027-01-02T18:21:35Z",
  "mode": "live",
- "run_secs": 411,
- "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/53334198147",
+ "run_secs": 135,
+ "run_url": "https://github.com/Abu3safeer/rusumi/actions/runs/53338131925",
  "steps": {
   "tracker": {
-   "rc": 0,
-   "secs": 316
+   "rc": 1,
+   "secs": 63
   },
   "match": {
    "rc": 0,
-   "secs": 59
+   "secs": 47
   },
   "links": {
    "rc": 0,
@@ -93,22 +93,22 @@
   },
   "enrich": {
    "rc": 0,
-   "secs": 0
+   "secs": 2
   },
   "publish": {
    "rc": 0,
-   "secs": 33
+   "secs": 21
   },
   "gitlab-mirror": {
    "rc": 0,
-   "secs": 1
+   "secs": 0
   },
   "telegram": {
    "rc": 0,
    "secs": 0
   }
  },
- "ok": true,
+ "ok": false,
  "gaps": {
   "episodes_with_gaps": 82,
   "missing": {
@@ -125,7 +125,7 @@
   }
  },
  "telegram": {
-  "run_utc": "2027-01-02T17:53:28Z",
+  "run_utc": "2027-01-02T18:21:35Z",
   "sent": 0,
   "queue_left": 0,
   "ok": true,
@@ -140,8 +140,8 @@
   "photo_fallbacks": []
  },
  "gitlab_mirror": {
-  "checked_utc": "2027-01-02T17:53:27Z",
-  "site_hash": "9df66675003b76be",
+  "checked_utc": "2027-01-02T18:21:35Z",
+  "site_hash": "b953abcc81e8ceb3",
   "result": "throttled",
   "next_allowed_utc": "2027-01-02T20:21:05Z",
   "last_push_utc": "2027-01-02T17:21:05Z"
