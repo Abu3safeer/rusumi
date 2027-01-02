@@ -1,13 +1,8 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T18:22+03:00",
+ "generated_at_riyadh": "2027-01-02T20:13+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
-  "season_catalog": {
-   "ok": true,
-   "shows": 354,
-   "no_schedule": 114
-  },
   "anilist": {
    "ok": true,
    "observations": 26
@@ -22,56 +17,56 @@
    "observations": 50,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 28,
+   "secs": 1
+  },
   "livechart": {
    "ok": true,
    "observations": 44,
    "secs": 1
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 574,
-   "secs": 5
   },
   "youtube": {
    "ok": true,
    "observations": 48,
    "secs": 5
   },
+  "hikka": {
+   "ok": true,
+   "observations": 572,
+   "secs": 6
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 381,
+   "secs": 8
+  },
   "simkl": {
    "ok": true,
    "observations": 1043,
-   "secs": 9
+   "secs": 10
   },
   "animeschedule": {
    "ok": true,
    "observations": 152,
    "secs": 10
   },
-  "syoboi": {
-   "ok": true,
-   "observations": 382,
-   "secs": 10
-  },
   "tvmaze": {
    "ok": true,
    "observations": 408,
-   "secs": 24
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 28,
-   "secs": 39
+   "secs": 26
   },
   "donghua_platforms": {
    "ok": true,
-   "shows": 40,
+   "shows": 39,
    "new_records": 19,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 223,
-   "with_ar": 86
+   "shows": 221,
+   "with_ar": 85
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -81,129 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Seitokai ni mo Ana wa Aru!",
-   "title_en": "Even the Student Council Has Its Holes!",
-   "title_ar": "حتى مجلس الطلاب فيه ثغرات!",
-   "anilist_id": 191656,
-   "anidb_id": null,
-   "mal_id": 61578,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-26T15:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "TikTok",
-    "Official Site",
-    "OceanVeil",
-    "Bilibili TV"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 9)"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T15:38:19Z"
-  },
-  {
-   "title": "Mahou no Princess Minky Momo",
-   "title_en": "Fairy Princess Minky Momo",
-   "title_ar": "مغامرات حنين",
-   "anilist_id": 518,
-   "anidb_id": null,
-   "mal_id": 518,
-   "episode": 39,
-   "episode_total": 63,
-   "air_time_utc": "2026-12-26T15:30:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Instagram",
-    "Twitter"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Mahou Shoujo"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 1982",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "LUPIN the Third: Mine Fujiko to Iu Onna",
-   "title_en": "Lupin the Third: The Woman Called Fujiko Mine",
-   "title_ar": null,
-   "anilist_id": 13203,
-   "anidb_id": null,
-   "mal_id": 13203,
-   "episode": 1,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-26T16:25:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Crackle",
-    "HIDIVE"
-   ],
-   "jp_tv_stations": "日本テレビ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Ecchi",
-    "Psychological",
-    "Thriller"
-   ],
-   "is_ecchi": true,
-   "season": "ربيع 2012",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Medalist",
    "title_en": "Medalist",
@@ -8099,7 +7971,6 @@
     "animeschedule",
     "bangumi",
     "crunchyroll",
-    "hikka",
     "livechart",
     "platform:Tencent Video",
     "simkl",
@@ -8224,7 +8095,8 @@
     "anilist",
     "animeschedule",
     "hikka",
-    "livechart"
+    "livechart",
+    "simkl"
    ],
    "sources_conflicting": [
     "crunchyroll",
@@ -8235,7 +8107,7 @@
      "تنبيه: 2 مصادر مستقلة (crunchyroll, syoboi) تعرض الحلقة 13 بدل 1 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 4 sources agree (anilist, animeschedule, hikka, livechart)",
+   "notes": "auto: 5 sources agree (anilist, animeschedule, hikka, livechart, simkl)",
    "release_status": "held_low_confidence"
   },
   {
@@ -65419,5 +65291,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T15:22:36Z"
+ "last_checked_utc": "2027-01-02T17:13:46Z"
 }
