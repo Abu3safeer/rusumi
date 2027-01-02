@@ -612,7 +612,10 @@ def main():
     # older held CN records (outside the 72 h verification window) are carried forward above, after the platform pass:
     # release those the official platform has since passed, unless a source contradicts their number
     for k, r in recs.items():
-        if r.get("release_status") != "held_no_platform_listing" or r.get("is_rerun") or not isinstance(r.get("episode"), int): continue
+        # held_low_confidence too: a CN episode that has an episode-level platform link can be held for conflicting
+        # schedules even though the official platform has already passed that number
+        if r.get("release_status") not in ("held_no_platform_listing", "held_low_confidence") or r.get("is_rerun") or not isinstance(r.get("episode"), int): continue
+        if r.get("country") != "CN": continue
         st = dst.get(str(r.get("anilist_id"))) or {}
         pe = st.get("episode")
         if not isinstance(pe, int) or r["episode"] > pe: continue
