@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T13:05+03:00",
+ "generated_at_riyadh": "2027-01-02T13:37+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
@@ -17,30 +17,30 @@
    "observations": 50,
    "secs": 1
   },
+  "bangumi": {
+   "ok": true,
+   "observations": 27,
+   "secs": 1
+  },
   "livechart": {
    "ok": true,
    "observations": 44,
    "secs": 1
-  },
-  "bangumi": {
-   "ok": true,
-   "observations": 27,
-   "secs": 2
-  },
-  "hikka": {
-   "ok": true,
-   "observations": 575,
-   "secs": 3
   },
   "youtube": {
    "ok": true,
    "observations": 49,
    "secs": 4
   },
+  "hikka": {
+   "ok": true,
+   "observations": 575,
+   "secs": 4
+  },
   "syoboi": {
    "ok": true,
-   "observations": 378,
-   "secs": 7
+   "observations": 379,
+   "secs": 8
   },
   "simkl": {
    "ok": true,
@@ -76,42 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Kidou Senshi Gundam SEED DESTINY",
-   "title_en": "Mobile Suit Gundam Seed Destiny",
-   "title_ar": "البدلة المتنقلة جاندام سيد ديستني",
-   "anilist_id": 94,
-   "anidb_id": null,
-   "mal_id": 94,
-   "episode": 29,
-   "episode_total": 50,
-   "air_time_utc": "2026-12-26T10:30:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Netflix"
-   ],
-   "jp_tv_stations": "BS11イレブン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Drama",
-    "Mecha",
-    "Romance",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2004",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Chiikawa",
    "title_en": "Chiikawa",
@@ -5534,9 +5498,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T10:05:38Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6123,8 +6086,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T10:37:37Z"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -64235,5 +64199,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T10:05:38Z"
+ "last_checked_utc": "2027-01-02T10:37:37Z"
 }
