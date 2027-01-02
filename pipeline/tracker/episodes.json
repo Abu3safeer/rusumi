@@ -1,20 +1,25 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T14:09+03:00",
+ "generated_at_riyadh": "2027-01-02T15:08+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 28
+   "observations": 29
   },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
-   "secs": 1
+   "secs": 0
   },
   "shikimori": {
    "ok": true,
    "observations": 102,
+   "secs": 1
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 49,
    "secs": 1
   },
   "livechart": {
@@ -22,29 +27,19 @@
    "observations": 44,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 49,
-   "secs": 3
-  },
   "hikka": {
    "ok": true,
    "observations": 575,
    "secs": 5
   },
-  "bangumi": {
-   "ok": true,
-   "observations": 27,
-   "secs": 7
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 379,
-   "secs": 8
-  },
   "simkl": {
    "ok": true,
    "observations": 1043,
+   "secs": 9
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 27,
    "secs": 9
   },
   "animeschedule": {
@@ -52,15 +47,20 @@
    "observations": 152,
    "secs": 10
   },
+  "syoboi": {
+   "ok": true,
+   "observations": 382,
+   "secs": 10
+  },
   "tvmaze": {
    "ok": true,
-   "observations": 403,
-   "secs": 31
+   "observations": 408,
+   "secs": 25
   },
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 19,
+   "new_records": 20,
    "errors": 0
   },
   "arabic_titles": {
@@ -709,52 +709,6 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 54,
-   "episode_total": 52,
-   "air_time_utc": "2026-12-26T21:05:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjUzMDk4Nzk2OA==.html",
-     "episode": 54
-    }
-   },
-   "sources_agreed": [
-    "platform:Youku"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 54,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjUzMDk4Nzk2OA==.html",
-   "notes": "auto: official platform list (Youku) latest = 54",
-   "released_at_utc": "2026-12-26T21:05:33Z"
-  },
-  {
    "title": "Odekake Kozame Season 2",
    "title_en": "Little Shark's Day Out Season 2",
    "title_ar": "رحلات القرش الصغير - الموسم الثاني",
@@ -1365,26 +1319,25 @@
    ],
    "is_ecchi": false,
    "season": "صيف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Youku",
+     "url": "https://v.youku.com/v_show/id_XNjUzMDk4Nzk2OA==.html",
+     "episode": 54
+    }
+   },
+   "sources_agreed": [
+    "platform:Youku",
+    "simkl"
+   ],
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "youtube",
-    "platform:YouTube"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 28 = الترقيم التراكمي 54",
-     "youtube: ترقيم تراكمي: 54 = الحلقة 28 داخل الموسم"
-    ]
-   },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, youtube, platform:YouTube)",
    "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 54,
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjUzMDk4Nzk2OA==.html",
+   "notes": "auto: official platform list (Youku) latest = 54 (offset 26)",
    "released_at_utc": "2026-12-27T02:16:42Z"
   },
   {
@@ -3448,51 +3401,6 @@
    "released_at_utc": "2026-12-29T10:20:52Z"
   },
   {
-   "title": "Zhe Tian",
-   "title_en": "Shrouding the Heavens",
-   "title_ar": null,
-   "anilist_id": 137671,
-   "anidb_id": null,
-   "mal_id": 51289,
-   "episode": 105,
-   "episode_total": 208,
-   "air_time_utc": "2026-12-29T09:49:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2023",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mzc00200n53vkqc/g4101toj1o5.html",
-     "episode": 105
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 105,
-   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200n53vkqc/g4101toj1o5.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 105",
-   "released_at_utc": "2026-12-29T09:49:03Z"
-  },
-  {
    "title": "Yi Nian Yongheng 4",
    "title_en": null,
    "title_ar": "أبدية في لحظة - الموسم الرابع",
@@ -4280,52 +4188,6 @@
    ],
    "cross_check": {},
    "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Wanmei Shijie 7",
-   "title_en": null,
-   "title_ar": null,
-   "anilist_id": 217628,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 288,
-   "episode_total": 52,
-   "air_time_utc": "2026-12-30T10:26:00Z",
-   "platform": [
-    "Tencent Video",
-    "WeTV",
-    "YouTube",
-    "Weibo"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/mcv8hkc8zk8lnov/a4102croeyt.html",
-     "episode": 288
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 288,
-   "platform_episode_url": "https://v.qq.com/x/cover/mcv8hkc8zk8lnov/a4102croeyt.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 288",
-   "released_at_utc": "2026-12-30T10:26:31Z"
   },
   {
    "title": "Kimi to Idol Precure♪",
@@ -5498,9 +5360,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T11:09:37Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6087,8 +5948,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T12:08:11Z"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -8018,52 +7880,6 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
-   "title": "Guangyin Zhi Wai 2",
-   "title_en": "Beyond Time's Gaze 2",
-   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
-   "anilist_id": 213356,
-   "anidb_id": null,
-   "mal_id": 64398,
-   "episode": 55,
-   "episode_total": 52,
-   "air_time_utc": "2027-01-02T02:56:00Z",
-   "platform": [
-    "Youku",
-    "Youku TV",
-    "Weibo",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Youku",
-     "url": "https://v.youku.com/v_show/id_XNjY0NDU3NzMzMg==.html",
-     "episode": 55
-    }
-   },
-   "sources_agreed": [
-    "platform:Youku"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 55,
-   "platform_episode_url": "https://v.youku.com/v_show/id_XNjY0NDU3NzMzMg==.html",
-   "notes": "auto: official platform list (Youku) latest = 55",
-   "released_at_utc": "2027-01-02T02:56:43Z"
-  },
-  {
    "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
    "title_en": null,
    "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
@@ -8114,50 +7930,6 @@
    "platform_episode": 207,
    "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3854831",
    "released_at_utc": "2027-01-02T03:58:50Z"
-  },
-  {
-   "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
-   "title_en": null,
-   "title_ar": "رحلة بشريّ نحو الخلود - الموسم الخامس",
-   "anilist_id": 202851,
-   "anidb_id": null,
-   "mal_id": 63240,
-   "episode": 207,
-   "episode_total": 52,
-   "air_time_utc": "2027-01-02T03:00:00Z",
-   "platform": [
-    "Bilibili",
-    "YouTube"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Bilibili",
-     "url": "https://www.bilibili.com/bangumi/play/ep3854831",
-     "episode": 207
-    }
-   },
-   "sources_agreed": [
-    "platform:Bilibili"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 207,
-   "platform_episode_url": "https://www.bilibili.com/bangumi/play/ep3854831",
-   "notes": "auto: official platform list (Bilibili) latest = 207",
-   "released_at_utc": "2027-01-02T03:27:37Z"
   },
   {
    "title": "Marronnier Oukoku no Shichinin no Kishi",
@@ -8640,50 +8412,6 @@
    "released_at_utc": "2027-01-02T08:24:06Z"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 722,
-   "episode_total": 506,
-   "air_time_utc": "2027-01-02T08:24:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "cross_check": {
-    "official_platform": {
-     "platform": "Tencent Video",
-     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m41030516yh.html",
-     "episode": 722
-    }
-   },
-   "sources_agreed": [
-    "platform:Tencent Video"
-   ],
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "release_status": "released",
-   "confidence": "medium",
-   "verification_level": 1,
-   "platform_episode": 722,
-   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m41030516yh.html",
-   "notes": "auto: official platform list (Tencent Video) latest = 722",
-   "released_at_utc": "2027-01-02T08:24:06Z"
-  },
-  {
    "title": "Wanmei Shijie 7",
    "title_en": null,
    "title_ar": null,
@@ -8931,13 +8659,58 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "livechart"
+   ],
+   "sources_conflicting": [
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 4 sources agree (anilist, animeschedule, hikka, livechart)"
+  },
+  {
+   "title": "Chiikawa",
+   "title_en": "Chiikawa",
+   "title_ar": null,
+   "anilist_id": 140842,
+   "anidb_id": null,
+   "mal_id": 50250,
+   "episode": 195,
+   "episode_total": null,
+   "air_time_utc": "2027-01-02T12:57:00Z",
+   "platform": [
+    "Twitter",
+    "YouTube",
+    "Official Site",
+    "HIDIVE",
+    "Official Site",
+    "YouTube"
+   ],
+   "jp_tv_stations": "Abemaアニメ",
+   "type": "TV_SHORT",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2022",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
    ],
    "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Odekake Kozame Season 2",
@@ -9070,6 +8843,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 438,
+   "episode_total": 506,
+   "air_time_utc": "2027-01-03T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -9114,6 +8921,42 @@
    "platform_episode": 8,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc002006ukshj8/p41039uig6k.html",
    "released_at_utc": "2027-01-02T10:05:38Z"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 29,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-03T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
   },
   {
    "title": "Holo no Graffiti",
@@ -12459,6 +12302,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 439,
+   "episode_total": 506,
+   "air_time_utc": "2027-01-10T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -12481,6 +12358,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 30,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-10T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -16338,6 +16251,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 440,
+   "episode_total": 506,
+   "air_time_utc": "2027-01-17T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -16360,6 +16307,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 31,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-17T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -20356,6 +20339,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 441,
+   "episode_total": 506,
+   "air_time_utc": "2027-01-24T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -20378,6 +20395,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 32,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-24T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -24263,6 +24316,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 442,
+   "episode_total": 506,
+   "air_time_utc": "2027-01-31T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -24285,6 +24372,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 33,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-31T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -28374,6 +28497,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 443,
+   "episode_total": 506,
+   "air_time_utc": "2027-02-07T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -28396,6 +28553,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 34,
+   "episode_total": 52,
+   "air_time_utc": "2027-02-07T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -32151,6 +32344,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 444,
+   "episode_total": 506,
+   "air_time_utc": "2027-02-14T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -32173,6 +32400,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 35,
+   "episode_total": 52,
+   "air_time_utc": "2027-02-14T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -35897,6 +36160,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 445,
+   "episode_total": 506,
+   "air_time_utc": "2027-02-21T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -35919,6 +36216,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 36,
+   "episode_total": 52,
+   "air_time_utc": "2027-02-21T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -39572,6 +39905,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 446,
+   "episode_total": 506,
+   "air_time_utc": "2027-02-28T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -39594,6 +39961,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 37,
+   "episode_total": 52,
+   "air_time_utc": "2027-02-28T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -43349,6 +43752,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 447,
+   "episode_total": 506,
+   "air_time_utc": "2027-03-07T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -43371,6 +43808,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 38,
+   "episode_total": 52,
+   "air_time_utc": "2027-03-07T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -46949,6 +47422,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 448,
+   "episode_total": 506,
+   "air_time_utc": "2027-03-14T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -46971,6 +47478,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 39,
+   "episode_total": 52,
+   "air_time_utc": "2027-03-14T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -50515,6 +51058,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 449,
+   "episode_total": 506,
+   "air_time_utc": "2027-03-21T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -50537,6 +51114,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 40,
+   "episode_total": 52,
+   "air_time_utc": "2027-03-21T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -53626,6 +54239,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 450,
+   "episode_total": 506,
+   "air_time_utc": "2027-03-28T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -53648,6 +54295,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 41,
+   "episode_total": 52,
+   "air_time_utc": "2027-03-28T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -55203,6 +55886,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 451,
+   "episode_total": 506,
+   "air_time_utc": "2027-04-04T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -55225,6 +55942,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 42,
+   "episode_total": 52,
+   "air_time_utc": "2027-04-04T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -56154,6 +56907,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 452,
+   "episode_total": 506,
+   "air_time_utc": "2027-04-11T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -56176,6 +56963,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 43,
+   "episode_total": 52,
+   "air_time_utc": "2027-04-11T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -57067,6 +57890,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 453,
+   "episode_total": 506,
+   "air_time_utc": "2027-04-18T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -57089,6 +57946,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 44,
+   "episode_total": 52,
+   "air_time_utc": "2027-04-18T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -57875,6 +58768,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 454,
+   "episode_total": 506,
+   "air_time_utc": "2027-04-25T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -57897,6 +58824,42 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 45,
+   "episode_total": 52,
+   "air_time_utc": "2027-04-25T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -58716,6 +59679,76 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 455,
+   "episode_total": 506,
+   "air_time_utc": "2027-05-02T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 46,
+   "episode_total": 52,
+   "air_time_utc": "2027-05-02T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -59491,6 +60524,76 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 456,
+   "episode_total": 506,
+   "air_time_utc": "2027-05-09T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 47,
+   "episode_total": 52,
+   "air_time_utc": "2027-05-09T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -60255,6 +61358,76 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 2027",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 457,
+   "episode_total": 506,
+   "air_time_utc": "2027-05-16T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 48,
+   "episode_total": 52,
+   "air_time_utc": "2027-05-16T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -61078,6 +62251,76 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 458,
+   "episode_total": 506,
+   "air_time_utc": "2027-05-23T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 49,
+   "episode_total": 52,
+   "air_time_utc": "2027-05-23T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -61819,6 +63062,76 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 459,
+   "episode_total": 506,
+   "air_time_utc": "2027-05-30T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 50,
+   "episode_total": 52,
+   "air_time_utc": "2027-05-30T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -62487,6 +63800,76 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 460,
+   "episode_total": 506,
+   "air_time_utc": "2027-06-06T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 51,
+   "episode_total": 52,
+   "air_time_utc": "2027-06-06T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -63080,6 +64463,76 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 461,
+   "episode_total": 506,
+   "air_time_utc": "2027-06-13T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
+   "title": "Guangyin Zhi Wai 2",
+   "title_en": "Beyond Time's Gaze 2",
+   "title_ar": "ما وراء نظرة الزمن - الموسم الثاني",
+   "anilist_id": 213356,
+   "anidb_id": null,
+   "mal_id": 64398,
+   "episode": 52,
+   "episode_total": 52,
+   "air_time_utc": "2027-06-13T02:00:00Z",
+   "platform": [
+    "Youku",
+    "Youku TV",
+    "Weibo",
+    "YouTube"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -63638,6 +65091,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 462,
+   "episode_total": 506,
+   "air_time_utc": "2027-06-20T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -64058,6 +65545,40 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 463,
+   "episode_total": 506,
+   "air_time_utc": "2027-06-27T02:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "verification_level": 0,
+   "confidence": "scheduled",
+   "sources_agreed": [
+    "anilist"
+   ],
+   "cross_check": {},
+   "notes": "auto: scheduled (AniList)"
+  },
+  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -64199,5 +65720,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T11:09:37Z"
+ "last_checked_utc": "2027-01-02T12:08:11Z"
 }
