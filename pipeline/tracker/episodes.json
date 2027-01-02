@@ -1,16 +1,21 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T11:24+03:00",
+ "generated_at_riyadh": "2027-01-02T12:01+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
+  "season_catalog": {
+   "ok": true,
+   "shows": 354,
+   "no_schedule": 114
+  },
   "anilist": {
    "ok": true,
-   "observations": 27
+   "observations": 28
   },
   "shikimori": {
    "ok": true,
    "observations": 102,
-   "secs": 0
+   "secs": 1
   },
   "crunchyroll": {
    "ok": true,
@@ -22,25 +27,25 @@
    "observations": 44,
    "secs": 1
   },
-  "youtube": {
-   "ok": true,
-   "observations": 49,
-   "secs": 2
-  },
   "hikka": {
    "ok": true,
    "observations": 575,
-   "secs": 3
+   "secs": 5
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 49,
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 380,
+   "observations": 382,
    "secs": 8
   },
   "bangumi": {
    "ok": true,
-   "observations": 26,
-   "secs": 9
+   "observations": 27,
+   "secs": 8
   },
   "simkl": {
    "ok": true,
@@ -55,7 +60,7 @@
   "tvmaze": {
    "ok": true,
    "observations": 403,
-   "secs": 27
+   "secs": 32
   },
   "donghua_platforms": {
    "ok": true,
@@ -65,8 +70,8 @@
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 230,
-   "with_ar": 90
+   "shows": 229,
+   "with_ar": 89
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,105 +81,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Shuiro no Kamen",
-   "title_en": "The Vermilion Mask",
-   "title_ar": "القناع القرمزي",
-   "anilist_id": 195571,
-   "anidb_id": null,
-   "mal_id": 61999,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-26T08:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Drama",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T09:00:31Z"
-  },
-  {
-   "title": "Meitantei Conan",
-   "title_en": "Detective Conan",
-   "title_ar": "المحقق كونان",
-   "anilist_id": 235,
-   "anidb_id": null,
-   "mal_id": 235,
-   "episode": 1225,
-   "episode_total": null,
-   "air_time_utc": "2026-12-26T09:00:00Z",
-   "platform": [
-    "Crunchyroll",
-    "Netflix",
-    "Official Site",
-    "Twitter",
-    "Official Site",
-    "Crackle"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Mystery",
-    "Psychological"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 1996",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "livechart",
-    "simkl",
-    "syoboi"
-   ],
-   "sources_conflicting": [
-    "syoboi"
-   ],
-   "cross_check": {
-    "notes": [
-     "tvmaze: TVmaze يستخدم ترقيم المواسم: S2026E39 (لا يُحتسب كتعارض ولا كتأييد لأن التحويل غير مؤكد)",
-     "Syoboi يعرض أكثر من رقم لنفس اليوم على قنوات مختلفة (الحلقة 1223: ABEMA特設その他؛ الحلقة 1225: 中京テレビ / 日本テレビ). التفسير المرجّح: القنوات (ABEMA特設その他) تبث الحلقة 1223 بينما القنوات (中京テレビ / 日本テレビ) تبث الحلقة 1225 في نفس اليوم (فرق 2 حلقة؛ غالباً بث أرضي/فضائي متأخر عن بث المنصات أو قناة أخرى)؛ المصادر المستقلة (livechart, simkl) تعرض الحلقة 1225"
-    ]
-   },
-   "notes": "auto: 4 sources agree (anilist, livechart, simkl, syoboi)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T09:00:31Z"
-  },
   {
    "title": "Norimono Man: Mobile Land no Car-kun",
    "title_en": null,
@@ -5791,8 +5697,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T09:01:20Z"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6379,9 +6286,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T08:24:06Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -9065,7 +8971,9 @@
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 2 sources agree (anilist, animeschedule)"
+   "notes": "auto: 2 sources agree (anilist, animeschedule)",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T09:01:20Z"
   },
   {
    "title": "Huo Wang",
@@ -9101,11 +9009,16 @@
    "sources_agreed": [
     "anilist",
     "animeschedule",
+    "bangumi",
     "hikka",
+    "livechart",
     "platform:Tencent Video",
-    "simkl"
+    "simkl",
+    "tvmaze"
    ],
+   "sources_conflicting": [],
    "cross_check": {
+    "notes": [],
     "official_platform": {
      "platform": "Tencent Video",
      "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/k4103uyteay.html",
@@ -9117,6 +9030,42 @@
    "platform_episode": 7,
    "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/k4103uyteay.html",
    "released_at_utc": "2027-01-02T08:24:06Z"
+  },
+  {
+   "title": "Kidou Senshi Gundam Unicorn RE: 0096",
+   "title_en": "MOBILE SUIT GUNDAM UNICORN RE:0096",
+   "title_ar": "كاندام يونيكورن آر إي 0096",
+   "anilist_id": 21658,
+   "anidb_id": null,
+   "mal_id": 32792,
+   "episode": 17,
+   "episode_total": 22,
+   "air_time_utc": "2027-01-02T10:00:00Z",
+   "platform": [
+    "Official Site",
+    "Twitter",
+    "Crunchyroll"
+   ],
+   "jp_tv_stations": "BS11イレブン",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2016",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
   },
   {
    "title": "Neko to Ryuu 2nd Season",
@@ -64399,5 +64348,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T08:24:06Z"
+ "last_checked_utc": "2027-01-02T09:01:20Z"
 }
