@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T20:13+03:00",
+ "generated_at_riyadh": "2027-01-02T20:46+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
    "observations": 26
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 102,
-   "secs": 1
-  },
   "crunchyroll": {
    "ok": true,
    "observations": 50,
+   "secs": 0
+  },
+  "shikimori": {
+   "ok": true,
+   "observations": 102,
    "secs": 1
   },
   "bangumi": {
@@ -30,22 +30,22 @@
   "youtube": {
    "ok": true,
    "observations": 48,
-   "secs": 5
+   "secs": 4
   },
   "hikka": {
    "ok": true,
    "observations": 572,
-   "secs": 6
+   "secs": 5
   },
   "syoboi": {
    "ok": true,
-   "observations": 381,
+   "observations": 380,
    "secs": 8
   },
   "simkl": {
    "ok": true,
    "observations": 1043,
-   "secs": 10
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -60,12 +60,12 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 39,
-   "new_records": 19,
+   "new_records": 20,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 221,
+   "shows": 220,
    "with_ar": 85
   }
  },
@@ -76,43 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Medalist",
-   "title_en": "Medalist",
-   "title_ar": null,
-   "anilist_id": 165171,
-   "anidb_id": null,
-   "mal_id": 55318,
-   "episode": 13,
-   "episode_total": 13,
-   "air_time_utc": "2026-12-26T17:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Hulu",
-    "Disney Plus",
-    "Hulu"
-   ],
-   "jp_tv_stations": "BS朝日",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Psychological",
-    "Sports"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2025",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
   {
    "title": "Seihantai na Kimi to Boku 2nd Season",
    "title_en": "You and I Are Polar Opposites Season 2",
@@ -65291,5 +65254,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T17:13:46Z"
+ "last_checked_utc": "2027-01-02T17:46:38Z"
 }
