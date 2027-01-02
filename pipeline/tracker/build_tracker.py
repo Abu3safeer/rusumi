@@ -369,6 +369,7 @@ def main():
         if errs: derr += 1
         if not best: continue
         aid = int(k); off = int(ent.get("episode_offset") or (auto.get(k) or {}).get("episode_offset") or 0)
+        al = []
         if not off and not ent.get("anilist_numbering_wrong"):
             # older records are carried forward only after this platform pass, so also look at the previous output
             al = [r["episode"] for r in list(recs.values()) + [x for x in prev_eps if isinstance(x, dict)]
@@ -385,16 +386,31 @@ def main():
                             a_, b_ = int(mm.group(1)), int(mm.group(2))
                             se_, cu_ = (a_, b_) if b_ > a_ else (b_, a_)
                             # only when AniList itself counts within the season (its latest aired number is below the absolute one)
-                            if 0 <= best["episode"] - cu_ < 3 and al and max(al) <= se_ + 2 \
-                                        and not any(x.get("anilist_id") == aid and isinstance(x.get("episode"), int) and x["episode"] > se_ + 2
-                                                    and str(x.get("release_status") or "") == "released" for x in prev_eps):
+                            # cumulative rows released earlier do not block the mapping: they are dropped once the offset is known
+                            if 0 <= best["episode"] - cu_ < 3 and al and max(al) <= se_ + 2:
                                 off = cu_ - se_
                                 if k in auto and off: auto[k]["episode_offset"] = off; save(auto_p, auto)
             if not off and al and best["episode"] - max(al) > 50:   # platform numbers cumulatively (e.g. 507 = season ep 233)
                 off = best["episode"] - max(al); ent["episode_offset_auto"] = off
                 if k in auto: auto[k]["episode_offset"] = off; save(auto_p, auto)
-        ep = best["episode"] - off
+        if not off and not ent.get("anilist_numbering_wrong"):
+            # an offset learned on an earlier run is written in that record's notes ("(offset N)"); reuse it so a later
+            # run does not fall back to cumulative platform numbering (which duplicates episodes and hides future ones)
+            for r in prev_eps:
+                if isinstance(r, dict) and r.get("anilist_id") == aid:
+                    mm = re.search(r"\(offset (\d+)\)", str(r.get("notes") or ""))
+                    if mm and int(mm.group(1)) > 0:
+                        off = int(mm.group(1))
+                        if k in auto: auto[k]["episode_offset"] = off; save(auto_p, auto)
+                        break
         st = dst.get(k) or {}
+        prev_pe = st.get("platform_episode")
+        if isinstance(prev_pe, int) and isinstance(best.get("episode"), int) and best["episode"] < prev_pe - 3:
+            # the platform list went backwards by more than a preview correction (old tab / parser glitch):
+            # keep the previously observed latest instead of recording an old episode as newly released
+            print("donghua %s: platform latest went backwards %s -> %s, keeping %s" % (k, prev_pe, best["episode"], prev_pe), flush=True)
+            best = dict(best, episode=prev_pe, url=st.get("url") or best.get("url"), publish_ms=None)
+        ep = best["episode"] - off
         if st.get("episode") == ep and st.get("baseline_only"):
             st["checked_utc"] = now.strftime("%Y-%m-%dT%H:%M:%SZ"); continue
         if st.get("episode") == ep and st.get("air_utc") and st["air_utc"] <= now.strftime("%Y-%m-%dT%H:%M:%SZ"):
@@ -448,7 +464,10 @@ def main():
                 r["release_status"] = "released"
                 r["sources_agreed"] = sorted(set(r.get("sources_agreed", []) + ["platform:" + best["platform"]]))
                 r["notes"] = (r.get("notes") or "") + "; official platform latest = %d" % ep
-        for rk in [rk for rk, r in recs.items() if not ent.get("anilist_numbering_wrong") and r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and r["episode"] < ep
+        # only when the platform number is on the same scale as AniList: without a known offset a cumulative platform
+        # number (e.g. 722) is larger than every season number and would delete the whole future season schedule
+        same_scale = bool(off) or not al or best["episode"] <= max(al) + 10
+        for rk in [rk for rk, r in recs.items() if same_scale and not ent.get("anilist_numbering_wrong") and r.get("anilist_id") == aid and isinstance(r.get("episode"), int) and r["episode"] < ep
                    and r.get("air_time_utc", "") > now.strftime("%Y-%m-%dT%H:%M:%SZ") and not r.get("is_rerun")]:
             del recs[rk]   # AniList schedules a number the platform already passed -> its numbering is off
         if air < keep_from: continue
@@ -503,6 +522,42 @@ def main():
                 if e.get(f) and not recs[k].get(f): recs[k][f] = e[f]
             continue
         if air >= keep_from and (air < vstart or e.get("is_rerun") or e.get("release_status")): recs[k] = e
+    # self-correction of carried records ----------------------------------------------------------
+    # 1) cumulative platform numbers recorded before the season offset was known (e.g. 207 = season 31)
+    _offs = {}
+    for _k, _v in list(dmap.items()) + list(auto.items()):
+        try:
+            _o = int((_v or {}).get("episode_offset") or (_v or {}).get("episode_offset_auto") or 0)
+        except Exception: _o = 0
+        if _o > 0: _offs.setdefault(int(_k), _o)
+    for r in list(recs.values()) + [x for x in prev_eps if isinstance(x, dict)]:
+        mm = re.search(r"\(offset (\d+)\)", str(r.get("notes") or ""))
+        if mm and isinstance(r.get("anilist_id"), int): _offs.setdefault(r["anilist_id"], int(mm.group(1)))
+    for k in list(recs):
+        r = recs[k]; aid = r.get("anilist_id"); epn = r.get("episode"); off = _offs.get(aid)
+        if not off or not isinstance(epn, int) or r.get("is_rerun"): continue
+        note = str(r.get("notes") or "")
+        if "official platform list" in note and "(offset" not in note and r.get("platform_episode") == epn and epn - off >= 1 \
+           and ("%s:%s" % (aid, epn - off)) in recs:
+            del recs[k]; print("donghua %s: dropped cumulative episode %d (= season %d)" % (aid, epn, epn - off), flush=True)
+    # 2) an old episode reported as "latest" by a platform list glitch: its number is lower than an episode of the same
+    #    series that aired earlier. Only for series without a cumulative offset (there the two numberings interleave).
+    _by = {}
+    for r in recs.values():
+        if isinstance(r.get("anilist_id"), int) and isinstance(r.get("episode"), int) and not r.get("is_rerun"):
+            _by.setdefault(r["anilist_id"], []).append(r)
+    for aid, rs in _by.items():
+        if aid in _offs: continue
+        rs.sort(key=lambda r: str(r.get("air_time_utc")))
+        mx = None; mx_t = None
+        for r in rs:
+            if mx is not None and r["episode"] < mx and str(r.get("air_time_utc")) > str(mx_t) and "official platform list" in str(r.get("notes") or "") \
+               and ("latest = %d" % r["episode"]) in str(r.get("notes") or ""):
+                k = "%s:%s" % (aid, r["episode"])
+                if k in recs:
+                    del recs[k]; print("donghua %s: dropped old episode %d listed after episode %d" % (aid, r["episode"], mx), flush=True)
+                continue
+            if mx is None or r["episode"] > mx: mx = r["episode"]; mx_t = r.get("air_time_utc")
     # older held CN records (outside the 72 h verification window) are carried forward above, after the platform pass:
     # release those the official platform has since passed, unless a source contradicts their number
     for k, r in recs.items():

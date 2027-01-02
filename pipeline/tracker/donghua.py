@@ -95,8 +95,16 @@ def youku(show_id, keyword):
         if not m: m = re.search(r"(\d+)集全|全(\d+)集", s)
         if not m: return None
         n = int(m.group(1) or m.group(2)); url = None
-        for vid, disp, stage in re.findall(r'"videoId": ?"([^"]+)".{0,200}?"displayName": ?"(\d+)", ?"showVideoStage": ?("?\d*"?|null)', s):
-            if int(disp) == n and stage != "null": url = "https://v.youku.com/v_show/id_%s.html" % vid
+        entries = [(vid, int(disp), stage) for vid, disp, stage in
+                   re.findall(r'"videoId": ?"([^"]+)".{0,200}?"displayName": ?"(\d+)", ?"showVideoStage": ?(null|"?\d+"?)', s)]
+        # an entry with showVideoStage null is a preview/trailer (预告片) of an episode that is not out yet;
+        # "更新至N" can already announce it, so the latest RELEASED episode is the highest staged entry below it
+        listed = [d for _, d, _ in entries if d <= n]
+        staged = [d for _, d, st in entries if d <= n and st not in ("null", "")]
+        if n not in staged and staged:
+            n = max(staged)
+        for vid, disp, stage in entries:
+            if disp == n and stage not in ("null", ""): url = "https://v.youku.com/v_show/id_%s.html" % vid
         return {"episode": n, "url": url, "title": None, "platform": "Youku"}
     return None
 

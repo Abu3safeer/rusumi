@@ -9,7 +9,7 @@ Usage:
 Output of the normalized file is always: /workspace/anime-site-publisher/out/episodes.json
 Exit codes: 0 ok / nothing changed, 3 built but no way to push (connector method needed).
 """
-import json, os, re, subprocess, sys, hashlib, datetime, shutil, urllib.request, urllib.error
+import re, json, os, re, subprocess, sys, hashlib, datetime, shutil, urllib.request, urllib.error
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import linkfix                                        # link validation / dedupe / AniList+MAL chips (runs every build, every show)
 LF = linkfix.LinkFix()
@@ -268,6 +268,8 @@ def strip(e):
         o[k] = v
     return o
 
+MOVED_IDS = set()   # episode ids moved off an already-passed day to a future date (series archive follows)
+
 def merge_days(tree, data):
     """Upsert episodes into <tree>/data/days/YYYY-MM-DD.json (never deletes past entries), rebuild index.json.
     Returns list of changed relative paths."""
@@ -283,8 +285,14 @@ def merge_days(tree, data):
         e = strip(e); d = riyadh_day(e["air_time_utc"]); old_d = where.get(e["id"])
         if old_d and old_d != d:
             old = next(x for x in days[old_d]["episodes"] if x["id"] == e["id"])
-            if datetime.datetime.fromisoformat(old["air_time_utc"].replace("Z", "+00:00")) > datetime.datetime.now(datetime.timezone.utc):
-                days[old_d]["episodes"] = [x for x in days[old_d]["episodes"] if x["id"] != e["id"]]; touched.add(old_d)  # rescheduled before airing
+            _nowu = datetime.datetime.now(datetime.timezone.utc)
+            _oldt = datetime.datetime.fromisoformat(old["air_time_utc"].replace("Z", "+00:00"))
+            _newt = datetime.datetime.fromisoformat(e["air_time_utc"].replace("Z", "+00:00"))
+            if _oldt > _nowu or _newt > _nowu:
+                # rescheduled before airing, or postponed after the old (wrong) date had already passed:
+                # the episode has not aired at its new date, so it moves there
+                days[old_d]["episodes"] = [x for x in days[old_d]["episodes"] if x["id"] != e["id"]]; touched.add(old_d)
+                if _oldt <= _nowu: MOVED_IDS.add(e["id"])
             else:
                 # already aired in its old day: keep it there, but still merge late-arriving enrichment (match data)
                 merged = dict(old); merged.update({k: v for k, v in e.items() if k != "air_time_utc"})
@@ -941,6 +949,221 @@ def add_catalog_series(blocked=frozenset()):
     if added: print("[catalog] new series archive records: %d" % added)
     return added
 
+
+# ---------------- self-correction of published rows (runs every publish, no manual data edits) ----------------
+REMOVED_ROWS = {}   # (anilist_id, episode) -> air_time_utc removed from day files in this run
+
+def _pipeline_root():
+    return os.path.dirname(BASE)
+
+def known_offsets():
+    """{anilist_id: offset} platform cumulative number - season episode, from donghua maps and tracker notes."""
+    offs = {}
+    root = _pipeline_root()
+    for p in (os.path.join(root, "tracker", "donghua_map.json"), os.path.join(root, "state", "donghua_map_auto.json")):
+        d = load(p, {}) or {}
+        for k, v in d.items() if isinstance(d, dict) else []:
+            if not str(k).isdigit() or not isinstance(v, dict): continue
+            try: o = int(v.get("episode_offset") or v.get("episode_offset_auto") or 0)
+            except Exception: o = 0
+            if o > 0: offs.setdefault(int(k), o)
+    src = load(SRC, {}) or {}
+    for e in (src.get("episodes", []) if isinstance(src, dict) else []):
+        if not isinstance(e.get("anilist_id"), int): continue
+        m = re.search(r"\(offset (\d+)\)", str(e.get("notes") or ""))
+        if m: offs.setdefault(e["anilist_id"], int(m.group(1)))
+        for note in ((e.get("cross_check") or {}).get("notes") or []):
+            mm = re.search(r"الحلقة (\d+) = الترقيم التراكمي (\d+)", str(note)) or re.search(r"ترقيم تراكمي: (\d+) = الحلقة (\d+)", str(note))
+            if mm:
+                a_, b_ = int(mm.group(1)), int(mm.group(2))
+                se_, cu_ = (a_, b_) if b_ > a_ else (b_, a_)
+                if cu_ - se_ > 0: offs.setdefault(e["anilist_id"], cu_ - se_)
+    return {k: v for k, v in offs.items() if v > 0}
+
+def _all_day_rows(tree):
+    ddir = os.path.join(tree, "data", "days"); out = []
+    if not os.path.isdir(ddir): return out
+    for fn in sorted(os.listdir(ddir)):
+        if fn.endswith(".json"):
+            for e in (load(os.path.join(ddir, fn), {}) or {}).get("episodes", []): out.append((fn[:-5], e))
+    return out
+
+def _rewrite_days(tree, drop_ids):
+    """drop_ids: {episode id: reason}. Removes those rows from day files and fixes index.json."""
+    changed = []
+    if not drop_ids: return changed
+    ddir = os.path.join(tree, "data", "days")
+    nowiso = datetime.datetime.now(RIYADH).isoformat(timespec="seconds")
+    for fn in sorted(os.listdir(ddir)):
+        if not fn.endswith(".json"): continue
+        p = os.path.join(ddir, fn); j = load(p, {}) or {}
+        eps = j.get("episodes", [])
+        keep = []
+        for e in eps:
+            if e.get("id") in drop_ids:
+                REMOVED_ROWS[(e.get("anilist_id"), e.get("episode"))] = e.get("air_time_utc")
+            else: keep.append(e)
+        if len(keep) != len(eps):
+            j["episodes"] = keep; j["u"] = nowiso; cj(p, j); changed.append("data/days/" + fn)
+    if changed:
+        idx_p = os.path.join(tree, "data", "index.json"); idx = load(idx_p, {}) or {}
+        days = []
+        for fn in sorted(os.listdir(ddir)):
+            if fn.endswith(".json"):
+                j = load(os.path.join(ddir, fn), {}) or {}
+                if j.get("episodes"): days.append({"d": fn[:-5], "n": len(j["episodes"]), "u": j.get("u")})
+        days.sort(key=lambda x: x["d"], reverse=True)
+        if days != idx.get("days"):
+            idx["days"] = days; idx["updated"] = nowiso; cj(idx_p, idx); changed.append("data/index.json")
+    return changed
+
+def _utc(t):
+    try: return datetime.datetime.fromisoformat(str(t).replace("Z", "+00:00"))
+    except Exception: return None
+
+def self_correct_days(tree):
+    """Remove published rows the pipeline can now prove wrong:
+    a) cumulative platform numbers that duplicate the season-numbered episode (offset known);
+    b) an old episode listed as newly released by a platform-list glitch (number lower than an earlier episode);
+    c) a released platform episode numbered above the platform's current latest (e.g. a preview counted as released);
+    d) future rows the current tracker no longer schedules, when the tracker's schedule for that series is present."""
+    src = load(SRC, {}) or {}
+    teps = src.get("episodes", []) if isinstance(src, dict) else []
+    if len(teps) < 50: return []          # tracker output missing/broken: do not correct anything
+    nowu = datetime.datetime.now(datetime.timezone.utc)
+    offs = known_offsets()
+    rows = _all_day_rows(tree)
+    by_series = {}
+    for d, e in rows:
+        if isinstance(e.get("anilist_id"), int) and isinstance(e.get("episode"), int):
+            by_series.setdefault(e["anilist_id"], []).append(e)
+    tkeys = {(e.get("anilist_id"), e.get("episode")) for e in teps}
+    tseries = {e.get("anilist_id") for e in teps}
+    tfuture = {}
+    for e in teps:
+        t = _utc(e.get("air_time_utc"))
+        if t and t > nowu: tfuture.setdefault(e.get("anilist_id"), 0); tfuture[e["anilist_id"]] += 1
+    n_future = sum(tfuture.values())
+    dst = load(os.path.join(_pipeline_root(), "state", "donghua_state.json"), {}) or {}
+    drop = {}
+    for aid, eps in by_series.items():
+        nums = {e["episode"] for e in eps}
+        off = offs.get(aid)
+        # a) candidate offsets: the known one, plus differences seen between two numbers at the same air time
+        cand = {off} if off else set()
+        byslot0 = {}
+        for e in eps: byslot0.setdefault(e.get("air_time_utc"), []).append(e["episode"])
+        for group in byslot0.values():
+            if len(group) > 1 and max(group) - min(group) >= 20: cand.add(max(group) - min(group))
+        for e in eps:
+            for o in sorted(cand):
+                if e["episode"] > o and e["episode"] - o in nums and e["episode"] - o < e["episode"] - 19:
+                    drop[e["id"]] = "cumulative duplicate of season episode %d" % (e["episode"] - o)
+                    break
+        # a2) same air slot, one number far above the other = cumulative duplicate (offset unknown or changed)
+        byslot = {}
+        for e in eps: byslot.setdefault(e.get("air_time_utc"), []).append(e)
+        for sl, group in byslot.items():
+            lo = min(x["episode"] for x in group)
+            for e in group:
+                if e["episode"] - lo >= 20 and e["id"] not in drop:
+                    drop[e["id"]] = "cumulative duplicate of episode %d at the same time" % lo
+        # b) only strictly later than the earlier higher-numbered episode (episodes released together share a time)
+        if not off:
+            mx = None; mx_t = None
+            for e in sorted(eps, key=lambda x: str(x.get("air_time_utc"))):
+                if e["id"] in drop: continue
+                if mx is not None and e["episode"] < mx and str(e.get("air_time_utc")) > str(mx_t) and (aid, e["episode"]) not in tkeys:
+                    drop[e["id"]] = "old episode listed after episode %d" % mx
+                    continue
+                if mx is None or e["episode"] > mx: mx = e["episode"]; mx_t = e.get("air_time_utc")
+        # c)
+        st = dst.get(str(aid)) or {}
+        pe = st.get("platform_episode")
+        if isinstance(pe, int):
+            for e in eps:
+                t = _utc(e.get("air_time_utc"))
+                if e["id"] in drop or not t or t > nowu: continue
+                if e["episode"] > pe and (aid, e["episode"]) not in tkeys and (not off or e["episode"] > pe):
+                    drop[e["id"]] = "episode above the platform latest %d" % pe
+    # d)
+    if n_future >= 50:
+        for d, e in rows:
+            aid, ep = e.get("anilist_id"), e.get("episode")
+            t = _utc(e.get("air_time_utc"))
+            if e.get("id") in drop or not t or t <= nowu or (aid, ep) in tkeys: continue
+            if tfuture.get(aid):
+                drop[e["id"]] = "future episode no longer scheduled"
+            elif aid not in tseries:
+                st = dst.get(str(aid)) or {}
+                sa = _utc(st.get("air_utc"))
+                if sa and sa < nowu - datetime.timedelta(days=int((load(os.path.join(_pipeline_root(), "config.json"), {}) or {}).get("keep_days_back", 7))):
+                    drop[e["id"]] = "future episode of a series whose platform latest aired earlier"
+    if drop:
+        for k, v in sorted(drop.items()): print("[self-correct] remove %s: %s" % (k, v))
+    return _rewrite_days(tree, drop)
+
+def sync_archive_removals(tree, removed, moved):
+    """Series archive never deletes on its own; follow rows the publisher removed or moved.
+    Also drop archive rows that lost their air time and are no longer in any day file (leftovers of removed rows),
+    and future archive rows of a stale series that are no longer published on any day."""
+    changed = []
+    if not os.path.isdir(SERIES_STATE): return changed
+    src = load(SRC, {}) or {}
+    teps = src.get("episodes", []) if isinstance(src, dict) else []
+    tmap = {(e.get("anilist_id"), e.get("episode")): e.get("air_time_utc") for e in teps}
+    tseries = {e.get("anilist_id") for e in teps}
+    day_keys = set(); day_series_future = set()
+    nowu = datetime.datetime.now(datetime.timezone.utc)
+    for d, e in _all_day_rows(tree):
+        day_keys.add((e.get("anilist_id"), e.get("episode")))
+    dst = load(os.path.join(_pipeline_root(), "state", "donghua_state.json"), {}) or {}
+    keep_days = int((load(os.path.join(_pipeline_root(), "config.json"), {}) or {}).get("keep_days_back", 7))
+    n_future = sum(1 for e in teps if (_utc(e.get("air_time_utc")) or nowu) > nowu)
+    aids = set()
+    for fn in os.listdir(SERIES_STATE):
+        if fn.endswith(".json") and fn[:-5].isdigit(): aids.add(int(fn[:-5]))
+    for aid in sorted(aids):
+        p = os.path.join(SERIES_STATE, "%s.json" % aid)
+        a = load(p, None)
+        if not isinstance(a, dict): continue
+        eps = a.get("episodes") or {}
+        ch = False
+        for (ra, rep), rair in list(removed.items()):
+            if ra == aid and str(rep) in eps and eps[str(rep)].get("air_time_utc") in (rair, None):
+                del eps[str(rep)]; ch = True
+        for i in moved:
+            if i.startswith("al%s-e" % aid):
+                ep = i.split("-e", 1)[1]
+                if ep.isdigit() and (aid, int(ep)) in tmap and str(int(ep)) in eps:
+                    eps[str(int(ep))]["air_time_utc"] = tmap[(aid, int(ep))]; ch = True
+        st = dst.get(str(aid)) or {}
+        sa = _utc(st.get("air_utc"))
+        stale_series = n_future >= 50 and aid not in tseries and sa is not None and sa < nowu - datetime.timedelta(days=keep_days)
+        for k in list(eps):
+            e = eps[k]
+            try: epn = int(k)
+            except Exception: continue
+            if (aid, epn) in day_keys: continue
+            t = _utc(e.get("air_time_utc"))
+            if not e.get("air_time_utc"):
+                del eps[k]; ch = True; continue
+            if stale_series and t and t > nowu and (aid, epn) not in tmap:
+                del eps[k]; ch = True
+        if ch:
+            cj(p, a)
+            out = os.path.join(tree, "data", "series", "%s.json" % aid)
+            pub = load(out, None)
+            if isinstance(pub, dict):
+                pub["episodes"] = [x for x in pub.get("episodes", []) if str(x.get("episode")) in eps]
+                for x in pub["episodes"]:
+                    k = str(x.get("episode"))
+                    if eps.get(k, {}).get("air_time_utc") and x.get("air_time_utc") != eps[k]["air_time_utc"]:
+                        x["air_time_utc"] = eps[k]["air_time_utc"]
+                cj(out, pub); changed.append("data/series/%s.json" % aid)
+    if changed: print("[self-correct] series archive updated:", changed)
+    return changed
+
 def main():
     dry = "--dry-run" in sys.argv; build_only = "--build-only" in sys.argv
     force = "--force" in sys.argv
@@ -960,6 +1183,9 @@ def main():
     except Exception as ex: print("[covers] skipped:", str(ex)[:150])
     files = sync_site(tree) + merge_days(tree, pub_data)
     try:
+        sch = self_correct_days(tree); files += [f for f in sch if f not in files]
+    except Exception as ex: print("[self-correct] skipped:", str(ex)[:200])
+    try:
         dch = dedupe_days(tree, upstream_slots()); files += [f for f in dch if f not in files]
     except Exception as ex: print("[dedupe] skipped:", str(ex)[:200])
     try:
@@ -973,6 +1199,9 @@ def main():
     except Exception as ex: print("[catalog] skipped:", str(ex)[:200])
     try: files += update_series_archive(tree, data, load_enrich()[0], blocked, rr)   # archive (state/) keeps everything except reruns; tree skips blocked
     except Exception as ex: print("[series] skipped:", str(ex)[:200])
+    try:
+        files += sync_archive_removals(tree, REMOVED_ROWS, MOVED_IDS)   # after the archive update, which would re-add schedule rows
+    except Exception as ex: print("[self-correct] archive sync skipped:", str(ex)[:200])
     try:
         fch, rem = filter_published(tree, blocked)
         files += fch
