@@ -332,13 +332,13 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 188,
+     "from_anilist_episode": 186,
      "mapping": "none; resolved by mapped"
     },
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 188,
+     "from_anilist_episode": 186,
      "mapping": "none; resolved by mapped"
     }
    },
@@ -768,13 +768,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 34,
+     "from_anilist_episode": 29,
      "mapping": "none; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 34,
+     "from_anilist_episode": 29,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -1959,13 +1959,13 @@
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 407,
+     "from_anilist_episode": 408,
      "mapping": "none; resolved by mapped"
     },
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 407,
+     "from_anilist_episode": 408,
      "mapping": "none; resolved by mapped"
     }
    },
@@ -2045,14 +2045,14 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 579,
+     "from_anilist_episode": 580,
      "mapping": "none; resolved by mapped"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 579,
-     "mapping": "none; resolved by mapped"
+     "from_anilist_episode": 580,
+     "mapping": "none; resolved by mapped-date-conflict"
     }
    }
   },
@@ -2784,13 +2784,13 @@
     "tvdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 24,
+     "from_anilist_episode": 25,
      "mapping": "none; resolved by mapped-date-conflict"
     },
     "tmdb": {
      "season": 1,
      "offset": 0,
-     "from_anilist_episode": 24,
+     "from_anilist_episode": 25,
      "mapping": "none; resolved by mapped"
     }
    }
@@ -18752,6 +18752,12 @@
    "airingAt": 1800086400,
    "episode": 950,
    "mediaId": 8687
+  },
+  "155723:440": {
+   "id": 408385,
+   "airingAt": 1800151200,
+   "episode": 440,
+   "mediaId": 155723
   }
  },
  "episode_lists": {
@@ -183824,7 +183830,7 @@
   },
   "tvdb:483569": {
    "official": {
-    "fetched_at": 1798683087.5621192,
+    "fetched_at": 1798878582.9610596,
     "episodes": [
      {
       "season": 1,
@@ -184362,7 +184368,7 @@
   },
   "tmdb:297924": {
    "1": {
-    "fetched_at": 1798683088.2090254,
+    "fetched_at": 1798878583.875728,
     "episodes": [
      {
       "season": 1,
@@ -227009,7 +227015,7 @@
   },
   "tvdb:431294": {
    "official": {
-    "fetched_at": 1798509495.8155458,
+    "fetched_at": 1798878576.955353,
     "episodes": [
      {
       "season": 0,
@@ -230678,7 +230684,7 @@
       "season": 1,
       "episode": 407,
       "id": 12126283,
-      "title": "第407集",
+      "title": "神没有放弃我们！",
       "date": "2026-12-29",
       "official_season": 1,
       "official_number": 407
@@ -230715,7 +230721,7 @@
   },
   "tmdb:220850": {
    "1": {
-    "fetched_at": 1798509496.6849716,
+    "fetched_at": 1798878577.7313917,
     "episodes": [
      {
       "season": 1,
@@ -255309,7 +255315,7 @@
   },
   "tvdb:406729": {
    "official": {
-    "fetched_at": 1798424012.284947,
+    "fetched_at": 1798878579.0410955,
     "episodes": [
      {
       "season": 1,
@@ -260536,7 +260542,7 @@
   },
   "tmdb:129272": {
    "1": {
-    "fetched_at": 1798424013.2345333,
+    "fetched_at": 1798878579.839716,
     "episodes": [
      {
       "season": 1,
@@ -295888,7 +295894,7 @@
   },
   "tvdb:480594": {
    "official": {
-    "fetched_at": 1798055962.1730103,
+    "fetched_at": 1798878581.4272587,
     "episodes": [
      {
       "season": 1,
@@ -296129,7 +296135,7 @@
   },
   "tmdb:323839": {
    "1": {
-    "fetched_at": 1798055962.7341783,
+    "fetched_at": 1798878582.106011,
     "episodes": [
      {
       "season": 1,
@@ -319823,5 +319829,5 @@
    }
   }
  },
- "updated_at_riyadh": "2027-01-02T11:13:40+03:00"
+ "updated_at_riyadh": "2027-01-02T11:29:59+03:00"
 }

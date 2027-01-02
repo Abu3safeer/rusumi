@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T08:28+03:00",
+ "generated_at_riyadh": "2027-01-02T11:24+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
    "ok": true,
-   "observations": 24
+   "observations": 27
   },
-  "bangumi": {
+  "shikimori": {
    "ok": true,
-   "observations": 26,
+   "observations": 102,
    "secs": 0
   },
   "crunchyroll": {
@@ -17,25 +17,35 @@
    "observations": 50,
    "secs": 1
   },
-  "shikimori": {
-   "ok": true,
-   "observations": 102,
-   "secs": 1
-  },
   "livechart": {
    "ok": true,
    "observations": 44,
+   "secs": 1
+  },
+  "youtube": {
+   "ok": true,
+   "observations": 49,
    "secs": 2
   },
   "hikka": {
    "ok": true,
-   "observations": 577,
+   "observations": 575,
    "secs": 3
+  },
+  "syoboi": {
+   "ok": true,
+   "observations": 380,
+   "secs": 8
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 26,
+   "secs": 9
   },
   "simkl": {
    "ok": true,
    "observations": 1043,
-   "secs": 10
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -45,27 +55,17 @@
   "tvmaze": {
    "ok": true,
    "observations": 403,
-   "secs": 11
-  },
-  "syoboi": {
-   "ok": true,
-   "observations": 362,
-   "secs": 13
-  },
-  "youtube": {
-   "ok": true,
-   "observations": 0,
-   "secs": 49
+   "secs": 27
   },
   "donghua_platforms": {
-   "ok": false,
+   "ok": true,
    "shows": 40,
-   "new_records": 8,
-   "errors": 23
+   "new_records": 21,
+   "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 229,
+   "shows": 230,
    "with_ar": 90
   }
  },
@@ -76,94 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Crayon Shin-chan",
-   "title_en": "Shin Chan",
-   "title_ar": "شين تشان",
-   "anilist_id": 966,
-   "anidb_id": null,
-   "mal_id": 966,
-   "episode": 1367,
-   "episode_total": null,
-   "air_time_utc": "2026-12-26T07:30:00Z",
-   "platform": [
-    "Official Site",
-    "Official Site",
-    "Twitter"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Slice of Life"
-   ],
-   "is_ecchi": true,
-   "season": "ربيع 1992",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "anilist",
-    "livechart"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 2 sources agree (anilist, livechart)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T07:57:21Z"
-  },
-  {
-   "title": "Doraemon (2005)",
-   "title_en": null,
-   "title_ar": "دورايمون (2005)",
-   "anilist_id": 8687,
-   "anidb_id": null,
-   "mal_id": 8687,
-   "episode": 947,
-   "episode_total": null,
-   "air_time_utc": "2026-12-26T08:00:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Instagram",
-    "YouTube",
-    "Facebook",
-    "Instagram"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2005",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "low",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "sources_conflicting": [
-    "animeschedule",
-    "livechart"
-   ],
-   "cross_check": {
-    "notes": [
-     "تنبيه: 2 مصادر مستقلة (animeschedule, livechart) تعرض الحلقة 861 بدل 947 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
-    ]
-   },
-   "notes": "auto: 1 sources agree (anilist)",
-   "release_status": "held_low_confidence"
-  },
   {
    "title": "Shuiro no Kamen",
    "title_en": "The Vermilion Mask",
@@ -3873,6 +3785,53 @@
    "released_at_utc": "2026-12-29T09:49:03Z"
   },
   {
+   "title": "Yi Nian Yongheng 4",
+   "title_en": null,
+   "title_ar": "أبدية في لحظة - الموسم الرابع",
+   "anilist_id": 199409,
+   "anidb_id": null,
+   "mal_id": 62248,
+   "episode": 26,
+   "episode_total": 46,
+   "air_time_utc": "2026-12-29T10:00:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200y0aavbe/d4103k78ntl.html",
+     "episode": 26
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "livechart",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 26,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/d4103k78ntl.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 26",
+   "released_at_utc": "2026-12-29T10:20:52Z"
+  },
+  {
    "title": "Dokonjou Gaeru",
    "title_en": "The Gutsy Frog",
    "title_ar": null,
@@ -4297,53 +4256,6 @@
    "released_at_utc": "2026-12-30T01:30:34Z"
   },
   {
-   "title": "Yi Nian Yongheng 4",
-   "title_en": null,
-   "title_ar": "أبدية في لحظة - الموسم الرابع",
-   "anilist_id": 199409,
-   "anidb_id": null,
-   "mal_id": 62248,
-   "episode": 26,
-   "episode_total": 46,
-   "air_time_utc": "2026-12-30T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "صيف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "tvmaze",
-    "platform:Tencent Video"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "Bangumi: الموسم الحلقة 26 = الترقيم التراكمي 191"
-    ]
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, tvmaze, platform:Tencent Video)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-29T10:20:52Z"
-  },
-  {
    "title": "Da Xia Shou Mu Ren",
    "title_en": "The Guardian of Daxia",
    "title_ar": "حارس مقابر داشيا",
@@ -4373,14 +4285,16 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
+    "platform:Tencent Video",
     "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 3 sources agree (anilist, bangumi, simkl)",
-   "release_status": "held_no_platform_listing"
+   "notes": "auto: 3 sources agree (anilist, bangumi, simkl); official platform latest = 30",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T08:24:06Z"
   },
   {
    "title": "San Ti Duan Pian Ji: Ping Xing Zhi Jing",
@@ -5538,15 +5452,22 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "simkl",
-    "platform:Tencent Video"
+    "platform:Tencent Video",
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200a7a7znw/i410327wqwa.html",
+     "episode": 6
+    }
    },
-   "notes": "auto: 4 sources agree (anilist, bangumi, simkl, platform:Tencent Video)",
+   "notes": "auto: official platform list (Tencent Video) latest = 6",
    "release_status": "released",
+   "platform_episode": 6,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200a7a7znw/i410327wqwa.html",
    "released_at_utc": "2026-12-30T09:52:41Z"
   },
   {
@@ -5693,6 +5614,50 @@
    "released_at_utc": "2026-12-31T04:00:30Z"
   },
   {
+   "title": "Dongda Gao Wu Xueyuan",
+   "title_en": "Oriental Martial Academy",
+   "title_ar": null,
+   "anilist_id": 212969,
+   "anidb_id": null,
+   "mal_id": 62707,
+   "episode": 25,
+   "episode_total": 25,
+   "air_time_utc": "2026-12-31T02:00:00Z",
+   "platform": [
+    "Youku"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Youku",
+     "url": "https://v.youku.com/v_show/id_XNjU0ODU2Mjc2OA==.html",
+     "episode": 25
+    }
+   },
+   "sources_agreed": [
+    "platform:Youku",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 25,
+   "platform_episode_url": "https://v.youku.com/v_show/id_XNjU0ODU2Mjc2OA==.html",
+   "notes": "auto: official platform list (Youku) latest = 25",
+   "released_at_utc": "2027-01-02T08:24:06Z"
+  },
+  {
    "title": "Da Xia Shou Mu Ren",
    "title_en": "The Guardian of Daxia",
    "title_ar": "حارس مقابر داشيا",
@@ -5722,15 +5687,23 @@
    "sources_agreed": [
     "anilist",
     "bangumi",
-    "simkl",
-    "platform:Tencent Video"
+    "hikka",
+    "platform:Tencent Video",
+    "simkl"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/e4103a10ivp.html",
+     "episode": 30
+    }
    },
-   "notes": "auto: 4 sources agree (anilist, bangumi, simkl, platform:Tencent Video)",
+   "notes": "auto: official platform list (Tencent Video) latest = 30",
    "release_status": "released",
+   "platform_episode": 30,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200kums5rm/e4103a10ivp.html",
    "released_at_utc": "2026-12-31T02:27:27Z"
   },
   {
@@ -5818,9 +5791,8 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 4 بدل 3 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 1 sources agree (anilist); official platform latest = 4",
-   "release_status": "released",
-   "released_at_utc": "2027-01-02T05:28:00Z"
+   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
+   "release_status": "held_low_confidence"
   },
   {
    "title": "PetitCure: Precure Fairies Season 4",
@@ -6322,6 +6294,50 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Ni Tian Zhizun",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 136862,
+   "anidb_id": null,
+   "mal_id": 49448,
+   "episode": 580,
+   "episode_total": 580,
+   "air_time_utc": "2027-01-01T02:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "صيف 2021",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200azkttu2/e4103812e17.html",
+     "episode": 580
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 580,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200azkttu2/e4103812e17.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 580",
+   "released_at_utc": "2027-01-02T08:24:06Z"
+  },
+  {
    "title": "Zhen Hun Jie 5",
    "title_en": "RAKSHASA STREET 5",
    "title_ar": "شارع راكشاسا - الموسم الخامس",
@@ -6363,8 +6379,9 @@
      "تنبيه: 3 مصادر مستقلة (animeschedule, bangumi, simkl) تعرض الحلقة 5 بدل 4 — قد يكون رقم AniList نفسه غير دقيق؛ يحتاج مراجعة يدوية"
     ]
    },
-   "notes": "auto: 2 sources agree (anilist, platform:Bilibili)",
-   "release_status": "held_low_confidence"
+   "notes": "auto: 1 sources agree (anilist); official platform latest = 5",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T08:24:06Z"
   },
   {
    "title": "Cang Yuan Tu 3",
@@ -7051,7 +7068,7 @@
   },
   {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-   "title_en": null,
+   "title_en": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
    "title_ar": null,
    "anilist_id": 174427,
    "anidb_id": null,
@@ -7061,7 +7078,9 @@
    "air_time_utc": "2027-01-01T16:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -7084,13 +7103,15 @@
     "bangumi",
     "livechart",
     "simkl",
-    "syoboi"
+    "syoboi",
+    "tvmaze",
+    "youtube"
    ],
    "sources_conflicting": [],
    "cross_check": {
     "notes": []
    },
-   "notes": "auto: 6 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi)",
+   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze, youtube)",
    "release_status": "released",
    "released_at_utc": "2027-01-01T19:56:21Z"
   },
@@ -7860,6 +7881,52 @@
    "released_at_utc": "2027-01-02T00:35:20Z"
   },
   {
+   "title": "Lian Qi Shiwan Nian",
+   "title_en": null,
+   "title_ar": "مئة ألف عام من تكرير التشي",
+   "anilist_id": 165524,
+   "anidb_id": null,
+   "mal_id": 54437,
+   "episode": 408,
+   "episode_total": 420,
+   "air_time_utc": "2027-01-02T01:00:00Z",
+   "platform": [
+    "WeTV",
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "شتاء 2023",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002006n62s11/e4103u869yc.html",
+     "episode": 408
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "simkl",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 408,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc002006n62s11/e4103u869yc.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 408",
+   "released_at_utc": "2027-01-02T08:24:06Z"
+  },
+  {
    "title": "Zeri Feisheng",
    "title_en": "A Good Day to Ascend",
    "title_ar": "يوم مناسب للصعود",
@@ -7890,7 +7957,6 @@
     "anilist",
     "animeschedule",
     "bangumi",
-    "hikka",
     "platform:iQIYI",
     "simkl",
     "tvmaze"
@@ -8111,15 +8177,68 @@
     "anilist",
     "animeschedule",
     "bangumi",
+    "platform:Tencent Video",
     "simkl",
     "tvmaze"
    ],
    "sources_conflicting": [],
    "cross_check": {
-    "notes": []
+    "notes": [],
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200xf3rir6/h4103ka5ifl.html",
+     "episode": 186
+    }
    },
-   "notes": "auto: 5 sources agree (anilist, animeschedule, bangumi, simkl, tvmaze)",
-   "release_status": "held_no_platform_listing"
+   "notes": "auto: official platform list (Tencent Video) latest = 186",
+   "release_status": "released",
+   "platform_episode": 186,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200xf3rir6/h4103ka5ifl.html",
+   "released_at_utc": "2027-01-02T08:24:06Z"
+  },
+  {
+   "title": "Wan Jie Du Zun 3",
+   "title_en": null,
+   "title_ar": "سيّد العوالم العشرة آلاف - الموسم الثالث",
+   "anilist_id": 185720,
+   "anidb_id": null,
+   "mal_id": 60418,
+   "episode": 240,
+   "episode_total": 280,
+   "air_time_utc": "2027-01-02T02:00:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2028",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/w4103zn1k0p.html",
+     "episode": 514
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video",
+    "animeschedule"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "high",
+   "verification_level": 2,
+   "platform_episode": 514,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200cu8uq8c/w4103zn1k0p.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 514 (offset 274)",
+   "released_at_utc": "2027-01-02T08:24:06Z"
   },
   {
    "title": "Marronnier Oukoku no Shichinin no Kishi",
@@ -8649,6 +8768,41 @@
    "notes": "auto: rerun flagged by syoboi"
   },
   {
+   "title": "Aoashi 2nd Season",
+   "title_en": "Aoashi Season 2",
+   "title_ar": "آوأشي - الموسم الثاني",
+   "anilist_id": 191788,
+   "anidb_id": null,
+   "mal_id": 61603,
+   "episode": 6,
+   "episode_total": 12,
+   "air_time_utc": "2027-01-02T06:35:00Z",
+   "platform": [
+    "Twitter",
+    "Official Site",
+    "Crunchyroll",
+    "YouTube",
+    "iQ"
+   ],
+   "jp_tv_stations": "NHK Eテレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Sports"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
    "title": "Crayon Shin-chan",
    "title_en": "Shin Chan",
    "title_ar": "شين تشان",
@@ -8675,13 +8829,19 @@
    "season": "ربيع 1992",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 2 sources agree (anilist, animeschedule)",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T08:24:06Z"
   },
   {
    "title": "Doraemon (2005)",
@@ -8713,13 +8873,154 @@
    "season": "ربيع 2005",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "hikka"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "animeschedule"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 2 sources agree (anilist, hikka)",
+   "release_status": "released",
+   "released_at_utc": "2027-01-02T08:24:06Z"
+  },
+  {
+   "title": "Wu Shang Shen Di 2",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 134107,
+   "anidb_id": null,
+   "mal_id": 48956,
+   "episode": 671,
+   "episode_total": 620,
+   "air_time_utc": "2027-01-02T08:24:00Z",
+   "platform": [
+    "Tencent Video"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 2021",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200ilydv1a/s4103zr8cvw.html",
+     "episode": 671
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 671,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200ilydv1a/s4103zr8cvw.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 671",
+   "released_at_utc": "2027-01-02T08:24:06Z"
+  },
+  {
+   "title": "Wushen Zhuzai: Da Wei Pian",
+   "title_en": null,
+   "title_ar": "سيّد إله القتال: فصل داوي",
+   "anilist_id": 155723,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 722,
+   "episode_total": 506,
+   "air_time_utc": "2027-01-02T08:24:00Z",
+   "platform": [
+    "Weibo",
+    "Tencent Video",
+    "WeTV"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2022",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m41030516yh.html",
+     "episode": 722
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 722,
+   "platform_episode_url": "https://v.qq.com/x/cover/7q544xyrava3vxf/m41030516yh.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 722",
+   "released_at_utc": "2027-01-02T08:24:06Z"
+  },
+  {
+   "title": "Wanmei Shijie 7",
+   "title_en": null,
+   "title_ar": null,
+   "anilist_id": 217628,
+   "anidb_id": null,
+   "mal_id": null,
+   "episode": 290,
+   "episode_total": 52,
+   "air_time_utc": "2027-01-02T08:24:00Z",
+   "platform": [
+    "Tencent Video",
+    "WeTV",
+    "YouTube",
+    "Weibo"
+   ],
+   "jp_tv_stations": null,
+   "type": "ONA",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "is_ecchi": false,
+   "season": "خريف 2026",
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mcv8hkc8zk8lnov/t4103255gyj.html",
+     "episode": 290
+    }
+   },
+   "sources_agreed": [
+    "platform:Tencent Video"
+   ],
+   "new_or_rerun": "new",
+   "is_rerun": false,
+   "release_status": "released",
+   "confidence": "medium",
+   "verification_level": 1,
+   "platform_episode": 290,
+   "platform_episode_url": "https://v.qq.com/x/cover/mcv8hkc8zk8lnov/t4103255gyj.html",
+   "notes": "auto: official platform list (Tencent Video) latest = 290",
+   "released_at_utc": "2027-01-02T08:24:06Z"
   },
   {
    "title": "Meitantei Conan",
@@ -8752,13 +9053,19 @@
    "season": "شتاء 1996",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 1,
+   "confidence": "medium",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "sources_conflicting": [
+    "syoboi"
+   ],
+   "cross_check": {
+    "notes": []
+   },
+   "notes": "auto: 2 sources agree (anilist, animeschedule)"
   },
   {
    "title": "Huo Wang",
@@ -8789,13 +9096,27 @@
    "season": "شتاء 2027",
    "new_or_rerun": "new",
    "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
+   "verification_level": 2,
+   "confidence": "high",
    "sources_agreed": [
-    "anilist"
+    "anilist",
+    "animeschedule",
+    "hikka",
+    "platform:Tencent Video",
+    "simkl"
    ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
+   "cross_check": {
+    "official_platform": {
+     "platform": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/k4103uyteay.html",
+     "episode": 7
+    }
+   },
+   "notes": "auto: official platform list (Tencent Video) latest = 7",
+   "release_status": "released",
+   "platform_episode": 7,
+   "platform_episode_url": "https://v.qq.com/x/cover/mzc00200r0e75sq/k4103uyteay.html",
+   "released_at_utc": "2027-01-02T08:24:06Z"
   },
   {
    "title": "Neko to Ryuu 2nd Season",
@@ -8951,40 +9272,6 @@
    ],
    "is_ecchi": false,
    "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 438,
-   "episode_total": 506,
-   "air_time_utc": "2027-01-03T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -11019,7 +11306,7 @@
   },
   {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-   "title_en": null,
+   "title_en": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
    "title_ar": null,
    "anilist_id": 174427,
    "anidb_id": null,
@@ -11029,7 +11316,9 @@
    "air_time_utc": "2027-01-08T16:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -12359,40 +12648,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 439,
-   "episode_total": 506,
-   "air_time_utc": "2027-01-10T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -14921,7 +15176,7 @@
   },
   {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-   "title_en": null,
+   "title_en": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
    "title_ar": null,
    "anilist_id": 174427,
    "anidb_id": null,
@@ -14931,7 +15186,9 @@
    "air_time_utc": "2027-01-15T16:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -16270,40 +16527,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 440,
-   "episode_total": 506,
-   "air_time_utc": "2027-01-17T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -19010,7 +19233,7 @@
   },
   {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-   "title_en": null,
+   "title_en": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
    "title_ar": null,
    "anilist_id": 174427,
    "anidb_id": null,
@@ -19020,7 +19243,9 @@
    "air_time_utc": "2027-01-22T16:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -20320,40 +20545,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 441,
-   "episode_total": 506,
-   "air_time_utc": "2027-01-24T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -22982,7 +23173,7 @@
   },
   {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-   "title_en": null,
+   "title_en": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
    "title_ar": null,
    "anilist_id": 174427,
    "anidb_id": null,
@@ -22992,7 +23183,9 @@
    "air_time_utc": "2027-01-29T16:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -24259,40 +24452,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 442,
-   "episode_total": 506,
-   "air_time_utc": "2027-01-31T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -27160,7 +27319,7 @@
   },
   {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-   "title_en": null,
+   "title_en": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
    "title_ar": null,
    "anilist_id": 174427,
    "anidb_id": null,
@@ -27170,7 +27329,9 @@
    "air_time_utc": "2027-02-05T16:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -28402,40 +28563,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 443,
-   "episode_total": 506,
-   "air_time_utc": "2027-02-07T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -30969,7 +31096,7 @@
   },
   {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-   "title_en": null,
+   "title_en": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
    "title_ar": null,
    "anilist_id": 174427,
    "anidb_id": null,
@@ -30979,7 +31106,9 @@
    "air_time_utc": "2027-02-12T16:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -32211,40 +32340,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 444,
-   "episode_total": 506,
-   "air_time_utc": "2027-02-14T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -34747,7 +34842,7 @@
   },
   {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-   "title_en": null,
+   "title_en": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
    "title_ar": null,
    "anilist_id": 174427,
    "anidb_id": null,
@@ -34757,7 +34852,9 @@
    "air_time_utc": "2027-02-19T16:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -35989,40 +36086,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 445,
-   "episode_total": 506,
-   "air_time_utc": "2027-02-21T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -38454,7 +38517,7 @@
   },
   {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-   "title_en": null,
+   "title_en": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
    "title_ar": null,
    "anilist_id": 174427,
    "anidb_id": null,
@@ -38464,7 +38527,9 @@
    "air_time_utc": "2027-02-26T16:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -39696,40 +39761,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 446,
-   "episode_total": 506,
-   "air_time_utc": "2027-02-28T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -42298,7 +42329,7 @@
   },
   {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-   "title_en": null,
+   "title_en": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
    "title_ar": null,
    "anilist_id": 174427,
    "anidb_id": null,
@@ -42308,7 +42339,9 @@
    "air_time_utc": "2027-03-05T16:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -43505,40 +43538,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 447,
-   "episode_total": 506,
-   "air_time_utc": "2027-03-07T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -45967,7 +45966,7 @@
   },
   {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-   "title_en": null,
+   "title_en": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
    "title_ar": null,
    "anilist_id": 174427,
    "anidb_id": null,
@@ -45977,7 +45976,9 @@
    "air_time_utc": "2027-03-12T16:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -47137,40 +47138,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 448,
-   "episode_total": 506,
-   "air_time_utc": "2027-03-14T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -49565,7 +49532,7 @@
   },
   {
    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-   "title_en": null,
+   "title_en": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
    "title_ar": null,
    "anilist_id": 174427,
    "anidb_id": null,
@@ -49575,7 +49542,9 @@
    "air_time_utc": "2027-03-19T16:00:00Z",
    "platform": [
     "Twitter",
-    "Official Site"
+    "Official Site",
+    "Bilibili TV",
+    "YouTube"
    ],
    "jp_tv_stations": null,
    "type": "TV",
@@ -50735,40 +50704,6 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 449,
-   "episode_total": 506,
-   "air_time_utc": "2027-03-21T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -53891,40 +53826,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 450,
-   "episode_total": 506,
-   "air_time_utc": "2027-03-28T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -55502,40 +55403,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 451,
-   "episode_total": 506,
-   "air_time_utc": "2027-04-04T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -56487,40 +56354,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 452,
-   "episode_total": 506,
-   "air_time_utc": "2027-04-11T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -57434,40 +57267,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 453,
-   "episode_total": 506,
-   "air_time_utc": "2027-04-18T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Wu Dong Qiankun 7",
    "title_en": null,
    "title_ar": "وو دونغ تشيان كون - الموسم السابع",
@@ -58265,40 +58064,6 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 454,
-   "episode_total": 506,
-   "air_time_utc": "2027-04-25T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -59151,40 +58916,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 455,
-   "episode_total": 506,
-   "air_time_utc": "2027-05-02T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -59960,40 +59691,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 456,
-   "episode_total": 506,
-   "air_time_utc": "2027-05-09T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -60758,40 +60455,6 @@
    ],
    "is_ecchi": false,
    "season": "ربيع 2027",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 457,
-   "episode_total": 506,
-   "air_time_utc": "2027-05-16T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
    "new_or_rerun": "new",
    "is_rerun": false,
    "verification_level": 0,
@@ -61615,40 +61278,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 458,
-   "episode_total": 506,
-   "air_time_utc": "2027-05-23T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -62390,40 +62019,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 459,
-   "episode_total": 506,
-   "air_time_utc": "2027-05-30T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -63092,40 +62687,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 460,
-   "episode_total": 506,
-   "air_time_utc": "2027-06-06T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -63719,40 +63280,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 461,
-   "episode_total": 506,
-   "air_time_utc": "2027-06-13T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -64311,40 +63838,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 462,
-   "episode_total": 506,
-   "air_time_utc": "2027-06-20T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -64765,40 +64258,6 @@
    "notes": "auto: scheduled (AniList)"
   },
   {
-   "title": "Wushen Zhuzai: Da Wei Pian",
-   "title_en": null,
-   "title_ar": "سيّد إله القتال: فصل داوي",
-   "anilist_id": 155723,
-   "anidb_id": null,
-   "mal_id": null,
-   "episode": 463,
-   "episode_total": 506,
-   "air_time_utc": "2027-06-27T02:00:00Z",
-   "platform": [
-    "Weibo",
-    "Tencent Video",
-    "WeTV"
-   ],
-   "jp_tv_stations": null,
-   "type": "ONA",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2022",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 0,
-   "confidence": "scheduled",
-   "sources_agreed": [
-    "anilist"
-   ],
-   "cross_check": {},
-   "notes": "auto: scheduled (AniList)"
-  },
-  {
    "title": "Shangri-La Frontier 3rd Season",
    "title_en": "Shangri-La Frontier Season 3",
    "title_ar": null,
@@ -64940,5 +64399,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T05:28:00Z"
+ "last_checked_utc": "2027-01-02T08:24:06Z"
 }
