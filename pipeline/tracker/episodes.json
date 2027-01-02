@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_riyadh": "2027-01-02T17:16+03:00",
+ "generated_at_riyadh": "2027-01-02T17:48+03:00",
  "window_riyadh": "2026-12-26..2027-07-01",
  "sources": {
   "anilist": {
@@ -17,35 +17,35 @@
    "observations": 50,
    "secs": 1
   },
-  "livechart": {
-   "ok": true,
-   "observations": 44,
-   "secs": 1
-  },
   "youtube": {
    "ok": true,
    "observations": 48,
-   "secs": 2
+   "secs": 1
   },
-  "bangumi": {
+  "livechart": {
    "ok": true,
-   "observations": 28,
-   "secs": 3
+   "observations": 44,
+   "secs": 2
   },
   "hikka": {
    "ok": true,
    "observations": 574,
-   "secs": 5
+   "secs": 6
   },
   "syoboi": {
    "ok": true,
-   "observations": 382,
+   "observations": 383,
+   "secs": 8
+  },
+  "bangumi": {
+   "ok": true,
+   "observations": 28,
    "secs": 9
   },
   "simkl": {
    "ok": true,
    "observations": 1043,
-   "secs": 10
+   "secs": 9
   },
   "animeschedule": {
    "ok": true,
@@ -60,13 +60,13 @@
   "donghua_platforms": {
    "ok": true,
    "shows": 40,
-   "new_records": 20,
+   "new_records": 19,
    "errors": 0
   },
   "arabic_titles": {
    "ok": true,
-   "shows": 227,
-   "with_ar": 88
+   "shows": 223,
+   "with_ar": 86
   }
  },
  "generator": "rusumi-pipeline/build_tracker.py (deterministic, no AI)",
@@ -76,208 +76,6 @@
   "0": "AniList only (held if aired)"
  },
  "episodes": [
-  {
-   "title": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
-   "title_en": "Botan Kamiina Fully Blossoms When Drunk",
-   "title_ar": null,
-   "anilist_id": 187869,
-   "anidb_id": null,
-   "mal_id": 61186,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-26T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll",
-    "Bilibili TV",
-    "iQ"
-   ],
-   "jp_tv_stations": "TOKYO MX",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Romance",
-    "Slice of Life"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 2026",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "#Zombie Sagashitemasu",
-   "title_en": "#I'm Looking For a Zombie",
-   "title_ar": "#أبحث_عن_زومبي",
-   "anilist_id": 199007,
-   "anidb_id": null,
-   "mal_id": 62524,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-26T14:30:00Z",
-   "platform": [
-    "Twitter",
-    "Official Site",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Horror",
-    "Mystery",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": []
-   },
-   "notes": "auto: 7 sources agree (anilist, animeschedule, bangumi, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T14:33:22Z"
-  },
-  {
-   "title": "Kidou Senshi V Gundam",
-   "title_en": "Mobile Suit Victory Gundam",
-   "title_ar": null,
-   "anilist_id": 89,
-   "anidb_id": null,
-   "mal_id": 89,
-   "episode": 11,
-   "episode_total": 51,
-   "air_time_utc": "2026-12-26T14:30:00Z",
-   "platform": [],
-   "jp_tv_stations": "サンテレビジョン",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Mecha",
-    "Sci-Fi"
-   ],
-   "is_ecchi": false,
-   "season": "ربيع 1993",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Cardfight!! Vanguard",
-   "title_en": "Cardfight Vanguard",
-   "title_ar": null,
-   "anilist_id": 9539,
-   "anidb_id": null,
-   "mal_id": 9539,
-   "episode": 29,
-   "episode_total": 65,
-   "air_time_utc": "2026-12-26T14:30:00Z",
-   "platform": [
-    "Official Site",
-    "Crackle",
-    "Twitter",
-    "YouTube",
-    "Official Site",
-    "Official Site"
-   ],
-   "jp_tv_stations": "BS日テレ",
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "is_ecchi": false,
-   "season": "شتاء 2011",
-   "new_or_rerun": "rerun",
-   "is_rerun": true,
-   "verification_level": 1,
-   "confidence": "medium",
-   "sources_agreed": [
-    "syoboi"
-   ],
-   "cross_check": {},
-   "notes": "auto: rerun flagged by syoboi"
-  },
-  {
-   "title": "Kyoufu Collector",
-   "title_en": "HORROR COLLECTOR",
-   "title_ar": "جامع الرعب",
-   "anilist_id": 203473,
-   "anidb_id": null,
-   "mal_id": 63053,
-   "episode": 12,
-   "episode_total": 12,
-   "air_time_utc": "2026-12-26T14:45:00Z",
-   "platform": [
-    "Official Site",
-    "Twitter",
-    "Crunchyroll"
-   ],
-   "jp_tv_stations": null,
-   "type": "TV",
-   "country": "JP",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Supernatural"
-   ],
-   "is_ecchi": false,
-   "season": "خريف 2026",
-   "new_or_rerun": "new",
-   "is_rerun": false,
-   "verification_level": 2,
-   "confidence": "high",
-   "sources_agreed": [
-    "anilist",
-    "animeschedule",
-    "bangumi",
-    "crunchyroll",
-    "livechart",
-    "simkl",
-    "syoboi",
-    "tvmaze"
-   ],
-   "sources_conflicting": [],
-   "cross_check": {
-    "notes": [
-     "animeschedule: نسخة مدبلجة متأخرة (الحلقة 10)"
-    ]
-   },
-   "notes": "auto: 8 sources agree (anilist, animeschedule, bangumi, crunchyroll, livechart, simkl, syoboi, tvmaze)",
-   "release_status": "released",
-   "released_at_utc": "2026-12-26T15:12:39Z"
-  },
   {
    "title": "Seitokai ni mo Ana wa Aru!",
    "title_en": "Even the Student Council Has Its Holes!",
@@ -8565,6 +8363,39 @@
    ],
    "is_ecchi": false,
    "season": "شتاء 2024",
+   "new_or_rerun": "rerun",
+   "is_rerun": true,
+   "verification_level": 1,
+   "confidence": "medium",
+   "sources_agreed": [
+    "syoboi"
+   ],
+   "cross_check": {},
+   "notes": "auto: rerun flagged by syoboi"
+  },
+  {
+   "title": "Mahou no Princess Minky Momo",
+   "title_en": "Fairy Princess Minky Momo",
+   "title_ar": "مغامرات حنين",
+   "anilist_id": 518,
+   "anidb_id": null,
+   "mal_id": 518,
+   "episode": 40,
+   "episode_total": 63,
+   "air_time_utc": "2027-01-02T15:30:00Z",
+   "platform": [
+    "Crunchyroll",
+    "Instagram",
+    "Twitter"
+   ],
+   "jp_tv_stations": "BS日テレ",
+   "type": "TV",
+   "country": "JP",
+   "genres": [
+    "Mahou Shoujo"
+   ],
+   "is_ecchi": false,
+   "season": "ربيع 1982",
    "new_or_rerun": "rerun",
    "is_rerun": true,
    "verification_level": 1,
@@ -65583,5 +65414,5 @@
    "notes": "auto: scheduled (AniList)"
   }
  ],
- "last_checked_utc": "2027-01-02T14:16:44Z"
+ "last_checked_utc": "2027-01-02T14:48:58Z"
 }
